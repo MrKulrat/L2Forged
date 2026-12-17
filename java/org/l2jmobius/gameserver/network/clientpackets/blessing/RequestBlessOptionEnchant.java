@@ -175,7 +175,9 @@ public class RequestBlessOptionEnchant extends ClientPacket
 			
 			if (item.isEquipped())
 			{
-				item.getTemplate().forEachSkill(ItemSkillType.ON_BLESSING, holder -> player.addSkill(holder.getSkill()));
+				final int slot = item.getLocationSlot();
+				player.getInventory().unEquipItemInSlot(slot);
+				player.getInventory().equipItem(item);
 				player.sendSkillList();
 			}
 		}

@@ -83,7 +83,7 @@ public class MDefenseFinalizer implements IStatFunction
 		
 		if (creature.isPlayer())
 		{
-			final double accessoryMagicalDefence = creature.getStat().getValue(Stat.ARMOR_BONUS_MAGICAL_DEFENCE, 0) / 5;
+			final double accessoryMagicalDefence = (creature.getStat().getValue(Stat.ARMOR_BONUS_MAGICAL_DEFENCE, 0) + creature.getStat().getValue(Stat.ACCESSORY_MAGICAL_DEFENCE, 0)) / 5;
 			final Player player = creature.asPlayer();
 			final Transform transform = creature.getTransformation();
 			for (int slot : SLOTS)

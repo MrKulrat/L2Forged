@@ -107,6 +107,7 @@ import org.l2jmobius.gameserver.mechanics.variables.ItemVariables;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.enums.UserInfoType;
 import org.l2jmobius.gameserver.network.serverpackets.DropItem;
+import org.l2jmobius.gameserver.network.serverpackets.ExUserInfoEquipSlot;
 import org.l2jmobius.gameserver.network.serverpackets.GetItem;
 import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
 import org.l2jmobius.gameserver.network.serverpackets.SkillCoolTime;
@@ -294,6 +295,7 @@ public class Item extends WorldObject
 		
 		_isBlessed = getVariables().getBoolean(ItemVariables.BLESSED, false);
 		_damaged = getVariables().getBoolean(ItemVariables.DAMAGED, false);
+		updateEnchantAppearance();
 	}
 	
 	/**
@@ -1248,6 +1250,8 @@ public class Item extends WorldObject
 			applyEnchantStats(); // ?
 			_storedInDb = false;
 		}
+		
+		updateEnchantAppearance();
 	}
 	
 	/**
@@ -3303,6 +3307,90 @@ public class Item extends WorldObject
 	public int getAppearanceStoneId()
 	{
 		return getVariables().getInt(ItemVariables.VISUAL_APPEARANCE_STONE_ID, 0);
+	}
+	
+	/**
+	 * Updates the visual appearance of items whose look depends on the enchant
+	 * level (e.g. Heavenly Cloak shows a Dragon Cloak appearance starting at +5).
+	 * Does nothing if the player has applied an Appearance Stone to the item.
+	 */
+	public void updateEnchantAppearance()
+	{
+		if (getAppearanceStoneId() > 0)
+		{
+			return;
+		}
+		
+		int targetVisual = 0;
+		switch (getId())
+		{
+			case 97452:
+			case 99504:
+			case 106196:
+			{
+				switch (_enchantLevel)
+				{
+					case 0:
+					case 1:
+					case 2:
+					case 3:
+					case 4:
+					{
+						targetVisual = 0;
+						break;
+					}
+					case 5:
+					{
+						targetVisual = 103634;
+						break;
+					}
+					case 6:
+					{
+						targetVisual = 103635;
+						break;
+					}
+					case 7:
+					{
+						targetVisual = 103636;
+						break;
+					}
+					default:
+					{
+						targetVisual = 103637;
+						break;
+					}
+				}
+				break;
+			}
+			default:
+			{
+				return;
+			}
+		}
+		
+		final int currentVisual = getVariables().getInt(ItemVariables.VISUAL_ID, 0);
+		if (currentVisual != targetVisual)
+		{
+			if (targetVisual > 0)
+			{
+				getVariables().set(ItemVariables.VISUAL_ID, targetVisual);
+			}
+			else
+			{
+				getVariables().remove(ItemVariables.VISUAL_ID);
+			}
+			getVariables().storeMe();
+			
+			if (isEquipped())
+			{
+				final Player player = asPlayer();
+				if (player != null)
+				{
+					player.sendPacket(new ExUserInfoEquipSlot(player));
+					player.broadcastUserInfo();
+				}
+			}
+		}
 	}
 	
 	/**

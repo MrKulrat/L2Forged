@@ -386,6 +386,50 @@ public abstract class Inventory extends ItemContainer
 						}
 					}
 					
+					final List<ItemSkillHolder> onBlessingSkills = it.getSkills(ItemSkillType.ON_BLESSING);
+					if ((onBlessingSkills != null) && item.isBlessed())
+					{
+						for (ItemSkillHolder holder : onBlessingSkills)
+						{
+							if (item.getEnchantLevel() >= holder.getValue())
+							{
+								final Skill skill = holder.getSkill();
+								if (skill != null)
+								{
+									boolean stillProvided = false;
+									for (Item otherEquipped : inventory.getPaperdollItems())
+									{
+										if ((otherEquipped != null) && !otherEquipped.equals(item) && otherEquipped.isBlessed())
+										{
+											final List<ItemSkillHolder> otherBlessing = otherEquipped.getTemplate().getSkills(ItemSkillType.ON_BLESSING);
+											if (otherBlessing != null)
+											{
+												for (ItemSkillHolder otherHolder : otherBlessing)
+												{
+													if ((otherHolder.getSkillId() == skill.getId()) && (otherEquipped.getEnchantLevel() >= otherHolder.getValue()))
+													{
+														stillProvided = true;
+														break;
+													}
+												}
+											}
+										}
+										if (stillProvided)
+										{
+											break;
+										}
+									}
+									
+									if (!stillProvided)
+									{
+										removedSkills.putIfAbsent(skill.getId(), skill);
+										update = true;
+									}
+								}
+							}
+						}
+					}
+					
 					final List<ItemSkillHolder> normalSkills = it.getSkills(ItemSkillType.NORMAL);
 					if (normalSkills != null)
 					{
@@ -504,6 +548,11 @@ public abstract class Inventory extends ItemContainer
 				{
 					for (ItemSkillHolder holder : otherBlessingSkills)
 					{
+						if (equipped.getEnchantLevel() < holder.getValue())
+						{
+							continue;
+						}
+						
 						final Skill skill = holder.getSkill();
 						if (skill == null)
 						{
@@ -833,7 +882,7 @@ public abstract class Inventory extends ItemContainer
 							continue;
 						}
 						
-						if (equipped.isBlessed())
+						if (equipped.isBlessed() && (equipped.getEnchantLevel() >= holder.getValue()))
 						{
 							final Skill skill = holder.getSkill();
 							if (skill == null)

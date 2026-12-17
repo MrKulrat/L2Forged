@@ -61,7 +61,7 @@ public class RequestItemEnsoul extends ClientPacket
 				final int position = readByte();
 				final int soulCrystalObjectId = readInt();
 				final int soulCrystalOption = readInt();
-				if ((position > 0) && (position < 3) && ((_type == 1) || (_type == 2)))
+				if ((position > 0) && (position <= 3) && ((_type == 1) || (_type == 2)))
 				{
 					_options[i] = new EnsoulItemOption(_type, position, soulCrystalObjectId, soulCrystalOption);
 				}
@@ -179,6 +179,11 @@ public class RequestItemEnsoul extends ClientPacket
 		final InventoryUpdate iu = new InventoryUpdate();
 		for (EnsoulItemOption itemOption : _options)
 		{
+			if (itemOption == null)
+			{
+				continue;
+			}
+			
 			final Item soulCrystal = player.getInventory().getItemByObjectId(itemOption.getSoulCrystalObjectId());
 			if (soulCrystal == null)
 			{
@@ -205,8 +210,8 @@ public class RequestItemEnsoul extends ClientPacket
 				continue;
 			}
 			
-			final int position = itemOption.getPosition() - 1;
-			ItemHolder fee;
+			final int position = ((itemOption.getType() == 2) && (itemOption.getPosition() == 3)) ? 0 : (itemOption.getPosition() - 1);
+			ItemHolder fee = null;
 			if (itemOption.getType() == 1)
 			{
 				// Normal Soul Crystal
@@ -215,14 +220,26 @@ public class RequestItemEnsoul extends ClientPacket
 				{
 					fee = EnsoulData.getInstance().getResoulFee(stone.getId(), position);
 				}
+				if (fee == null)
+				{
+					fee = EnsoulData.getInstance().getEnsoulFee(stone.getId(), position + 2);
+				}
 			}
 			else if (itemOption.getType() == 2)
 			{
 				// Mystic Soul Crystal
 				fee = EnsoulData.getInstance().getEnsoulFee(stone.getId(), position + 2); // Client Special type position = 0
-				if ((itemOption.getPosition() == 1) && (item.getAdditionalSpecialAbility(position) != null))
+				if ((position == 0) && (item.getAdditionalSpecialAbility(position) != null))
 				{
 					fee = EnsoulData.getInstance().getResoulFee(stone.getId(), position + 2); // Client Special type position = 0
+				}
+				if (fee == null)
+				{
+					fee = EnsoulData.getInstance().getEnsoulFee(stone.getId(), position);
+				}
+				if ((fee == null) && (position == 0) && (item.getAdditionalSpecialAbility(position) != null))
+				{
+					fee = EnsoulData.getInstance().getResoulFee(stone.getId(), position);
 				}
 			}
 			else
@@ -240,6 +257,14 @@ public class RequestItemEnsoul extends ClientPacket
 			final Item gemStones = player.getInventory().getItemByItemId(fee.getId());
 			if ((gemStones == null) || (gemStones.getCount() < fee.getCount()))
 			{
+				if (fee.getId() == 57)
+				{
+					player.sendPacket(SystemMessageId.NOT_ENOUGH_ADENA);
+				}
+				else
+				{
+					player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS);
+				}
 				continue;
 			}
 			
