@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47001" toLevel="5" name="Goring Charge">
 		<!-- Level 1: <<font color="00FF00">Changing</font>/ <font color="FF8000">Knockdown</font> skill>. Shoots enemies with bullets enhanced by fearsome wind spirits. <font color="FFBB00">Distance < 700:</font>. Attacks the target and nearby enemies knocking them down. Power 7107. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="FFBB00">Distance 700+:</font>. Attacks the target and enemies in the attack line knocking them down. Power 8440. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 5 targets. PvE: Attacks up to 5 targets. -->

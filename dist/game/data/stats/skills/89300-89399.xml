@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="89301" toLevel="2" name="Collect Light Souls">
 		<!-- Level 1: <Skill with fixed cooldown>. Momentarily grants <font color="F7F965">Light Soul</font> x70. Cannot be used while <font color="F7F965">Shining Transformation</font> or <font color="F657C4">Shadow Transformation</font> is active. -->

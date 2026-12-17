@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="88300" toLevel="1" name="Chaos">
 		<!-- <font color="FED7A0">Base effect</font>. Summons the power of chaos. Deals M. damage to the target and nearby enemies. Power 380. Applies a random Chaos debuff. Enemies with debuffs/ anomalies receive more damage. <font color="FF6666">Chaos</font>. - Rust: P. Atk. -20%/ M. Atk. -20%. - Mana Parasite: Skill MP Consumption +150%. - Abyss Time: Skill cooldown +50%. Duration: 7 sec. The target with a Chaos debuff applied cannot be affected by another Chaos debuff for 12 sec. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. -->
@@ -1329,10 +1329,10 @@
 		</effects>
 	</skill>
 	<skill id="88335" toLevel="1" name="Einhasad's Expert Blessing">
-		<!-- P. Def. +200. M. Def. +200. M. Atk. +1%. PvE damage bonus +5% -->
-		<!-- Level 1 - SubLevel 1001: P. Def. +200. M. Def. +200. M. Atk. <font color="C270F6">+3%</font>. <font color="C270F6">M. Skill Critical Rate +7%</font>. PvE damage bonus <font color="C270F6">+7%. Spiritshot damage +2%. <Enchant effect>. Increases M. Atk. Adds M. Skill Critical Rate. Increases PvE damage bonus. Adds Spiritshot damage.</font> -->
-		<!-- Level 1 - SubLevel 1002: P. Def. +200. M. Def. +200. M. Atk. <font color="C270F6">+6%</font>. M. Skill Critical Rate <font color="C270F6">+14%</font>. PvE damage bonus <font color="C270F6">+10%</font>. Spiritshot damage <font color="C270F6">+5%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases PvE damage bonus. Increases Spiritshot damage.</font> -->
-		<!-- Level 1 - SubLevel 1003: P. Def. +200. M. Def. +200. M. Atk. <font color="C270F6">+10%</font>. M. Skill Critical Rate <font color="C270F6">+21%</font>. PvE damage bonus <font color="C270F6">+15%</font>. Spiritshot damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases PvE damage bonus. Increases Spiritshot damage.</font> -->
+		<!-- P. Def. +200. M. Def. +200. M. Atk. +1%. PvE damage +5% -->
+		<!-- Level 1 - SubLevel 1001: P. Def. +200. M. Def. +200. M. Atk. <font color="C270F6">+3%</font>. <font color="C270F6">M. Skill Critical Rate +7%</font>. PvE damage <font color="C270F6">+7%. Spiritshot damage +2%. <Enchant effect>. Increases M. Atk. Adds the M. Skill Critical Rate bonus. Increases PvE damage. Adds the Spiritshot damage bonus.</font> -->
+		<!-- Level 1 - SubLevel 1002: P. Def. +200. M. Def. +200. M. Atk. <font color="C270F6">+6%</font>. M. Skill Critical Rate <font color="C270F6">+14%</font>. PvE damage <font color="C270F6">+10%</font>. Spiritshot damage <font color="C270F6">+5%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases PvE damage. Increases Spiritshot damage.</font> -->
+		<!-- Level 1 - SubLevel 1003: P. Def. +200. M. Def. +200. M. Atk. <font color="C270F6">+10%</font>. M. Skill Critical Rate <font color="C270F6">+21%</font>. PvE damage <font color="C270F6">+15%</font>. Spiritshot damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases PvE damage. Increases Spiritshot damage.</font> -->
 		<icon>icon.s_bless_of_einhasad2</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -1353,52 +1353,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">5</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">7</value>
@@ -1415,7 +1370,15 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="ShotsBonus">
+			<effect name="SoulshotDamageBonus">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
 				<amount>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">5</value>
@@ -1609,14 +1572,41 @@
 		<isDebuff>true</isDebuff>
 	</skill>
 	<skill id="88343" toLevel="1" name="Shillien's Grail">
-		<!-- Enhances you with Shillien's unholy grail. M. Atk. +5%. M. Skill Power +5%. PvE damage bonus +3%. P. Def. +500. M. Def. +500. When using Divine Beam/ Dark Beam:. Makes <font color="FFBB00">an additional attack</font>. <font color="FFBB00">The additional attack</font> deals increased damage to demons/ undead. -->
+		<!-- Enhances you through Shillien's unholy grail. M. Atk. +5%. M. Skill Power +5%. PvE damage +3%. P. Def. +500. M. Def. +500. When using Divine Beam/ Dark Beam:. Makes an <font color="FFBB00">additional attack</font>. The <font color="FFBB00">additional attack</font> deals increased damage to demons/ undead. -->
 		<icon>icon.s_shilen_grail</icon>
-		<operateType>A1</operateType>
-		<coolTime>500</coolTime>
-		<effectPoint>760</effectPoint>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>MA_UP</abnormalType>
+		<affectScope>SINGLE</affectScope>
 		<hitTime>1000</hitTime>
-		<mpConsume>150</mpConsume>
+		<coolTime>500</coolTime>
 		<reuseDelay>10000</reuseDelay>
+		<effectPoint>760</effectPoint>
+		<mpConsume>150</mpConsume>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88344" toLevel="1" name="Shillien's Grail">
 		<icon>icon.s_shilen_grail</icon>
@@ -1651,14 +1641,41 @@
 		</effects>
 	</skill>
 	<skill id="88346" toLevel="1" name="Eva's Grail">
-		<!-- Enhances you with Eva's holy grail. M. Atk. +10%. M. Skill Power +10%. PvE damage bonus +3%. Max HP +500. Speed +5. When using Divine Beam/ Sea Beam:. Makes <font color="FFBB00">an additional attack</font>. <font color="FFBB00">The additional attack</font> deals increased damage to demons/ undead. -->
+		<!-- Enhances you through Eva's holy grail. M. Atk. +10%. M. Skill Power +10%. PvE damage +3%. Max HP +500. Speed +5. When using Divine Beam/ Sea Beam:. Makes an <font color="FFBB00">additional attack</font>. The <font color="FFBB00">additional attack</font> deals increased damage to demons/ undead. -->
 		<icon>icon.s_evas_grail</icon>
-		<operateType>A1</operateType>
-		<coolTime>500</coolTime>
-		<effectPoint>760</effectPoint>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>MA_UP</abnormalType>
+		<affectScope>SINGLE</affectScope>
 		<hitTime>1000</hitTime>
-		<mpConsume>150</mpConsume>
+		<coolTime>500</coolTime>
 		<reuseDelay>10000</reuseDelay>
+		<effectPoint>760</effectPoint>
+		<mpConsume>150</mpConsume>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88347" toLevel="1" name="Eva's Grail">
 		<icon>icon.s_evas_grail</icon>
@@ -1666,12 +1683,71 @@
 		<effectPoint>-500</effectPoint>
 	</skill>
 	<skill id="88348" toLevel="1" name="Mighty Children of Eva">
-		<!-- HP Recovery Rate +5%. M. Atk. +450. M. Skill Critical Rate +5%. M. Skill Critical Damage +40. PvE damage bonus +5% -->
-		<!-- Level 1 - SubLevel 1001: HP Recovery Rate +5%. M. Atk. <font color="C270F6">+650</font>. M. Skill Critical Rate <font color="C270F6">+12%</font>. M. Skill Critical Damage <font color="C270F6">+45</font>. PvE damage bonus <font color="C270F6">+7%</font>. <font color="C270F6">Spiritshot damage +2%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases M. Skill Critical Damage. Increases PvE damage bonus. Adds Spiritshot damage.</font> -->
-		<!-- Level 1 - SubLevel 1002: HP Recovery Rate +5%. M. Atk. <font color="C270F6">+850</font>. M. Skill Critical Rate <font color="C270F6">+19%</font>. M. Skill Critical Damage <font color="C270F6">+50</font>. <font color="C270F6">Knockback Atk. Rate +10%</font>. PvE damage bonus <font color="C270F6">+10%</font>. Spiritshot damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases M. Skill Critical Damage. Adds Knockback Atk. Rate. Increases PvE damage bonus. Increases Spiritshot damage.</font> -->
-		<!-- Level 1 - SubLevel 1003: HP Recovery Rate +5%. M. Atk. <font color="C270F6">+1050</font>. M. Skill Critical Rate <font color="C270F6">+26%</font>. M. Skill Critical Damage <font color="C270F6">+55</font>. Knockback Atk. Rate <font color="C270F6">+20%</font>. PvE damage bonus <font color="C270F6">+15%</font>. Spiritshot damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases M. Skill Critical Damage. Adds Knockback Atk. Rate. Increases PvE damage bonus. Increases Spiritshot damage.</font> -->
+		<!-- HP Recovery Rate +5%. M. Atk. +450. M. Skill Critical Rate +5%. M. Skill Critical Damage +40. PvE damage +5% -->
+		<!-- Level 1 - SubLevel 1001: HP Recovery Rate +5%. M. Atk. <font color="C270F6">+650</font>. M. Skill Critical Rate <font color="C270F6">+12%</font>. M. Skill Critical Damage <font color="C270F6">+45</font>. PvE damage <font color="C270F6">+7%</font>. <font color="C270F6">Spiritshot damage +2%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases M. Skill Critical Damage. Increases PvE damage. Adds the Spiritshot damage bonus.</font> -->
+		<!-- Level 1 - SubLevel 1002: HP Recovery Rate +5%. M. Atk. <font color="C270F6">+850</font>. M. Skill Critical Rate <font color="C270F6">+19%</font>. M. Skill Critical Damage <font color="C270F6">+50</font>. <font color="C270F6">Knockback Atk. Rate +10%</font>. PvE damage <font color="C270F6">+10%</font>. Spiritshot damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases M. Skill Critical Damage. Adds Knockback Atk. Rate bonus. Increases PvE damage. Increases Spiritshot damage.</font> -->
+		<!-- Level 1 - SubLevel 1003: HP Recovery Rate +5%. M. Atk. <font color="C270F6">+1050</font>. M. Skill Critical Rate <font color="C270F6">+26%</font>. M. Skill Critical Damage <font color="C270F6">+55</font>. Knockback Atk. Rate <font color="C270F6">+20%</font>. PvE damage <font color="C270F6">+15%</font>. Spiritshot damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases M. Skill Critical Damage. Adds Knockback Atk. Rate bonus. Increases PvE damage. Increases Spiritshot damage.</font> -->
 		<icon>icon.s_children_of_eva2</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<magicLevel>76</magicLevel>
+		<effects>
+			<effect name="HpRegen">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1" fromSubLevel="0" toSubLevel="0">450</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">650</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">850</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">1050</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>
+					<value level="1" fromSubLevel="0" toSubLevel="0">5</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">12</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">19</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">26</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1" fromSubLevel="0" toSubLevel="0">40</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">45</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">50</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">55</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>
+					<value level="1" fromSubLevel="0" toSubLevel="0">5</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">7</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpiritshotDamageBonus">
+				<amount>
+					<value level="1" fromSubLevel="0" toSubLevel="0">0</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">2</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait">
+				<KNOCKBACK>
+					<value level="1" fromSubLevel="0" toSubLevel="1001">0</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">20</value>
+				</KNOCKBACK>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88349" toLevel="1" name="Eva's Nocturne">
 		<icon>icon.s_nocturn_of_eva</icon>
@@ -1965,77 +2041,40 @@
 		<!-- Level 1 - SubLevel 1002: M. Atk. <font color="C270F6">+700</font>. M. Skill Critical Damage <font color="C270F6">+200</font>. PvE damage <font color="C270F6">+6%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Damage. Increases PvE damage.</font> -->
 		<!-- Level 1 - SubLevel 1003: M. Atk. <font color="C270F6">+1000</font>. M. Skill Critical Damage <font color="C270F6">+300</font>. PvE damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Damage. Increases PvE damage.</font> -->
 		<icon>icon.s_flame_heart</icon>
-		<operateType>P</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>MA_UP</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<hitTime>1000</hitTime>
+		<magicLevel>76</magicLevel>
+		<reuseDelay>5000</reuseDelay>
 		<effects>
 			<effect name="MagicalAttack">
 				<amount>
-					<value level="1">300</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">500</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">700</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">1000</value>
+					<value level="1" fromSubLevel="0" toSubLevel="0">300</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">500</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">700</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">1000</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="MagicCriticalDamage">
 				<amount>
-					<value level="1">50</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">100</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">200</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">300</value>
+					<value level="1" fromSubLevel="0" toSubLevel="0">50</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">100</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">200</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">300</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+					<value level="1" fromSubLevel="0" toSubLevel="0">1</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">3</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">6</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">10</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -2047,77 +2086,40 @@
 		<!-- Level 1 - SubLevel 1002: M. Atk. <font color="C270F6">+700</font>. M. Skill Critical Rate <font color="C270F6">+3%</font>. PvE damage <font color="C270F6">+6%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases PvE damage.</font> -->
 		<!-- Level 1 - SubLevel 1003: M. Atk. <font color="C270F6">+1000</font>. M. Skill Critical Rate <font color="C270F6">+5%</font>. PvE damage <font color="C270F6">+10%</font>. <font color="C270F6"><Enchant effect>. Increases M. Atk. Increases M. Skill Critical Rate. Increases PvE damage.</font> -->
 		<icon>icon.s_flame_heart2</icon>
-		<operateType>P</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>MA_UP</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<hitTime>1000</hitTime>
+		<magicLevel>76</magicLevel>
+		<reuseDelay>5000</reuseDelay>
 		<effects>
 			<effect name="MagicalAttack">
 				<amount>
-					<value level="1">300</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">500</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">700</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">1000</value>
+					<value level="1" fromSubLevel="0" toSubLevel="0">300</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">500</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">700</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">1000</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="MagicCriticalRate">
 				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">5</value>
+					<value level="1" fromSubLevel="0" toSubLevel="0">1</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">2</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">3</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">1</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">3</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">6</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+					<value level="1" fromSubLevel="0" toSubLevel="0">1</value>
+					<value level="1" fromSubLevel="1001" toSubLevel="1001">3</value>
+					<value level="1" fromSubLevel="1002" toSubLevel="1002">6</value>
+					<value level="1" fromSubLevel="1003" toSubLevel="1003">10</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="88600" toLevel="1" name="Dagger and Rose Lv. 7">
 		<!-- <<font color="FFFFFF">Combat power</font> 3000-3499>. - Dagger M. Atk. +190. - M. Atk. +4%. - A special appearance is applied. -->
@@ -2158,27 +2158,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>3</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>3</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3901,11 +3881,45 @@
 		<!-- The flame is burning brighter and brighter. M. Atk. +500. PvE damage bonus +10%. Increases max M. Skill Critical Rate. -->
 		<icon>icon.s_ev_season_red_aura_buff</icon>
 		<operateType>A2</operateType>
+		<abnormalTime>1200</abnormalTime>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88681" toLevel="1" name="Bright Flame">
 		<!-- The flame is burning brighter and brighter. M. Atk. +500. PvE damage bonus +10%. Increases max M. Skill Critical Rate. -->
 		<icon>icon.s_blazing_flame</icon>
 		<operateType>A2</operateType>
+		<abnormalTime>1200</abnormalTime>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88682" toLevel="20" name="Inferno Strike">
 		<!-- Level 1: The target is affected by a fire explosion. Deals M. damage to the target. Power 70. -->
@@ -4006,27 +4020,7 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>

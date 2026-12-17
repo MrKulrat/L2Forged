@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47201" toLevel="4" name="Fortune Time">
 		<!-- Level 1: Max HP +20%. Max HP +2500. P. Skill Power +5%. With a certain chance when attacking a raid boss and some monsters:. For 2 min., the <font color="FF8000">Fortune Seeker's Mark</font> debuff is applied. (Trigger cooldown: 10 sec.). <font color="FF8000">When Fortune Seeker's Mark is active:. An additional reward is dropped on killing a raid boss and some monsters.</font>. <<font color="00FF00">Additional rewards and their drop rates</font>>. <font color="FFFF00">Fortune Time Box - Boss Raid</font>: <font color="FFBB00">1%</font>. Scroll: Enchant Rare Accessories, Improved Scroll: Enchant Rare Accessories, Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Command Channel Raid</font>: <font color="FFBB00">0.8%</font>. Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor, Charging Stone: Skill Enchant - 3-star (10%), Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Special Monster</font>: <font color="FFBB00">1%</font>. Fire/ Water/ Earth/ Wind Spirit Evolution Stone, Scroll: Enchant A-grade Weapon/ Armor, Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor. <font color="FFFF00">Fortune Time Box - Guardian Raid</font>: <font color="FFBB00">0.8%</font>. Guardian's Pendant Lv. 1, Guardian Book Coupon - 1-3 Stars, Guardian Ring/ Earring, Scroll: Enchant Guardian Ornaments. <<font color="FF0000">Note!</font>>. The additional reward can only be obtained from certain bosses and monsters. Re-applying <font color="FF8000">Fortune Seeker's Mark</font> will not renew <font color="FF8000">Fortune Seeker's Mark</font> that is already applied to a boss or monster. -->
@@ -2840,9 +2840,9 @@
 		</effects>
 	</skill>
 	<skill id="47261" toLevel="3" name="Divine Recovery">
-		<!-- Level 1: Consumes the target's soul and recovers MP. Recovers 45 MP on killing monsters. Recovers 1000 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage bonus +3% -->
-		<!-- Level 2: Consumes the target's soul and recovers MP. Recovers 55 MP on killing monsters. Recovers 1200 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage bonus +6% -->
-		<!-- Level 3: Consumes the target's soul and recovers MP. Recovers 70 MP on killing monsters. Recovers 1500 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage bonus +10% -->
+		<!-- Level 1: Consumes the target's soul and recovers MP. Recovers 45 MP on killing monsters. Recovers 1000 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage +3% -->
+		<!-- Level 2: Consumes the target's soul and recovers MP. Recovers 55 MP on killing monsters. Recovers 1200 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage +6% -->
+		<!-- Level 3: Consumes the target's soul and recovers MP. Recovers 70 MP on killing monsters. Recovers 1500 MP on killing in PvP. Trigger cooldown: 15 sec. PvE damage +10% -->
 		<icon>icon.s_saint_recovery</icon>
 		<operateType>P</operateType>
 		<magicLevel>
@@ -3759,32 +3759,26 @@
 		<!-- Level 5: Throws a shield at the target. Deals P. damage to the target and nearby enemies. Power 8596. PvP effect. Duration: 10 sec. P. Skill Critical Rate -5%. P. Skill Critical Damage -5%. PvE effect. Duration: 10 sec. P. Def. -25%. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
 		<!-- Level 6: Throws a shield at the target. Deals P. damage to the target and nearby enemies. Power 8809. PvP effect. Duration: 10 sec. P. Skill Critical Rate -5%. P. Skill Critical Damage -5%. PvE effect. Duration: 10 sec. P. Def. -25%. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
 		<!-- Level 7: Throws a shield at the target. Deals P. damage to the target and nearby enemies. Power 9021. PvP effect. Duration: 10 sec. P. Skill Critical Rate -5%. P. Skill Critical Damage -5%. PvE effect. Duration: 10 sec. P. Def. -25%. Ignores Shield Defense. Ignores 20% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<icon>icon.shield_throwing</icon>
+		<icon>icon.s_shield_throwing</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectLimit>6-0</affectLimit>
-		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>200</affectRange>
-		<affectScope>RANGE</affectScope>
-		<basicProperty>PHYSICAL</basicProperty>
+		<affectScope>SINGLE</affectScope>
 		<castRange>600</castRange>
 		<coolTime>200</coolTime>
 		<effectPoint>
-			<value level="1">-1540</value>
-			<value level="2">-1580</value>
-			<value level="3">-1620</value>
-			<value level="4">-1660</value>
-			<value level="5">-1700</value>
-			<value level="6">-1740</value>
-			<value level="7">-1780</value>
+			<value level="1">-240</value>
+			<value level="2">-290</value>
+			<value level="3">-340</value>
+			<value level="4">-390</value>
+			<value level="5">-440</value>
+			<value level="6">-490</value>
+			<value level="7">-540</value>
 		</effectPoint>
-		<effectRange>900</effectRange>
-		<hitTime>800</hitTime>
-		<isMagic>0</isMagic>
-		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<effectRange>1400</effectRange>
+		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">77</value>
+			<value level="1">76</value>
 			<value level="2">79</value>
 			<value level="3">81</value>
 			<value level="4">83</value>
@@ -3805,21 +3799,6 @@
 		<conditions>
 			<condition name="EquipShield" />
 		</conditions>
-		<pveEffects>
-			<effect name="CallSkill">
-				<skillId>47258</skillId> <!-- Shield Throwing -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">4</value>
-					<value level="5">5</value>
-					<value level="6">6</value>
-					<value level="7">7</value>
-					<value level="8">8</value>
-				</skillLevel>
-			</effect>
-		</pveEffects>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
@@ -3831,15 +3810,13 @@
 					<value level="6">8809</value>
 					<value level="7">9021</value>
 				</power>
-				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.8</pDefMod>
+				<criticalChance>15</criticalChance>
 			</effect>
-		</effects>
-		<pvpEffects>
-			<effect name="CallSkill">
-				<skillId>47232</skillId> <!-- Shield Throwing -->
-				<skillLevel>
+			<effect name="CallSkillPvP">
+				<pvpSkillId>47232</pvpSkillId> <!-- Shield Throwing PvP Debuff -->
+				<pvpSkillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
 					<value level="3">3</value>
@@ -3847,10 +3824,19 @@
 					<value level="5">5</value>
 					<value level="6">6</value>
 					<value level="7">7</value>
-					<value level="8">8</value>
-				</skillLevel>
+				</pvpSkillLevel>
+				<pveSkillId>47258</pveSkillId> <!-- Shillien's Power - Burst PvE Debuff -->
+				<pveSkillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+				</pveSkillLevel>
 			</effect>
-		</pvpEffects>
+		</effects>
 	</skill>
 	<skill id="47274" toLevel="4" name="Power of Life">
 		<!-- Level 1: Fills your body with power and energy. Max HP +12%. Max HP +1200. P. Def. +300. Shield Defense +200 -->
@@ -4230,130 +4216,149 @@
 			<value level="2">89</value>
 		</magicLevel>
 		<effects>
-			<effect name="PhysicalAttack">
-				<amount>
-					<value level="2">3</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">8</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PhysicalSkillCriticalRate">
-				<amount>
-					<value level="2">5</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">8</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">13</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">20</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PhysicalSkillCriticalDamage">
-				<amount>
-					<value level="2">5</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">10</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">18</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">30</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PhysicalSkillCriticalDamage">
-				<amount>
-					<value level="2">100</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
 			<effect name="PhysicalDefence">
 				<amount>
 					<value level="1">500</value>
 					<value level="2">1500</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">2000</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">2500</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">3000</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">2000</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">2500</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">3000</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="MagicalDefence">
 				<amount>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">800</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1200</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">2000</value>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">800</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">1200</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">2000</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
-				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47303</skillId> <!-- Knight's Power Lv. 4 -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<min>25000</min>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">8</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
-				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47302</skillId> <!-- Knight's Power Lv. 3 -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<min>15000</min>
-				<max>24999</max>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">8</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">13</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">20</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
-				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47301</skillId> <!-- Knight's Power Lv. 2 -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<min>5000</min>
-				<max>14999</max>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1001" toSubLevel="1001">10</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1002" toSubLevel="1002">18</value>
+					<value toLevel="2" fromLevel="2" fromSubLevel="1003" toSubLevel="1003">30</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
-			<effect name="TriggerSkillByStat">
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerEnchantSkill">
 				<stat>PHYSICAL_DEFENCE</stat>
-				<skillId>47300</skillId> <!-- Knight's Power Lv. 1 -->
-				<skillLevel>
+				<skillId>
+					<value level="1">47300</value>
+					<value level="2">47300</value>
+				</skillId>
+				<min>
 					<value level="1">1</value>
-					<value level="2">2</value>
-				</skillLevel>
-				<skillSubLevel>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1001" toSubLevel="1001">1001</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1002" toSubLevel="1002">1002</value>
-					<value fromLevel="2" toLevel="2" fromSubLevel="1003" toSubLevel="1003">1003</value>
-				</skillSubLevel>
-				<max>4999</max>
+					<value level="2">1</value>
+				</min>
+				<max>
+					<value level="1">4999</value>
+					<value level="2">4999</value>
+				</max>
+			</effect>
+			<effect name="TriggerEnchantSkill">
+				<stat>PHYSICAL_DEFENCE</stat>
+				<skillId>
+					<value level="1">47301</value>
+					<value level="2">47301</value>
+				</skillId>
+				<min>
+					<value level="1">5000</value>
+					<value level="2">5000</value>
+				</min>
+				<max>
+					<value level="1">14999</value>
+					<value level="2">14999</value>
+				</max>
+			</effect>
+			<effect name="TriggerEnchantSkill">
+				<stat>PHYSICAL_DEFENCE</stat>
+				<skillId>
+					<value level="1">47302</value>
+					<value level="2">47302</value>
+				</skillId>
+				<min>
+					<value level="1">15000</value>
+					<value level="2">15000</value>
+				</min>
+				<max>
+					<value level="1">24999</value>
+					<value level="2">24999</value>
+				</max>
+			</effect>
+			<effect name="TriggerEnchantSkill">
+				<stat>PHYSICAL_DEFENCE</stat>
+				<skillId>
+					<value level="1">47303</value>
+					<value level="2">47303</value>
+				</skillId>
+				<min>
+					<value level="1">25000</value>
+					<value level="2">25000</value>
+				</min>
+				<max>
+					<value level="1">9999999</value>
+					<value level="2">9999999</value>
+				</max>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="47281" toLevel="2" name="Masterpiece Shield">
 		<!-- Level 1: Makes you use your shield more efficiently. P. Skill Critical Rate +1%. P. Skill Critical Damage +3%. Shield Defense Ignore Removal 3%. All received Critical Damage -2% -->
-		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage bonus +10% -->
+		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage +10% -->
 		<icon>icon.skill0475</icon>
 		<operateType>P</operateType>
 		<magicLevel>
 			<value level="1">78</value>
 			<value level="2">84</value>
 		</magicLevel>
-		<passiveConditions>
-			<condition name="EquipShield" />
-		</passiveConditions>
 		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">8</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="ShieldDefenceIgnoreRemoval">
 				<amount>
 					<value level="1">3</value>
@@ -4379,6 +4384,48 @@
 				<amount>
 					<value level="1">2</value>
 					<value level="2">4</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>

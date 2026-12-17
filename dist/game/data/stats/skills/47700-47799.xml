@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47700" toLevel="7" name="Storm Piercing">
 		<!-- Level 1: Shoots an arrow imbued with powerful storm energy. Attacks <font color="FF8000">twice</font>. Power 10,800. Ignores 10% of the target's defense. With a certain chance, applies <font color="FFBB00">Arrow Break</font> on the target. <font color="FFBB00">Arrow Break</font>. P. Atk. <font color="FF8000">-30%</font>. M. Atk. <font color="FF8000">-30%</font>. P. Def. <font color="FF8000">-30%</font>. M. Def. <font color="FF8000">-30%</font>. Duration: 10 sec. For 5 sec., applies <font color="EFFF04">Storm Mark</font> to the target. <If <font color="EFFF04">Fire Mark</font> and <font color="EFFF04">Aqua Mark</font> are applied>. When using this skill:. Triggers <font color="EFFF04">Mega-impulse</font> (deals heavy damage). The skill affects a single target due to the Target Lock effect. -->
@@ -1004,14 +1004,14 @@
 		<reuseDelay>30000</reuseDelay>
 	</skill>
 	<skill id="47719" toLevel="1" name="Not used - Challenger: Master">
-		<!-- <Skill with fixed cast time>. Imbues your sword with the will to victory granting great power. P. Atk. +20%. P. Skill Power +15%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill damage bonus +10%. Shock Atk. Rate +10%. Imprisonment Atk. Rate +10%. Max HP +10%. Max HP +2500. Atk. Spd. +20%. Speed +10. Temporarily enhances the following skills:. <font color="FF8000">Blade Wave</font> → <font color="FF8000">Blade Wave - Challenger</font>. <font color="FF8000">Triple Slash</font> → <font color="FF8000">Triple Slash - Master</font>. <font color="FF8000">Slashing Blades</font> → <font color="FF8000">Slashing Blades - Master</font> -->
+		<!-- <Skill with fixed cast time>. Imbues your sword with will to victory granting great power. P. Atk. +20%. P. Skill Power +15%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill Damage +10%. Shock Atk. Rate +10%. Imprisonment Atk. Rate +10%. Max HP +10%. Max HP +2500. Atk. Spd. +20%. Speed +10. Temporarily enhances the following skills:. <font color="FF8000">Blade Wave</font> → <font color="FF8000">Blade Wave - Challenger</font>. <font color="FF8000">Triple Slash</font> → <font color="FF8000">Triple Slash - Master</font>. <font color="FF8000">Slashing Blades</font> → <font color="FF8000">Slashing Blades - Master</font> -->
 		<icon>icon.contender_master</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>2</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
 		<abnormalType>BUFF_SPECIAL_CLASS</abnormalType>
-		<abnormalVisualEffect>V_DUAL_CONTENDER_MASTER_AVE</abnormalVisualEffect>
+		<abnormalVisualEffect>V_DUAL_CONTENDER_MASTER_AVE</abnormalVisualEffect>			
 		<affectScope>SINGLE</affectScope>
 		<effectPoint>100</effectPoint>
 		<effects>
@@ -1069,33 +1069,33 @@
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47715</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47715</skillId> <!-- Blade Assault: 1st Replace -->
 				<skillLevel>1</skillLevel>
 				<attackSkillId>47654</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47715</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47715</skillId> <!-- Blade Assault: 1st Replace -->
 				<skillLevel>1</skillLevel>
 				<attackSkillId>47705</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47715</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47715</skillId> <!-- Blade Assault: 1st Replace -->
 				<skillLevel>1</skillLevel>
 				<attackSkillId>47706</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47721</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47721</skillId> <!-- Blade Assault: 2nd Replace -->
 				<skillLevel>1</skillLevel>
-				<attackSkillId>47724</attackSkillId> <!-- Not used - Blade Assault -->
+				<attackSkillId>47724</attackSkillId> <!-- Blade Assault -->
 			</effect>
 			<effect name="CallSkillOnEnemyDeath">
 				<chance>100</chance>
-				<skillId>47721</skillId> <!-- Not used - Blade Assault -->
+				<skillId>47721</skillId> <!-- Blade Assault: 2nd Replace -->
 				<skillLevel>1</skillLevel>
-				<attackSkillId>47725</attackSkillId> <!-- Not used - Blade Assault -->
+				<attackSkillId>47725</attackSkillId> <!-- Blade Assault -->
 			</effect>
 		</effects>
 	</skill>

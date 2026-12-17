@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="50500" toLevel="11" name="Anakim's Divine Pistols">
 		<!-- Level 1: A weapon imbued with Anakim's power. <<font color="FFBB00">Weapon skill</font>>. <font color="FF8000">Anakim's Holy Blast</font>. With a certain chance on attack, triggers an <font color="FFBB00">additional attack</font> based on your M. Atk. Trigger rate: Basic attack <font color="FFBB00">1%</font>/ skill attack <font color="FFBB00">1%</font> -->

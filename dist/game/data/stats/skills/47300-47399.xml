@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47300" toLevel="2" name="Knight's Power Lv. 1">
 		<!-- Level 1: The effect is based on your P. Def. <P. Def. < 5000>. - P. Atk. +500 -->
@@ -4830,36 +4830,9 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="ReplaceSkillBySkill">
-				<existingSkillId>45168</existingSkillId> <!-- Twin Shot -->
-				<replacementSkillId>47394</replacementSkillId> <!-- Legendary Twin Shot -->
-			</effect>
-			<effect name="TriggerSkillBySkill">
-				<castSkillId>47394</castSkillId>
-				<skillId>47395</skillId> <!-- Legendary Twin Shot -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">4</value>
-					<value level="5">5</value>
-					<value level="6">6</value>
-					<value level="7">7</value>
-					<value level="8">8</value>
-					<value level="9">9</value>
-					<value level="10">10</value>
-					<value level="11">11</value>
-					<value level="12">12</value>
-					<value level="13">13</value>
-					<value level="14">14</value>
-					<value level="15">15</value>
-				</skillLevel>
-				<chance>20</chance>
-				<targetType>ENEMY</targetType>
-			</effect>
 			<effect name="TriggerSkillByMagicType">
 				<magicTypes>0</magicTypes>
-				<skillId>1145098</skillId> <!-- Carpet Bombing -->
+				<skillId>1145096</skillId> <!-- Carpet Bombing -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -4872,7 +4845,7 @@
 			</effect>
 			<effect name="TriggerSkillByMagicType">
 				<magicTypes>0</magicTypes>
-				<skillId>1145087</skillId> <!-- Tactical Error -->
+				<skillId>1145091</skillId> <!-- Tactical Error -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>

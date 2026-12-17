@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47601" toLevel="10" name="Vortex Shot">
 		<!-- Level 1: Shoots a spinning arrow. Attacks the target and nearby enemies. Power 916. Ignores 5% of the target's defense. -->

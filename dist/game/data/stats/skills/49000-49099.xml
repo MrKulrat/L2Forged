@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="49000" toLevel="1" name="Ferion's Zone Presentation">
 		<icon>icon.skill32656</icon>
@@ -3895,7 +3895,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="49069" toLevel="3" name="Pet's Protection - Master Blessing">
+	<skill id="49069" toLevel="2" name="Pet's Protection - Master Blessing">
 		<!-- Level 1: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +0.5%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
 		<!-- Level 2: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +1%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
 		<!-- Level 3: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +1.5%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
@@ -3905,12 +3905,10 @@
 		<abnormalLevel>
 			<value level="1">1</value>
 			<value level="2">2</value>
-			<value level="3">3</value>
 		</abnormalLevel>
 		<abnormalTime>
 			<value level="1">120</value>
 			<value level="2">180</value>
-			<value level="3">180</value>
 		</abnormalTime>
 		<abnormalType>PET_PROTECTION</abnormalType>
 		<affectScope>SINGLE</affectScope>
@@ -3924,7 +3922,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3932,7 +3929,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3940,7 +3936,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3948,7 +3943,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3956,7 +3950,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3964,7 +3957,6 @@
 				<amount>
 					<value level="1">0.5</value>
 					<value level="2">1</value>
-					<value level="3">1.5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>

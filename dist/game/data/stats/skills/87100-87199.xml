@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="87101" toLevel="1" name="Amadeus">
 		<!-- A beautiful melody flows from a string instrument and covers all the battlefield. <font color="FFFFFF">For the caster:</font>. Max HP +1000. P. Atk. +1000. P./ M. Def. +1000. Received P. Skill Critical Damage -500. P. Skill damage bonus in PvE +10%. Speed +15. <font color="FFFFFF"><Skill upgrade></font>. Ultimate Defense → Ultimate Defense: Bard. <font color="FF8000">Amadeus - B</font>. Duration: 8 sec.; affects up to 20 targets. Applies the following effect on the caster and their allies:. P./ M. Def. +400. Received P. Skill Critical Damage -2000. The effect is cancelled when too far from the caster. -->

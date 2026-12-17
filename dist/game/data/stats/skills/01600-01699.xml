@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="1600" toLevel="1" name="Soul Instinct">
 		<!-- For 15 sec., P. Atk., P. Critical Rate, M. Atk., and M. Critical Rate +50%, Atk. Spd. and Casting Spd. +20%. -->
@@ -1227,9 +1227,9 @@
 		<!-- Level 3: <Skill with fixed cooldown>. Phoenix protects your party members. P. Def. +17%. M. Def. +22%. Received Healing +24%. If the caster is far, the skill is cancelled. -->
 		<!-- Level 4: <Skill with fixed cooldown>. Phoenix protects your party members. P. Def. +18%. M. Def. +23%. Received Healing +26%. If the caster is far, the skill is cancelled. -->
 		<!-- Level 5: <Skill with fixed cooldown>. Phoenix protects your party members. P. Def. +20%. M. Def. +25%. Received Healing +30%. If the caster is far, the skill is cancelled. -->
-		<icon>icon.skill19201</icon>
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
+		<icon>icon.skill1621</icon>
+		<operateType>A4</operateType>
+		<targetType>MY_PARTY</targetType>
 		<abnormalLevel>
 			<value level="1">1</value>
 			<value level="2">2</value>
@@ -1238,7 +1238,6 @@
 			<value level="5">5</value>
 		</abnormalLevel>
 		<abnormalTime>300</abnormalTime>
-		<affectLimit>5-0</affectLimit>
 		<affectObject>FRIEND</affectObject>
 		<affectRange>900</affectRange>
 		<affectScope>PARTY</affectScope>
@@ -1246,6 +1245,7 @@
 		<hitTime>2000</hitTime>
 		<itemConsumeCount>10</itemConsumeCount>
 		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">80</value>
 			<value level="2">81</value>
@@ -1261,7 +1261,6 @@
 			<value level="5">66</value>
 		</mpConsume>
 		<reuseDelay>450000</reuseDelay>
-		<staticReuse>true</staticReuse>
 		<conditions>
 			<condition name="EquipShield" />
 		</conditions>
@@ -1296,6 +1295,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="DeactivateOnDistance" />
 		</effects>
 	</skill>
 	<skill id="1622" toLevel="5" name="Not used - Blood of Sacrifice">

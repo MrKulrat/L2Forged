@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="50700" toLevel="11" name="Enchant Effect: Hunter's Breastplate/ Leather Armor/ Tunic">
 		<!-- Level 1: <<font color="00FF00">Enchant effect</font>>. Acquired XP +1%. Acquired SP +1% -->
@@ -586,6 +586,13 @@
 				</amount>
 			</effect>
 			<!-- Damage +% -->
+			<effect name="DamageBonus" fromLevel="5" toLevel="9">
+				<amount>
+					<value level="5">1</value>
+					<value fromLevel="6" toLevel="9">2</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="ExpModify" fromLevel="6" toLevel="9">
 				<amount>5</amount>
 			</effect>
@@ -1013,7 +1020,7 @@
 					<value level="20">30</value>
 				</amount>
 			</effect>
-			<effect name="ArmorBonusPhysicalDefence" fromLevel="16" toLevel="20">
+			<effect name="ArmorPhysicalDefence" fromLevel="16" toLevel="20">
 				<amount>
 					<value level="16">10</value>
 					<value level="17">30</value>
@@ -1021,47 +1028,6 @@
 					<value level="19">60</value>
 					<value level="20">70</value>
 				</amount>
-				<slot>CHEST</slot>
-			</effect>
-			<effect name="ArmorBonusPhysicalDefence" fromLevel="16" toLevel="20">
-				<amount>
-					<value level="16">10</value>
-					<value level="17">30</value>
-					<value level="18">50</value>
-					<value level="19">60</value>
-					<value level="20">70</value>
-				</amount>
-				<slot>LEGS</slot>
-			</effect>
-			<effect name="ArmorBonusPhysicalDefence" fromLevel="16" toLevel="20">
-				<amount>
-					<value level="16">10</value>
-					<value level="17">30</value>
-					<value level="18">50</value>
-					<value level="19">60</value>
-					<value level="20">70</value>
-				</amount>
-				<slot>HEAD</slot>
-			</effect>
-			<effect name="ArmorBonusPhysicalDefence" fromLevel="16" toLevel="20">
-				<amount>
-					<value level="16">10</value>
-					<value level="17">30</value>
-					<value level="18">50</value>
-					<value level="19">60</value>
-					<value level="20">70</value>
-				</amount>
-				<slot>FEET</slot>
-			</effect>
-			<effect name="ArmorBonusPhysicalDefence" fromLevel="16" toLevel="20">
-				<amount>
-					<value level="16">10</value>
-					<value level="17">30</value>
-					<value level="18">50</value>
-					<value level="19">60</value>
-					<value level="20">70</value>
-				</amount>
-				<slot>GLOVES</slot>
 			</effect>
 			<effect name="TriggerSkillByDamageReceived" fromLevel="18" toLevel="20">
 				<attackerType>Creature</attackerType>
@@ -1092,29 +1058,12 @@
 		<affectScope>SINGLE</affectScope>
 		<isMagic>5</isMagic>
 		<effects>
-			<effect name="ArmorBonusMagicalDefence">
+			<effect name="AccessoryMagicalDefence">
 				<amount>
 					<value level="1">30</value>
 					<value level="2">60</value>
 					<value level="3">90</value>
 				</amount>
-				<slot>EAR</slot>
-			</effect>
-			<effect name="ArmorBonusMagicalDefence">
-				<amount>
-					<value level="1">30</value>
-					<value level="2">60</value>
-					<value level="3">90</value>
-				</amount>
-				<slot>NECK</slot>
-			</effect>
-			<effect name="ArmorBonusMagicalDefence">
-				<amount>
-					<value level="1">30</value>
-					<value level="2">60</value>
-					<value level="3">90</value>
-				</amount>
-				<slot>FINGER</slot>
 			</effect>
 		</effects>
 	</skill>
@@ -1267,9 +1216,9 @@
 		<operateType>A2</operateType>
 	</skill>
 	<skill id="50729" toLevel="3" name="Full Bloom Magic Resistance">
-		<!-- Level 1: Earring M. Def. <font color=eeaa22>+10</font>. Ring M. Def. <font color=eeaa22>+10</font>. Necklace M. Def. <font color=eeaa22>+10</font> -->
-		<!-- Level 2: Earring M. Def. <font color=eeaa22>+20</font>. Ring M. Def. <font color=eeaa22>+20</font>. Necklace M. Def. <font color=eeaa22>+20</font> -->
-		<!-- Level 3: Earring M. Def. <font color=eeaa22>+30</font>. Ring M. Def. <font color=eeaa22>+30</font>. Necklace M. Def. <font color=eeaa22>+30</font> -->
+		<!-- Level 1: All Earrings M. Def. <font color=eeaa22>+10</font>. All Rings M. Def. <font color=eeaa22>+10</font>. All Necklaces M. Def. <font color=eeaa22>+10</font> -->
+		<!-- Level 2: All Earrings M. Def. <font color=eeaa22>+20</font>. All Rings M. Def. <font color=eeaa22>+20</font>. All Necklaces M. Def. <font color=eeaa22>+20</font> -->
+		<!-- Level 3: All Earrings M. Def. <font color=eeaa22>+30</font>. All Rings M. Def. <font color=eeaa22>+30</font>. All Necklaces M. Def. <font color=eeaa22>+30</font> -->
 		<icon>icon.spring_spirit_i01</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -1277,29 +1226,12 @@
 		<affectScope>SINGLE</affectScope>
 		<isMagic>5</isMagic>
 		<effects>
-			<effect name="ArmorBonusMagicalDefence">
+			<effect name="AccessoryMagicalDefence">
 				<amount>
 					<value level="1">10</value>
 					<value level="2">20</value>
 					<value level="3">30</value>
 				</amount>
-				<slot>EAR</slot>
-			</effect>
-			<effect name="ArmorBonusMagicalDefence">
-				<amount>
-					<value level="1">10</value>
-					<value level="2">20</value>
-					<value level="3">30</value>
-				</amount>
-				<slot>NECK</slot>
-			</effect>
-			<effect name="ArmorBonusMagicalDefence">
-				<amount>
-					<value level="1">10</value>
-					<value level="2">20</value>
-					<value level="3">30</value>
-				</amount>
-				<slot>FINGER</slot>
 			</effect>
 		</effects>
 	</skill>

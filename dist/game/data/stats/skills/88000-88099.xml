@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="88001" toLevel="8" name="Battle Shield">
 		<!-- Level 1: This shield not only protects you in battle, but also helps you deal more damage. <Base effect>. P. Atk. +50. P. Def. +50. <Special effect>. <font color="FFBB00">Templar's Rush</font> → <font color="FFBB00">Dark Rush</font>. - Increases power. - Increases defense ignore. - Increases attack skill range. - Adds Paralysis. - Turns into an AoE skill. -->
@@ -858,7 +858,7 @@
 		<reuseDelay>1000</reuseDelay>
 	</skill>
 	<skill id="88026" toLevel="1" name="Cantabile">
-		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage bonus +15%. <font color="FFFFFF"><Skill upgrade></font>. Amadeus → <font color="FFC000">Amadeus: Cantabile</font>. Song of Earth → <font color="FFC000">Song of Earth: Cantabile</font>. <font color="FFD966">Amadeus: Cantabile</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Additional Strain skills. <font color="FFD966">Song of Earth: Cantabile</font>. Increases nearby allies' P. Def., M. Def., Skill Critical Rate, Speed. Additionally, increases Elves' STR/ INT/ DEX/ WIT. -->
+		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage +15%. <font color="FFFFFF"><Skill upgrade></font>. Amadeus â†’ <font color="FFC000">Amadeus: Cantabile</font>. Song of Earth â†’ <font color="FFC000">Song of Earth: Cantabile</font>. <font color="FFD966">Amadeus: Cantabile</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Additional Strain skills. <font color="FFD966">Song of Earth: Cantabile</font>. Increases nearby allies' P. Def., M. Def., Skill Critical Rate, Speed. Additionally, increases Elves' STR/ INT/ DEX/ WIT. -->
 		<icon>icon.s_vivace_muse</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -886,15 +886,11 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
@@ -902,13 +898,13 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>87101</existingSkillId> <!-- Amadeus -->
 				<replacementSkillId>45583</replacementSkillId> <!-- Amadeus: Cantabile -->
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>89018</existingSkillId> <!-- Song of Earth (Active) -->
+				<replacementSkillId>89037</replacementSkillId> <!-- Song of Earth: Cantabile -->
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>89023</existingSkillId> <!-- Song of Earth -->
@@ -922,7 +918,7 @@
 		<operateType>A1</operateType>
 	</skill>
 	<skill id="88028" toLevel="1" name="Vivace">
-		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage bonus +15%. <font color="FFFFFF"><Skill upgrade></font>. Flamenco → <font color="C0504D">Flamenco: Vivace</font>. Dance of Warrior → <font color="C0504D">Dance of Warrior: Vivace</font>. <font color="DA9694">Flamenco: Vivace</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Break skills. <font color="DA9694">Dance of Warrior: Vivace</font>. Increases nearby allies' P. Atk., M. Atk., Skill Critical Damage, Atk. Spd., Casting Spd. Additionally, increases Dark Elves' STR/ INT/ CON/ MEN. -->
+		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage +15%. <font color="FFFFFF"><Skill upgrade></font>. Flamenco â†’ <font color="C0504D">Flamenco: Vivace</font>. Dance of Warrior â†’ <font color="C0504D">Dance of Warrior: Vivace</font>. <font color="DA9694">Flamenco: Vivace</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Break skills. <font color="DA9694">Dance of Warrior: Vivace</font>. Increases nearby allies' P. Atk., M. Atk., Skill Critical Damage, Atk. Spd., Casting Spd.. Additionally, increases Dark Elves' STR/ INT/ CON/ MEN. -->
 		<icon>icon.s_vivace_dancer</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -950,15 +946,11 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
@@ -966,13 +958,13 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>15</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>87103</existingSkillId> <!-- Flamenco -->
 				<replacementSkillId>45586</replacementSkillId> <!-- Flamenco: Vivace -->
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>89020</existingSkillId> <!-- Dance of Warrior (Active) -->
+				<replacementSkillId>89039</replacementSkillId> <!-- Dance of Warrior: Vivace -->
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>89024</existingSkillId> <!-- Dance of Warrior -->
@@ -1039,7 +1031,7 @@
 		</effects>
 	</skill>
 	<skill id="88031" toLevel="1" name="Thunder Master">
-		<!-- Lets you control powerful lightning storms. <Base effect>. P. Atk. +3%. P. Skill Critical Damage +5%. PvE damage bonus +10%. Paralysis Atk. Rate +15%. <Special effect>. <font color="FFBB00">Mass Lightning Strike</font> → <font color="FFBB00">Shillien's Tempest</font>. - Increases the number of attacks: 1 → 2. - Increases number of targets. - Increases the number of Paralysis effects: 1 → 2. - Applies a debuff that decreases Paralysis Resistance. - Increases attack angle. <font color="FFBB00">Templar's Assault</font>. - Adds an additional strike triggered on attack with a 50% chance. -->
+		<!-- Lets you control powerful lightning storms. P. Atk. +3%. P. Skill Critical Damage +5%. PvE damage +10%. Paralysis Atk. Rate +15%. <Special property>. <font color="FFBB00">Mass Lightning Strike</font> â†’ <font color="FFBB00">Shillien's Tempest</font>. - Increases the number of attacks: 1 â†’ 2. - Increases the number of Paralysis effects: 1 â†’ 2. - Applies a debuff that decreases Paralysis Resistance. - Increases attack angle. -->
 		<icon>icon.s_owner_of_thunder</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2180,7 +2172,7 @@
 	</skill>
 	<skill id="88053" toLevel="2" name="Armor Care">
 		<!-- Level 1: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +1%. P. Skill Critical Damage +3%. Shield Defense Ignore Removal 3%. All received Critical Damage -2% -->
-		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage bonus +10% -->
+		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage +10% -->
 		<icon>icon.s_perfect_shield_eva</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2351,7 +2343,7 @@
 	</skill>
 	<skill id="88055" toLevel="2" name="Armor Care">
 		<!-- Level 1: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +1%. P. Skill Critical Damage +3%. Shield Defense Ignore Removal 3%. All received Critical Damage -2% -->
-		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage bonus +10% -->
+		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage +10% -->
 		<icon>icon.s_perfect_shield_shilen</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2601,7 +2593,7 @@
 		</effects>
 	</skill>
 	<skill id="88060" toLevel="1" name="Lightning Boost">
-		<!-- Empowers the caster with a powerful lightning charge. P. Skill Critical Rate +10%. P. Skill Critical Damage +10%. Received Skill Critical Rate -25%. Received Skill Critical Damage -15%. Skill Evasion +20%. PvE damage bonus +5%. Speed +10 -->
+		<!-- Enhances the caster with a powerful lightning charge. P. Skill Critical Rate +10%. P. Skill Critical Damage +10%. PvE damage +5%. Speed +10%0. Decreases damage and increases Skill Evasion when hit by a skill (the effect is determined by the distance to the target). <font color="FFBB00">Melee</font>. Effect range up to 400. Received damage -5%. Skill Evasion +10%. <font color="FFBB00">Mid-range</font>. Effect range up to 700. Received damage -10%. Skill Evasion +20%. <font color="FFBB00">Long-range</font>. Received damage -25%. Skill Evasion +40% -->
 		<icon>icon.s_lightning_break_wave2</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -3274,7 +3266,7 @@
 		</effects>
 	</skill>
 	<skill id="88071" toLevel="1" name="Water Master">
-		<!-- Lets you command the water element. <Base effect>. PvE damage bonus +12%. Pull Atk. Rate +15%. <Special effect>. <font color="FFBB00">Shield Charge</font> → <font color="FFBB00">Eva's Tempest</font>. - Increases the skill's power. - Increases the skill's range. - Increases the skill's attack area. - Applies the <font color="FF6666">Flowing Tears</font> debuff on the enemy. <font color="FFBB00">Mass Chain Strike</font> → <font color="FFBB00">Aqua Wave</font>. - Increases the skill's attack angle. - Enhances the Pull effect. -->
+		<!-- Lets you command the water element. PvE damage +12%. Pull Atk. Rate +15%. <Special property>. <font color="FFBB00">Shield Charge</font> â†’ <font color="FFBB00">Eva's Tempest</font>. - Increases the skill's power. - Increases the skill's range. - Increases the skill's attack area. - Applies the <font color="FF6666">Flowing Tears</font> debuff on the enemy. <font color="FFBB00">Mass Chain Strike</font> â†’ <font color="FFBB00">Aqua Wave</font>. - Increases the skill's attack angle. - Enhances the Pull effect. -->
 		<icon>icon.s_owner_of_water</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -3391,82 +3383,82 @@
 		</effects>
 	</skill>
 	<skill id="88082" toLevel="1" name="Detect Vulnerability">
-		<!-- The Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus +5% -->
-		<!-- Level 1 - SubLevel 1001: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus <font color="C270F6">+8%. P. Skill Critical Rate +3%. <Enchant effect>. Increases PvE damage bonus. Adds P. Skill Critical Rate.</font> -->
-		<!-- Level 1 - SubLevel 1002: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus <font color="C270F6">+13%</font>. P. Skill Critical Rate <font color="C270F6">+6%. <Enchant effect>. Increases PvE damage bonus. Increases P. Skill Critical Rate.</font> -->
-		<!-- Level 1 - SubLevel 1003: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus <font color="C270F6">+20%</font>. P. Skill Critical Rate <font color="C270F6">+10%. <Enchant effect>. Increases PvE damage bonus. Increases P. Skill Critical Rate.</font> -->
+		<!-- Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage +5% -->
+		<!-- Level 1 - SubLevel 1001: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage <font color="C270F6">+8%. P. Skill Critical Rate +3%. <Enchant effect>. Increases PvE damage. Adds P. Skill Critical Rate.</font> -->
+		<!-- Level 1 - SubLevel 1002: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage <font color="C270F6">+13%</font>. P. Skill Critical Rate <font color="C270F6">+6%. <Enchant effect>. Increases PvE damage. Increases P. Skill Critical Rate.</font> -->
+		<!-- Level 1 - SubLevel 1003: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage <font color="C270F6">+20%</font>. P. Skill Critical Rate <font color="C270F6">+10%. <Enchant effect>. Increases PvE damage. Increases P. Skill Critical Rate.</font> -->
 		<icon>icon.s_find_weakness</icon>
 		<operateType>P</operateType>
 		<effects>
 			<effect name="PhysicalSkillCriticalDamage">
 				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">5</value>
+				<value level="1">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalSkillCriticalRate">
 				<amount>
-					<value level="1">0</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">3</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">6</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">10</value>
+				<value level="1">0</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">3</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">6</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">10</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+				<value level="1">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveMagicalSkillDamageBonus">
 				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+				<value level="1">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PvePhysicalAttackDamageBonus">
 				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+				<value level="1">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+				<value level="1">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidPhysicalAttackDamageBonus">
 				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+				<value level="1">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidPhysicalSkillDamageBonus">
 				<amount>
-					<value level="1">5</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+				<value level="1">5</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>

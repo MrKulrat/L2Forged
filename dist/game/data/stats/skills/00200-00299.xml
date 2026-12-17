@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="201" toLevel="1" name="Light Soul Connection">
 		<!-- <font color="F7F965">Light Soul's</font> acquisition rate +30%. P. Atk. +300 -->
@@ -8042,7 +8042,7 @@
 	</skill>
 	<skill id="282" toLevel="2" name="Puma Spirit Totem">
 		<!-- Level 1: <font color="00FF00">When using a fist weapon:</font>. P. Skill Power +2% -->
-		<!-- Level 2: <font color="00FF00">When using a fist weapon:</font>. P. Skill Power +3%. Fist weapon damage +3%. PvE damage bonus +3%. With a certain chance, triggers <font color="FF8000">Puma Nature</font> on attack. <font color="FF8000">Puma Nature</font>. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. (Duration: 10 sec., trigger cooldown: 60 sec.) -->
+		<!-- Level 2: <font color="00FF00">When using a fist weapon:</font>. P. Skill Power +3%. Fist weapon damage +3%. PvE damage +3%. With a certain chance, triggers <font color="FF8000">Puma Nature</font> on attack. <font color="FF8000">Puma Nature</font>. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. (Duration: 10 sec., trigger cooldown: 60 sec.) -->
 		<icon>
 			<value level="1">icon.skill10293</value>
 			<value level="2">icon.totem_spirit_puma</value>
@@ -8052,6 +8052,7 @@
 			<condition name="EquipWeapon">
 				<weaponType>
 					<item>DUALFIST</item>
+					<item>FIST</item>
 				</weaponType>
 			</condition>
 		</passiveConditions>
@@ -8063,52 +8064,79 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="WeaponBonusPhysicalAttackMultiplier" fromLevel="2" toLevel="2">
-				<amount>3</amount>
+			<!-- Fist weapon damage +3% -->
+			<effect name="AttackTrait">
+				<DUALFIST>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</DUALFIST>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus" fromLevel="2" toLevel="2">
-				<amount>3</amount>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>3</amount>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveMagicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>3</amount>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus" fromLevel="2" toLevel="2">
-				<amount>3</amount>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>3</amount>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus" fromLevel="2" toLevel="2">
-				<amount>3</amount>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="TriggerSkillByDamageDealt" fromLevel="2" toLevel="2">
 				<attackerType>Creature</attackerType>
-				<skillId>45420</skillId> <!-- Puma Nature -->
-				<skillLevel>1</skillLevel>
-				<chance>5</chance>
+				<minDamage>1</minDamage>
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
-				<allowWeapons>DUALFIST</allowWeapons>
-				<allowSkillAttack>true</allowSkillAttack>
+				<chance>5</chance>
+				<skillId>45420</skillId> <!-- Puma Nature -->
+				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="TriggerSkillByDamageDealt" fromLevel="2" toLevel="2">
 				<attackerType>Creature</attackerType>
-				<skillId>45420</skillId> <!-- Puma Nature -->
-				<skillLevel>1</skillLevel>
-				<chance>15</chance>
+				<minDamage>1</minDamage>
 				<targetType>SELF</targetType>
 				<isCritical>true</isCritical>
-				<allowWeapons>DUALFIST</allowWeapons>
-				<allowSkillAttack>true</allowSkillAttack>
+				<chance>15</chance>
+				<skillId>45420</skillId> <!-- Puma Nature -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByMagicType" fromLevel="2" toLevel="2">
+				<magicTypes>0</magicTypes>
+				<skillId>45420</skillId> <!-- Puma Nature -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
+				<targetType>SELF</targetType>
 			</effect>
 		</effects>
 	</skill>
@@ -9889,19 +9917,16 @@
 	</skill>
 	<skill id="298" toLevel="2" name="Rabbit Spirit Totem">
 		<!-- Level 1: <font color="00FF00">When using a fist weapon:</font>. Atk. Spd. +10%. Speed +10 -->
-		<!-- Level 2: <font color="00FF00">When using a fist weapon:</font>. Atk. Spd. +30%. Speed +20. PvE damage bonus +5%. Pull Atk. Rate +20%. With a certain chance, triggers <font color="FF8000">Rabbit Nature</font> on attack. <font color="FF8000">Rabbit Nature</font>. P. Atk. +20% from Atk. Spd. exceeding 2000. (Duration: 10 sec., trigger cooldown: 20 sec.) -->
+		<!-- Level 2: <font color="00FF00">When using a fist weapon:</font>. Atk. Spd. +30%. Speed +20. PvE damage +5%. Pull Atk. Rate +20%. With a certain chance, triggers <font color="FF8000">Rabbit Nature</font> on attack. <font color="FF8000">Rabbit Nature</font>. P. Atk. +20% from Atk. Spd. exceeding 2000. (Duration: 10 sec., trigger cooldown: 20 sec.) -->
 		<icon>
 			<value level="1">icon.skill10294</value>
 			<value level="2">icon.totem_spirit_rabbit</value>
 		</icon>
 		<operateType>P</operateType>
-		<magicLevel>
-			<value level="1">60</value>
-			<value level="2">76</value>
-		</magicLevel>
 		<passiveConditions>
 			<condition name="EquipWeapon">
 				<weaponType>
+					<item>FIST</item>
 					<item>DUALFIST</item>
 				</weaponType>
 			</condition>
@@ -9921,13 +9946,6 @@
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>
 					<value level="1">0</value>
@@ -9936,6 +9954,20 @@
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>
 					<value level="1">0</value>
 					<value level="2">5</value>
@@ -9955,36 +9987,6 @@
 					<value level="2">5</value>
 				</amount>
 				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">0</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="AttackTrait" fromLevel="2" toLevel="2">
-				<PULL>20</PULL>
-			</effect>
-			<effect name="TriggerSkillByDamageDealt">
-				<attackerType>Creature</attackerType>
-				<skillId>88637</skillId> <!-- Rabbit Nature -->
-				<skillLevel>1</skillLevel>
-				<chance>5</chance>
-				<targetType>SELF</targetType>
-				<isCritical>false</isCritical>
-				<allowWeapons>DUALFIST</allowWeapons>
-				<allowSkillAttack>true</allowSkillAttack>
-			</effect>
-			<effect name="TriggerSkillByDamageDealt">
-				<attackerType>Creature</attackerType>
-				<skillId>88637</skillId> <!-- Rabbit Nature -->
-				<skillLevel>1</skillLevel>
-				<chance>15</chance>
-				<targetType>SELF</targetType>
-				<isCritical>true</isCritical>
-				<allowWeapons>DUALFIST</allowWeapons>
-				<allowSkillAttack>true</allowSkillAttack>
 			</effect>
 		</effects>
 	</skill>

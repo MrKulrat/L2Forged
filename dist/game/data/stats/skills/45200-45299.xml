@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="45200" toLevel="24" name="Not used - Transcendent Mortal Blow">
 		<!-- Level 1: Attacks the enemy's vital points. Power 89. The skill can only be used in transcendent instance zones. -->
@@ -9575,52 +9575,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">4.5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">4.5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">4.5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">4.5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">4.5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">4.5</value>
@@ -9688,27 +9643,7 @@
 					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
 				</PULL>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
-				<amount>5</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
+			<effect name="PveDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>

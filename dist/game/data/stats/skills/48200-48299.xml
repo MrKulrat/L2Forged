@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="48200" toLevel="1" name="Ant Prophecy">
 		<!-- PvE damage +5%. All Critical Rate +50. All Critical Damage +100. Sayha's Grace Consumption -10% -->

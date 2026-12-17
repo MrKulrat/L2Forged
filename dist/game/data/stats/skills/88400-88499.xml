@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="88401" toLevel="30" name="Direct Strike">
 		<!-- Level 1: Attacks the target. Deals P. damage. Power 400. Ignores Shield Defense. Ignores 15% of the target's defense. Starting from Lv. 21, makes 2 attacks. While in the wolf form, changes to <font color="FFFF00">Double Claw Strike</font>. <font color="FFFF00">Double Claw Strike</font>. Attacks a single target twice. -->

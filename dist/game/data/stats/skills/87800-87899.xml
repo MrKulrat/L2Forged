@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="87801" toLevel="25" name="Sacral Strike">
 		<!-- Level 1: <font color="FED7A0">The skill effect is changed based on its target.</font>. Raises the shield filled with the energy of light. <font color="FF0000">For enemies:</font>. Makes an attack. Power 480. Ignores 10% of the target's defense. <font color="00FFFF">For allies:</font>. Recovers HP based on your M. Atk. Power 300. After leaning the <font color="FED7A0">Divine Guardian</font> skill:. Grants Light points on using the skill on an enemy. <font color="FFFFFF">Combat power</font> 1-500: Grants 80 Light points. <font color="FFFFFF">Combat power</font> 500-999: Grants 100 Light points. <font color="FFFFFF">Combat power</font> 1000-1499: Grants 200 Light points. <font color="FFFFFF">Combat power</font> 1500-1999: Grants 600 Light points. <font color="FFFFFF">Combat power</font> 2000+: Grants 900 Light points. -->
@@ -2409,7 +2409,7 @@
 		<operateType>A1</operateType>
 	</skill>
 	<skill id="87880" toLevel="1" name="Ability of Light">
-		<!-- Using the power of light in battle increases your stats. <Basic stats>. P. Atk. +30%. PvE damage +10%. <Special stats>. When using Sacral Strike, Purify, Judgment, Light Discharge against the enemies:. Applies <font color="FED7A0">Might of Light</font> on you. On attacking the enemy with <font color="FED7A0">Might of Light</font> applied:. Increases <font color="FED7A0">Might of Light's</font> level. On using Holy Circle, <font color="FED7A0">Might of Light</font> Lv. 3. is immediately applied. On reaching Lv. 3, constantly resets time. <font color="FED7A0">Might of Light Lv. 1</font>. Duration: 8 sec. Buff: P. Skill Critical Damage +5%. <font color="FED7A0">Might of Light Lv. 2</font>. Duration: 8 sec. Buff: P. Skill Critical Damage +12%. <font color="FED7A0">Might of Light Lv. 3</font>. Duration: 8 sec. Buff: P. Skill Critical Damage +20% -->
+		<!-- Using the power of light in the battle increases the character's stats. <Basic stats>. P. Atk. +30%. PvE damage +10%. <Special stats>. When using Sacral Strike, Purify, Judgment, Light Discharge against the enemies,. the character receives the <font color="FED7A0">Might of Light</font> buff. Attacking the enemy while <font color="FED7A0">Might of Light</font> is active. increases the level of <font color="FED7A0">Might of Light</font>. When using Holy Circle, <font color="FED7A0">Might of Light</font> Lv. 3. is immediately applied. Upon achieving Lv. 3, constantly resets time. <font color="FED7A0">Might of Light Lv. 1</font>. Duration: 8 sec. P. Skill Critical Damage +5%. <font color="FED7A0">Might of Light Lv. 2</font>. Duration: 8 sec. P. Skill Critical Damage +12%. <font color="FED7A0">Might of Light Lv. 3</font>. Duration: 8 sec. P. Skill Critical Damage +20% -->
 		<icon>icon.skill31159</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2417,41 +2417,22 @@
 				<amount>30</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
 			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>10</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="TriggerSkillByDamageDealt">
 				<attackerType>Creature</attackerType>
+				<targetType>SELF</targetType>
 				<skillId>87892</skillId> <!-- Might of Light Lv. 1 -->
 				<skillLevel>1</skillLevel>
 				<skillLevelScaleTo>3</skillLevelScaleTo>
-				<targetType>SELF</targetType>
 				<allowNormalAttack>false</allowNormalAttack>
 				<allowSkillAttack>true</allowSkillAttack>
 			</effect>
 			<effect name="TriggerSkillBySkill">
-				<castSkillId>87813</castSkillId> <!-- Holy Circle -->
+				<castSkillId>87813</castSkillId> <!-- Shelter -->
+				<castSkillLevel>2</castSkillLevel>
 				<skillId>87892</skillId> <!-- Might of Light Lv. 1 -->
 				<skillLevel>3</skillLevel>
 				<targetType>SELF</targetType>
@@ -3059,47 +3040,7 @@
 				<amount>5</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidPhysicalSkillDamageBonus">
-				<amount>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
-					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveRaidMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>

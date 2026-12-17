@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="50600" toLevel="2" name="Death Knight's Power">
 		<!-- Level 1: Damage reduction ignore +200 -->
@@ -2949,6 +2949,17 @@
 			</effect>
 			<effect name="SpModify" fromLevel="6" toLevel="9">
 				<amount>5</amount>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>50815</skillId> <!-- Andreas van Halter Doll Presentation -->
+				<skillLevel>1</skillLevel>
+				<chance>10</chance>
 			</effect>
 		</effects>
 	</skill>

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="1145001" toLevel="25" name="Cunning Shot">
 		<!-- Level 1: Attacks the enemy. Power 1000. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
@@ -1145,25 +1145,16 @@
 		<targetType>ENEMY</targetType>
 		<effectPoint>-1</effectPoint>
 		<isDebuff>true</isDebuff>
+		<abnormalTime>
+			<value level="1">6</value>
+			<value level="2">5</value>
+			<value level="3">4</value>
+			<value level="4">3</value>
+		</abnormalTime>
 		<effects>
-			<effect name="PhysicalDamage">
-				<power>6000</power>
-				<pDefMod>0.8</pDefMod>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>1145027</skillId> <!-- Cunning Method - Pull -->
+			<effect name="CallSkillOnExit">
+				<skillId>1145033</skillId> <!-- Cunning Method -->
 				<skillLevel>1</skillLevel>
-				<chance>40</chance>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>1145026</skillId> <!-- Cunning Method - Hold -->
-				<skillLevel>1</skillLevel>
-				<chance>40</chance>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>1145028</skillId> <!-- Cunning Method - Pull and Hold -->
-				<skillLevel>1</skillLevel>
-				<chance>20</chance>
 			</effect>
 		</effects>
 	</skill>
@@ -1406,8 +1397,28 @@
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalAttack">
-				<amount>1000</amount>
+				<amount>
+					<value level="1">1000</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2000</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">3000</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">4000</value>
+				</amount>
 				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus" fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1003">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">20</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AreaOfEffectDamageModify" fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1003">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>1145014</existingSkillId> <!-- Cunning Arrow -->
@@ -1454,21 +1465,7 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalAttackDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
-				<amount>
-					<value level="1">2</value>
-					<value level="2">5</value>
-				</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="PveMagicalSkillDamageBonus">
+			<effect name="PveDamageBonus">
 				<amount>
 					<value level="1">2</value>
 					<value level="2">5</value>
