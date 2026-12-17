@@ -62,7 +62,8 @@ public enum EffectFlag
 	DUELIST_FURY,
 	FEAR,
 	REFLECT_DEBUFF,
-	BLOCK_RUSH;
+	BLOCK_RUSH,
+	BLOCK_ADDITIONAL_ATTACKS;
 	
 	/**
 	 * Retrieves the bitmask for this {@code EffectFlag}.<br>
