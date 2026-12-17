@@ -23,6 +23,7 @@ package handlers.skill.effects;
 import org.l2jmobius.commons.util.Rnd;
 import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
+import org.l2jmobius.gameserver.mechanics.effects.EffectFlag;
 import org.l2jmobius.gameserver.mechanics.skill.AbnormalType;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.util.StatSet;
@@ -61,7 +62,7 @@ public class AdditionalPhysicalDamage extends PhysicalDamage
 	@Override
 	public void instant(Creature effector, Creature effected, Skill skill, Item item)
 	{
-		if (effector.isPlayer() && effector.hasAbnormalType(AbnormalType.SEAL_OF_DAMAGE))
+		if ((effector.isPlayer() && effector.hasAbnormalType(AbnormalType.SEAL_OF_DAMAGE)) || effector.isAffected(EffectFlag.BLOCK_ADDITIONAL_ATTACKS))
 		{
 			return;
 		}

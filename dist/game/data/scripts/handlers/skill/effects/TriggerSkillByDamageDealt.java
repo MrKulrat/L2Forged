@@ -28,6 +28,7 @@ import java.util.logging.Level;
 import org.l2jmobius.commons.util.Rnd;
 import org.l2jmobius.gameserver.data.xml.SkillData;
 import org.l2jmobius.gameserver.entity.WorldObject;
+import org.l2jmobius.gameserver.mechanics.effects.EffectFlag;
 import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.actor.enums.creature.InstanceType;
 import org.l2jmobius.gameserver.entity.item.Weapon;
@@ -134,6 +135,11 @@ public class TriggerSkillByDamageDealt extends AbstractEffect
 	private void onAttackEvent(OnCreatureDamageDealt event)
 	{
 		if (event.isDamageOverTime() || (_chance == 0) || ((_triggerSkills == null) && ((_skill.getSkillId() == 0) || (_skill.getSkillLevel() == 0))) || (!_allowNormalAttack && !_allowSkillAttack))
+		{
+			return;
+		}
+		
+		if (event.getAttacker().isAffected(EffectFlag.BLOCK_ADDITIONAL_ATTACKS))
 		{
 			return;
 		}

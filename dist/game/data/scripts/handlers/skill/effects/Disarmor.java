@@ -20,12 +20,14 @@ import java.util.Collection;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
+import org.l2jmobius.commons.util.Rnd;
 import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.item.enums.BodyPart;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.effects.AbstractEffect;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
+import org.l2jmobius.gameserver.mechanics.stats.Stat;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
@@ -69,7 +71,7 @@ public class Disarmor extends AbstractEffect
 	@Override
 	public boolean canStart(Creature effector, Creature effected, Skill skill)
 	{
-		return (_slot != BodyPart.NONE) && effected.isPlayer();
+		return (_slot != BodyPart.NONE) && effected.isPlayer() && (Rnd.get(100) >= effected.getStat().getValue(Stat.UNEQUIP_RESIST, 0));
 	}
 	
 	/**
@@ -84,7 +86,7 @@ public class Disarmor extends AbstractEffect
 	@Override
 	public void continuousInstant(Creature effector, Creature effected, Skill skill, Item item)
 	{
-		if (!effected.isPlayer())
+		if (!effected.isPlayer() || (Rnd.get(100) < effected.getStat().getValue(Stat.UNEQUIP_RESIST, 0)))
 		{
 			return;
 		}

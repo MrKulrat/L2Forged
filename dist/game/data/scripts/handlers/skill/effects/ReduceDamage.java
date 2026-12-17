@@ -77,7 +77,19 @@ public class ReduceDamage extends AbstractEffect
 		}
 		else // DIFF
 		{
-			newDamage = event.getDamage() - Math.max((_amount - event.getAttacker().getStat().getAddValue(Stat.IGNORE_REDUCE_DAMAGE)), 0.0);
+			double ignoreReduce = event.getAttacker() != null ? event.getAttacker().getStat().getAddValue(Stat.IGNORE_REDUCE_DAMAGE) : 0.0;
+			if ((event.getAttacker() != null) && event.getAttacker().isPlayable())
+			{
+				if ((event.getTarget() != null) && event.getTarget().isPlayable())
+				{
+					ignoreReduce += event.getAttacker().getStat().getAddValue(Stat.PVP_IGNORE_REDUCE_DAMAGE);
+				}
+				else
+				{
+					ignoreReduce += event.getAttacker().getStat().getAddValue(Stat.PVE_IGNORE_REDUCE_DAMAGE);
+				}
+			}
+			newDamage = event.getDamage() - Math.max((_amount - ignoreReduce), 0.0);
 		}
 		
 		return new DamageReturn(false, true, false, newDamage);

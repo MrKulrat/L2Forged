@@ -102,14 +102,14 @@ public class TwoHandedSwordBonus extends AbstractEffect
 		_mAtkSpeedAmount = params.getDouble("mAtkSpeedAmount", 0);
 		_mAtkSpeedMode = params.getEnum("mAtkSpeedMode", StatModifierType.class, StatModifierType.DIFF);
 		
-		_pAccuracyAmount = params.getDouble("pAccuracyAmount", 0);
-		_pAccuracyMode = params.getEnum("pAccuracyMode", StatModifierType.class, StatModifierType.DIFF);
+		_pAccuracyAmount = params.getDouble("pAccuracyAmount", params.getDouble("accuracyAmount", 0));
+		_pAccuracyMode = params.getEnum("pAccuracyMode", StatModifierType.class, params.getEnum("accuracyMode", StatModifierType.class, StatModifierType.DIFF));
 		
 		_mAccuracyAmount = params.getDouble("mAccuracyAmount", 0);
 		_mAccuracyMode = params.getEnum("mAccuracyMode", StatModifierType.class, StatModifierType.DIFF);
 		
-		_pCritRateAmount = params.getDouble("pCritRateAmount", 0);
-		_pCritRateMode = params.getEnum("pCritRateMode", StatModifierType.class, StatModifierType.DIFF);
+		_pCritRateAmount = params.getDouble("pCritRateAmount", params.getDouble("critRateAmount", 0));
+		_pCritRateMode = params.getEnum("pCritRateMode", StatModifierType.class, params.getEnum("critRateMode", StatModifierType.class, StatModifierType.DIFF));
 		
 		_mCritRateAmount = params.getDouble("mCritRateAmount", 0);
 		_mCritRateMode = params.getEnum("mCritRateMode", StatModifierType.class, StatModifierType.DIFF);

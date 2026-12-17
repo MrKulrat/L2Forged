@@ -147,7 +147,8 @@ public class PhysicalDamageWeaponBonus extends AbstractEffect
 		
 		final double defenceIgnoreRemoval = effected.getStat().getValue(Stat.DEFENCE_IGNORE_REMOVAL, 1);
 		final double defenceIgnoreRemovalAdd = effected.getStat().getValue(Stat.DEFENCE_IGNORE_REMOVAL_ADD, 0);
-		final double pDefMod = Math.min(1, (defenceIgnoreRemoval - 1) + (_pDefMod));
+		final double enhancedBody = effected.getStat().getAddValue(Stat.ENHANCED_BODY);
+		final double pDefMod = Math.min(1, (defenceIgnoreRemoval - 1) + (_pDefMod) + (enhancedBody / 100));
 		final int pDef = effected.getPDef();
 		double ignoredPDef = pDef - (pDef * pDefMod);
 		if (ignoredPDef > 0)

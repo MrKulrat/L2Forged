@@ -58,6 +58,7 @@ public class PhysicalDamage extends AbstractEffect
 	private final double _raceModifier;
 	private final int _chanceToRepeat;
 	private final int _repeatCount;
+	private final int _minRepeatCount;
 	private final Set<Race> _races = EnumSet.noneOf(Race.class);
 	
 	/**
@@ -103,6 +104,7 @@ public class PhysicalDamage extends AbstractEffect
 		
 		_repeatCount = params.getInt("repeatCount", 1);
 		_chanceToRepeat = params.getInt("chanceToRepeat", 0);
+		_minRepeatCount = params.getInt("minRepeatCount", 1);
 		
 		if (params.contains("amount"))
 		{
@@ -182,7 +184,8 @@ public class PhysicalDamage extends AbstractEffect
 		
 		final double defenceIgnoreRemoval = effected.getStat().getValue(Stat.DEFENCE_IGNORE_REMOVAL, 1);
 		final double defenceIgnoreRemovalAdd = effected.getStat().getValue(Stat.DEFENCE_IGNORE_REMOVAL_ADD, 0);
-		final double pDefMod = Math.min(1, (defenceIgnoreRemoval - 1) + (_pDefMod));
+		final double enhancedBody = effected.getStat().getAddValue(Stat.ENHANCED_BODY);
+		final double pDefMod = Math.min(1, (defenceIgnoreRemoval - 1) + (_pDefMod) + (enhancedBody / 100));
 		final int pDef = effected.getPDef();
 		double ignoredPDef = pDef - (pDef * pDefMod);
 		if (ignoredPDef > 0)
@@ -229,14 +232,20 @@ public class PhysicalDamage extends AbstractEffect
 		
 		for (int i = 0; i < _repeatCount; i++)
 		{
-			if ((i > 0) && (_chanceToRepeat > 0) && (Rnd.get(100) >= _chanceToRepeat))
+			if (_minRepeatCount > 1)
+			{
+				if ((i == _minRepeatCount) && (_chanceToRepeat > 0) && (Rnd.get(100) >= _chanceToRepeat))
+				{
+					break;
+				}
+			}
+			else if ((i > 0) && (_chanceToRepeat > 0) && (Rnd.get(100) >= _chanceToRepeat))
 			{
 				break;
 			}
 			
 			double damage = 1;
 			final boolean critical = Formulas.calcCrit(_criticalChance, effector, effected, skill);
-			
 			if (defence != -1)
 			{
 				// Trait, elements
@@ -301,6 +310,12 @@ public class PhysicalDamage extends AbstractEffect
 					damage *= Math.max((effector.getStat().getMulValue(Stat.AREA_OF_EFFECT_DAMAGE_MODIFY, 1) - effected.getStat().getValue(Stat.AREA_OF_EFFECT_DAMAGE_DEFENCE, 0)), 0.01);
 					damage -= effected.getStat().getValue(Stat.AREA_OF_EFFECT_DAMAGE_DEFENCE_ADD, 0);
 				}
+			}
+			
+			// Multi-Hit Damage Resistance
+			if (_repeatCount >= 2)
+			{
+				damage *= (2.0 - effected.getStat().getMul(Stat.MULTI_HIT_DEFENCE, 1.0));
 			}
 			
 			effector.doAttack(Math.max(1, damage), effected, skill, false, false, critical, false);

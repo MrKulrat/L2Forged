@@ -20,12 +20,14 @@
  */
 package handlers.skill.effects;
 
+import org.l2jmobius.commons.util.Rnd;
 import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.effects.AbstractEffect;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.mechanics.stats.Formulas;
+import org.l2jmobius.gameserver.mechanics.stats.Stat;
 import org.l2jmobius.gameserver.util.StatSet;
 
 /**
@@ -83,7 +85,7 @@ public class DisarmShield extends AbstractEffect
 	@Override
 	public boolean calcSuccess(Creature effector, Creature effected, Skill skill)
 	{
-		return Formulas.calcProbability(_chance, effector, effected, skill);
+		return Formulas.calcProbability(_chance, effector, effected, skill) && (Rnd.get(100) >= effected.getStat().getValue(Stat.UNEQUIP_RESIST, 0));
 	}
 	
 	/**
