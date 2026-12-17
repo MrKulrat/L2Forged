@@ -148,6 +148,7 @@ import org.l2jmobius.gameserver.mechanics.stats.BasicPropertyResist;
 import org.l2jmobius.gameserver.mechanics.stats.Formulas;
 import org.l2jmobius.gameserver.mechanics.stats.MoveType;
 import org.l2jmobius.gameserver.mechanics.stats.Stat;
+import org.l2jmobius.gameserver.mechanics.stats.TraitType;
 import org.l2jmobius.gameserver.network.Disconnection;
 import org.l2jmobius.gameserver.network.GameClient;
 import org.l2jmobius.gameserver.network.SystemMessageId;
@@ -159,6 +160,7 @@ import org.l2jmobius.gameserver.network.serverpackets.ChangeMoveType;
 import org.l2jmobius.gameserver.network.serverpackets.ChangeWaitType;
 import org.l2jmobius.gameserver.network.serverpackets.ExMax;
 import org.l2jmobius.gameserver.network.serverpackets.ExTeleportToLocationActivate;
+import org.l2jmobius.gameserver.network.serverpackets.ExUserViewInfoParameter;
 import org.l2jmobius.gameserver.network.serverpackets.FakePlayerInfo;
 import org.l2jmobius.gameserver.network.serverpackets.MagicSkillUse;
 import org.l2jmobius.gameserver.network.serverpackets.MoveToLocation;
@@ -1846,7 +1848,10 @@ public abstract class Creature extends WorldObject
 		{
 			// Skill casting failed, notify player.
 			sendPacket(ActionFailed.get(castingType));
-			getAI().setIntentionActive();
+			if (!isMoving())
+			{
+				getAI().setIntentionActive();
+			}
 		}
 	}
 	
@@ -3068,6 +3073,11 @@ public abstract class Creature extends WorldObject
 		return false;
 	}
 	
+	public boolean isDragon()
+	{
+		return getRace() == Race.DRAGON;
+	}
+	
 	/**
 	 * Checks if the entity is currently prevented from being resurrected.<br>
 	 * This method returns {@code true} if the {@code BLOCK_RESURRECTION} flag is active.
@@ -3170,7 +3180,7 @@ public abstract class Creature extends WorldObject
 	 * This method updates the internal template reference.
 	 * @param template The {@code CreatureTemplate} to assign.
 	 */
-	protected void setTemplate(CreatureTemplate template)
+	public void setTemplate(CreatureTemplate template)
 	{
 		_template = template;
 	}
@@ -3605,6 +3615,7 @@ public abstract class Creature extends WorldObject
 			info.addComponentType(UserInfoType.SLOTS, UserInfoType.ENCHANTLEVEL);
 			
 			boolean updateWeight = false;
+			boolean updateExUserView = false;
 			for (Stat stat : changed)
 			{
 				switch (stat)
@@ -3639,6 +3650,7 @@ public abstract class Creature extends WorldObject
 					case MAGICAL_DEFENCE:
 					{
 						info.addComponentType(UserInfoType.STATS);
+						updateExUserView = true;
 						break;
 					}
 					case MAX_CP:
@@ -3716,6 +3728,10 @@ public abstract class Creature extends WorldObject
 			}
 			
 			sendPacket(info);
+			if (updateExUserView)
+			{
+				sendPacket(new ExUserViewInfoParameter(player));
+			}
 			
 			player.broadcastCharInfo();
 			
@@ -6765,6 +6781,39 @@ public abstract class Creature extends WorldObject
 		}
 		
 		return _transform.getBaseAttackType(this, defaultWeaponType);
+	}
+	
+	public TraitType getAttackTraitType()
+	{
+		final Weapon weapon = getActiveWeaponItem();
+		if (weapon != null)
+		{
+			final WeaponType type = weapon.getItemType();
+			if (type == WeaponType.SWORD)
+			{
+				if (weapon.getBodyPart() == BodyPart.LR_HAND)
+				{
+					return TraitType.SWORD_TWO_HANDED;
+				}
+				if (weapon.isMagicWeapon())
+				{
+					return TraitType.MAGIC_SWORD;
+				}
+				return TraitType.SWORD;
+			}
+			else if (type == WeaponType.BLUNT)
+			{
+				if (weapon.getBodyPart() == BodyPart.LR_HAND)
+				{
+					return weapon.isMagicWeapon() ? TraitType.MAGIC_BLUNT_TWO_HANDED : TraitType.BLUNT_TWO_HANDED;
+				}
+				return weapon.isMagicWeapon() ? TraitType.MAGIC_BLUNT : TraitType.BLUNT;
+			}
+			return type.getTraitType();
+		}
+		
+		final WeaponType defaultWeaponType = _template.getBaseAttackType();
+		return _transform == null ? defaultWeaponType.getTraitType() : _transform.getBaseAttackType(this, defaultWeaponType).getTraitType();
 	}
 	
 	/**

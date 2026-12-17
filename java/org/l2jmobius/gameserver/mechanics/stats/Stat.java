@@ -55,7 +55,9 @@ import org.l2jmobius.gameserver.mechanics.stats.finalizers.RegenMPFinalizer;
 import org.l2jmobius.gameserver.mechanics.stats.finalizers.ShieldDefenceFinalizer;
 import org.l2jmobius.gameserver.mechanics.stats.finalizers.ShieldDefenceRateFinalizer;
 import org.l2jmobius.gameserver.mechanics.stats.finalizers.ShotsBonusFinalizer;
+import org.l2jmobius.gameserver.mechanics.stats.finalizers.SoulshotDamageBonusFinalizer;
 import org.l2jmobius.gameserver.mechanics.stats.finalizers.SpeedFinalizer;
+import org.l2jmobius.gameserver.mechanics.stats.finalizers.SpiritshotDamageBonusFinalizer;
 import org.l2jmobius.gameserver.mechanics.stats.finalizers.VampiricChanceFinalizer;
 import org.l2jmobius.gameserver.util.MathUtil;
 
@@ -152,6 +154,12 @@ public enum Stat
 	PVE_DAMAGE_TAKEN("pveDamageTaken"),
 	PVE_DAMAGE_TAKEN_MONSTER("pveDamageTakenMonster"),
 	PVE_DAMAGE_TAKEN_RAID("pveDamageTakenRaid"),
+	
+	// UNIVERSAL DAMAGE MULTIPLIERS (PvP & PvE)
+	PVP_DAMAGE_BONUS("pvpDamageBonus"),
+	PVE_DAMAGE_BONUS("pveDamageBonus"),
+	PVP_DAMAGE_DECREASE("pvpDamageDecrease"),
+	PVE_DAMAGE_DECREASE("pveDamageDecrease"),
 	
 	// ATTACK & DEFENCE RATES
 	MAGIC_CRITICAL_DAMAGE("mCritPower"),
@@ -379,7 +387,21 @@ public enum Stat
 	CRAFT_RATE("CraftRate"),
 	ELIXIR_USAGE_LIMIT("elixirUsageLimit"),
 	RESURRECTION_FEE_MODIFIER("resurrectionFeeModifier"),
-	COMBAT_POWER("combatPower");
+	COMBAT_POWER("combatPower"),
+	
+	ACCESSORY_MAGICAL_DEFENCE("accessoryMagicalDefence"),
+	ARMOR_PHYSICAL_DEFENCE("armorPhysicalDefence"),
+	AUTO_ATTACK_DAMAGE_TAKEN("autoAttackDamageTaken"),
+	DRAGON_BOSS_DAMAGE_BONUS("dragonBossDamageBonus"),
+	ENHANCED_BODY("enhancedBody"),
+	MAGICAL_SKILL_DAMAGE_TAKEN("magicalSkillDamageTaken"),
+	MULTI_HIT_DEFENCE("multiHitDefence"),
+	PHYSICAL_SKILL_DAMAGE_TAKEN("physicalSkillDamageTaken"),
+	PVE_IGNORE_REDUCE_DAMAGE("pveIgnoreReduceDamage"),
+	PVP_IGNORE_REDUCE_DAMAGE("pvpIgnoreReduceDamage"),
+	SOULSHOT_DAMAGE_BONUS("soulshotDamageBonus", new SoulshotDamageBonusFinalizer()),
+	SPIRITSHOT_DAMAGE_BONUS("spiritshotDamageBonus", new SpiritshotDamageBonusFinalizer()),
+	UNEQUIP_RESIST("unequipResist");
 	
 	public static final int NUM_STATS = values().length;
 	
