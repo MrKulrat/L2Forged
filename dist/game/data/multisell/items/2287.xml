@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +10 Armor of Protection -->
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106509" count="1" /> <!-- Package: +10 Breastplate of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106510" count="1" /> <!-- Package: +10 Gaiters of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106513" count="1" /> <!-- Package: +10 Leather Armor of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106514" count="1" /> <!-- Package: +10 Leather Leggings of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106517" count="1" /> <!-- Package: +10 Tunic of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106518" count="1" /> <!-- Package: +10 Stockings of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106521" count="1" /> <!-- Package: +10 Gauntlets of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106523" count="1" /> <!-- Package: +10 Helmet of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106557" count="1" /> <!-- +10 Armor of Protection Coupon - Sealed -->
+		<production id="106525" count="1" /> <!-- Package: +10 Boots of Protection - Sealed -->
+	</item>
+</list>

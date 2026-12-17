@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Item Boosters -->
+	<item>
+		<ingredient id="106587" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<production id="101531" count="10" /> <!-- Greater Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106587" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="94208" count="10" /> <!-- Scroll of Blessing - Weapon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106587" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="97339" count="10" /> <!-- Scroll of Blessing - Armor - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106587" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="97449" count="1" /> <!-- Scroll: Enchant Talisman of Baium - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106587" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<ingredient id="57" count="100000000" /> <!-- Adena -->
+		<production id="94384" count="1" /> <!-- Scroll: Enchant Rare Accessories - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106587" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="94386" count="1" /> <!-- Improved Scroll: Enchant Rare Accessories - Sealed -->
+	</item>
+</list>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +7 Phantom/ Heaven/ Circlet -->
+	<item>
+		<ingredient id="106597" count="1" /> <!-- +7 Phantom/ Heaven/ Circlet Coupon (Time-limited) - Sealed -->
+		<production id="102099" count="1" /> <!-- Package: +7 Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106597" count="1" /> <!-- +7 Phantom/ Heaven/ Circlet Coupon (Time-limited) - Sealed -->
+		<production id="100562" count="1" /> <!-- Package: +7 Heavenly Talisman - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106597" count="1" /> <!-- +7 Phantom/ Heaven/ Circlet Coupon (Time-limited) - Sealed -->
+		<production id="94617" count="1" /> <!-- Package: +7 Circlet of Hero - Sealed -->
+	</item>
+</list>

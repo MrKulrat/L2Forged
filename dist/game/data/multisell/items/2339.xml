@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Attempts for Jewels Lv. 6-8 -->
+	<item>
+		<ingredient id="106656" count="1" /> <!-- Jewel Ticket Lv. 6-8 (Time-limited) - Sealed -->
+		<production id="106661" count="2" /> <!-- Jewelry Box Pack Lv. 6 (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106656" count="1" /> <!-- Jewel Ticket Lv. 6-8 (Time-limited) - Sealed -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="106661" count="5" /> <!-- Jewelry Box Pack Lv. 6 (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106656" count="1" /> <!-- Jewel Ticket Lv. 6-8 (Time-limited) - Sealed -->
+		<ingredient id="57" count="100000000" /> <!-- Adena -->
+		<production id="106662" count="1" /> <!-- Jewelry Box Coupon Lv. 7 (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106656" count="1" /> <!-- Jewel Ticket Lv. 6-8 (Time-limited) - Sealed -->
+		<ingredient id="57" count="150000000" /> <!-- Adena -->
+		<production id="106664" count="1" /> <!-- Challenge Pack: Jewelry Box Coupon Lv. 8 (Time-limited) - Sealed -->
+	</item>
+</list>

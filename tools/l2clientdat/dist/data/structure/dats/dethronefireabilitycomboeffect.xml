@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UBYTE" />
+		<for name="combo" size="#data" hidden="false">
+			<node name="level" reader="UINT" />
+			<node name="title" reader="ASCF" />
+			<node name="lines_cnt" reader="CNTR" />
+			<for name="lines" size="#lines_cnt">
+				<node name="line" reader="ASCF" />
+			</for>
+		</for>
+	</file>
+</list>
+

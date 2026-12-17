@@ -1,0 +1,1344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+	<item id="106500" name="Package: +10 Wild Wind Helmet (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Wild Wind Helmet <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106501" name="Package: +10 Red Flame Gauntlets" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Red Flame Gauntlets <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t702_g_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106502" name="Package: +10 Red Flame Gauntlets (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Red Flame Gauntlets <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t702_g_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106503" name="Package: +10 Sea Boots" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Sea Boots <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_L_light_shoes" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106504" name="Package: +10 Sea Boots (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Sea Boots <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_L_light_shoes" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106505" name="Package: +10 Berserker's Sigil" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Berserker's Sigil <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.sigil_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106506" name="Package: +10 Berserker's Sigil (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Berserker's Sigil <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.sigil_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106507" name="Package: +10 Berserker's Shield" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Berserker's Shield <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106508" name="Package: +10 Berserker's Shield (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Berserker's Shield <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106509" name="Package: +10 Breastplate of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Breastplate of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106510" name="Package: +10 Gaiters of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Gaiters of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106511" name="Package: +10 Breastplate of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Breastplate of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106512" name="Package: +10 Gaiters of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Gaiters of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106513" name="Package: +10 Leather Armor of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Armor of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t902_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106514" name="Package: +10 Leather Leggings of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Leggings of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t902_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106515" name="Package: +10 Leather Armor of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Armor of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t902_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106516" name="Package: +10 Leather Leggings of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Leggings of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t902_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106517" name="Package: +10 Tunic of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Tunic of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t903_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106518" name="Package: +10 Stockings of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Stockings of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t903_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106519" name="Package: +10 Tunic of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Tunic of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t903_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106520" name="Package: +10 Stockings of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Stockings of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t903_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106521" name="Package: +10 Gauntlets of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Gauntlets of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_g_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106522" name="Package: +10 Gauntlets of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Gauntlets of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_g_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106523" name="Package: +10 Helmet of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Helmet of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106524" name="Package: +10 Helmet of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Helmet of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106525" name="Package: +10 Boots of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Boots of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_b_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106526" name="Package: +10 Boots of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Boots of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t901_b_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106527" name="Package: +10 Sigil of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Sigil of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.sigil_of_protection" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106528" name="Package: +10 Sigil of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Sigil of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.sigil_of_protection" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106529" name="Package: +10 Shield of Protection" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Shield of Protection <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_protection" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106530" name="Package: +10 Shield of Protection (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Shield of Protection <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_protection" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106531" name="Package: +10 Ice Crystal Breastplate" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Ice Crystal Breastplate <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_u_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106532" name="Package: +10 Ice Crystal Gaiters" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Ice Crystal Gaiters <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_l_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106533" name="Package: +10 Leather Armor of Lightning" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Armor of Lightning <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t101_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106534" name="Package: +10 Leather Leggings of Lightning" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Leggings of Lightning <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t102_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106535" name="Package: +10 Flaming Tunic" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Flaming Tunic <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_u_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106536" name="Package: +10 Flaming Stockings" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Flaming Stockings <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_l_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106537" name="Package: +10 Helmet of Mana" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Helmet of Mana <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106538" name="Package: +10 Stun Gauntlets" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Stun Gauntlets <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_g_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106539" name="Package: +10 Boots of Evasion" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Boots of Evasion <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t100_b_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106540" name="Package: +10 Gloves of Silence" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Gloves of Silence <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_g_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106541" name="Package: +10 Sigil of Inevitability" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Sigil of Inevitability <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.elos_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106542" name="Package: +10 Shield of Vengeance" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Shield of Vengeance <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_revenge" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106543" name="Package: +10 Ice Crystal Breastplate (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Ice Crystal Breastplate <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_u_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106544" name="Package: +10 Ice Crystal Gaiters (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Ice Crystal Gaiters <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_l_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93142" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Ice Crystal Gaiters - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106545" name="Package: +10 Leather Armor of Lightning (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Armor of Lightning <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t101_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93317" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Leather Armor of Lightning - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106546" name="Package: +10 Leather Leggings of Lightning (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Leather Leggings of Lightning <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t102_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93318" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Leather Leggings of Lightning - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106547" name="Package: +10 Flaming Tunic (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Flaming Tunic <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_u_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93735" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Flaming Tunic - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106548" name="Package: +10 Flaming Stockings (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Flaming Stockings <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_l_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93736" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Flaming Stockings - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106549" name="Package: +10 Helmet of Mana (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Helmet of Mana <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94084" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Helmet of Mana - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106550" name="Package: +10 Stun Gauntlets (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Stun Gauntlets <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_g_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94264" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Stun Gauntlets - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106551" name="Package: +10 Boots of Evasion (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Boots of Evasion <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t100_b_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94086" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Boots of Evasion - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106552" name="Package: +10 Gloves of Silence (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Gloves of Silence <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_g_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93076" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Gloves of Silence - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106553" name="Package: +10 Sigil of Inevitability (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Sigil of Inevitability <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.elos_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94300" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Sigil of Inevitability - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106554" name="Package: +10 Shield of Vengeance (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Shield of Vengeance <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_revenge" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94302" min="1" max="1" minEnchant="10" maxEnchant="10" chance="100" /> <!-- Shield of Vengeance - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106555" name="+10 Special Armor Coupon" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 Special armor enchanted to +10 <font color=00ff00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.bm_armor_ticket_a" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106556" name="+10 Special Armor Coupon (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain one piece of Special armor enchanted to +10 <font color=ff6666>(unexchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.bm_armor_ticket_a" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106557" name="+10 Armor of Protection Coupon" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Armor of Protection <font color=00ff00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.protection_armor_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106558" name="+10 Armor of Protection Coupon (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 Armor of Protection piece enchanted to +10 <font color=ff6666>(unexchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.protection_armor_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106559" name="+10 Rare Armor Coupon" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Rare armor <font color=00ff00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.rare_armor_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106560" name="+10 Rare Armor Coupon (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Rare armor <font color=ff6666>(unexchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.rare_armor_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106561" name="Package: +9 Ice Crystal Breastplate" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Ice Crystal Breastplate <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_u_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93139" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Ice Crystal Breastplate -->
+		</capsuled_items>
+	</item>
+	<item id="106562" name="Package: +9 Ice Crystal Gaiters" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Ice Crystal Gaiters <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_l_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93140" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Ice Crystal Gaiters -->
+		</capsuled_items>
+	</item>
+	<item id="106563" name="Package: +9 Leather Armor of Lightning" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Leather Armor of Lightning <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t101_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93315" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Leather Armor of Lightning -->
+		</capsuled_items>
+	</item>
+	<item id="106564" name="Package: +9 Leather Leggings of Lightning" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Leather Leggings of Lightning <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t102_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93316" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Leather Leggings of Lightning -->
+		</capsuled_items>
+	</item>
+	<item id="106565" name="Package: +9 Flaming Tunic" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Flaming Tunic <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_u_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93733" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Flaming Tunic -->
+		</capsuled_items>
+	</item>
+	<item id="106566" name="Package: +9 Flaming Stockings" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Flaming Stockings <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_l_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93734" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Flaming Stockings -->
+		</capsuled_items>
+	</item>
+	<item id="106567" name="Package: +9 Helmet of Mana" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Helmet of Mana <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94083" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Helmet of Mana -->
+		</capsuled_items>
+	</item>
+	<item id="106568" name="Package: +9 Stun Gauntlets" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Stun Gauntlets <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_g_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94263" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Stun Gauntlets -->
+		</capsuled_items>
+	</item>
+	<item id="106569" name="Package: +9 Boots of Evasion" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Boots of Evasion <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t100_b_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94085" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Boots of Evasion -->
+		</capsuled_items>
+	</item>
+	<item id="106570" name="Package: +9 Gloves of Silence" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Gloves of Silence <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_g_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93075" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Gloves of Silence -->
+		</capsuled_items>
+	</item>
+	<item id="106571" name="Package: +9 Sigil of Inevitability" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Sigil of Inevitability <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.elos_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94299" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Sigil of Inevitability -->
+		</capsuled_items>
+	</item>
+	<item id="106572" name="Package: +9 Shield of Vengeance" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Shield of Vengeance <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_revenge" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94301" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Shield of Vengeance -->
+		</capsuled_items>
+	</item>
+	<item id="106573" name="Package: +9 Ice Crystal Breastplate (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Ice Crystal Breastplate <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_u_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93141" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Ice Crystal Breastplate - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106574" name="Package: +9 Ice Crystal Gaiters (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Ice Crystal Gaiters <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_l_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93142" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Ice Crystal Gaiters - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106575" name="Package: +9 Leather Armor of Lightning (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Leather Armor of Lightning <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t101_u_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93317" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Leather Armor of Lightning - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106576" name="Package: +9 Leather Leggings of Lightning (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Leather Leggings of Lightning <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t102_l_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93318" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Leather Leggings of Lightning - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106577" name="Package: +9 Flaming Tunic (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Flaming Tunic <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_u_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93735" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Flaming Tunic - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106578" name="Package: +9 Flaming Stockings (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Flaming Stockings <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_l_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93736" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Flaming Stockings - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106579" name="Package: +9 Helmet of Mana (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Helmet of Mana <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94084" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Helmet of Mana - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106580" name="Package: +9 Stun Gauntlets (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Stun Gauntlets <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t96_g_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94264" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Stun Gauntlets - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106581" name="Package: +9 Boots of Evasion (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Boots of Evasion <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t100_b_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94086" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Boots of Evasion - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106582" name="Package: +9 Gloves of Silence (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Gloves of Silence <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.armor_t94_g_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="93076" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Gloves of Silence - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106583" name="Package: +9 Sigil of Inevitability (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Sigil of Inevitability <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.elos_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94300" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Sigil of Inevitability - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106584" name="Package: +9 Shield of Vengeance (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +9 Shield of Vengeance <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_revenge" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94302" min="1" max="1" minEnchant="9" maxEnchant="9" chance="100" /> <!-- Shield of Vengeance - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106585" name="+9 Special Armor Coupon" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 Special armor enchanted to +9 <font color=00ff00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.bm_armor_ticket_a" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106586" name="+9 Special Armor Coupon (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain one piece of Special armor enchanted to +9 <font color=ff6666>(unexchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.bm_armor_ticket_a" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106587" name="Selection Coupon: Item Booster (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice (requires paying a fee in adena). -->
+		<set name="icon" val="BranchSys3.icon1.g_luckygame_card_trade_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106588" name="+9 Head Accessory Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 head accessory of your choice. <font color=EEAA22><Items for exchange></font>. Package: +9 Phantom Mask. Package: +9 Circlet of Hero. Package: +9 Piercing Mask -->
+		<set name="icon" val="icon.bm_blessed_scrl_of_ench_hair" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106589" name="+7 ~ +9 Head Accessory Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="icon.bm_blessed_scrl_of_ench_hair" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106590" name="Quantity Selection Coupon: Heroic Doll Summon Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain Summon Coupon: Doll (Heroic) - 1-time 1 pc., or 2 pcs. (for adena). -->
+		<set name="icon" val="icon.bm_boss_doll_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106591" name="Enhancement Ticket - Gran Kain (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Can be used as a material in the special craft to get Package: Gran Kain's Pendant. -->
+		<set name="icon" val="icon.etc_level_bustup_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106592" name="Enhancement Package - Gran Kain (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_pendant_of_grankain_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94261" min="1" max="1" chance="100" /> <!-- Package: Einhasad's Pendant Lv. 4 - Sealed -->
+			<item id="106591" min="1" max="1" chance="100" /> <!-- Enhancement Ticket - Gran Kain (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106593" name="Major Enhancement Pack - +9 Special Equipment (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_sayha_present" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="98815" min="1" max="1" chance="20" /> <!-- Package: +9 Circlet of Hero - Sealed -->
+			<item id="98816" min="1" max="1" chance="20" /> <!-- Package: +9 Cloak of Protection - Sealed -->
+			<item id="99952" min="1" max="1" chance="20" /> <!-- Package: +9 Agathion Dragon Egg - Sealed -->
+			<item id="102650" min="1" max="1" chance="20" /> <!-- Package: +9 Phantom Mask - Sealed -->
+			<item id="103252" min="1" max="1" chance="20" /> <!-- Package: +9 Heavenly Talisman - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106594" name="Kit: Transcendent Upgrade Stone &amp; Seals (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bless_soul_bead" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92314" min="125" max="125" chance="100" /> <!-- Giran Seal -->
+			<item id="100602" min="5" max="5" chance="100" /> <!-- Transcendent Upgrade Stone (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106595" name="Kit: Pendant Enchanting &amp; Seals (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="Icon.bm_pendant_pve_white_pack" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92314" min="125" max="125" chance="100" /> <!-- Giran Seal -->
+			<item id="94261" min="1" max="1" chance="100" /> <!-- Package: Einhasad's Pendant Lv. 4 - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106596" name="Kit: +7 Phantom/ Heaven/ Circlet Enchanting &amp; Seals (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="BranchSys3.icon1.g_luckygame_card_trade_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92314" min="60" max="60" chance="100" /> <!-- Giran Seal -->
+			<item id="106597" min="1" max="1" chance="100" /> <!-- +7 Phantom/ Heaven/ Circlet Coupon (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106597" name="+7 Phantom/ Heaven/ Circlet Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain Package: +7 Phantom Mask, Package: +7 Heavenly Talisman, or Package: +7 Circlet of Hero (at choice). -->
+		<set name="icon" val="BranchSys3.icon1.g_luckygame_card_trade_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106598" name="Prestigious Selection Coupon: Superior Doll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 superior doll of your choice: Andreas van Halter/ Kelbim/ Ferion. To get Ferion Doll, you have to pay a fee in adena. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv3_2" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106599" name="Prestigious Selection Coupon: Rare Doll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 rare doll of your choice: Andreas van Halter/ Kelbim/ Ferion. To get Ferion Doll, you have to pay a fee in adena. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv4" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+</list>

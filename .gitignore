@@ -1,0 +1,9 @@
+bin/
+build/
+*.class
+*.log
+dist/game/log/
+dist/login/log/
+dist/game/data/geodata/
+.settings/
+*.tmp

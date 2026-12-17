@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Advanced Guardian Contracts -->
+	<item>
+		<ingredient id="105695" count="1" /> <!-- Advanced Guardian Contract Coupon (Time-limited) -->
+		<production id="101938" count="1" /> <!-- Sealed Contract: Vulcan -->
+	</item>
+	<item>
+		<ingredient id="105695" count="1" /> <!-- Advanced Guardian Contract Coupon (Time-limited) -->
+		<production id="103578" count="1" /> <!-- Sealed Contract: Glassia -->
+	</item>
+</list>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="102400" name="option_id_102400">
+		<!-- Max MP +220 -->
+	</option>
+	<option id="102401" name="option_id_102401">
+		<!-- Max MP +230 -->
+	</option>
+	<option id="102402" name="option_id_102402">
+		<!-- Max MP +240 -->
+	</option>
+	<option id="102403" name="option_id_102403">
+		<!-- Max MP +250 -->
+	</option>
+	<option id="102404" name="option_id_102404">
+		<!-- Max MP +275 -->
+	</option>
+	<option id="102405" name="option_id_102405">
+		<!-- Max MP +320 -->
+	</option>
+	<option id="102406" name="option_id_102406">
+		<!-- Max MP +360 -->
+	</option>
+	<option id="102407" name="option_id_102407">
+		<!-- Max MP +420 -->
+	</option>
+	<option id="102408" name="option_id_102408">
+		<!-- Max MP +500 -->
+	</option>
+	<option id="102409" name="option_id_102409">
+		<!-- P. Def. +60 -->
+	</option>
+	<option id="102410" name="option_id_102410">
+		<!-- P. Def. +70 -->
+	</option>
+	<option id="102411" name="option_id_102411">
+		<!-- P. Def. +80 -->
+	</option>
+	<option id="102412" name="option_id_102412">
+		<!-- P. Def. +90 -->
+	</option>
+	<option id="102413" name="option_id_102413">
+		<!-- P. Def. +100 -->
+	</option>
+	<option id="102414" name="option_id_102414">
+		<!-- P. Def. +110 -->
+	</option>
+	<option id="102415" name="option_id_102415">
+		<!-- P. Def. +120 -->
+	</option>
+	<option id="102416" name="option_id_102416">
+		<!-- P. Def. +130 -->
+	</option>
+	<option id="102417" name="option_id_102417">
+		<!-- P. Def. +140 -->
+	</option>
+	<option id="102418" name="option_id_102418">
+		<!-- P. Def. +150 -->
+	</option>
+	<option id="102419" name="option_id_102419">
+		<!-- P. Def. +160 -->
+	</option>
+	<option id="102420" name="option_id_102420">
+		<!-- P. Def. +170 -->
+	</option>
+	<option id="102421" name="option_id_102421">
+		<!-- P. Def. +180 -->
+	</option>
+	<option id="102422" name="option_id_102422">
+		<!-- P. Def. +190 -->
+	</option>
+	<option id="102423" name="option_id_102423">
+		<!-- P. Def. +200 -->
+	</option>
+	<option id="102424" name="option_id_102424">
+		<!-- P. Def. +210 -->
+	</option>
+	<option id="102425" name="option_id_102425">
+		<!-- P. Def. +220 -->
+	</option>
+	<option id="102426" name="option_id_102426">
+		<!-- P. Def. +230 -->
+	</option>
+	<option id="102427" name="option_id_102427">
+		<!-- P. Def. +240 -->
+	</option>
+	<option id="102428" name="option_id_102428">
+		<!-- P. Def. +250 -->
+	</option>
+	<option id="102429" name="option_id_102429">
+		<!-- P. Def. +275 -->
+	</option>
+	<option id="102430" name="option_id_102430">
+		<!-- P. Def. +320 -->
+	</option>
+	<option id="102431" name="option_id_102431">
+		<!-- P. Def. +360 -->
+	</option>
+	<option id="102432" name="option_id_102432">
+		<!-- P. Def. +420 -->
+	</option>
+	<option id="102433" name="option_id_102433">
+		<!-- P. Def. +500 -->
+	</option>
+	<option id="102434" name="option_id_102434">
+		<!-- M. Def. +60 -->
+	</option>
+	<option id="102435" name="option_id_102435">
+		<!-- M. Def. +70 -->
+	</option>
+	<option id="102436" name="option_id_102436">
+		<!-- M. Def. +80 -->
+	</option>
+	<option id="102437" name="option_id_102437">
+		<!-- M. Def. +90 -->
+	</option>
+	<option id="102438" name="option_id_102438">
+		<!-- M. Def. +100 -->
+	</option>
+	<option id="102439" name="option_id_102439">
+		<!-- M. Def. +110 -->
+	</option>
+	<option id="102440" name="option_id_102440">
+		<!-- M. Def. +120 -->
+	</option>
+	<option id="102441" name="option_id_102441">
+		<!-- M. Def. +130 -->
+	</option>
+	<option id="102442" name="option_id_102442">
+		<!-- M. Def. +140 -->
+	</option>
+	<option id="102443" name="option_id_102443">
+		<!-- M. Def. +150 -->
+	</option>
+	<option id="102444" name="option_id_102444">
+		<!-- M. Def. +160 -->
+	</option>
+	<option id="102445" name="option_id_102445">
+		<!-- M. Def. +170 -->
+	</option>
+	<option id="102446" name="option_id_102446">
+		<!-- M. Def. +180 -->
+	</option>
+	<option id="102447" name="option_id_102447">
+		<!-- M. Def. +190 -->
+	</option>
+	<option id="102448" name="option_id_102448">
+		<!-- M. Def. +200 -->
+	</option>
+	<option id="102449" name="option_id_102449">
+		<!-- M. Def. +210 -->
+	</option>
+	<option id="102450" name="option_id_102450">
+		<!-- M. Def. +220 -->
+	</option>
+	<option id="102451" name="option_id_102451">
+		<!-- M. Def. +230 -->
+	</option>
+	<option id="102452" name="option_id_102452">
+		<!-- M. Def. +240 -->
+	</option>
+	<option id="102453" name="option_id_102453">
+		<!-- M. Def. +250 -->
+	</option>
+	<option id="102454" name="option_id_102454">
+		<!-- M. Def. +275 -->
+	</option>
+	<option id="102455" name="option_id_102455">
+		<!-- M. Def. +320 -->
+	</option>
+	<option id="102456" name="option_id_102456">
+		<!-- M. Def. +360 -->
+	</option>
+	<option id="102457" name="option_id_102457">
+		<!-- M. Def. +420 -->
+	</option>
+	<option id="102458" name="option_id_102458">
+		<!-- M. Def. +500 -->
+	</option>
+	<option id="102459" name="option_id_102459">
+		<!-- Max HP +30 -->
+	</option>
+	<option id="102460" name="option_id_102460">
+		<!-- Max HP +35 -->
+	</option>
+	<option id="102461" name="option_id_102461">
+		<!-- Max HP +40 -->
+	</option>
+	<option id="102462" name="option_id_102462">
+		<!-- Max HP +45 -->
+	</option>
+	<option id="102463" name="option_id_102463">
+		<!-- Max HP +50 -->
+	</option>
+	<option id="102464" name="option_id_102464">
+		<!-- Max HP +55 -->
+	</option>
+	<option id="102465" name="option_id_102465">
+		<!-- Max HP +60 -->
+	</option>
+	<option id="102466" name="option_id_102466">
+		<!-- Max HP +65 -->
+	</option>
+	<option id="102467" name="option_id_102467">
+		<!-- Max HP +70 -->
+	</option>
+	<option id="102468" name="option_id_102468">
+		<!-- Max HP +75 -->
+	</option>
+	<option id="102469" name="option_id_102469">
+		<!-- Max HP +80 -->
+	</option>
+	<option id="102470" name="option_id_102470">
+		<!-- Max HP +85 -->
+	</option>
+	<option id="102471" name="option_id_102471">
+		<!-- Max HP +90 -->
+	</option>
+	<option id="102472" name="option_id_102472">
+		<!-- Max HP +95 -->
+	</option>
+	<option id="102473" name="option_id_102473">
+		<!-- Max HP +100 -->
+	</option>
+	<option id="102474" name="option_id_102474">
+		<!-- Max HP +120 -->
+	</option>
+	<option id="102475" name="option_id_102475">
+		<!-- Max HP +130 -->
+	</option>
+	<option id="102476" name="option_id_102476">
+		<!-- Max HP +140 -->
+	</option>
+	<option id="102477" name="option_id_102477">
+		<!-- Max HP +150 -->
+	</option>
+	<option id="102478" name="option_id_102478">
+		<!-- Max HP +200 -->
+	</option>
+	<option id="102479" name="option_id_102479">
+		<!-- Max HP +250 -->
+	</option>
+	<option id="102480" name="option_id_102480">
+		<!-- Max HP +300 -->
+	</option>
+	<option id="102481" name="option_id_102481">
+		<!-- Max HP +350 -->
+	</option>
+	<option id="102482" name="option_id_102482">
+		<!-- Max HP +400 -->
+	</option>
+	<option id="102483" name="option_id_102483">
+		<!-- Max HP +500 -->
+	</option>
+	<option id="102484" name="option_id_102484">
+		<!-- Max MP +30 -->
+	</option>
+	<option id="102485" name="option_id_102485">
+		<!-- Max MP +35 -->
+	</option>
+	<option id="102486" name="option_id_102486">
+		<!-- Max MP +40 -->
+	</option>
+	<option id="102487" name="option_id_102487">
+		<!-- Max MP +45 -->
+	</option>
+	<option id="102488" name="option_id_102488">
+		<!-- Max MP +50 -->
+	</option>
+	<option id="102489" name="option_id_102489">
+		<!-- Max MP +55 -->
+	</option>
+	<option id="102490" name="option_id_102490">
+		<!-- Max MP +60 -->
+	</option>
+	<option id="102491" name="option_id_102491">
+		<!-- Max MP +65 -->
+	</option>
+	<option id="102492" name="option_id_102492">
+		<!-- Max MP +70 -->
+	</option>
+	<option id="102493" name="option_id_102493">
+		<!-- Max MP +75 -->
+	</option>
+	<option id="102494" name="option_id_102494">
+		<!-- Max MP +80 -->
+	</option>
+	<option id="102495" name="option_id_102495">
+		<!-- Max MP +85 -->
+	</option>
+	<option id="102496" name="option_id_102496">
+		<!-- Max MP +90 -->
+	</option>
+	<option id="102497" name="option_id_102497">
+		<!-- Max MP +95 -->
+	</option>
+	<option id="102498" name="option_id_102498">
+		<!-- Max MP +100 -->
+	</option>
+	<option id="102499" name="option_id_102499">
+		<!-- Max MP +120 -->
+	</option>
+</list>

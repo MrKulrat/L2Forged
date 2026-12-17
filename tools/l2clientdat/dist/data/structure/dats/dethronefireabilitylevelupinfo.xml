@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<for name="groups" size="5" hidden="false">
+			<node name="lvl_cnt" reader="CNTR" />
+			<for name="levels" size="#lvl_cnt" hidden="false">
+				<node name="ability_id" reader="UINT" />
+				<node name="level" reader="UINT" />
+				<node name="val" reader="UINT" />
+				<node name="cost1_cnt" reader="CNTR" />
+				<for name="cost1" size="#cost1_cnt">
+					<node name="cost1_id" reader="UINT" />
+					<node name="cost1_count" reader="UINT" />
+				</for>
+				<node name="unk1" reader="UINT" />
+				<node name="unk2" reader="FLOAT" />
+				<node name="cost2_cnt" reader="CNTR" />
+				<for name="cost2" size="#cost2_cnt">
+					<node name="cost2_id" reader="UINT" />
+					<node name="cost2_count" reader="UINT" />
+				</for>
+				<node name="cost3_cnt" reader="CNTR" />
+				<for name="cost3" size="#cost3_cnt">
+					<node name="cost3_id" reader="UINT" />
+					<node name="cost3_count" reader="UINT" />
+				</for>
+				<node name="stats_cnt" reader="CNTR" />
+				<for name="stats" size="#stats_cnt">
+					<node name="stat" reader="ASCF" />
+				</for>
+			</for>
+		</for>
+	</file>
+</list>
+

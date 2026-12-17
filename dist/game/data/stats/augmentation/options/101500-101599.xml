@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="101500" name="option_id_101500">
+		<!-- M. Damage Resistance +8% -->
+	</option>
+	<option id="101501" name="option_id_101501">
+		<!-- M. Damage Resistance +9% -->
+	</option>
+	<option id="101502" name="option_id_101502">
+		<!-- M. Damage Resistance +10% -->
+	</option>
+	<option id="101503" name="option_id_101503">
+		<!-- Max HP +30 -->
+	</option>
+	<option id="101504" name="option_id_101504">
+		<!-- Max HP +32 -->
+	</option>
+	<option id="101505" name="option_id_101505">
+		<!-- Max HP +35 -->
+	</option>
+	<option id="101506" name="option_id_101506">
+		<!-- Max HP +38 -->
+	</option>
+	<option id="101507" name="option_id_101507">
+		<!-- Max HP +41 -->
+	</option>
+	<option id="101508" name="option_id_101508">
+		<!-- Max HP +44 -->
+	</option>
+	<option id="101509" name="option_id_101509">
+		<!-- Max HP +47 -->
+	</option>
+	<option id="101510" name="option_id_101510">
+		<!-- Max HP +51 -->
+	</option>
+	<option id="101511" name="option_id_101511">
+		<!-- Max HP +55 -->
+	</option>
+	<option id="101512" name="option_id_101512">
+		<!-- Max HP +59 -->
+	</option>
+	<option id="101513" name="option_id_101513">
+		<!-- Max HP +63 -->
+	</option>
+	<option id="101514" name="option_id_101514">
+		<!-- Max HP +68 -->
+	</option>
+	<option id="101515" name="option_id_101515">
+		<!-- Max HP +73 -->
+	</option>
+	<option id="101516" name="option_id_101516">
+		<!-- Max HP +75 -->
+	</option>
+	<option id="101517" name="option_id_101517">
+		<!-- Max HP +78 -->
+	</option>
+	<option id="101518" name="option_id_101518">
+		<!-- Max HP +82 -->
+	</option>
+	<option id="101519" name="option_id_101519">
+		<!-- Max HP +86 -->
+	</option>
+	<option id="101520" name="option_id_101520">
+		<!-- Max HP +90 -->
+	</option>
+	<option id="101521" name="option_id_101521">
+		<!-- Max HP +94 -->
+	</option>
+	<option id="101522" name="option_id_101522">
+		<!-- Max HP +100 -->
+	</option>
+	<option id="101523" name="option_id_101523">
+		<!-- Max MP +30 -->
+	</option>
+	<option id="101524" name="option_id_101524">
+		<!-- Max MP +32 -->
+	</option>
+	<option id="101525" name="option_id_101525">
+		<!-- Max MP +35 -->
+	</option>
+	<option id="101526" name="option_id_101526">
+		<!-- Max MP +38 -->
+	</option>
+	<option id="101527" name="option_id_101527">
+		<!-- Max MP +41 -->
+	</option>
+	<option id="101528" name="option_id_101528">
+		<!-- Max MP +44 -->
+	</option>
+	<option id="101529" name="option_id_101529">
+		<!-- Max MP +47 -->
+	</option>
+	<option id="101530" name="option_id_101530">
+		<!-- Max MP +51 -->
+	</option>
+	<option id="101531" name="option_id_101531">
+		<!-- Max MP +55 -->
+	</option>
+	<option id="101532" name="option_id_101532">
+		<!-- Max MP +59 -->
+	</option>
+	<option id="101533" name="option_id_101533">
+		<!-- Max MP +63 -->
+	</option>
+	<option id="101534" name="option_id_101534">
+		<!-- Max MP +68 -->
+	</option>
+	<option id="101535" name="option_id_101535">
+		<!-- Max MP +73 -->
+	</option>
+	<option id="101536" name="option_id_101536">
+		<!-- Max MP +75 -->
+	</option>
+	<option id="101537" name="option_id_101537">
+		<!-- Max MP +78 -->
+	</option>
+	<option id="101538" name="option_id_101538">
+		<!-- Max MP +82 -->
+	</option>
+	<option id="101539" name="option_id_101539">
+		<!-- Max MP +86 -->
+	</option>
+	<option id="101540" name="option_id_101540">
+		<!-- Max MP +90 -->
+	</option>
+	<option id="101541" name="option_id_101541">
+		<!-- Max MP +94 -->
+	</option>
+	<option id="101542" name="option_id_101542">
+		<!-- Max MP +100 -->
+	</option>
+	<option id="101543" name="option_id_101543">
+		<!-- P. Evasion +2 -->
+	</option>
+	<option id="101544" name="option_id_101544">
+		<!-- P. Evasion +2.1 -->
+	</option>
+	<option id="101545" name="option_id_101545">
+		<!-- P. Evasion +2.2 -->
+	</option>
+	<option id="101546" name="option_id_101546">
+		<!-- P. Evasion +2.3 -->
+	</option>
+	<option id="101547" name="option_id_101547">
+		<!-- P. Evasion +2.4 -->
+	</option>
+	<option id="101548" name="option_id_101548">
+		<!-- P. Evasion +2.5 -->
+	</option>
+	<option id="101549" name="option_id_101549">
+		<!-- P. Evasion +2.6 -->
+	</option>
+	<option id="101550" name="option_id_101550">
+		<!-- P. Evasion +2.7 -->
+	</option>
+	<option id="101551" name="option_id_101551">
+		<!-- P. Evasion +2.8 -->
+	</option>
+	<option id="101552" name="option_id_101552">
+		<!-- P. Evasion +2.9 -->
+	</option>
+	<option id="101553" name="option_id_101553">
+		<!-- P. Evasion +3 -->
+	</option>
+	<option id="101554" name="option_id_101554">
+		<!-- P. Evasion +3.1 -->
+	</option>
+	<option id="101555" name="option_id_101555">
+		<!-- P. Evasion +3.2 -->
+	</option>
+	<option id="101556" name="option_id_101556">
+		<!-- P. Evasion +3.3 -->
+	</option>
+	<option id="101557" name="option_id_101557">
+		<!-- P. Evasion +3.5 -->
+	</option>
+	<option id="101558" name="option_id_101558">
+		<!-- P. Evasion +3.7 -->
+	</option>
+	<option id="101559" name="option_id_101559">
+		<!-- P. Evasion +3.9 -->
+	</option>
+	<option id="101560" name="option_id_101560">
+		<!-- P. Evasion +4.1 -->
+	</option>
+	<option id="101561" name="option_id_101561">
+		<!-- P. Evasion +4.3 -->
+	</option>
+	<option id="101562" name="option_id_101562">
+		<!-- P. Evasion +5 -->
+	</option>
+	<option id="101563" name="option_id_101563">
+		<!-- M. Evasion +2 -->
+	</option>
+	<option id="101564" name="option_id_101564">
+		<!-- M. Evasion +2.1 -->
+	</option>
+	<option id="101565" name="option_id_101565">
+		<!-- M. Evasion +2.2 -->
+	</option>
+	<option id="101566" name="option_id_101566">
+		<!-- M. Evasion +2.3 -->
+	</option>
+	<option id="101567" name="option_id_101567">
+		<!-- M. Evasion +2.4 -->
+	</option>
+	<option id="101568" name="option_id_101568">
+		<!-- M. Evasion +2.5 -->
+	</option>
+	<option id="101569" name="option_id_101569">
+		<!-- M. Evasion +2.6 -->
+	</option>
+	<option id="101570" name="option_id_101570">
+		<!-- M. Evasion +2.7 -->
+	</option>
+	<option id="101571" name="option_id_101571">
+		<!-- M. Evasion +2.8 -->
+	</option>
+	<option id="101572" name="option_id_101572">
+		<!-- M. Evasion +2.9 -->
+	</option>
+	<option id="101573" name="option_id_101573">
+		<!-- M. Evasion +3 -->
+	</option>
+	<option id="101574" name="option_id_101574">
+		<!-- M. Evasion +3.1 -->
+	</option>
+	<option id="101575" name="option_id_101575">
+		<!-- M. Evasion +3.2 -->
+	</option>
+	<option id="101576" name="option_id_101576">
+		<!-- M. Evasion +3.3 -->
+	</option>
+	<option id="101577" name="option_id_101577">
+		<!-- M. Evasion +3.5 -->
+	</option>
+	<option id="101578" name="option_id_101578">
+		<!-- M. Evasion +3.7 -->
+	</option>
+	<option id="101579" name="option_id_101579">
+		<!-- M. Evasion +3.9 -->
+	</option>
+	<option id="101580" name="option_id_101580">
+		<!-- M. Evasion +4.1 -->
+	</option>
+	<option id="101581" name="option_id_101581">
+		<!-- M. Evasion +4.3 -->
+	</option>
+	<option id="101582" name="option_id_101582">
+		<!-- M. Evasion +5 -->
+	</option>
+	<option id="101583" name="option_id_101583">
+		<!-- Received P. Skill Critical Damage -70 -->
+	</option>
+	<option id="101584" name="option_id_101584">
+		<!-- Received P. Skill Critical Damage -74 -->
+	</option>
+	<option id="101585" name="option_id_101585">
+		<!-- Received P. Skill Critical Damage -79 -->
+	</option>
+	<option id="101586" name="option_id_101586">
+		<!-- Received P. Skill Critical Damage -84 -->
+	</option>
+	<option id="101587" name="option_id_101587">
+		<!-- Received P. Skill Critical Damage -89 -->
+	</option>
+	<option id="101588" name="option_id_101588">
+		<!-- Received P. Skill Critical Damage -94 -->
+	</option>
+	<option id="101589" name="option_id_101589">
+		<!-- Received P. Skill Critical Damage -100 -->
+	</option>
+	<option id="101590" name="option_id_101590">
+		<!-- Received P. Skill Critical Damage -106 -->
+	</option>
+	<option id="101591" name="option_id_101591">
+		<!-- Received P. Skill Critical Damage -112 -->
+	</option>
+	<option id="101592" name="option_id_101592">
+		<!-- Received P. Skill Critical Damage -119 -->
+	</option>
+	<option id="101593" name="option_id_101593">
+		<!-- Received P. Skill Critical Damage -126 -->
+	</option>
+	<option id="101594" name="option_id_101594">
+		<!-- Received P. Skill Critical Damage -133 -->
+	</option>
+	<option id="101595" name="option_id_101595">
+		<!-- Received P. Skill Critical Damage -141 -->
+	</option>
+	<option id="101596" name="option_id_101596">
+		<!-- Received P. Skill Critical Damage -150 -->
+	</option>
+	<option id="101597" name="option_id_101597">
+		<!-- Received P. Skill Critical Damage -168 -->
+	</option>
+	<option id="101598" name="option_id_101598">
+		<!-- Received P. Skill Critical Damage -189 -->
+	</option>
+	<option id="101599" name="option_id_101599">
+		<!-- Received P. Skill Critical Damage -212 -->
+	</option>
+</list>

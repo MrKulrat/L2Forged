@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +10 Sealed Rare Armor -->
+	<item>
+		<ingredient id="106560" count="1" /> <!-- +10 Rare Armor Coupon (Sealed) - Sealed -->
+		<production id="106500" count="1" /> <!-- Package: +10 Wild Wind Helmet (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106560" count="1" /> <!-- +10 Rare Armor Coupon (Sealed) - Sealed -->
+		<production id="106502" count="1" /> <!-- Package: +10 Red Flame Gauntlets (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106560" count="1" /> <!-- +10 Rare Armor Coupon (Sealed) - Sealed -->
+		<production id="106504" count="1" /> <!-- Package: +10 Sea Boots (Sealed) - Sealed -->
+	</item>
+</list>

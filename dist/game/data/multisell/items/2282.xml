@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Celestial Armor -->
+	<item>
+		<ingredient id="106490" count="1" /> <!-- Celestial Armor Coupon - Sealed -->
+		<production id="106383" count="1" /> <!-- Celestial Armor - Helmet -->
+	</item>
+	<item>
+		<ingredient id="106490" count="1" /> <!-- Celestial Armor Coupon - Sealed -->
+		<production id="106384" count="1" /> <!-- Celestial Armor - Gauntlets -->
+	</item>
+	<item>
+		<ingredient id="106490" count="1" /> <!-- Celestial Armor Coupon - Sealed -->
+		<production id="106385" count="1" /> <!-- Celestial Armor - Boots -->
+	</item>
+	<item>
+		<ingredient id="106490" count="1" /> <!-- Celestial Armor Coupon - Sealed -->
+		<production id="106389" count="1" /> <!-- Celestial Armor - Upper -->
+	</item>
+	<item>
+		<ingredient id="106490" count="1" /> <!-- Celestial Armor Coupon - Sealed -->
+		<production id="106390" count="1" /> <!-- Celestial Armor - Lower -->
+	</item>
+</list>

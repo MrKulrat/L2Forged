@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "LoginServer",
+      "request": "launch",
+      "mainClass": "org.l2jmobius.loginserver.LoginServer",
+      "projectName": "Essence_ForgedInBattle_591",
+      "cwd": "${workspaceFolder}/dist/login",
+      "vmArgs": "--enable-native-access=ALL-UNNAMED -Xms128m -Xmx256m"
+    },
+    {
+      "type": "java",
+      "name": "GameServer",
+      "request": "launch",
+      "mainClass": "org.l2jmobius.gameserver.GameServer",
+      "projectName": "Essence_ForgedInBattle_591",
+      "cwd": "${workspaceFolder}/dist/game",
+      "vmArgs": "--enable-native-access=ALL-UNNAMED -Xms2g -Xmx4g"
+    },
+    {
+      "type": "java",
+      "name": "DatabaseInstaller",
+      "request": "launch",
+      "mainClass": "org.l2jmobius.tools.DatabaseInstaller",
+      "projectName": "Essence_ForgedInBattle_591",
+      "cwd": "${workspaceFolder}/dist/db_installer"
+    }
+  ]
+}

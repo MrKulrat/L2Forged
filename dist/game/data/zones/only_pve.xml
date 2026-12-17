@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list enabled="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../xsd/zones.xsd">
+	<!-- Retail only_pve areas (areadata type=only_pve, default_status=on): no PvP, no XP loss and no item drop on death. -->
+	<zone name="antaras_pve3" type="OnlyPveZone" shape="NPoly" minZ="-7809" maxZ="-2809"> <!-- Antharas' Lair -->
+		<node X="173306" Y="110574" />
+		<node X="181780" Y="110528" />
+		<node X="181624" Y="113310" />
+		<node X="180823" Y="114330" />
+		<node X="180815" Y="115282" />
+		<node X="181763" Y="116332" />
+		<node X="181754" Y="118875" />
+		<node X="173346" Y="118821" />
+	</zone>
+	<zone name="fire_king_pve3" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000"> <!-- Elemental King (fire) -->
+		<node X="204000" Y="171800" />
+		<node X="204000" Y="167500" />
+		<node X="200600" Y="167500" />
+		<node X="200600" Y="171800" />
+	</zone>
+	<zone name="water_king_pve3" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000"> <!-- Elemental King (water) -->
+		<node X="224000" Y="171800" />
+		<node X="224000" Y="167500" />
+		<node X="220000" Y="167500" />
+		<node X="220000" Y="171800" />
+	</zone>
+	<zone name="wind_king_pve3" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000"> <!-- Elemental King (wind) -->
+		<node X="214500" Y="181500" />
+		<node X="214500" Y="178000" />
+		<node X="211000" Y="178000" />
+		<node X="211000" Y="181500" />
+	</zone>
+	<zone name="earth_king_pve3" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000"> <!-- Elemental King (earth) -->
+		<node X="224000" Y="193500" />
+		<node X="224000" Y="190000" />
+		<node X="220000" Y="190000" />
+		<node X="220000" Y="193500" />
+	</zone>
+	<zone name="frintessa_pve" type="OnlyPveZone" shape="NPoly" minZ="-9560" maxZ="-5560"> <!-- Last Imperial Tomb (Frintezza) -->
+		<node X="-90064" Y="-156202" />
+		<node X="-85424" Y="-156262" />
+		<node X="-85290" Y="-139369" />
+		<node X="-90073" Y="-139345" />
+	</zone>
+	<zone name="goldberg_pve" type="OnlyPveZone" shape="NPoly" minZ="-12099" maxZ="-10099"> <!-- Goldberg -->
+		<node X="9413" Y="-88170" />
+		<node X="14089" Y="-88133" />
+		<node X="14123" Y="-84633" />
+		<node X="9390" Y="-84627" />
+	</zone>
+	<zone name="primitive_island_pve" type="OnlyPveZone" shape="NPoly" minZ="-5118" maxZ="2881">
+		<node X="735" Y="-28155" />
+		<node X="31862" Y="-28515" />
+		<node X="31973" Y="-721" />
+		<node X="789" Y="-678" />
+	</zone>
+	<zone name="ev_defence_pve" type="OnlyPveZone" shape="NPoly" minZ="-3793" maxZ="-2793">
+		<node X="-79442" Y="123431" />
+		<node X="-78186" Y="124667" />
+		<node X="-78191" Y="127349" />
+		<node X="-79307" Y="128923" />
+		<node X="-83423" Y="128879" />
+		<node X="-84513" Y="127181" />
+		<node X="-84463" Y="124880" />
+		<node X="-82568" Y="123374" />
+	</zone>
+	<zone name="ev_pet_pve" type="OnlyPveZone" shape="NPoly" minZ="-1814" maxZ="8185">
+		<node X="54930" Y="-94418" />
+		<node X="57833" Y="-95716" />
+		<node X="60939" Y="-95237" />
+		<node X="61754" Y="-93218" />
+		<node X="58444" Y="-89724" />
+		<node X="55402" Y="-91306" />
+	</zone>
+	<zone name="royal_rush_ssq1" type="OnlyPveZone" shape="NPoly" minZ="-7263" maxZ="-7063"> <!-- Four Sepulchers -->
+		<node X="181198" Y="-86516" />
+		<node X="192394" Y="-86521" />
+		<node X="192391" Y="-84626" />
+		<node X="181193" Y="-84622" />
+	</zone>
+	<zone name="royal_rush_ssq2" type="OnlyPveZone" shape="NPoly" minZ="-7263" maxZ="-7063">
+		<node X="179511" Y="-89903" />
+		<node X="190707" Y="-89908" />
+		<node X="190704" Y="-88013" />
+		<node X="179506" Y="-88009" />
+	</zone>
+	<zone name="royal_rush_ssq3" type="OnlyPveZone" shape="NPoly" minZ="-7263" maxZ="-7063">
+		<node X="174497" Y="-82651" />
+		<node X="176621" Y="-82651" />
+		<node X="176616" Y="-71304" />
+		<node X="174489" Y="-71303" />
+	</zone>
+	<zone name="royal_rush_ssq4" type="OnlyPveZone" shape="NPoly" minZ="-7263" maxZ="-7063">
+		<node X="172183" Y="-86660" />
+		<node X="174307" Y="-86661" />
+		<node X="174301" Y="-75214" />
+		<node X="172174" Y="-75213" />
+	</zone>
+	<zone name="hidden_pve" type="OnlyPveZone" shape="NPoly" minZ="10854" maxZ="11054">
+		<node X="111583" Y="14225" />
+		<node X="112757" Y="13036" />
+		<node X="113642" Y="12601" />
+		<node X="114175" Y="13718" />
+		<node X="113344" Y="14147" />
+		<node X="112705" Y="14813" />
+		<node X="112341" Y="15552" />
+		<node X="111207" Y="15063" />
+	</zone>
+	<zone name="hidden_pve1" type="OnlyPveZone" shape="NPoly" minZ="10854" maxZ="11054">
+		<node X="116074" Y="14052" />
+		<node X="116764" Y="13278" />
+		<node X="117308" Y="13923" />
+		<node X="117998" Y="15607" />
+		<node X="118072" Y="16456" />
+		<node X="117067" Y="16429" />
+		<node X="116966" Y="15567" />
+		<node X="116604" Y="14697" />
+	</zone>
+	<zone name="hidden_pve2" type="OnlyPveZone" shape="NPoly" minZ="10854" maxZ="11054">
+		<node X="112948" Y="19012" />
+		<node X="111719" Y="17781" />
+		<node X="111317" Y="17023" />
+		<node X="112287" Y="16674" />
+		<node X="112681" Y="17383" />
+		<node X="113344" Y="18039" />
+		<node X="114102" Y="18454" />
+		<node X="113749" Y="19447" />
+	</zone>
+	<zone name="ev_mouse_pve" type="OnlyPveZone" shape="NPoly" minZ="-2376" maxZ="-876">
+		<node X="80518" Y="-17232" />
+		<node X="81325" Y="-17264" />
+		<node X="81806" Y="-17831" />
+		<node X="82598" Y="-18060" />
+		<node X="83326" Y="-18125" />
+		<node X="84114" Y="-18306" />
+		<node X="84777" Y="-18229" />
+		<node X="85106" Y="-18610" />
+		<node X="85802" Y="-18074" />
+		<node X="85505" Y="-17687" />
+		<node X="85731" Y="-17173" />
+		<node X="85691" Y="-16061" />
+		<node X="85124" Y="-15523" />
+		<node X="84276" Y="-15157" />
+		<node X="83633" Y="-14607" />
+		<node X="82666" Y="-14581" />
+		<node X="81787" Y="-14333" />
+		<node X="80761" Y="-14340" />
+		<node X="79886" Y="-14572" />
+		<node X="79400" Y="-14956" />
+		<node X="79377" Y="-15906" />
+		<node X="79738" Y="-16215" />
+		<node X="79791" Y="-16901" />
+	</zone>
+	<zone name="spirit_room" type="OnlyPveZone" shape="NPoly" minZ="-11628" maxZ="-10628">
+		<node X="-115214" Y="-79669" />
+		<node X="-113463" Y="-79670" />
+		<node X="-113025" Y="-79337" />
+		<node X="-112473" Y="-77729" />
+		<node X="-112489" Y="-76922" />
+		<node X="-114106" Y="-75601" />
+		<node X="-114935" Y="-75617" />
+		<node X="-116133" Y="-76806" />
+		<node X="-116126" Y="-77592" />
+		<node X="-115587" Y="-79345" />
+	</zone>
+	<zone name="spirit_water" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000">
+		<node X="224000" Y="171800" />
+		<node X="224000" Y="167500" />
+		<node X="220000" Y="167500" />
+		<node X="220000" Y="171800" />
+	</zone>
+	<zone name="spirit_fire" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000">
+		<node X="204000" Y="171800" />
+		<node X="204000" Y="167500" />
+		<node X="200600" Y="167500" />
+		<node X="200600" Y="171800" />
+	</zone>
+	<zone name="spirit_wind" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000">
+		<node X="214500" Y="181500" />
+		<node X="214500" Y="178000" />
+		<node X="211000" Y="178000" />
+		<node X="211000" Y="181500" />
+	</zone>
+	<zone name="spirit_earth" type="OnlyPveZone" shape="NPoly" minZ="-16000" maxZ="-15000">
+		<node X="224000" Y="193500" />
+		<node X="224000" Y="190000" />
+		<node X="220000" Y="119000" />
+		<node X="220000" Y="193500" />
+	</zone>
+	<zone name="spirit_event" type="OnlyPveZone" shape="NPoly" minZ="-7877" maxZ="-6877">
+		<node X="15520" Y="-214102" />
+		<node X="17731" Y="-214103" />
+		<node X="17719" Y="-211894" />
+		<node X="15539" Y="-211900" />
+	</zone>
+</list>

@@ -1,0 +1,1665 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+	<item id="105800" name="Package: Ring of Insolence" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.ring_of_oman" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="STEEL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="91952" min="1" max="1" chance="100" /> <!-- Ring of Insolence -->
+		</capsuled_items>
+	</item>
+	<item id="105801" name="Package: Ring of Insolence (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.ring_of_oman" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="STEEL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95718" min="1" max="1" chance="100" /> <!-- Ring of Insolence - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105802" name="Package: Hellbound Ring" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.accessary_ring_of_anguish_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="STEEL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94718" min="1" max="1" chance="100" /> <!-- Hellbound Ring -->
+		</capsuled_items>
+	</item>
+	<item id="105803" name="Festival of Illusions" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to exchange for Aden's Golden Coin. -->
+		<set name="icon" val="icon.etc_coins_black_i01" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105804" name="Festival of Illusions Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_treasure_box_i05" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="94210" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Weapon - Sealed -->
+			<item id="94212" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Armor - Sealed -->
+			<item id="94384" min="1" max="1" chance="9.090909" /> <!-- Scroll: Enchant Rare Accessories - Sealed -->
+			<item id="94424" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Accessory - Sealed -->
+			<item id="97788" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Special Equipment - Sealed -->
+			<item id="101531" min="1" max="1" chance="9.090909" /> <!-- Greater Upgrade Stone - Sealed -->
+			<item id="101567" min="1" max="1" chance="9.090909" /> <!-- Aden's Exploration Report - Sealed -->
+			<item id="103891" min="1" max="1" chance="9.090909" /> <!-- Enchant Scroll - Sealed -->
+			<item id="3031" min="500" max="500" chance="9.090909" /> <!-- Spirit Ore - Sealed -->
+			<item id="90907" min="20" max="20" chance="9.090909" /> <!-- Soulshot Ticket - Sealed -->
+			<item id="105423" min="1" max="1" chance="9.090909" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105805" name="Frozen Canyon's Treasures (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.freya_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="92314" min="10" max="10" chance="2.631579" /> <!-- Giran Seal -->
+			<item id="92314" min="7" max="7" chance="2.631579" /> <!-- Giran Seal -->
+			<item id="92314" min="5" max="5" chance="2.631579" /> <!-- Giran Seal -->
+			<item id="92314" min="2" max="2" chance="2.631579" /> <!-- Giran Seal -->
+			<item id="93739" min="1" max="1" chance="2.631579" /> <!-- Package: Giran Seal (1000 pcs.) - Sealed -->
+			<item id="94184" min="1" max="1" chance="2.631579" /> <!-- Scroll of Blessing - Weapon -->
+			<item id="94186" min="1" max="1" chance="2.631579" /> <!-- Augmenting Stone: Weapon -->
+			<item id="94188" min="1" max="1" chance="2.631579" /> <!-- Augmenting Stone: Armor -->
+			<item id="94329" min="1" max="1" chance="2.631579" /> <!-- Package: Giran Seal (500 pcs.) - Sealed -->
+			<item id="94383" min="1" max="1" chance="2.631579" /> <!-- Scroll: Enchant Rare Accessories -->
+			<item id="94385" min="1" max="1" chance="2.631579" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+			<item id="94423" min="1" max="1" chance="2.631579" /> <!-- Augmenting Stone: Accessory -->
+			<item id="95803" min="5" max="5" chance="2.631579" /> <!-- Hardin's Soul Crystal Lv. 1 -->
+			<item id="97338" min="1" max="1" chance="2.631579" /> <!-- Scroll of Blessing - Armor -->
+			<item id="97787" min="1" max="1" chance="2.631579" /> <!-- Augmenting Stone: Special Equipment -->
+			<item id="98039" min="1" max="1" chance="2.631579" /> <!-- Transcendent Upgrade Stone -->
+			<item id="101371" min="1" max="1" chance="2.631579" /> <!-- Package: Giran Seal (5000 pcs.) - Sealed -->
+			<item id="105023" min="1" max="1" chance="2.631579" /> <!-- Package: Fire Spirit King Ignis - Sealed -->
+			<item id="105024" min="1" max="1" chance="2.631579" /> <!-- Package: Water Spirit Queen Nebula - Sealed -->
+			<item id="105025" min="1" max="1" chance="2.631579" /> <!-- Package: Wind Spirit King Procella - Sealed -->
+			<item id="105026" min="1" max="1" chance="2.631579" /> <!-- Package: Earth Spirit King Petram - Sealed -->
+			<item id="105035" min="1" max="1" chance="2.631579" /> <!-- Package: Giran Seal (10,000 pcs.) - Sealed -->
+			<item id="105267" min="1" max="1" chance="2.631579" /> <!-- Package: +6 Sea Boots - Sealed -->
+			<item id="105268" min="1" max="1" chance="2.631579" /> <!-- Package: +6 Red Flame Gauntlets - Sealed -->
+			<item id="105269" min="1" max="1" chance="2.631579" /> <!-- Package: +6 Wild Wind Helmet - Sealed -->
+			<item id="105806" min="1" max="1" chance="2.631579" /> <!-- Package: L2 Holiday Ticket (1000 pcs.) (Time-limited) -->
+			<item id="105807" min="1" max="1" chance="2.631579" /> <!-- Package: L2 Holiday Ticket (500 pcs.) (Time-limited) -->
+			<item id="105808" min="1" max="1" chance="2.631579" /> <!-- Package: L2 Holiday Ticket (50 pcs.) (Time-limited) -->
+			<item id="105809" min="3" max="3" chance="2.631579" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+			<item id="105809" min="2" max="2" chance="2.631579" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+			<item id="105812" min="1" max="1" chance="2.631579" /> <!-- Coupon: Einhasad's Pendant/ Agathion Dragon Egg (Time-limited) - Sealed -->
+			<item id="100053" min="1" max="1" chance="2.631579" /> <!-- Heroic Spellbook Coupon - Sealed -->
+			<item id="102976" min="1" max="1" chance="2.631579" /> <!-- Legendary Spellbook Coupon - Sealed -->
+			<item id="104065" min="1" max="1" chance="2.631579" /> <!-- Venir's Transcendent Talisman -->
+			<item id="104583" min="1" max="1" chance="2.631579" /> <!-- Package: Immortal Ring - Sealed -->
+			<item id="105527" min="1" max="1" chance="2.631579" /> <!-- Doll Summon Coupon (Legendary) - 1-time - Sealed -->
+			<item id="105810" min="1" max="1" chance="2.631579" /> <!-- +5 Frost Lord's Weapon Coupon (Sealed) (Time-limited) -->
+			<item id="105811" min="1" max="1" chance="2.631579" /> <!-- +5 Armor of Protection Coupon (Sealed) (Time-limited) -->
+			<item id="105809" min="1" max="1" chance="100" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105806" name="Package: Frozen Relic's Fragment (1000 pcs.) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain L2 Holiday Ticket (1000 pcs.) <font color=ff6666>(untradeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.etc_royal_membership_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="105809" min="1000" max="1000" chance="100" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105807" name="Package: Frozen Relic's Fragment (500 pcs.) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain L2 Holiday Ticket (500 pcs.) <font color=ff6666>(untradeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.etc_royal_membership_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="105809" min="500" max="500" chance="100" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105808" name="Package: Frozen Relic's Fragment (50 pcs.) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain L2 Holiday Ticket (50 pcs.) <font color=ff6666>(untradeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.etc_royal_membership_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="105809" min="50" max="50" chance="100" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105809" name="Frozen Relic's Fragment (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice, or to use the item as a material for special craft. -->
+		<set name="icon" val="icon.ev_2022_freya_reward_item" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105810" name="+5 Frost Lord's Weapon Coupon (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +5 Frost Lord's weapon <font color=ff6666>(unexchangeable)</font> of your choice. <font color=ff6666>Note!</font>. The coupon can be traded through the World Trade, but items obtained for it are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.frozen_weapon_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105811" name="+5 Armor of Protection Coupon (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +5 Armor of Protection <font color=ff6666>(unexchangeable)</font> of your choice. <font color=ff6666>Note!</font>. The coupon can be traded through the World Trade, but items obtained for it are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.protection_armor_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105812" name="Coupon: Einhasad's Pendant/ Agathion Dragon Egg (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain Holiday Package: Agathion Dragon Egg or Holiday Package: Einhasad's Pendant (of your choice). -->
+		<set name="icon" val="icon.etc_nobless_teleport_coupon_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105813" name="Holiday Package: Agathion Dragon Egg (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.agathion_valakas_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="98954" min="1" max="1" chance="33.333333" /> <!-- Package: +8 Agathion Dragon Egg - Sealed -->
+			<item id="99952" min="1" max="1" chance="33.333333" /> <!-- Package: +9 Agathion Dragon Egg - Sealed -->
+			<item id="100441" min="1" max="1" chance="33.333333" /> <!-- Package: +10 Agathion Dragon Egg - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105814" name="Holiday Package: Einhasad's Pendant (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="Icon.bm_pendant_pve_white_pack" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="94260" min="1" max="1" chance="33.333333" /> <!-- Package: Einhasad's Pendant Lv. 3 - Sealed -->
+			<item id="94261" min="1" max="1" chance="33.333333" /> <!-- Package: Einhasad's Pendant Lv. 4 - Sealed -->
+			<item id="94262" min="1" max="1" chance="33.333333" /> <!-- Package: Einhasad's Pendant Lv. 5 - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105815" name="Jewelry Box Lv. 5 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_bm_jewelbox_main_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="94518" min="1" max="1" chance="16.666667" /> <!-- Amber Lv. 5 - Sealed -->
+			<item id="94519" min="1" max="1" chance="16.666667" /> <!-- Opal Lv. 5 - Sealed -->
+			<item id="102801" min="1" max="1" chance="16.666667" /> <!-- Ruby Lv. 5 - Sealed -->
+			<item id="102811" min="1" max="1" chance="16.666667" /> <!-- Emerald Lv. 5 - Sealed -->
+			<item id="102821" min="1" max="1" chance="16.666667" /> <!-- Sapphire Lv. 5 - Sealed -->
+			<item id="102831" min="1" max="1" chance="16.666667" /> <!-- Aquamarine Lv. 5 - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105816" name="+6 Special Equipment Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="92448" min="1" max="1" chance="12.5" /> <!-- +6 Talisman of Aden Pack - Sealed -->
+			<item id="92456" min="1" max="1" chance="12.5" /> <!-- +6 Talisman of Eva Pack - Sealed -->
+			<item id="92465" min="1" max="1" chance="12.5" /> <!-- +6 Talisman of Speed Pack - Sealed -->
+			<item id="96926" min="1" max="1" chance="12.5" /> <!-- Package: +6 Circlet of Hero - Sealed -->
+			<item id="98852" min="1" max="1" chance="12.5" /> <!-- Package: +6 Agathion Dragon Egg - Sealed -->
+			<item id="100601" min="1" max="1" chance="12.5" /> <!-- Package: +6 Phantom Mask - Sealed -->
+			<item id="94347" min="1" max="1" chance="12.5" /> <!-- +6 Dragon Belt Pack - Sealed -->
+			<item id="97954" min="1" max="1" chance="12.5" /> <!-- +6 Talisman of Authority Pack - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105817" name="New Year Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="BranchSys.br_gold_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="104486" min="1" max="1" chance="100" /> <!-- Jewelry Box Lv. 6 (Time-limited) - Sealed -->
+			<item id="3031" min="20000" max="20000" chance="100" /> <!-- Spirit Ore - Sealed -->
+			<item id="98697" min="200" max="200" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+			<item id="105693" min="2" max="2" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105818" name="Christmas Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="BranchSys.br_gold_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="104516" min="1" max="1" chance="100" /> <!-- +8 Special Equipment Pack (Time-limited) - Sealed -->
+			<item id="3031" min="20000" max="20000" chance="100" /> <!-- Spirit Ore - Sealed -->
+			<item id="98697" min="200" max="200" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+			<item id="105693" min="2" max="2" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105819" name="New Year Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="BranchSys.br_gold_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="105815" min="1" max="1" chance="100" /> <!-- Jewelry Box Lv. 5 (Time-limited) - Sealed -->
+			<item id="3031" min="20000" max="20000" chance="100" /> <!-- Spirit Ore - Sealed -->
+			<item id="98697" min="200" max="200" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+			<item id="105693" min="2" max="2" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105820" name="Christmas Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="BranchSys.br_gold_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="105816" min="1" max="1" chance="100" /> <!-- +6 Special Equipment Pack (Time-limited) - Sealed -->
+			<item id="3031" min="20000" max="20000" chance="100" /> <!-- Spirit Ore - Sealed -->
+			<item id="98697" min="200" max="200" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+			<item id="105693" min="2" max="2" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105822" name="Festival of Illusions Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_treasure_box_i05" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="94210" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Weapon - Sealed -->
+			<item id="94212" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Armor - Sealed -->
+			<item id="94384" min="1" max="1" chance="9.090909" /> <!-- Scroll: Enchant Rare Accessories - Sealed -->
+			<item id="94424" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Accessory - Sealed -->
+			<item id="97788" min="1" max="1" chance="9.090909" /> <!-- Augmenting Stone: Special Equipment - Sealed -->
+			<item id="101531" min="1" max="1" chance="9.090909" /> <!-- Greater Upgrade Stone - Sealed -->
+			<item id="101567" min="1" max="1" chance="9.090909" /> <!-- Aden's Exploration Report - Sealed -->
+			<item id="103891" min="1" max="1" chance="9.090909" /> <!-- Enchant Scroll - Sealed -->
+			<item id="3031" min="500" max="500" chance="9.090909" /> <!-- Spirit Ore - Sealed -->
+			<item id="90907" min="20" max="20" chance="9.090909" /> <!-- Soulshot Ticket - Sealed -->
+			<item id="105423" min="1" max="1" chance="9.090909" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105823" name="Transcendent Specimen's Special Coin" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="icon.etc_gold_knight_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105824" name="Transcendent Specimen's Treasure Chest" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="97439" min="1" max="1" chance="11.111111" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="97440" min="1" max="1" chance="11.111111" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97442" min="1" max="1" chance="11.111111" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="11.111111" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="105574" min="1" max="1" chance="11.111111" /> <!-- Mother Tree's Orphanage Time Stone -->
+			<item id="100053" min="1" max="1" chance="11.111111" /> <!-- Heroic Spellbook Coupon - Sealed -->
+			<item id="104282" min="1" max="1" chance="11.111111" /> <!-- +5 Frost Lord's Weapon Coupon - Sealed -->
+			<item id="104283" min="1" max="1" chance="11.111111" /> <!-- +5 Armor of Protection Coupon - Sealed -->
+			<item id="105423" min="1" max="1" chance="11.111111" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105825" name="Name Background - Snowfall" type="EtcItem">
+		<!-- A material for changing a name background. <font color=ff6666>Note!</font>. Can only be sold through the world trade. -->
+		<set name="icon" val="icon.special_chat_background" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105826" name="Name Background - Snowfall" additionalName="Sealed" type="EtcItem">
+		<!-- A material for changing a name background. -->
+		<set name="icon" val="icon.special_chat_background" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_destroyable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105827" name="+4 Dragon Belt Pack (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. Can only be traded through the World Trade. -->
+		<set name="icon" val="icon.etc_readybox_bronze" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="STEEL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="91862" min="1" max="1" minEnchant="4" maxEnchant="4" chance="100" /> <!-- Dragon Belt - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105828" name="+5 Dragon Belt Pack (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. Can only be traded through the World Trade. -->
+		<set name="icon" val="icon.etc_readybox_bronze" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="STEEL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="91862" min="1" max="1" minEnchant="5" maxEnchant="5" chance="100" /> <!-- Dragon Belt - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105829" name="+6 Dragon Belt Pack (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. Can only be traded through the World Trade. -->
+		<set name="icon" val="icon.etc_readybox_bronze" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="STEEL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="91862" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Dragon Belt - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105830" name="+7 ~ +8 Hunter's Armor Coupon Pack (Sealed) (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.present_of_destination_event" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="105831" min="1" max="1" chance="50" /> <!-- Selection Coupon: +7 Hunter's Armor (Sealed) (Time-limited) - Sealed -->
+			<item id="105832" min="1" max="1" chance="50" /> <!-- Selection Coupon: +8 Hunter's Armor (Sealed) (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105831" name="Selection Coupon: +7 Hunter's Armor (Sealed) (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain Package: +7 Hunter's Armor (Sealed) of your choice. -->
+		<set name="icon" val="icon.bm_armor_ticket_a" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105832" name="Selection Coupon: +8 Hunter's Armor (Sealed) (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain Package: +8 Hunter's Armor (Sealed) of your choice. -->
+		<set name="icon" val="icon.bm_armor_ticket_a" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105833" name="+4 ~ +6 Dragon Belt Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_readybox_bronze" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="105827" min="1" max="1" chance="33.333333" /> <!-- +4 Dragon Belt Pack (Time-limited) -->
+			<item id="105828" min="1" max="1" chance="33.333333" /> <!-- +5 Dragon Belt Pack (Time-limited) -->
+			<item id="105829" min="1" max="1" chance="33.333333" /> <!-- +6 Dragon Belt Pack (Time-limited) -->
+		</capsuled_items>
+	</item>
+	<item id="105834" name="Doll Summon Coupon (Rare - Heroic) - 1-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 doll from <font color=5599FF>rare</font> to <font color=FF6666>heroic</font> grade. Some dolls cannot be summoned. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv4" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105835" name="Doll Summon Coupon (Legendary - Mythic) - 1-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 doll from <font color=F00FFF>legendary</font> to <font color=FFFF00>mythic</font> grade. Some dolls cannot be summoned. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105836" name="Doll Summon Coupon (Heroic) - 1-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=FF6666>heroic</font> doll. Some dolls cannot be summoned. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv5" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105837" name="Doll Summon Coupon (Superior) - 1-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=FF9955>superior</font> doll. Some dolls cannot be summoned. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv3_2" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105838" name="Doll Summon Coupon (Common - Heroic) - 11-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 11 dolls from <font color=DDDDDD>common</font> to <font color=FF6666>heroic</font> grade. Some dolls cannot be summoned. -->
+		<set name="icon" val="icon.bless_doll_summon_11_ticket_lv1" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105839" name="+4 ~ +6 Talisman of Aden Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_sheep_agathion_30d_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="91745" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Aden - Sealed -->
+			<item id="91745" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Aden - Sealed -->
+			<item id="91745" min="1" max="1" minEnchant="4" maxEnchant="4" chance="33.333333" /> <!-- Talisman of Aden - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105840" name="+4 ~ +6 Talisman of Eva Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_pirate_treasure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="92018" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Eva - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Eva - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="4" maxEnchant="4" chance="33.333333" /> <!-- Talisman of Eva - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105841" name="+4 ~ +6 Talisman of Speed Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_pirate_king_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="92403" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Speed - Sealed -->
+			<item id="92403" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Speed - Sealed -->
+			<item id="92403" min="1" max="1" minEnchant="4" maxEnchant="4" chance="33.333333" /> <!-- Talisman of Speed - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105842" name="+4 ~ +6 Talisman of Authority Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_silver_lure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="91061" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Authority - Sealed -->
+			<item id="91061" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Authority - Sealed -->
+			<item id="91061" min="1" max="1" minEnchant="4" maxEnchant="4" chance="33.333333" /> <!-- Talisman of Authority - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105843" name="+5 ~ +7 Talisman of Aden Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_sheep_agathion_30d_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="91745" min="1" max="1" minEnchant="7" maxEnchant="7" chance="33.333333" /> <!-- Talisman of Aden - Sealed -->
+			<item id="91745" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Aden - Sealed -->
+			<item id="91745" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Aden - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105844" name="+5 ~ +7 Talisman of Eva Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_pirate_treasure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="92018" min="1" max="1" minEnchant="7" maxEnchant="7" chance="33.333333" /> <!-- Talisman of Eva - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Eva - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Eva - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105845" name="+5 ~ +7 Talisman of Speed Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_pirate_king_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="92403" min="1" max="1" minEnchant="7" maxEnchant="7" chance="33.333333" /> <!-- Talisman of Speed - Sealed -->
+			<item id="92403" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Speed - Sealed -->
+			<item id="92403" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Speed - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105846" name="+5 ~ +7 Talisman of Authority Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_silver_lure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="91061" min="1" max="1" minEnchant="7" maxEnchant="7" chance="33.333333" /> <!-- Talisman of Authority - Sealed -->
+			<item id="91061" min="1" max="1" minEnchant="6" maxEnchant="6" chance="33.333333" /> <!-- Talisman of Authority - Sealed -->
+			<item id="91061" min="1" max="1" minEnchant="5" maxEnchant="5" chance="33.333333" /> <!-- Talisman of Authority - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105847" name="Doll Summon Coupon (Legendary) - 1-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=F00FFF>legendary</font> doll. Some dolls cannot be summoned. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105848" name="+3 ~ +6 Talisman of Eva Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_pirate_treasure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="STEEL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="92018" min="1" max="1" minEnchant="6" maxEnchant="6" chance="25" /> <!-- Talisman of Eva - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="5" maxEnchant="5" chance="25" /> <!-- Talisman of Eva - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="4" maxEnchant="4" chance="25" /> <!-- Talisman of Eva - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="3" maxEnchant="3" chance="25" /> <!-- Talisman of Eva - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105849" name="Special Equipment Pack" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_sayha_silver_present" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="91767" min="2" max="2" chance="9.090909" /> <!-- Enchant Kit: Talisman of Aden - Sealed -->
+			<item id="91864" min="2" max="2" chance="9.090909" /> <!-- Dragon Belt Pack - Sealed -->
+			<item id="92020" min="2" max="2" chance="9.090909" /> <!-- Enchant Kit: Talisman of Eva - Sealed -->
+			<item id="93303" min="3" max="3" chance="9.090909" /> <!-- Package: Cloak of Protection - Sealed -->
+			<item id="93330" min="1" max="1" chance="9.090909" /> <!-- Enchant Kit: Talisman of Authority - Sealed -->
+			<item id="93685" min="2" max="2" chance="9.090909" /> <!-- Enchant Kit: Talisman of Speed - Sealed -->
+			<item id="94168" min="1" max="1" chance="9.090909" /> <!-- Enchant Kit: Circlet of Hero - Sealed -->
+			<item id="94732" min="3" max="3" chance="9.090909" /> <!-- Spirit Agathion Exchange Coupon - Sealed -->
+			<item id="97266" min="1" max="1" chance="9.090909" /> <!-- Enchant Kit: Piercing Mask - Sealed -->
+			<item id="100589" min="1" max="1" chance="9.090909" /> <!-- Enchant Kit: Phantom Mask - Sealed -->
+			<item id="94119" min="1" max="1" chance="9.090909" /> <!-- Talisman of Baium - Sealed -->
+			<item id="49674" min="10" max="10" chance="100" /> <!-- XP Growth Scroll - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105850" name="Goodbye 2025 Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.event_six_party_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="3031" min="20000" max="20000" chance="100" /> <!-- Spirit Ore - Sealed -->
+			<item id="98697" min="200" max="200" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+			<item id="103665" min="1" max="1" chance="100" /> <!-- Selection Coupon: Rare Doll (Time-limited) - Sealed -->
+			<item id="105693" min="2" max="2" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105851" name="2026 New Year Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="BranchSys.br_gold_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="3031" min="20000" max="20000" chance="100" /> <!-- Spirit Ore - Sealed -->
+			<item id="98697" min="200" max="200" chance="100" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+			<item id="105673" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) - Sealed -->
+			<item id="105693" min="2" max="2" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105852" name="Package: +6 Phantom Mask (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +6 Phantom Mask <font color=ff6666>(untradeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.mask_of_phantom_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="100545" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Phantom Mask - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105853" name="Jewelry Box Coupon Lv. 5" additionalName="Sealed" type="EtcItem">
+		<!-- Can be exchanged for one of the Lv. 5 jewelry boxes of your choice. <font color=EEAA22><Coupons required></font>. Ruby Jewelry Box Lv. 5 - 1 coupon. Emerald Jewelry Box Lv. 5 - 1 coupon. Sapphire Jewelry Box Lv. 5 - 1 coupon. Aquamarine Jewelry Box Lv. 5 - 1 coupon -->
+		<set name="icon" val="icon.bm_jewel_ticket" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105854" name="+6 Talisman Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Can be exchanged for one of the +6 talismans of your choice. <font color=EEAA22><Items for exchange></font>. +6 Talisman of Aden Pack - 1 pc. required. +6 Talisman of Eva Pack - 1 pc. required. +6 Talisman of Speed Pack - 1 pc. required. +6 Talisman of Authority Pack - 1 pc. required -->
+		<set name="icon" val="icon.bm_talisman_ticket" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105855" name="Rare Accessory/ Scroll Pack (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. Can only be sold through the World Trade. -->
+		<set name="icon" val="icon.bm_gold_lure_special_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="105856" min="1" max="1" chance="14.285714" /> <!-- Scroll: Enchant Rare Accessories (Time-limited) -->
+			<item id="105858" min="1" max="1" chance="14.285714" /> <!-- Package: Queen Ant's Ring (Sealed) (Time-limited) -->
+			<item id="105859" min="1" max="1" chance="14.285714" /> <!-- Package: Orfen's Earring (Sealed) (Time-limited) -->
+			<item id="105860" min="1" max="1" chance="14.285714" /> <!-- Package: Zaken's Earring (Sealed) (Time-limited) -->
+			<item id="105861" min="1" max="1" chance="14.285714" /> <!-- Package: Baium's Ring (Sealed) (Time-limited) -->
+			<item id="105862" min="1" max="1" chance="14.285714" /> <!-- Package: Frintezza's Necklace (Sealed) (Time-limited) -->
+			<item id="105863" min="1" max="1" chance="14.285714" /> <!-- Package: Antharas' Earring (Sealed) (Time-limited) -->
+		</capsuled_items>
+	</item>
+	<item id="105856" name="Scroll: Enchant Rare Accessories (Time-limited)" type="EtcItem">
+		<!-- A scroll for enchanting rare accessories. <font color=eeaa22>Enchanting is safe up to +1. Immortal Ring's enchanting is not safe even to +1.</font>. <font color=ff6666>Note!</font>. Can only be sold through the World Trade. -->
+		<set name="icon" val="icon.etc_scrl_of_ench_fallen_angel" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="etcitem_type" val="ENCHT_AM" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="EnchantScrolls" />
+		<skills>
+			<skill id="40233" level="1" /> <!-- Scroll: Enchant Rare Accessories -->
+		</skills>
+	</item>
+	<item id="105857" name="Improved Scroll: Enchant Rare Accessories (Time-limited)" type="EtcItem">
+		<!-- A scroll for enchanting rare accessories. <font color=eeaa22>Enchanting is safe up to +1.</font>. <font color=eeaa22>Up to +2, enchanting is random from +1 to +2. Success rate to +1 is 90%, to +2 - 10%.</font>. <font color=ff6666>Cannot be used with rare accessories enchanted to +3 or higher.</font>. <font color=ff6666>Cannot be used for mass enchanting. Additional enhancement effects cannot be used.</font>. <font color=ff6666>Note!</font>. Can only be sold through the World Trade. -->
+		<set name="icon" val="icon.etc_blessed_scrl_of_ench_fallen_angel" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="etcitem_type" val="ENCHT_AM" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="EnchantScrolls" />
+		<skills>
+			<skill id="40235" level="1" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+		</skills>
+	</item>
+	<item id="105858" name="Package: Queen Ant's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain Queen Ant's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_queen_ant_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95327" min="1" max="1" chance="100" /> <!-- Queen Ant's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105859" name="Package: Orfen's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain Orfen's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_orfen_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95328" min="1" max="1" chance="100" /> <!-- Orfen's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105860" name="Package: Zaken's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain Zaken's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_zaken_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95331" min="1" max="1" chance="100" /> <!-- Zaken's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105861" name="Package: Baium's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain Baium's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_baium_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95330" min="1" max="1" chance="100" /> <!-- Baium's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105862" name="Package: Frintezza's Necklace (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain Frintezza's Necklace <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_necklace_of_frintessa_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95333" min="1" max="1" chance="100" /> <!-- Frintezza's Necklace - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105863" name="Package: Antharas' Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain Antharas' Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_antaras_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95332" min="1" max="1" chance="100" /> <!-- Antharas' Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105864" name="Package: +1 Queen Ant's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Queen Ant's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_queen_ant_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95327" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Queen Ant's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105865" name="Package: +1 Orfen's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Orfen's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_orfen_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95328" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Orfen's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105866" name="Package: +1 Baium's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Baium's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_baium_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95330" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Baium's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105867" name="Package: +1 Zaken's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Zaken's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_zaken_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95331" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Zaken's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105868" name="Package: +1 Frintezza's Necklace (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Frintezza's Necklace <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_necklace_of_frintessa_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95333" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Frintezza's Necklace - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105869" name="Package: +1 Antharas' Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Antharas' Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_antaras_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95332" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Antharas' Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105870" name="Package: +1 Aztacan's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Aztacan's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_tantaar_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="98933" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Aztacan's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105871" name="Package: +1 Ferion's Necklace (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +1 Ferion's Necklace <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_necklace_of_perion_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="100371" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" /> <!-- Ferion's Necklace - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105872" name="Package: +2 Queen Ant's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Queen Ant's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_queen_ant_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95327" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Queen Ant's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105873" name="Package: +2 Orfen's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Orfen's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_orfen_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95328" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Orfen's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105874" name="Package: +2 Baium's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Baium's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_baium_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95330" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Baium's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105875" name="Package: +2 Zaken's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Zaken's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_zaken_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95331" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Zaken's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105876" name="Package: +2 Frintezza's Necklace (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Frintezza's Necklace <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_necklace_of_frintessa_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95333" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Frintezza's Necklace - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105877" name="Package: +2 Antharas' Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Antharas' Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_antaras_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95332" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Antharas' Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105878" name="Package: +2 Aztacan's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Aztacan's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_tantaar_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="98933" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Aztacan's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105879" name="Package: +2 Ferion's Necklace (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +2 Ferion's Necklace <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_necklace_of_perion_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="100371" min="1" max="1" minEnchant="2" maxEnchant="2" chance="100" /> <!-- Ferion's Necklace - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105880" name="Package: +3 Queen Ant's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Queen Ant's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_queen_ant_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95327" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Queen Ant's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105881" name="Package: +3 Orfen's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Orfen's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_orfen_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95328" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Orfen's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105882" name="Package: +3 Baium's Ring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Baium's Ring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_ring_of_baium_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95330" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Baium's Ring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105883" name="Package: +3 Zaken's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Zaken's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_zaken_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95331" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Zaken's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105884" name="Package: +3 Frintezza's Necklace (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Frintezza's Necklace <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_necklace_of_frintessa_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95333" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Frintezza's Necklace - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105885" name="Package: +3 Antharas' Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Antharas' Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_antaras_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="95332" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Antharas' Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105886" name="Package: +3 Aztacan's Earring (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Aztacan's Earring <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_earring_of_tantaar_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="98933" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Aztacan's Earring - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105887" name="Package: +3 Ferion's Necklace (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain +3 Ferion's Necklace <font color=ff6666>(unexchangeable)</font>. <font color=ff6666>Note!</font>. The package can be traded through the World Trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_necklace_of_perion_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="100371" min="1" max="1" minEnchant="3" maxEnchant="3" chance="100" /> <!-- Ferion's Necklace - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105888" name="Jewelry Box Pack Lv. 6-7 (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. Can only be sold through the World Trade. -->
+		<set name="icon" val="icon.etc_bm_jewelbox_shhadai" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="97700" min="1" max="1" chance="8.333333" /> <!-- Opal Jewelry Box Lv. 6 - Sealed -->
+			<item id="97701" min="1" max="1" chance="8.333333" /> <!-- Opal Jewelry Box Lv. 7 - Sealed -->
+			<item id="97703" min="1" max="1" chance="8.333333" /> <!-- Amber Jewelry Box Lv. 6 - Sealed -->
+			<item id="97704" min="1" max="1" chance="8.333333" /> <!-- Amber Jewelry Box Lv. 7 - Sealed -->
+			<item id="102842" min="1" max="1" chance="8.333333" /> <!-- Ruby Jewelry Box Lv. 6 - Sealed -->
+			<item id="102843" min="1" max="1" chance="8.333333" /> <!-- Ruby Jewelry Box Lv. 7 - Sealed -->
+			<item id="102852" min="1" max="1" chance="8.333333" /> <!-- Emerald Jewelry Box Lv. 6 - Sealed -->
+			<item id="102853" min="1" max="1" chance="8.333333" /> <!-- Emerald Jewelry Box Lv. 7 - Sealed -->
+			<item id="102862" min="1" max="1" chance="8.333333" /> <!-- Sapphire Jewelry Box Lv. 6 - Sealed -->
+			<item id="102863" min="1" max="1" chance="8.333333" /> <!-- Sapphire Jewelry Box Lv. 7 - Sealed -->
+			<item id="102872" min="1" max="1" chance="8.333333" /> <!-- Aquamarine Jewelry Box Lv. 6 - Sealed -->
+			<item id="102873" min="1" max="1" chance="8.333333" /> <!-- Aquamarine Jewelry Box Lv. 7 - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105889" name="Selection Coupon: Scroll: Enchant Rare Accessories (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain Scroll: Enchant Rare Accessories (Time-limited) or Improved Scroll: Enchant Rare Accessories (Time-limited) of your choice (paying a fee in adena). <font color=ff6666>Note!</font>. Can only be sold through the World Trade. -->
+		<set name="icon" val="icon.etc_royal_membership_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105890" name="Package Pack: +1 ~ +3 Rare Accessories (Sealed) (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. Can only be sold through the World Trade. -->
+		<set name="icon" val="icon.bm_gold_lure_special_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="105864" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Queen Ant's Ring (Sealed) (Time-limited) -->
+			<item id="105865" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Orfen's Earring (Sealed) (Time-limited) -->
+			<item id="105866" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Baium's Ring (Sealed) (Time-limited) -->
+			<item id="105867" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Zaken's Earring (Sealed) (Time-limited) -->
+			<item id="105868" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Frintezza's Necklace (Sealed) (Time-limited) -->
+			<item id="105869" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Antharas' Earring (Sealed) (Time-limited) -->
+			<item id="105870" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Aztacan's Earring (Sealed) (Time-limited) -->
+			<item id="105871" min="1" max="1" chance="4.166667" /> <!-- Package: +1 Ferion's Necklace (Sealed) (Time-limited) -->
+			<item id="105872" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Queen Ant's Ring (Sealed) (Time-limited) -->
+			<item id="105873" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Orfen's Earring (Sealed) (Time-limited) -->
+			<item id="105874" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Baium's Ring (Sealed) (Time-limited) -->
+			<item id="105875" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Zaken's Earring (Sealed) (Time-limited) -->
+			<item id="105876" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Frintezza's Necklace (Sealed) (Time-limited) -->
+			<item id="105877" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Antharas' Earring (Sealed) (Time-limited) -->
+			<item id="105878" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Aztacan's Earring (Sealed) (Time-limited) -->
+			<item id="105879" min="1" max="1" chance="4.166667" /> <!-- Package: +2 Ferion's Necklace (Sealed) (Time-limited) -->
+			<item id="105880" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Queen Ant's Ring (Sealed) (Time-limited) -->
+			<item id="105881" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Orfen's Earring (Sealed) (Time-limited) -->
+			<item id="105882" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Baium's Ring (Sealed) (Time-limited) -->
+			<item id="105883" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Zaken's Earring (Sealed) (Time-limited) -->
+			<item id="105884" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Frintezza's Necklace (Sealed) (Time-limited) -->
+			<item id="105885" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Antharas' Earring (Sealed) (Time-limited) -->
+			<item id="105886" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Aztacan's Earring (Sealed) (Time-limited) -->
+			<item id="105887" min="1" max="1" chance="4.166667" /> <!-- Package: +3 Ferion's Necklace (Sealed) (Time-limited) -->
+		</capsuled_items>
+	</item>
+	<item id="105891" name="Package: +8 Circlet of Hero (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. The package can be sold through the world trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.accessory_barka_karm_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94166" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Circlet of Hero - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105892" name="Package: +8 Phantom Mask (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. <font color=ff6666>Note!</font>. The package can be sold through the world trade, but its contents are <font color=ff6666>untradeable</font>. -->
+		<set name="icon" val="icon.mask_of_phantom_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="100545" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Phantom Mask - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105893" name="+8 Head Accessory Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="105891" min="1" max="1" chance="50" /> <!-- Package: +8 Circlet of Hero (Time-limited) -->
+			<item id="105892" min="1" max="1" chance="50" /> <!-- Package: +8 Phantom Mask (Time-limited) -->
+		</capsuled_items>
+	</item>
+	<item id="105894" name="Happy New Year Lucky Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.surprise_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="94383" min="1" max="1" chance="4.761905" /> <!-- Scroll: Enchant Rare Accessories -->
+			<item id="94385" min="1" max="1" chance="4.761905" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+			<item id="96297" min="1" max="1" chance="4.761905" /> <!-- Frost Lord's Weapon Pack - Sealed -->
+			<item id="96650" min="1" max="1" chance="4.761905" /> <!-- Armor of Protection Pack - Sealed -->
+			<item id="98039" min="1" max="1" chance="4.761905" /> <!-- Transcendent Upgrade Stone -->
+			<item id="98201" min="1" max="1" chance="4.761905" /> <!-- +5 Boss Weapon Pack - Sealed -->
+			<item id="98240" min="2" max="2" chance="4.761905" /> <!-- Package: Agathion Dragon Egg - Sealed -->
+			<item id="101530" min="1" max="1" chance="4.761905" /> <!-- Greater Upgrade Stone -->
+			<item id="103911" min="1" max="1" chance="4.761905" /> <!-- +5 Special Armor Pack - Sealed -->
+			<item id="105712" min="1" max="1" chance="4.761905" /> <!-- Adena Pouch (Time-limited) - Sealed -->
+			<item id="6660" min="1" max="1" chance="4.761905" /> <!-- Queen Ant's Ring -->
+			<item id="6662" min="1" max="1" chance="4.761905" /> <!-- Core's Ring -->
+			<item id="49580" min="1" max="1" chance="4.761905" /> <!-- Baium's Ring -->
+			<item id="49683" min="1" max="1" chance="4.761905" /> <!-- Talisman of Baium -->
+			<item id="91076" min="1" max="1" chance="4.761905" /> <!-- Venir's Talisman Fragment -->
+			<item id="91076" min="10" max="10" chance="4.761905" /> <!-- Venir's Talisman Fragment -->
+			<item id="91076" min="100" max="100" chance="4.761905" /> <!-- Venir's Talisman Fragment -->
+			<item id="96600" min="1" max="1" chance="4.761905" /> <!-- Beleth's Ring -->
+			<item id="102271" min="1" max="1" chance="4.761905" /> <!-- Venir's Talisman Lv. 30 -->
+			<item id="96936" min="1" max="1" chance="4.761905" /> <!-- Berserker's Shield -->
+			<item id="96937" min="1" max="1" chance="4.761905" /> <!-- Berserker's Sigil -->
+			<item id="91076" min="1" max="1" chance="100" /> <!-- Venir's Talisman Fragment -->
+		</capsuled_items>
+	</item>
+	<item id="105895" name="Happy New Year Lucky Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.surprise_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="94383" min="1" max="1" chance="4.761905" /> <!-- Scroll: Enchant Rare Accessories -->
+			<item id="94385" min="1" max="1" chance="4.761905" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+			<item id="96297" min="1" max="1" chance="4.761905" /> <!-- Frost Lord's Weapon Pack - Sealed -->
+			<item id="96650" min="1" max="1" chance="4.761905" /> <!-- Armor of Protection Pack - Sealed -->
+			<item id="98039" min="1" max="1" chance="4.761905" /> <!-- Transcendent Upgrade Stone -->
+			<item id="98201" min="1" max="1" chance="4.761905" /> <!-- +5 Boss Weapon Pack - Sealed -->
+			<item id="98240" min="2" max="2" chance="4.761905" /> <!-- Package: Agathion Dragon Egg - Sealed -->
+			<item id="101530" min="1" max="1" chance="4.761905" /> <!-- Greater Upgrade Stone -->
+			<item id="103911" min="1" max="1" chance="4.761905" /> <!-- +5 Special Armor Pack - Sealed -->
+			<item id="105712" min="1" max="1" chance="4.761905" /> <!-- Adena Pouch (Time-limited) - Sealed -->
+			<item id="6660" min="1" max="1" chance="4.761905" /> <!-- Queen Ant's Ring -->
+			<item id="6662" min="1" max="1" chance="4.761905" /> <!-- Core's Ring -->
+			<item id="49580" min="1" max="1" chance="4.761905" /> <!-- Baium's Ring -->
+			<item id="49683" min="1" max="1" chance="4.761905" /> <!-- Talisman of Baium -->
+			<item id="91076" min="1" max="1" chance="4.761905" /> <!-- Venir's Talisman Fragment -->
+			<item id="91076" min="2" max="2" chance="4.761905" /> <!-- Venir's Talisman Fragment -->
+			<item id="91076" min="10" max="10" chance="4.761905" /> <!-- Venir's Talisman Fragment -->
+			<item id="96600" min="1" max="1" chance="4.761905" /> <!-- Beleth's Ring -->
+			<item id="102269" min="1" max="1" chance="4.761905" /> <!-- Venir's Talisman Lv. 28 -->
+			<item id="96936" min="1" max="1" chance="4.761905" /> <!-- Berserker's Shield -->
+			<item id="96937" min="1" max="1" chance="4.761905" /> <!-- Berserker's Sigil -->
+			<item id="91076" min="1" max="1" chance="100" /> <!-- Venir's Talisman Fragment -->
+		</capsuled_items>
+	</item>
+	<item id="105896" name="Selection Coupon: Heroic Guardian Book (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain a Heroic Guardian Book <font color=00FF00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.etc_level_bustup_ticket_i02" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="105897" name="Special January Pack 5 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="105852" min="1" max="1" chance="100" /> <!-- Package: +6 Phantom Mask (Time-limited) -->
+			<item id="105853" min="1" max="1" chance="100" /> <!-- Jewelry Box Coupon Lv. 5 - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105898" name="Special January Pack 10 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94314" min="1" max="1" chance="100" /> <!-- Elixir - Sealed -->
+			<item id="101531" min="10" max="10" chance="100" /> <!-- Greater Upgrade Stone - Sealed -->
+			<item id="105855" min="1" max="1" chance="100" /> <!-- Rare Accessory/ Scroll Pack (Sealed) (Time-limited) -->
+			<item id="105730" min="20" max="20" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+			<item id="105854" min="1" max="1" chance="100" /> <!-- +6 Talisman Coupon (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="105899" name="Special January Pack 5 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="101531" min="20" max="20" chance="100" /> <!-- Greater Upgrade Stone - Sealed -->
+			<item id="105888" min="1" max="1" chance="100" /> <!-- Jewelry Box Pack Lv. 6-7 (Time-limited) -->
+		</capsuled_items>
+	</item>
+</list>

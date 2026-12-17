@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="103700" name="option_id_103700">
+		<!-- P. Skill Critical Damage +82 -->
+	</option>
+	<option id="103701" name="option_id_103701">
+		<!-- P. Skill Critical Damage +84 -->
+	</option>
+	<option id="103702" name="option_id_103702">
+		<!-- P. Skill Critical Damage +86 -->
+	</option>
+	<option id="103703" name="option_id_103703">
+		<!-- P. Skill Critical Damage +88 -->
+	</option>
+	<option id="103704" name="option_id_103704">
+		<!-- P. Skill Critical Damage +90 -->
+	</option>
+	<option id="103705" name="option_id_103705">
+		<!-- P. Skill Critical Damage +100 -->
+	</option>
+	<option id="103706" name="option_id_103706">
+		<!-- P. Skill Critical Damage +150 -->
+	</option>
+	<option id="103707" name="option_id_103707">
+		<!-- P. Skill Critical Damage +200 -->
+	</option>
+	<option id="103708" name="option_id_103708">
+		<!-- P. Skill Critical Damage +250 -->
+	</option>
+	<option id="103709" name="option_id_103709">
+		<!-- M. Skill Critical Damage +10 -->
+	</option>
+	<option id="103710" name="option_id_103710">
+		<!-- M. Skill Critical Damage +14 -->
+	</option>
+	<option id="103711" name="option_id_103711">
+		<!-- M. Skill Critical Damage +18 -->
+	</option>
+	<option id="103712" name="option_id_103712">
+		<!-- M. Skill Critical Damage +22 -->
+	</option>
+	<option id="103713" name="option_id_103713">
+		<!-- M. Skill Critical Damage +26 -->
+	</option>
+	<option id="103714" name="option_id_103714">
+		<!-- M. Skill Critical Damage +30 -->
+	</option>
+	<option id="103715" name="option_id_103715">
+		<!-- M. Skill Critical Damage +34 -->
+	</option>
+	<option id="103716" name="option_id_103716">
+		<!-- M. Skill Critical Damage +38 -->
+	</option>
+	<option id="103717" name="option_id_103717">
+		<!-- M. Skill Critical Damage +42 -->
+	</option>
+	<option id="103718" name="option_id_103718">
+		<!-- M. Skill Critical Damage +46 -->
+	</option>
+	<option id="103719" name="option_id_103719">
+		<!-- M. Skill Critical Damage +50 -->
+	</option>
+	<option id="103720" name="option_id_103720">
+		<!-- M. Skill Critical Damage +54 -->
+	</option>
+	<option id="103721" name="option_id_103721">
+		<!-- M. Skill Critical Damage +58 -->
+	</option>
+	<option id="103722" name="option_id_103722">
+		<!-- M. Skill Critical Damage +62 -->
+	</option>
+	<option id="103723" name="option_id_103723">
+		<!-- M. Skill Critical Damage +66 -->
+	</option>
+	<option id="103724" name="option_id_103724">
+		<!-- M. Skill Critical Damage +70 -->
+	</option>
+	<option id="103725" name="option_id_103725">
+		<!-- M. Skill Critical Damage +74 -->
+	</option>
+	<option id="103726" name="option_id_103726">
+		<!-- M. Skill Critical Damage +78 -->
+	</option>
+	<option id="103727" name="option_id_103727">
+		<!-- M. Skill Critical Damage +82 -->
+	</option>
+	<option id="103728" name="option_id_103728">
+		<!-- M. Skill Critical Damage +86 -->
+	</option>
+	<option id="103729" name="option_id_103729">
+		<!-- M. Skill Critical Damage +90 -->
+	</option>
+	<option id="103730" name="option_id_103730">
+		<!-- M. Skill Critical Damage +100 -->
+	</option>
+	<option id="103731" name="option_id_103731">
+		<!-- M. Skill Critical Damage +120 -->
+	</option>
+	<option id="103732" name="option_id_103732">
+		<!-- M. Skill Critical Damage +150 -->
+	</option>
+	<option id="103733" name="option_id_103733">
+		<!-- M. Skill Critical Damage +250 -->
+	</option>
+	<option id="103734" name="option_id_103734">
+		<!-- M. Skill Critical Damage +50 -->
+	</option>
+	<option id="103735" name="option_id_103735">
+		<!-- M. Skill Critical Damage +52 -->
+	</option>
+	<option id="103736" name="option_id_103736">
+		<!-- M. Skill Critical Damage +54 -->
+	</option>
+	<option id="103737" name="option_id_103737">
+		<!-- M. Skill Critical Damage +56 -->
+	</option>
+	<option id="103738" name="option_id_103738">
+		<!-- M. Skill Critical Damage +58 -->
+	</option>
+	<option id="103739" name="option_id_103739">
+		<!-- M. Skill Critical Damage +60 -->
+	</option>
+	<option id="103740" name="option_id_103740">
+		<!-- M. Skill Critical Damage +62 -->
+	</option>
+	<option id="103741" name="option_id_103741">
+		<!-- M. Skill Critical Damage +64 -->
+	</option>
+	<option id="103742" name="option_id_103742">
+		<!-- M. Skill Critical Damage +66 -->
+	</option>
+	<option id="103743" name="option_id_103743">
+		<!-- M. Skill Critical Damage +68 -->
+	</option>
+	<option id="103744" name="option_id_103744">
+		<!-- M. Skill Critical Damage +70 -->
+	</option>
+	<option id="103745" name="option_id_103745">
+		<!-- M. Skill Critical Damage +72 -->
+	</option>
+	<option id="103746" name="option_id_103746">
+		<!-- M. Skill Critical Damage +74 -->
+	</option>
+	<option id="103747" name="option_id_103747">
+		<!-- M. Skill Critical Damage +76 -->
+	</option>
+	<option id="103748" name="option_id_103748">
+		<!-- M. Skill Critical Damage +78 -->
+	</option>
+	<option id="103749" name="option_id_103749">
+		<!-- M. Skill Critical Damage +80 -->
+	</option>
+	<option id="103750" name="option_id_103750">
+		<!-- M. Skill Critical Damage +82 -->
+	</option>
+	<option id="103751" name="option_id_103751">
+		<!-- M. Skill Critical Damage +84 -->
+	</option>
+	<option id="103752" name="option_id_103752">
+		<!-- M. Skill Critical Damage +86 -->
+	</option>
+	<option id="103753" name="option_id_103753">
+		<!-- M. Skill Critical Damage +88 -->
+	</option>
+	<option id="103754" name="option_id_103754">
+		<!-- M. Skill Critical Damage +90 -->
+	</option>
+	<option id="103755" name="option_id_103755">
+		<!-- M. Skill Critical Damage +100 -->
+	</option>
+	<option id="103756" name="option_id_103756">
+		<!-- M. Skill Critical Damage +150 -->
+	</option>
+	<option id="103757" name="option_id_103757">
+		<!-- M. Skill Critical Damage +200 -->
+	</option>
+	<option id="103758" name="option_id_103758">
+		<!-- M. Skill Critical Damage +250 -->
+	</option>
+	<option id="103759" name="option_id_103759">
+		<!-- P. Atk. +25, M. Atk. +25 -->
+	</option>
+	<option id="103760" name="option_id_103760">
+		<!-- P. Atk. +10, M. Atk. +10 -->
+	</option>
+	<option id="103761" name="option_id_103761">
+		<!-- P. Atk. +5, M. Atk. +5 -->
+	</option>
+</list>

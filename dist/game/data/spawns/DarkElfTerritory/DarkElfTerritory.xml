@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="oren11_1919_08" minZ="-3858" maxZ="-3258">
+				<node x="-25780" y="52869" />
+				<node x="-25177" y="49751" />
+				<node x="-19390" y="49709" />
+				<node x="-16767" y="53337" />
+				<node x="-24219" y="57249" />
+			</territory>
+		</territories>
+		<npc id="20105" count="2" respawnTime="3sec" /> <!-- Dark Horror -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren11_1919_19s" minZ="-3867" maxZ="-3267">
+				<node x="-21351" y="54983" />
+				<node x="-23686" y="52500" />
+				<node x="-20410" y="50696" />
+				<node x="-19515" y="52735" />
+			</territory>
+		</territories>
+		<npc id="20105" count="1" respawnTime="3sec" /> <!-- Dark Horror -->
+	</spawn>
+	<spawn name="DarkElfTerritory">
+		<group>
+			<npc id="20105" x="-18099" y="51224" z="-3705" heading="52967" respawnTime="60sec" /> <!-- Dark Horror -->
+			<npc id="20105" x="-18846" y="50144" z="-3701" heading="43032" respawnTime="60sec" /> <!-- Dark Horror -->
+			<npc id="20105" x="-20419" y="48428" z="-3772" heading="44876" respawnTime="60sec" /> <!-- Dark Horror -->
+			<npc id="20105" x="-21320" y="48790" z="-3771" heading="32739" respawnTime="60sec" /> <!-- Dark Horror -->
+		</group>
+	</spawn>
+</list>

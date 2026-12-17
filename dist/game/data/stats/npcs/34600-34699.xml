@@ -1,0 +1,2222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/npcs.xsd">
+	<npc id="34600" level="99" type="Folk" name="Lily-of-the-valley Basket" title="Update Souvenir">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1253.5384615384614" hpRegen="10.5" mp="1507.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="48" />
+			<height normal="77" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34601" level="99" type="Folk" name="Sunflower Basket" title="Update Souvenir">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1253.5384615384614" hpRegen="10.5" mp="1507.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="48" />
+			<height normal="77" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34602" level="99" type="Folk" name="Flower Basket" title="Update Souvenir">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1253.5384615384614" hpRegen="10.5" mp="1507.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="48" />
+			<height normal="77" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34603" level="99" type="Folk" name="Floria" title="Gardener">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="2058.4615384615386" hpRegen="10.5" mp="1846.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="30" />
+			<height normal="66" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34604" level="99" type="Folk" name="Novice's Dice" title="Reward: Mysterious Golden Coin (1 pc.)">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1253.5384615384614" hpRegen="10.5" mp="1507.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="25" />
+			<height normal="32" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34605" level="99" type="Folk" name="Adept's Dice" title="Reward: Mysterious Golden Coin (10 pcs.)">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1253.5384615384614" hpRegen="10.5" mp="1507.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="25" />
+			<height normal="40.75" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34606" level="70" type="Folk" name="Rosania" title="Abyss Warrior">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DARK_ELF</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="8682" /> <!-- Naga's Storm -->
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1253.5384615384614" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="100" />
+				<run ground="120" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="8.4" />
+			<height normal="28.68" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="16" /> <!-- Dark Elves -->
+		</skillList>
+	</npc>
+	<npc id="34607" level="85" type="Folk" name="Light Sphere" title="Oel Mahum Energy">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="135627.6923076923" hpRegen="10.5" mp="18468" mpRegen="3.6" />
+			<speed>
+				<walk ground="1" />
+				<run ground="1" />
+			</speed>
+			<attack physical="1950.2231755595" magical="1331.5869440987" critical="4" attackSpeed="253" range="40" />
+			<defence physical="405.85106382979" magical="297.0297029703" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="10" />
+			<height normal="100" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="4408" level="14" /> <!-- HP Increase (6x) -->
+		</skillList>
+	</npc>
+	<npc id="34608" level="80" type="Folk" name="Mei" title="Forest's Undercover Agent">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ERTHEIA</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1477.2307692307693" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="64" />
+				<run ground="120" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="13.5" />
+			<height normal="32.1" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="26" /> <!-- Ertheians -->
+		</skillList>
+	</npc>
+	<npc id="34609" level="99" type="Folk" name="Joyful Well-wisher" title="First to Reach Lv. 95">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ANIMAL</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1717.2307692307693" hpRegen="10.5" mp="2355" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="20" />
+			<height normal="45" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+	</npc>
+	<npc id="34610" level="80" type="Folk" name="Bompi" title="Arcana Researcher">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ERTHEIA</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1477.2307692307693" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="64" />
+				<run ground="120" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="13" />
+			<height normal="26.25" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="26" /> <!-- Ertheians -->
+		</skillList>
+	</npc>
+	<npc id="34611" level="90" type="Folk" name="Cholsu">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1477.2307692307693" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="26" />
+				<run ground="45" />
+			</speed>
+			<attack physical="3611" magical="2465" critical="4" attackSpeed="253" range="40" />
+			<defence physical="2383" magical="1045" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="5" />
+			<height normal="12.3" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34612" level="90" type="Folk" name="Onkhi">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1477.2307692307693" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="24" />
+				<run ground="50" />
+			</speed>
+			<attack physical="3611" magical="2465" critical="4" attackSpeed="253" range="40" />
+			<defence physical="2383" magical="1045" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="5" />
+			<height normal="12.3" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34613" level="90" type="Folk" name="Ranged Warrior">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1477.2307692307693" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<attack physical="3611" magical="2465" critical="4" attackSpeed="253" range="40" />
+			<defence physical="2383" magical="1045" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="20" />
+			<height normal="35" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34614" level="90" type="Folk" name="Mafia Leader's Eye">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ANIMAL</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1477.2307692307693" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<attack physical="3611" magical="2465" critical="4" attackSpeed="253" range="40" />
+			<defence physical="2383" magical="1045" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="21" />
+			<height normal="66" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+	</npc>
+	<npc id="34615" level="75" type="Folk" name="Ella" title="Neutral Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="23842.153846153848" hpRegen="10.5" mp="23550" mpRegen="3.6" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<attack physical="794.70901" magical="542.68324" critical="4" attackSpeed="253" range="40" />
+			<defence physical="319.24623" magical="233.61053" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="9" />
+			<height normal="23.5" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34616" level="75" type="Folk" name="Kazz" title="Neutral Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="15302" /> <!-- Transparent Bow (NPC) - Not Available -->
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="23842.153846153848" hpRegen="10.5" mp="23550" mpRegen="3.6" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<attack physical="794.70901" magical="542.68324" critical="4" attackSpeed="253" range="40" />
+			<defence physical="319.24623" magical="233.61053" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="10" />
+			<height normal="23.5" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34617" level="75" type="Folk" name="Raik" title="Neutral Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="23842.153846153848" hpRegen="10.5" mp="23550" mpRegen="3.6" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<attack physical="794.70901" magical="542.68324" critical="4" attackSpeed="253" range="40" />
+			<defence physical="319.24623" magical="233.61053" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="12" />
+			<height normal="25" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34618" level="75" type="Folk" name="Bern" title="Neutral Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="23842.153846153848" hpRegen="10.5" mp="23550" mpRegen="3.6" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<attack physical="794.70901" magical="542.68324" critical="4" attackSpeed="253" range="40" />
+			<defence physical="319.24623" magical="233.61053" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="12" />
+			<height normal="25" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34619" level="80" type="Folk" name="Zerkan" title="Tower of Insolence's Elder">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="2800.3076923076924" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="270" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="10.4" />
+			<height normal="32.75" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34620" level="80" type="Folk" name="Onbie" title="Climate Researcher">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="2800.3076923076924" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="270" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="8" />
+			<height normal="19.7" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34621" level="80" type="Folk" name="Nate" title="Tropical Night Researcher">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="2800.3076923076924" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="270" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="14.4" />
+			<height normal="24.6" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34622" level="70" type="Folk" name="Big Boss' Crate">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1188.3076923076924" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="27" />
+			<height normal="21" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34623" level="70" type="Folk" name="Harbel" title="Dimensional Door Researcher">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="28" />
+				<run ground="120" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="11" />
+			<height normal="22.25" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34624" level="70" type="Folk" name="Teleportation Cubic">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1188.3076923076924" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="40" />
+			<height normal="80" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34625" level="99" type="Folk" name="Expert's Dice" title="Reward: Mysterious Golden Coin (25 pcs.)">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1253.5384615384614" hpRegen="10.5" mp="1507.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="25" />
+			<height normal="49.5" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34626" level="99" type="Folk" name="Agent Delta" title="Black Tracker">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="38443" /> <!-- Monster Only: Centaur Axe - Not Available -->
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="41281.846153846156" hpRegen="10.5" mp="11928" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="90" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="4" attackSpeed="253" range="40" />
+			<defence physical="4876" magical="1612" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="16" />
+			<height normal="39" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+		</skillList>
+	</npc>
+	<npc id="34627" level="70" type="Folk" name="Foresty" title="Contest Forest's Supervisor">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="15" />
+				<run ground="120" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="16" />
+			<height normal="33" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34628" level="70" type="Folk" name="Forestyn" title="Contest Forest's Noble">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="18" />
+			<height normal="63" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34629" level="88" type="Folk" name="Hermit" title="Valakas' Chaser">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DIVINE</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1763.076923076923" hpRegen="10.5" mp="1952.4" mpRegen="3.6" />
+			<speed>
+				<walk ground="70" />
+				<run ground="120" />
+			</speed>
+			<attack physical="3057" magical="2087" critical="4" attackSpeed="253" range="40" />
+			<defence physical="1829" magical="919" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="14.3" />
+			<height normal="33.92" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="8" /> <!-- Angels -->
+		</skillList>
+	</npc>
+	<npc id="34630" level="80" type="Folk" name="Terion" title="Secret Agent">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DARK_ELF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="3342" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="9.6" />
+			<height normal="28.8" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="16" /> <!-- Dark Elves -->
+		</skillList>
+	</npc>
+	<npc id="34631" level="70" type="Folk" name="Crow Spirit" title="Samurai Elder">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="11" />
+			<height normal="27.8" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34632" level="70" type="Folk" name="Volkrand" title="Battle Master">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="11" />
+			<height normal="27.8" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34633" level="70" type="Guard" name="Klayphis" title="Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="11" />
+			<height normal="27.8" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34634" level="70" type="Guard" name="Feldmar" title="Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="11" />
+			<height normal="27.8" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34635" level="70" type="Merchant" name="Liestra" title="Grocer">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="8.05" />
+			<height normal="21.15" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34636" level="70" type="Warehouse" name="Tallira" title="Warehouse Keeper">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="8.05" />
+			<height normal="21.15" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34637" level="70" type="Teleporter" name="Sirenra" title="Gatekeeper">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="2836" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="1" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="13" />
+			<height normal="23" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34638" level="70" type="PetManager" name="Pazz" title="Guardian Manager">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="63" />
+				<run ground="120" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="8" />
+			<height normal="23.5" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34639" level="80" type="Folk" name="Nori" title="Festival Jester">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="3342" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="40" />
+				<run ground="1" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="24" />
+			<height normal="51" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+		</skillList>
+	</npc>
+	<npc id="34640" level="80" type="Folk" name="Hanaen" title="Festival Supervisor">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="3342" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="40" />
+				<run ground="1" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="16" />
+			<height normal="57" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+		</skillList>
+	</npc>
+	<npc id="34641" level="80" type="Folk" name="Yoran" title="Holiday Jester">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="3342" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="1" />
+				<run ground="1" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="18" />
+			<height normal="33" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="34642" level="80" type="Folk" name="Foel" title="Spirit Tribe Researcher">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1624.923076923077" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="18" />
+			<height normal="45" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34643" level="80" type="Folk" name="Fonia" title="Spirit Tribe Researcher">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1624.923076923077" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="18" />
+			<height normal="45" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34644" level="80" type="Folk" name="Forin" title="Spirit Tribe Trader">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1624.923076923077" hpRegen="10.5" mp="1674.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<attack physical="1552.864" magical="795.304" critical="4" attackSpeed="253" range="40" />
+			<defence physical="409.65" magical="258.5499" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="18" />
+			<height normal="39" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34645" level="70" type="Merchant" name="Spicy" title="Special Goods Trader">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="50" />
+				<run ground="50" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="7" />
+			<height normal="18" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+	</npc>
+	<npc id="34646" level="70" type="Folk" name="Feldmar" title="Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1379.076923076923" hpRegen="10.5" mp="1345.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<attack physical="688.86373" magical="470.40463" critical="4" attackSpeed="253" range="40" />
+			<defence physical="295.91597" magical="216.53847" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="14" />
+			<height normal="36.2" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+	</npc>
+	<npc id="34647" level="70" type="Folk" name="Tally" title="Moon Coast's Messenger">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1992" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="8.4" />
+			<height normal="22.2" />
+		</collision>
+	</npc>
+	<npc id="34648" level="70" type="Folk" name="Carven" title="Coast Warrior">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="105385" /> <!-- NPC only_Japanese Spear -->
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1992" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="100" />
+				<run ground="140" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="13.2" />
+			<height normal="34.2" />
+		</collision>
+	</npc>
+	<npc id="34649" level="87" type="Folk" name="Redina" title="Red Horse's Messenger">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="13613.777777777777" hpRegen="10.2" mp="11502" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="60" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="10.5" />
+			<height normal="25.5" />
+		</collision>
+	</npc>
+	<npc id="34650" level="87" type="Folk" name="Redina's Wooden Horse">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="13613.777777777777" hpRegen="10.2" mp="11502" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="33.6" />
+			<height normal="24.6" />
+		</collision>
+	</npc>
+	<npc id="34651" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="27.2" />
+			<height normal="53" />
+		</collision>
+	</npc>
+	<npc id="34652" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="27.2" />
+			<height normal="53" />
+		</collision>
+	</npc>
+	<npc id="34653" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="27.2" />
+			<height normal="53" />
+		</collision>
+	</npc>
+	<npc id="34654" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="27.2" />
+			<height normal="53" />
+		</collision>
+	</npc>
+	<npc id="34655" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34656" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34657" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34658" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34659" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34660" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34661" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34662" level="85" type="Folk" name="Base Pillar">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="249027.11111111112" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="36.8" />
+			<height normal="57.4" />
+		</collision>
+	</npc>
+	<npc id="34663" level="87" type="Folk" name="Coni" title="Valley of Spirits' Gardener">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="13613.666666666666" hpRegen="10.2" mp="11502" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="13" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="16.1" />
+			<height normal="34.95" />
+		</collision>
+	</npc>
+	<npc id="34664" level="99" type="Folk" name="War Horse">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+		<collision>
+			<radius normal="30" />
+			<height normal="27.5" />
+		</collision>
+	</npc>
+	<npc id="34665" level="99" type="Folk" name="War Horse">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+		<collision>
+			<radius normal="30" />
+			<height normal="27.5" />
+		</collision>
+	</npc>
+	<npc id="34666" level="99" type="Folk" name="Supplies">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="1" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+		<collision>
+			<radius normal="19.5" />
+			<height normal="15" />
+		</collision>
+	</npc>
+	<npc id="34667" level="99" type="Folk" name="Chief Guard">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="34668" level="99" type="Folk" name="Chief Guard">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="34669" level="99" type="Folk" name="Chief Guard">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="34670" level="99" type="Folk" name="Chief Guard">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="34671" level="99" type="Folk" name="Mercenary">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<equipment rhand="128" lhand="628" /> <!-- Knight's Sword / Hoplon -->
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="195" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="23" /> <!-- Mercenaries -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="24" />
+		</collision>
+	</npc>
+	<npc id="34672" level="99" type="Folk" name="Mercenary">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<equipment rhand="93" /> <!-- Winged Spear -->
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="195" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="23" /> <!-- Mercenaries -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="24" />
+		</collision>
+	</npc>
+	<npc id="34673" level="99" type="Folk" name="Elite Mercenary Guildsman">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<equipment rhand="132" /> <!-- Ultimate Sword -->
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="195" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="23" /> <!-- Mercenaries -->
+		</skillList>
+		<collision>
+			<radius normal="7" />
+			<height normal="24" />
+		</collision>
+	</npc>
+	<npc id="34674" level="99" type="Folk" name="Elite Mercenary Guildsman">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<equipment rhand="301" /> <!-- scorpion -->
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="195" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="23" /> <!-- Mercenaries -->
+		</skillList>
+		<collision>
+			<radius normal="7" />
+			<height normal="24" />
+		</collision>
+	</npc>
+	<npc id="34675" level="99" type="Folk" name="Ballista">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="1" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+		</skillList>
+		<collision>
+			<radius normal="112" />
+			<height normal="59" />
+		</collision>
+	</npc>
+	<npc id="34676" level="99" type="Folk" name="Ballista">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="1" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+		<collision>
+			<radius normal="125" />
+			<height normal="43" />
+		</collision>
+	</npc>
+	<npc id="34677" level="99" type="Folk" name="Drakun">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="20" />
+				<run ground="40" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+		<collision>
+			<radius normal="24" />
+			<height normal="35.4" />
+		</collision>
+	</npc>
+	<npc id="34678" level="99" type="Folk" name="Supplier">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="40" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="13" />
+			<height normal="31.255" />
+		</collision>
+	</npc>
+	<npc id="34679" level="99" type="Folk" name="Metal Windsus">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="10" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="21" /> <!-- Siege Weapons -->
+		</skillList>
+		<collision>
+			<radius normal="93" />
+			<height normal="90" />
+		</collision>
+	</npc>
+	<npc id="34680" level="99" type="Folk" name="War Horse">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="41" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+		<collision>
+			<radius normal="17" />
+			<height normal="33.5" />
+		</collision>
+	</npc>
+	<npc id="34681" level="99" type="Folk" name="Skittish Horse">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="41" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+		<collision>
+			<radius normal="17" />
+			<height normal="32.5" />
+		</collision>
+	</npc>
+	<npc id="34682" level="99" type="Folk" name="Belsia" title="Unworldly Visitor">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2728.4444444444443" hpRegen="10.2" mp="2355" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="64" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="26" /> <!-- Ertheians -->
+		</skillList>
+		<collision>
+			<radius normal="9" />
+			<height normal="21.5" />
+		</collision>
+	</npc>
+	<npc id="34683" level="80" type="Folk" name="Erdo" title="Dungeon Manager">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="4827.555555555556" hpRegen="10.2" mp="1674.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="190" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="10" />
+			<height normal="29.35" />
+		</collision>
+	</npc>
+	<npc id="34684" level="80" type="Folk" name="Sealed Wrath">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="4827.555555555556" hpRegen="10.2" mp="1674.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="1" />
+				<run ground="190" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+		<collision>
+			<radius normal="25" />
+			<height normal="62.5" />
+		</collision>
+	</npc>
+	<npc id="34685" level="99" type="Folk" name="Siege Golem">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>SIEGE_WEAPON</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="351111.1111111111" hpRegen="10.2" mp="889.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="40" />
+				<run ground="40" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="21" /> <!-- Siege Weapons -->
+		</skillList>
+		<collision>
+			<radius normal="140" />
+			<height normal="140" />
+		</collision>
+	</npc>
+	<npc id="34686" level="99" type="Folk" name="Siege Golem">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>SIEGE_WEAPON</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="351111.1111111111" hpRegen="10.2" mp="889.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="40" />
+				<run ground="40" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="21" /> <!-- Siege Weapons -->
+		</skillList>
+		<collision>
+			<radius normal="140" />
+			<height normal="140" />
+		</collision>
+	</npc>
+	<npc id="34687" level="70" type="Folk" name="Lionel Hunter" title="Battlefield Guide">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1810.6666666666667" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="35.25" />
+		</collision>
+	</npc>
+	<npc id="34688" level="70" type="Folk" name="Herphah" title="Battlefield Guide">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ORC</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1992" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="45" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="17" /> <!-- Orcs -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="41.25" />
+		</collision>
+	</npc>
+	<npc id="34689" level="70" type="Folk" name="Miro" title="Fantasy Isle Guide">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1992" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="63" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="23.5" />
+		</collision>
+	</npc>
+	<npc id="34690" level="75" type="Folk" name="Kekropus" title="Victory Forerunner">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1982.6666666666667" hpRegen="10.2" mp="1507.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="20" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="25" /> <!-- Kamael -->
+		</skillList>
+		<collision>
+			<radius normal="27" />
+			<height normal="43.5" />
+		</collision>
+	</npc>
+	<npc id="34691" level="75" type="Folk" name="Draught Cow">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1982.6666666666667" hpRegen="10.2" mp="1507.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="20" />
+				<run ground="40" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="25.8" />
+		</collision>
+	</npc>
+	<npc id="34692" level="75" type="Folk" name="Clover" title="Lucky Collector">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>FAIRY</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1982.6666666666667" hpRegen="10.2" mp="1507.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="13" /> <!-- Fairies -->
+		</skillList>
+		<collision>
+			<radius normal="20" />
+			<height normal="53" />
+		</collision>
+	</npc>
+	<npc id="34693" level="70" type="Folk" name="Silvie" title="Garden of Genesis Guide">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ANIMAL</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1992" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+		</skillList>
+		<collision>
+			<radius normal="14.4" />
+			<height normal="58.2" />
+		</collision>
+	</npc>
+	<npc id="34694" level="80" type="Folk" name="Arnelle" title="Messenger of Scents">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DWARF</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="2347.1111111111113" hpRegen="10.2" mp="1674.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- Dwarves -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="28.5" />
+		</collision>
+	</npc>
+	<npc id="34695" level="70" type="Folk" name="Esra" title="High Seer">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>MERCENARY</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="3724.4444444444443" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="38" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="23" /> <!-- Mercenaries -->
+		</skillList>
+		<collision>
+			<radius normal="9.6" />
+			<height normal="28.2" />
+		</collision>
+	</npc>
+	<npc id="34696" level="70" type="Folk" name="Explorer" title="Ruins' Guide">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMAN</race>
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1810.6666666666667" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="8.2" />
+			<height normal="18.5" />
+		</collision>
+	</npc>
+</list>

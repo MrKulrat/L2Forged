@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/SilverLibraGuild.xsd">
+	<!-- Event-wide settings. -->
+	<settings dailyMissionCount="3" dailyMissionRewardGroupId="1" maxShopsPerDay="4" minimumLevel="76" />
+
+	<!-- Page 1: consumables. -->
+	<group id="1" expireTimeInHours="12" discountAdded="30">
+		<item id="3031" minAmount="500" maxAmount="1500" chance="45.0" discount="5" discountFixed="0" priceItemId="91663" basePrice="25" /> <!-- Spirit Ore -->
+		<item id="90907" minAmount="25" maxAmount="100" chance="35.0" discount="7" discountFixed="0" priceItemId="91663" basePrice="40" /> <!-- Soulshot Ticket -->
+		<item id="49487" minAmount="10" maxAmount="50" chance="20.0" discount="9" discountFixed="0" priceItemId="91663" basePrice="80" /> <!-- Soulshots Coupon -->
+	</group>
+
+	<!-- Page 2: temporary combat benefits. -->
+	<group id="2" expireTimeInHours="12" discountAdded="25">
+		<item id="93753" minAmount="10" maxAmount="30" chance="35.0" discount="7" discountFixed="0" priceItemId="91663" basePrice="150" /> <!-- Sayha's Cookie Event -->
+		<item id="94380" minAmount="5" maxAmount="15" chance="35.0" discount="10" discountFixed="0" priceItemId="91663" basePrice="200" /> <!-- Scroll: Boost Attack -->
+		<item id="94381" minAmount="5" maxAmount="15" chance="30.0" discount="12" discountFixed="0" priceItemId="91663" basePrice="200" /> <!-- Scroll: Boost Defense -->
+	</group>
+
+	<!-- Page 3: rare doll packages. -->
+	<group id="3" expireTimeInHours="12" discountAdded="35">
+		<item id="97410" minAmount="1" maxAmount="1" chance="35.0" discount="15" discountFixed="0" priceItemId="91663" basePrice="2500" /> <!-- Doll Pack Lv. 2 -->
+		<item id="100302" minAmount="1" maxAmount="1" chance="35.0" discount="20" discountFixed="0" priceItemId="91663" basePrice="3500" /> <!-- Doll Pack (Time-limited) - Sealed -->
+		<item id="105423" minAmount="1" maxAmount="1" chance="30.0" discount="25" discountFixed="0" priceItemId="91663" basePrice="5000" /> <!-- Doll Summon Coupon (Common - Heroic) - 11-time - Sealed -->
+	</group>
+
+	<!-- Page 4: expensive spellbooks. -->
+	<group id="4" expireTimeInHours="12" discountAdded="5">
+		<item id="105280" minAmount="1" maxAmount="1" chance="45.0" discount="15" discountFixed="0" priceItemId="91663" basePrice="5000" /> <!-- Superior Spellbook - Sealed -->
+		<item id="97178" minAmount="1" maxAmount="1" chance="35.0" discount="0" discountFixed="0" priceItemId="91663" basePrice="15000" /> <!-- Heroic Spellbook Coupon - Sealed -->
+		<item id="102976" minAmount="1" maxAmount="1" chance="20.0" discount="0" discountFixed="0" priceItemId="91663" basePrice="40000" /> <!-- Legendary Spellbook Coupon -->
+	</group>
+
+	<!-- Groups 5-10 remain available for future pages/configurations. -->
+	<group id="5" expireTimeInHours="12">
+		<item id="100025" minAmount="1" maxAmount="1" chance="25.0" discount="0" discountFixed="0" priceItemId="91663" basePrice="8000" />
+		<item id="94648" minAmount="1" maxAmount="1" chance="45.0" discount="5" discountFixed="0" priceItemId="91663" basePrice="2000" />
+		<item id="96601" minAmount="1" maxAmount="1" chance="30.0" discount="10" discountFixed="0" priceItemId="91663" basePrice="4000" />
+	</group>
+
+	<group id="6" expireTimeInHours="12">
+		<item id="90950" minAmount="1" maxAmount="1" chance="50.0" discount="10" discountFixed="0" priceItemId="91663" basePrice="500" />
+		<item id="90948" minAmount="1" maxAmount="2" chance="30.0" discount="0" discountFixed="0" priceItemId="91663" basePrice="100" />
+		<item id="90922" minAmount="1" maxAmount="3" chance="20.0" discount="15" discountFixed="0" priceItemId="91663" basePrice="250" />
+	</group>
+
+	<group id="7" expireTimeInHours="12">
+		<item id="90920" minAmount="1" maxAmount="1" chance="40.0" discount="5" discountFixed="0" priceItemId="91663" basePrice="300" />
+		<item id="90921" minAmount="1" maxAmount="1" chance="30.0" discount="5" discountFixed="0" priceItemId="91663" basePrice="300" />
+		<item id="90928" minAmount="1" maxAmount="1" chance="30.0" discount="10" discountFixed="0" priceItemId="91663" basePrice="1500" />
+	</group>
+
+	<group id="8" expireTimeInHours="12">
+		<item id="104461" minAmount="1" maxAmount="1" chance="30.0" discount="0" discountFixed="20" priceItemId="91663" basePrice="5000" />
+		<item id="104462" minAmount="1" maxAmount="1" chance="30.0" discount="0" discountFixed="20" priceItemId="91663" basePrice="5000" />
+		<item id="90915" minAmount="1" maxAmount="2" chance="40.0" discount="0" discountFixed="0" priceItemId="91663" basePrice="150" />
+	</group>
+
+	<group id="9" expireTimeInHours="12">
+		<item id="99954" minAmount="1" maxAmount="1" chance="30.0" discount="10" discountFixed="0" priceItemId="91663" basePrice="4000" />
+		<item id="94120" minAmount="1" maxAmount="1" chance="30.0" discount="15" discountFixed="0" priceItemId="91663" basePrice="4000" />
+		<item id="101554" minAmount="1" maxAmount="1" chance="40.0" discount="5" discountFixed="0" priceItemId="91663" basePrice="3500" />
+	</group>
+
+	<group id="10" expireTimeInHours="12">
+		<item id="100123" minAmount="1" maxAmount="1" chance="20.0" discount="10" discountFixed="0" priceItemId="91663" basePrice="12000" />
+		<item id="101557" minAmount="1" maxAmount="1" chance="40.0" discount="5" discountFixed="0" priceItemId="91663" basePrice="6000" />
+		<item id="90935" minAmount="1" maxAmount="1" chance="40.0" discount="0" discountFixed="0" priceItemId="91663" basePrice="800" />
+	</group>
+</list>

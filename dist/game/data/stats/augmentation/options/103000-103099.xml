@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="103000" name="option_id_103000">
+		<!-- AoE Skill Damage +95 -->
+	</option>
+	<option id="103001" name="option_id_103001">
+		<!-- AoE Skill Damage +100 -->
+	</option>
+	<option id="103002" name="option_id_103002">
+		<!-- AoE Skill Damage +105 -->
+	</option>
+	<option id="103003" name="option_id_103003">
+		<!-- AoE Skill Damage +110 -->
+	</option>
+	<option id="103004" name="option_id_103004">
+		<!-- AoE Skill Damage +115 -->
+	</option>
+	<option id="103005" name="option_id_103005">
+		<!-- AoE Skill Damage +120 -->
+	</option>
+	<option id="103006" name="option_id_103006">
+		<!-- AoE Skill Damage +150 -->
+	</option>
+	<option id="103007" name="option_id_103007">
+		<!-- AoE Skill Damage +200 -->
+	</option>
+	<option id="103008" name="option_id_103008">
+		<!-- AoE Skill Damage +250 -->
+	</option>
+	<option id="103009" name="option_id_103009">
+		<!-- AoE Skill Damage +40 -->
+	</option>
+	<option id="103010" name="option_id_103010">
+		<!-- AoE Skill Damage +45 -->
+	</option>
+	<option id="103011" name="option_id_103011">
+		<!-- AoE Skill Damage +50 -->
+	</option>
+	<option id="103012" name="option_id_103012">
+		<!-- AoE Skill Damage +55 -->
+	</option>
+	<option id="103013" name="option_id_103013">
+		<!-- AoE Skill Damage +60 -->
+	</option>
+	<option id="103014" name="option_id_103014">
+		<!-- AoE Skill Damage +65 -->
+	</option>
+	<option id="103015" name="option_id_103015">
+		<!-- AoE Skill Damage +70 -->
+	</option>
+	<option id="103016" name="option_id_103016">
+		<!-- AoE Skill Damage +75 -->
+	</option>
+	<option id="103017" name="option_id_103017">
+		<!-- AoE Skill Damage +80 -->
+	</option>
+	<option id="103018" name="option_id_103018">
+		<!-- AoE Skill Damage +85 -->
+	</option>
+	<option id="103019" name="option_id_103019">
+		<!-- AoE Skill Damage +90 -->
+	</option>
+	<option id="103020" name="option_id_103020">
+		<!-- AoE Skill Damage +95 -->
+	</option>
+	<option id="103021" name="option_id_103021">
+		<!-- AoE Skill Damage +100 -->
+	</option>
+	<option id="103022" name="option_id_103022">
+		<!-- AoE Skill Damage +105 -->
+	</option>
+	<option id="103023" name="option_id_103023">
+		<!-- AoE Skill Damage +110 -->
+	</option>
+	<option id="103024" name="option_id_103024">
+		<!-- AoE Skill Damage +115 -->
+	</option>
+	<option id="103025" name="option_id_103025">
+		<!-- AoE Skill Damage +120 -->
+	</option>
+	<option id="103026" name="option_id_103026">
+		<!-- AoE Skill Damage +125 -->
+	</option>
+	<option id="103027" name="option_id_103027">
+		<!-- AoE Skill Damage +130 -->
+	</option>
+	<option id="103028" name="option_id_103028">
+		<!-- AoE Skill Damage +140 -->
+	</option>
+	<option id="103029" name="option_id_103029">
+		<!-- AoE Skill Damage +150 -->
+	</option>
+	<option id="103030" name="option_id_103030">
+		<!-- AoE Skill Damage +160 -->
+	</option>
+	<option id="103031" name="option_id_103031">
+		<!-- AoE Skill Damage +170 -->
+	</option>
+	<option id="103032" name="option_id_103032">
+		<!-- AoE Skill Damage +200 -->
+	</option>
+	<option id="103033" name="option_id_103033">
+		<!-- AoE Skill Damage +250 -->
+	</option>
+	<option id="103034" name="option_id_103034">
+		<!-- AoE Skill Damage +40 -->
+	</option>
+	<option id="103035" name="option_id_103035">
+		<!-- AoE Skill Damage +45 -->
+	</option>
+	<option id="103036" name="option_id_103036">
+		<!-- AoE Skill Damage +50 -->
+	</option>
+	<option id="103037" name="option_id_103037">
+		<!-- AoE Skill Damage +55 -->
+	</option>
+	<option id="103038" name="option_id_103038">
+		<!-- AoE Skill Damage +60 -->
+	</option>
+	<option id="103039" name="option_id_103039">
+		<!-- AoE Skill Damage +65 -->
+	</option>
+	<option id="103040" name="option_id_103040">
+		<!-- AoE Skill Damage +70 -->
+	</option>
+	<option id="103041" name="option_id_103041">
+		<!-- AoE Skill Damage +75 -->
+	</option>
+	<option id="103042" name="option_id_103042">
+		<!-- AoE Skill Damage +80 -->
+	</option>
+	<option id="103043" name="option_id_103043">
+		<!-- AoE Skill Damage +85 -->
+	</option>
+	<option id="103044" name="option_id_103044">
+		<!-- AoE Skill Damage +90 -->
+	</option>
+	<option id="103045" name="option_id_103045">
+		<!-- AoE Skill Damage +95 -->
+	</option>
+	<option id="103046" name="option_id_103046">
+		<!-- AoE Skill Damage +100 -->
+	</option>
+	<option id="103047" name="option_id_103047">
+		<!-- AoE Skill Damage +105 -->
+	</option>
+	<option id="103048" name="option_id_103048">
+		<!-- AoE Skill Damage +110 -->
+	</option>
+	<option id="103049" name="option_id_103049">
+		<!-- AoE Skill Damage +115 -->
+	</option>
+	<option id="103050" name="option_id_103050">
+		<!-- AoE Skill Damage +120 -->
+	</option>
+	<option id="103051" name="option_id_103051">
+		<!-- AoE Skill Damage +125 -->
+	</option>
+	<option id="103052" name="option_id_103052">
+		<!-- AoE Skill Damage +130 -->
+	</option>
+	<option id="103053" name="option_id_103053">
+		<!-- AoE Skill Damage +140 -->
+	</option>
+	<option id="103054" name="option_id_103054">
+		<!-- AoE Skill Damage +150 -->
+	</option>
+	<option id="103055" name="option_id_103055">
+		<!-- AoE Skill Damage +160 -->
+	</option>
+	<option id="103056" name="option_id_103056">
+		<!-- AoE Skill Damage +170 -->
+	</option>
+	<option id="103057" name="option_id_103057">
+		<!-- AoE Skill Damage +200 -->
+	</option>
+	<option id="103058" name="option_id_103058">
+		<!-- AoE Skill Damage +250 -->
+	</option>
+	<option id="103059" name="option_id_103059">
+		<!-- Damage limit break 20 -->
+	</option>
+	<option id="103060" name="option_id_103060">
+		<!-- Damage limit break 25 -->
+	</option>
+	<option id="103061" name="option_id_103061">
+		<!-- Damage limit break 30 -->
+	</option>
+	<option id="103062" name="option_id_103062">
+		<!-- Damage limit break 35 -->
+	</option>
+	<option id="103063" name="option_id_103063">
+		<!-- Damage limit break 40 -->
+	</option>
+	<option id="103064" name="option_id_103064">
+		<!-- Damage limit break 45 -->
+	</option>
+	<option id="103065" name="option_id_103065">
+		<!-- Damage limit break 50 -->
+	</option>
+	<option id="103066" name="option_id_103066">
+		<!-- Damage limit break 55 -->
+	</option>
+	<option id="103067" name="option_id_103067">
+		<!-- Damage limit break 60 -->
+	</option>
+	<option id="103068" name="option_id_103068">
+		<!-- Damage limit break 65 -->
+	</option>
+	<option id="103069" name="option_id_103069">
+		<!-- Damage limit break 70 -->
+	</option>
+	<option id="103070" name="option_id_103070">
+		<!-- Damage limit break 75 -->
+	</option>
+	<option id="103071" name="option_id_103071">
+		<!-- Damage limit break 80 -->
+	</option>
+	<option id="103072" name="option_id_103072">
+		<!-- Damage limit break 85 -->
+	</option>
+	<option id="103073" name="option_id_103073">
+		<!-- Damage limit break 90 -->
+	</option>
+	<option id="103074" name="option_id_103074">
+		<!-- Damage limit break 95 -->
+	</option>
+	<option id="103075" name="option_id_103075">
+		<!-- Damage limit break 100 -->
+	</option>
+	<option id="103076" name="option_id_103076">
+		<!-- Damage limit break 120 -->
+	</option>
+	<option id="103077" name="option_id_103077">
+		<!-- Damage limit break 140 -->
+	</option>
+	<option id="103078" name="option_id_103078">
+		<!-- Damage limit break 160 -->
+	</option>
+	<option id="103079" name="option_id_103079">
+		<!-- Damage limit break 200 -->
+	</option>
+	<option id="103080" name="option_id_103080">
+		<!-- Damage limit break 250 -->
+	</option>
+	<option id="103081" name="option_id_103081">
+		<!-- Damage limit break 300 -->
+	</option>
+	<option id="103082" name="option_id_103082">
+		<!-- Damage limit break 350 -->
+	</option>
+	<option id="103083" name="option_id_103083">
+		<!-- Damage limit break 500 -->
+	</option>
+	<option id="103084" name="option_id_103084">
+		<!-- Damage limit break 20 -->
+	</option>
+	<option id="103085" name="option_id_103085">
+		<!-- Damage limit break 25 -->
+	</option>
+	<option id="103086" name="option_id_103086">
+		<!-- Damage limit break 30 -->
+	</option>
+	<option id="103087" name="option_id_103087">
+		<!-- Damage limit break 35 -->
+	</option>
+	<option id="103088" name="option_id_103088">
+		<!-- Damage limit break 40 -->
+	</option>
+	<option id="103089" name="option_id_103089">
+		<!-- Damage limit break 45 -->
+	</option>
+	<option id="103090" name="option_id_103090">
+		<!-- Damage limit break 50 -->
+	</option>
+	<option id="103091" name="option_id_103091">
+		<!-- Damage limit break 55 -->
+	</option>
+	<option id="103092" name="option_id_103092">
+		<!-- Damage limit break 60 -->
+	</option>
+	<option id="103093" name="option_id_103093">
+		<!-- Damage limit break 65 -->
+	</option>
+	<option id="103094" name="option_id_103094">
+		<!-- Damage limit break 70 -->
+	</option>
+	<option id="103095" name="option_id_103095">
+		<!-- Damage limit break 75 -->
+	</option>
+	<option id="103096" name="option_id_103096">
+		<!-- Damage limit break 80 -->
+	</option>
+	<option id="103097" name="option_id_103097">
+		<!-- Damage limit break 85 -->
+	</option>
+	<option id="103098" name="option_id_103098">
+		<!-- Damage limit break 90 -->
+	</option>
+	<option id="103099" name="option_id_103099">
+		<!-- Damage limit break 95 -->
+	</option>
+</list>

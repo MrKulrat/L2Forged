@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Spirit Rulers' Gratitude -->
+	<item>
+		<ingredient id="106054" count="1" /> <!-- Spirit Rulers' Gratitude (Time-limited) - Sealed -->
+		<production id="94732" count="1" /> <!-- Spirit Agathion Exchange Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106054" count="200" /> <!-- Spirit Rulers' Gratitude (Time-limited) - Sealed -->
+		<production id="100602" count="1" /> <!-- Transcendent Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+</list>

@@ -1,0 +1,1653 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/npcs.xsd">
+	<npc id="29300" level="85" type="RaidBoss" name="Vulcan" title="Villain">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="1300500" sp="13005" />
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="3698569.67630933" hpRegen="10.2" mp="3693.6" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="27" />
+				<run ground="113" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="22" />
+			<height normal="53" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="104747" min="1" max="1" chance="100" /> <!-- Guardian Vulcan's Box - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+		<skillList>
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+	</npc>
+	<npc id="29301" level="85" type="RaidBoss" name="Glassia" title="Villain">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="1300500" sp="13005" />
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="3698569.67630933" hpRegen="10.2" mp="3693.6" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="14" />
+			<height normal="49" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="104746" min="1" max="1" chance="100" /> <!-- Guardian Glassia's Box - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+		<skillList>
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+	</npc>
+	<npc id="29302" level="90" type="RaidBoss" name="Queen Ant" title="Dungeon Queen">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>BUG</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="234666666.432" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="80" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="45" />
+			<height normal="53" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="12" /> <!-- Insects -->
+			<skill id="4021" level="1" /> <!-- Queen Ant -->
+		</skillList>
+	</npc>
+	<npc id="29303" level="90" type="RaidBoss" name="Core" title="Cruma Control Device">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="234666666.432" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="50" />
+				<run ground="110" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="140" />
+			<height normal="75" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+	</npc>
+	<npc id="29304" level="90" type="RaidBoss" name="Zaken" title="Pirate Captain">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="234666666.432" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="42" />
+				<run ground="190" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="32" />
+			<height normal="67" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+		</skillList>
+	</npc>
+	<npc id="29305" level="90" type="RaidBoss" name="Orfen" title="Spore Mistress">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>FAIRY</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="234666666.432" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="60" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="35" />
+			<height normal="143" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="13" /> <!-- Fairies -->
+			<skill id="4062" level="1" /> <!-- Orfen -->
+		</skillList>
+	</npc>
+	<npc id="29306" level="90" type="RaidBoss" name="Vulcan" title="Furnace Destroyer" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="351999999.981333" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="230" />
+				<run ground="620" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="62.5" />
+			<height normal="147" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+	</npc>
+	<npc id="29307" level="90" type="RaidBoss" name="Kelbim" title="Castle Master" element="WATER">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="293333333.178889" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="60" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="30" />
+			<height normal="72" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+		</skillList>
+	</npc>
+	<npc id="29308" level="90" type="RaidBoss" name="Antharas" title="Earth Dragon" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DRAGON</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="1555554888" hpRegen="10.2" mp="61363" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="50" />
+				<run ground="279" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="300" />
+			<height normal="300" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+			<skill id="49986" level="1" /> <!-- Antharas -->
+		</skillList>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="102209" min="1" max="1" chance="50" /> <!-- +6 ~ +8 Random Boss Weapon Pack - Sealed -->
+					<item id="103216" min="1" max="1" chance="50" /> <!-- +6 ~ +8 Armor of Protection Pack - Sealed -->
+				</group>
+				<group chance="25">
+					<item id="103594" min="1" max="1" chance="33.33" /> <!-- +5 ~ +7 Red Flame Gauntlets Pack - Sealed -->
+					<item id="103596" min="1" max="1" chance="33.34" /> <!-- +5 ~ +7 Sea Boots Pack - Sealed -->
+					<item id="103595" min="1" max="1" chance="33.33" /> <!-- +5 ~ +7 Wild Wind Helmet Pack - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="94383" min="1" max="3" chance="80" /> <!-- Scroll: Enchant Rare Accessories -->
+					<item id="94385" min="1" max="3" chance="20" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="100">
+					<item id="101809" min="1" max="3" chance="50" /> <!-- Stable Scroll: Enchant Weapon -->
+					<item id="101810" min="1" max="3" chance="50" /> <!-- Stable Scroll: Enchant Armor -->
+				</group>
+				<group chance="3">
+					<item id="100053" min="1" max="1" chance="100" /> <!-- Heroic Spellbook Coupon - Sealed -->
+				</group>
+				<group chance="1">
+					<item id="102976" min="1" max="1" chance="100" /> <!-- Legendary Spellbook Coupon - Sealed -->
+				</group>
+				<group chance="10">
+					<item id="90992" min="1" max="1" chance="100" /> <!-- Antharas' Earring -->
+				</group>
+				<group chance="10">
+					<item id="105205" min="1" max="1" chance="100" /> <!-- Package: Doll Summon Coupon - Antharas (Heroic - Legendary) (Sealed) -->
+				</group>
+				<group chance="1">
+					<item id="105204" min="1" max="1" chance="100" /> <!-- Package: Earth Spirit King Petram -->
+				</group>
+				<group chance="1">
+					<item id="98139" min="1" max="1" chance="100" /> <!-- Cursed Holy Grail -->
+				</group>
+				<group chance="0.3">
+					<item id="98827" min="1" max="1" chance="100" /> <!-- Immortal Ring - Sealed -->
+				</group>
+				<group chance="0.1">
+					<item id="103848" min="1" max="1" chance="16.66" /> <!-- Antharas' Dagger -->
+					<item id="103855" min="1" max="1" chance="16.67" /> <!-- Antharas' Staff -->
+					<item id="103852" min="1" max="1" chance="16.67" /> <!-- Antharas' Bow -->
+					<item id="103847" min="1" max="1" chance="16.66" /> <!-- Antharas' Sword -->
+					<item id="103858" min="1" max="1" chance="16.67" /> <!-- Antharas' Ancient Sword -->
+					<item id="103850" min="1" max="1" chance="16.67" /> <!-- Antharas' Fists of Stone -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29309" level="80" type="Monster" name="Fossil" title="Antharas' Creature">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="19" hpRegen="10.2" mp="1674.8" mpRegen="3.6" />
+			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="409.65" magical="258.5499" />
+			<speed>
+				<walk ground="1" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="40" />
+			<height normal="163" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+	</npc>
+	<npc id="29310" level="90" type="RaidBoss" name="Camille" title="Valakas' Apostle" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="85050000" sp="850500" />
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="28080000" hpRegen="10.2" mp="59871" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="60" />
+				<run ground="240" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="60" />
+			<height normal="83" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="103403" min="1" max="1" chance="12.5" /> <!-- Scroll of Blessing - Special -->
+					<item id="98137" min="1" max="1" chance="0.01" /> <!-- Evil Energy -->
+					<item id="101530" min="1" max="1" chance="52.085" /> <!-- Greater Upgrade Stone -->
+					<item id="97338" min="1" max="1" chance="15" /> <!-- Scroll of Blessing - Armor -->
+					<item id="103406" min="1" max="1" chance="5" /> <!-- Jewelry Box Lv. 4 -->
+					<item id="98039" min="1" max="1" chance="0.2" /> <!-- Transcendent Upgrade Stone -->
+					<item id="98136" min="1" max="1" chance="0.005" /> <!-- Aden Essence -->
+					<item id="94184" min="1" max="1" chance="15" /> <!-- Scroll of Blessing - Weapon -->
+					<item id="94383" min="1" max="1" chance="0.2" /> <!-- Scroll: Enchant Rare Accessories -->
+				</group>
+			</drop>
+		</dropLists>
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+		</skillList>
+	</npc>
+	<npc id="29311" level="90" type="RaidBoss" name="Baium" title="Lord">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="293333333.04" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="80" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="65" />
+			<height normal="174" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+		</skillList>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="102163" min="1" max="1" chance="16.66" /> <!-- Package: +5 ~ +7 Ice Crystal Breastplate - Sealed -->
+					<item id="102166" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Leather Leggings of Lightning - Sealed -->
+					<item id="102167" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Flaming Tunic - Sealed -->
+					<item id="102165" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Leather Armor of Lightning - Sealed -->
+					<item id="102168" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Flaming Stockings - Sealed -->
+					<item id="102164" min="1" max="1" chance="16.66" /> <!-- Package: +5 ~ +7 Ice Crystal Gaiters - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="91951" min="1" max="1" chance="100" /> <!-- Scroll: Enchant Talisman of Baium -->
+				</group>
+				<group chance="2.2">
+					<item id="105283" min="1" max="1" chance="100" /> <!-- Rare Spellbook -->
+				</group>
+				<group chance="7.5">
+					<item id="49580" min="1" max="1" chance="100" /> <!-- Baium's Ring -->
+				</group>
+				<group chance="5.4">
+					<item id="49683" min="1" max="1" chance="100" /> <!-- Talisman of Baium -->
+				</group>
+				<group chance="15">
+					<item id="102213" min="1" max="1" chance="100" /> <!-- Package: +5 ~ +7 Baium's Thunder Breaker - Sealed -->
+				</group>
+				<group chance="0.675">
+					<item id="101610" min="1" max="1" chance="100" /> <!-- Package: Superior Doll Summon Coupon - Baium (Sealed) -->
+				</group>
+				<group chance="0.2">
+					<item id="95347" min="1" max="1" chance="9.99" /> <!-- Spellbook: Rolling Dice -->
+					<item id="94508" min="1" max="1" chance="9.83" /> <!-- Spellbook: Cacophony of War -->
+					<item id="93387" min="1" max="1" chance="10.37" /> <!-- Spellbook: Ultimate Death Knight -->
+					<item id="94673" min="1" max="1" chance="9.79" /> <!-- Spellbook: Team Building -->
+					<item id="94668" min="1" max="1" chance="10.04" /> <!-- Spellbook: Pa'agrio's Touch -->
+					<item id="94863" min="1" max="1" chance="9.88" /> <!-- Spellbook: Dark Disruption -->
+					<item id="95346" min="1" max="1" chance="10.21" /> <!-- Spellbook: Meteor -->
+					<item id="94861" min="1" max="1" chance="10" /> <!-- Spellbook: Tranquility -->
+					<item id="94498" min="1" max="1" chance="10.2" /> <!-- Spellbook: Titan Champion -->
+					<item id="94862" min="1" max="1" chance="9.69" /> <!-- Spellbook: Exclusion -->
+				</group>
+				<group chance="2">
+					<item id="93909" min="1" max="1" chance="100" /> <!-- Baium's crystal -->
+				</group>
+				<group chance="100">
+					<item id="94423" min="1" max="3" chance="25" /> <!-- Augmenting Stone: Accessory -->
+					<item id="94186" min="1" max="3" chance="25" /> <!-- Augmenting Stone: Weapon -->
+					<item id="97787" min="1" max="3" chance="25" /> <!-- Augmenting Stone: Special Equipment -->
+					<item id="94188" min="1" max="3" chance="25" /> <!-- Augmenting Stone: Armor -->
+				</group>
+				<group chance="100">
+					<item id="93255" min="1" max="1" chance="20" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="80" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+				<group chance="10">
+					<item id="97859" min="1" max="1" chance="100" /> <!-- Stable Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="30">
+					<item id="97440" min="1" max="1" chance="33.3" /> <!-- Blessed Augmenting Stone: Armor -->
+					<item id="97442" min="1" max="1" chance="33.4" /> <!-- Blessed Augmenting Stone: Accessory -->
+					<item id="97439" min="1" max="1" chance="33.3" /> <!-- Blessed Augmenting Stone: Weapon -->
+				</group>
+				<group chance="10">
+					<item id="98039" min="1" max="1" chance="100" /> <!-- Transcendent Upgrade Stone -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29312" level="90" type="RaidBoss" name="Immortal Baium" title="Sovereign" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="219999999.78" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="80" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="65" />
+			<height normal="174" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="102168" min="1" max="1" chance="16.6" /> <!-- Package: +5 ~ +7 Flaming Stockings - Sealed -->
+					<item id="102167" min="1" max="1" chance="16.6" /> <!-- Package: +5 ~ +7 Flaming Tunic - Sealed -->
+					<item id="102163" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Ice Crystal Breastplate - Sealed -->
+					<item id="102164" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Ice Crystal Gaiters - Sealed -->
+					<item id="102165" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Leather Armor of Lightning - Sealed -->
+					<item id="102166" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Leather Leggings of Lightning - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="102163" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Ice Crystal Breastplate - Sealed -->
+					<item id="102164" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Ice Crystal Gaiters - Sealed -->
+					<item id="102165" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Leather Armor of Lightning - Sealed -->
+					<item id="102166" min="1" max="1" chance="16.7" /> <!-- Package: +5 ~ +7 Leather Leggings of Lightning - Sealed -->
+					<item id="102168" min="1" max="1" chance="16.6" /> <!-- Package: +5 ~ +7 Flaming Stockings - Sealed -->
+					<item id="102167" min="1" max="1" chance="16.6" /> <!-- Package: +5 ~ +7 Flaming Tunic - Sealed -->
+				</group>
+				<group chance="30">
+					<item id="102174" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Flaming Stockings - Sealed -->
+					<item id="102173" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Flaming Tunic - Sealed -->
+					<item id="102171" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Ice Crystal Breastplate - Sealed -->
+					<item id="102172" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Ice Crystal Gaiters - Sealed -->
+					<item id="102169" min="1" max="1" chance="16.6" /> <!-- Package: +6 ~ +8 Leather Armor of Lightning - Sealed -->
+					<item id="102170" min="1" max="1" chance="16.6" /> <!-- Package: +6 ~ +8 Leather Leggings of Lightning - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="91951" min="1" max="1" chance="100" /> <!-- Scroll: Enchant Talisman of Baium -->
+				</group>
+				<group chance="15">
+					<item id="49580" min="1" max="1" chance="100" /> <!-- Baium's Ring -->
+				</group>
+				<group chance="10.8">
+					<item id="49683" min="1" max="1" chance="100" /> <!-- Talisman of Baium -->
+				</group>
+				<group chance="40">
+					<item id="102213" min="1" max="1" chance="100" /> <!-- Package: +5 ~ +7 Baium's Thunder Breaker - Sealed -->
+				</group>
+				<group chance="3">
+					<item id="101610" min="1" max="1" chance="100" /> <!-- Package: Superior Doll Summon Coupon - Baium (Sealed) -->
+				</group>
+				<group chance="2.2">
+					<item id="105283" min="1" max="1" chance="100" /> <!-- Rare Spellbook -->
+				</group>
+				<group chance="1">
+					<item id="93387" min="1" max="1" chance="10.37" /> <!-- Spellbook: Ultimate Death Knight -->
+					<item id="94673" min="1" max="1" chance="9.79" /> <!-- Spellbook: Team Building -->
+					<item id="94668" min="1" max="1" chance="10.04" /> <!-- Spellbook: Pa'agrio's Touch -->
+					<item id="94863" min="1" max="1" chance="9.88" /> <!-- Spellbook: Dark Disruption -->
+					<item id="95346" min="1" max="1" chance="10.21" /> <!-- Spellbook: Meteor -->
+					<item id="94861" min="1" max="1" chance="10" /> <!-- Spellbook: Tranquility -->
+					<item id="94498" min="1" max="1" chance="10.2" /> <!-- Spellbook: Titan Champion -->
+					<item id="94862" min="1" max="1" chance="9.69" /> <!-- Spellbook: Exclusion -->
+					<item id="95347" min="1" max="1" chance="9.99" /> <!-- Spellbook: Rolling Dice -->
+					<item id="94508" min="1" max="1" chance="9.83" /> <!-- Spellbook: Cacophony of War -->
+				</group>
+				<group chance="2">
+					<item id="93909" min="1" max="1" chance="100" /> <!-- Baium's crystal -->
+				</group>
+				<group chance="0.01">
+					<item id="96613" min="1" max="1" chance="100" /> <!-- Spellbook: Expanded Potential of Dyes -->
+				</group>
+				<group chance="20">
+					<item id="97859" min="1" max="1" chance="100" /> <!-- Stable Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="100">
+					<item id="93255" min="1" max="1" chance="20" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="80" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+				<group chance="50">
+					<item id="97440" min="1" max="1" chance="33.3" /> <!-- Blessed Augmenting Stone: Armor -->
+					<item id="97442" min="1" max="1" chance="33.4" /> <!-- Blessed Augmenting Stone: Accessory -->
+					<item id="97439" min="1" max="1" chance="33.3" /> <!-- Blessed Augmenting Stone: Weapon -->
+				</group>
+				<group chance="15">
+					<item id="98039" min="1" max="1" chance="100" /> <!-- Transcendent Upgrade Stone -->
+				</group>
+				<group chance="5">
+					<item id="94383" min="1" max="1" chance="100" /> <!-- Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="1.2">
+					<item id="106390" min="1" max="1" chance="50" /> <!-- Celestial Armor - Lower -->
+					<item id="106389" min="1" max="1" chance="50" /> <!-- Celestial Armor - Upper -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29313" level="88" type="Monster" name="Dragon Bomber">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DRAGON</race>
+		<sex>MALE</sex>
+		<acquire exp="1240587" sp="12405" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="3526715.07692308" hpRegen="10.2" mp="29683" mpRegen="3.6" />
+			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3658" magical="1838" />
+			<speed>
+				<walk ground="30" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="18.4" />
+			<height normal="27.88" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="10" /> <!-- Dragons -->
+		</skillList>
+	</npc>
+	<npc id="29314" level="88" type="Monster" name="Dragon Bomber">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DRAGON</race>
+		<sex>MALE</sex>
+		<acquire exp="1240587" sp="12405" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="3526715.07692308" hpRegen="10.2" mp="29683" mpRegen="3.6" />
+			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3658" magical="1838" />
+			<speed>
+				<walk ground="35" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="25.6" />
+			<height normal="42.6" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="10" /> <!-- Dragons -->
+		</skillList>
+	</npc>
+	<npc id="29315" level="90" type="Monster" name="Tarask Dragon" title="Antharas' Spawn" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DRAGON</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="57024000" hpRegen="10.2" mp="30835" mpRegen="3.6" />
+			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="209" />
+			<speed>
+				<walk ground="40" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="69" />
+			<height normal="112.8" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+	</npc>
+	<npc id="29316" level="90" type="Monster" name="Dragon Beast" title="Antharas' Spawn" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DRAGON</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="57024000" hpRegen="10.2" mp="30835" mpRegen="3.6" />
+			<attack physical="7222" magical="493" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="209" />
+			<speed>
+				<walk ground="55" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="189" />
+			<height normal="168" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+	</npc>
+	<npc id="29317" level="78" type="Folk" name="Glittering Treasure Chest" title="Antharas' Creature">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="1372.6153846153845" hpRegen="10.5" mp="1507.8" mpRegen="3.6" />
+			<speed>
+				<walk ground="30" />
+				<run ground="180" />
+			</speed>
+			<attack physical="1424.8" magical="729.712" critical="4" attackSpeed="253" range="40" />
+			<defence physical="399.24" magical="251.9742" />
+		</stats>
+		<status attackable="false" />
+		<collision>
+			<radius normal="33" />
+			<height normal="30" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+	</npc>
+	<npc id="29318" level="90" type="RaidBoss" name="Ultimate Camille" title="Valakas' Apostle" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="170100000" sp="1701000" />
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="35100000" hpRegen="10.2" mp="59871" mpRegen="3.6" />
+			<attack physical="14444" magical="986" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="418" />
+			<speed>
+				<walk ground="70" />
+				<run ground="240" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="60" />
+			<height normal="83" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="0.001">
+					<item id="97178" min="1" max="1" chance="100" /> <!-- Heroic Spellbook Coupon - Sealed -->
+				</group>
+				<group chance="0.25">
+					<item id="101809" min="1" max="1" chance="100" /> <!-- Stable Scroll: Enchant Weapon -->
+				</group>
+				<group chance="0.25">
+					<item id="101810" min="1" max="1" chance="100" /> <!-- Stable Scroll: Enchant Armor -->
+				</group>
+				<group chance="0.5">
+					<item id="98039" min="1" max="1" chance="100" /> <!-- Transcendent Upgrade Stone -->
+				</group>
+				<group chance="0.5">
+					<item id="94383" min="1" max="1" chance="100" /> <!-- Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="0.005">
+					<item id="98136" min="1" max="1" chance="100" /> <!-- Aden Essence -->
+				</group>
+				<group chance="0.01">
+					<item id="98137" min="1" max="1" chance="100" /> <!-- Evil Energy -->
+				</group>
+				<group chance="100">
+					<item id="97338" min="1" max="1" chance="35" /> <!-- Scroll of Blessing - Armor -->
+					<item id="103406" min="1" max="1" chance="10" /> <!-- Jewelry Box Lv. 4 -->
+					<item id="94184" min="1" max="1" chance="35" /> <!-- Scroll of Blessing - Weapon -->
+					<item id="103403" min="1" max="1" chance="15" /> <!-- Scroll of Blessing - Special -->
+					<item id="103405" min="1" max="1" chance="5" /> <!-- Jewelry Box Lv. 5 -->
+				</group>
+				<group chance="100">
+					<item id="101530" min="1" max="1" chance="100" /> <!-- Greater Upgrade Stone -->
+				</group>
+			</drop>
+		</dropLists>
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+		</skillList>
+	</npc>
+	<npc id="29319" level="88" type="Monster" name="Blazing Knight">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="52900.7261538461" hpRegen="10.2" mp="29683" mpRegen="3.6" />
+			<attack physical="7222" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="25" />
+			<height normal="47" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+	</npc>
+	<npc id="29320" level="88" type="Monster" name="Blazing Fighter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="52900.7261538461" hpRegen="10.2" mp="29683" mpRegen="3.6" />
+			<attack physical="7222" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="17" />
+			<height normal="46" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+	</npc>
+	<npc id="29321" level="88" type="Monster" name="Blazing Scout">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>MALE</sex>
+		<equipment rhand="97293" /> <!-- For monsters_Antharas' Lair_Devil Spearshooter - Not Available -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="52900.7261538461" hpRegen="10.2" mp="29683" mpRegen="3.6" />
+			<attack physical="7222" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="17" />
+			<height normal="46" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+	</npc>
+	<npc id="29322" level="88" type="Monster" name="Blazing Wizard">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="52900.7261538461" hpRegen="10.2" mp="29683" mpRegen="3.6" />
+			<attack physical="7222" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="140" />
+			</speed>
+			<hitTime>600</hitTime>
+		</stats>
+		<status attackable="true" />
+		<collision>
+			<radius normal="14" />
+			<height normal="39" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+	</npc>
+	<npc id="29323" level="85" type="Monster" name="Sword Tomb">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="227848.101265823" hpRegen="10.2" mp="1345.8" mpRegen="3.6" />
+			<attack physical="4452.5043" magical="3040.48329" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1996.20366" magical="1460.73522" />
+			<speed>
+				<walk ground="1" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+		<collision>
+			<radius normal="19" />
+			<height normal="24.5" />
+		</collision>
+	</npc>
+	<npc id="29324" level="89" type="RaidBoss" name="Kain van Halter" title="Dark Sovereign">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="213295727.84810126" hpRegen="10.2" mp="12240" mpRegen="3.6" />
+			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="8424" magical="3928" />
+			<speed>
+				<walk ground="60" />
+				<run ground="150" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="36" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="2">
+					<item id="105275" min="1" max="1" chance="100" /> <!-- Enhanced Spellbook -->
+				</group>
+				<group chance="0.5">
+					<item id="105283" min="1" max="1" chance="100" /> <!-- Rare Spellbook -->
+				</group>
+				<group chance="0.1">
+					<item id="96672" min="1" max="1" chance="2.7" /> <!-- Spellbook: Mortal Piercing -->
+					<item id="96289" min="1" max="1" chance="2.7" /> <!-- Spellbook: Phoenix Shield -->
+					<item id="97182" min="1" max="1" chance="2.7" /> <!-- Spellbook: Cat Emperor -->
+					<item id="101173" min="1" max="1" chance="2.7" /> <!-- Spellbook: Holy Circle -->
+					<item id="96671" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fury Blade -->
+					<item id="96293" min="1" max="1" chance="2.7" /> <!-- Spellbook: Shelter -->
+					<item id="96873" min="1" max="1" chance="2.7" /> <!-- Spellbook: Legendary Archer -->
+					<item id="97837" min="1" max="1" chance="2.7" /> <!-- Spellbook: Crusader -->
+					<item id="96295" min="1" max="1" chance="2.7" /> <!-- Spellbook: Condemnation -->
+					<item id="95346" min="1" max="1" chance="2.71" /> <!-- Spellbook: Meteor -->
+					<item id="103009" min="1" max="1" chance="2.7" /> <!-- Spellbook: Ancient Power -->
+					<item id="94863" min="1" max="1" chance="2.71" /> <!-- Spellbook: Dark Disruption -->
+					<item id="94673" min="1" max="1" chance="2.71" /> <!-- Spellbook: Team Building -->
+					<item id="95354" min="1" max="1" chance="2.7" /> <!-- Spellbook: Dragon Strike -->
+					<item id="95347" min="1" max="1" chance="2.71" /> <!-- Spellbook: Rolling Dice -->
+					<item id="97832" min="1" max="1" chance="2.7" /> <!-- Spellbook: Flamenco -->
+					<item id="94861" min="1" max="1" chance="2.71" /> <!-- Spellbook: Tranquility -->
+					<item id="96291" min="1" max="1" chance="2.7" /> <!-- Spellbook: Hell -->
+					<item id="94668" min="1" max="1" chance="2.71" /> <!-- Spellbook: Pa'agrio's Touch -->
+					<item id="94498" min="1" max="1" chance="2.71" /> <!-- Spellbook: Titan Champion -->
+					<item id="95861" min="1" max="1" chance="2.7" /> <!-- Spellbook: Prime Master -->
+					<item id="94508" min="1" max="1" chance="2.71" /> <!-- Spellbook: Cacophony of War -->
+					<item id="96670" min="1" max="1" chance="2.7" /> <!-- Spellbook: Critical Assault -->
+					<item id="97453" min="1" max="1" chance="2.7" /> <!-- Spellbook: Overwhelming Power -->
+					<item id="97184" min="1" max="1" chance="2.7" /> <!-- Spellbook: Lord Raise -->
+					<item id="93387" min="1" max="1" chance="2.71" /> <!-- Spellbook: Ultimate Death Knight -->
+					<item id="104121" min="1" max="1" chance="2.7" /> <!-- Spellbook: Queen's Garden -->
+					<item id="94862" min="1" max="1" chance="2.71" /> <!-- Spellbook: Exclusion -->
+					<item id="101146" min="1" max="1" chance="2.7" /> <!-- Spellbook: Sephiroth -->
+					<item id="97323" min="1" max="1" chance="2.7" /> <!-- Spellbook: Great Sweep -->
+					<item id="98481" min="1" max="1" chance="2.7" /> <!-- Spellbook: Time Distortion -->
+					<item id="97831" min="1" max="1" chance="2.7" /> <!-- Spellbook: Amadeus -->
+					<item id="97465" min="1" max="1" chance="2.7" /> <!-- Spellbook: Excess Charge -->
+					<item id="97183" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fairy Rainbow -->
+					<item id="97318" min="1" max="1" chance="2.7" /> <!-- Spellbook: Challenger -->
+					<item id="104947" min="1" max="1" chance="2.7" /> <!-- Heroic Prophecy - Omen -->
+					<item id="97111" min="1" max="1" chance="2.7" /> <!-- Spellbook: Wild Evolution -->
+				</group>
+				<group chance="2.6">
+					<item id="91550" min="1" max="1" chance="100" /> <!-- Frintezza's Necklace -->
+				</group>
+				<group chance="1">
+					<item id="103357" min="1" max="1" chance="10" /> <!-- Package: Heroic Doll Summon Coupon - Scarlet van Halisha (Sealed) -->
+					<item id="103356" min="1" max="1" chance="90" /> <!-- Package: Rare Doll Summon Coupon - Scarlet van Halisha (Sealed) -->
+				</group>
+				<group chance="1">
+					<item id="103359" min="1" max="1" chance="10" /> <!-- Package: Heroic Doll Summon Coupon - Frintezza (Sealed) -->
+					<item id="103358" min="1" max="1" chance="90" /> <!-- Package: Rare Doll Summon Coupon - Frintezza (Sealed) -->
+				</group>
+				<group chance="100">
+					<item id="94188" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Armor -->
+					<item id="94423" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Accessory -->
+					<item id="94186" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Weapon -->
+					<item id="97787" min="4" max="8" chance="10" /> <!-- Augmenting Stone: Special Equipment -->
+				</group>
+				<group chance="5">
+					<item id="102167" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Flaming Tunic - Sealed -->
+					<item id="102165" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Leather Armor of Lightning - Sealed -->
+					<item id="102168" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Flaming Stockings - Sealed -->
+					<item id="102164" min="1" max="1" chance="16.66" /> <!-- Package: +5 ~ +7 Ice Crystal Gaiters - Sealed -->
+					<item id="102163" min="1" max="1" chance="16.66" /> <!-- Package: +5 ~ +7 Ice Crystal Breastplate - Sealed -->
+					<item id="102166" min="1" max="1" chance="16.67" /> <!-- Package: +5 ~ +7 Leather Leggings of Lightning - Sealed -->
+				</group>
+				<group chance="1">
+					<item id="102209" min="1" max="1" chance="100" /> <!-- +6 ~ +8 Random Boss Weapon Pack - Sealed -->
+				</group>
+				<group chance="5">
+					<item id="103135" min="1" max="1" chance="100" /> <!-- Sealed Dye Coupon Lv. 3 -->
+				</group>
+				<group chance="100">
+					<item id="93258" min="1" max="1" chance="50" /> <!-- Cursed Scroll: Enchant Armor -->
+					<item id="93256" min="1" max="1" chance="50" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+				<group chance="100">
+					<item id="94184" min="1" max="1" chance="50" /> <!-- Scroll of Blessing - Weapon -->
+					<item id="97338" min="1" max="1" chance="50" /> <!-- Scroll of Blessing - Armor -->
+				</group>
+				<group chance="0.03">
+					<item id="96915" min="1" max="1" chance="70" /> <!-- Aden's Soul Crystal Lv. 15 - Armor -->
+					<item id="95817" min="1" max="1" chance="5" /> <!-- Hardin's Soul Crystal Lv. 15 -->
+					<item id="95797" min="1" max="1" chance="25" /> <!-- Aden's Soul Crystal Lv. 15 - Weapon -->
+				</group>
+				<group chance="0.1">
+					<item id="101809" min="1" max="1" chance="50" /> <!-- Stable Scroll: Enchant Weapon -->
+					<item id="101810" min="1" max="1" chance="50" /> <!-- Stable Scroll: Enchant Armor -->
+				</group>
+				<group chance="1">
+					<item id="94383" min="1" max="1" chance="100" /> <!-- Scroll: Enchant Rare Accessories -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29325" level="89" type="RaidBoss" name="Kain van Halter" title="Legate of Darkness">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="319944303.79746836" hpRegen="10.2" mp="12240" mpRegen="3.6" />
+			<attack physical="13336" magical="9104" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="8424" magical="3928" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+		<collision>
+			<radius normal="54" />
+			<height normal="102" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="2">
+					<item id="105275" min="1" max="1" chance="100" /> <!-- Enhanced Spellbook -->
+				</group>
+				<group chance="0.5">
+					<item id="105283" min="1" max="1" chance="100" /> <!-- Rare Spellbook -->
+				</group>
+				<group chance="0.1">
+					<item id="96672" min="1" max="1" chance="2.7" /> <!-- Spellbook: Mortal Piercing -->
+					<item id="96289" min="1" max="1" chance="2.7" /> <!-- Spellbook: Phoenix Shield -->
+					<item id="97182" min="1" max="1" chance="2.7" /> <!-- Spellbook: Cat Emperor -->
+					<item id="101173" min="1" max="1" chance="2.7" /> <!-- Spellbook: Holy Circle -->
+					<item id="96671" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fury Blade -->
+					<item id="96293" min="1" max="1" chance="2.7" /> <!-- Spellbook: Shelter -->
+					<item id="96873" min="1" max="1" chance="2.7" /> <!-- Spellbook: Legendary Archer -->
+					<item id="97837" min="1" max="1" chance="2.7" /> <!-- Spellbook: Crusader -->
+					<item id="96295" min="1" max="1" chance="2.7" /> <!-- Spellbook: Condemnation -->
+					<item id="95346" min="1" max="1" chance="2.71" /> <!-- Spellbook: Meteor -->
+					<item id="103009" min="1" max="1" chance="2.7" /> <!-- Spellbook: Ancient Power -->
+					<item id="94863" min="1" max="1" chance="2.71" /> <!-- Spellbook: Dark Disruption -->
+					<item id="94673" min="1" max="1" chance="2.71" /> <!-- Spellbook: Team Building -->
+					<item id="95354" min="1" max="1" chance="2.7" /> <!-- Spellbook: Dragon Strike -->
+					<item id="95347" min="1" max="1" chance="2.71" /> <!-- Spellbook: Rolling Dice -->
+					<item id="97832" min="1" max="1" chance="2.7" /> <!-- Spellbook: Flamenco -->
+					<item id="94861" min="1" max="1" chance="2.71" /> <!-- Spellbook: Tranquility -->
+					<item id="96291" min="1" max="1" chance="2.7" /> <!-- Spellbook: Hell -->
+					<item id="94668" min="1" max="1" chance="2.71" /> <!-- Spellbook: Pa'agrio's Touch -->
+					<item id="94498" min="1" max="1" chance="2.71" /> <!-- Spellbook: Titan Champion -->
+					<item id="95861" min="1" max="1" chance="2.7" /> <!-- Spellbook: Prime Master -->
+					<item id="94508" min="1" max="1" chance="2.71" /> <!-- Spellbook: Cacophony of War -->
+					<item id="96670" min="1" max="1" chance="2.7" /> <!-- Spellbook: Critical Assault -->
+					<item id="97453" min="1" max="1" chance="2.7" /> <!-- Spellbook: Overwhelming Power -->
+					<item id="97184" min="1" max="1" chance="2.7" /> <!-- Spellbook: Lord Raise -->
+					<item id="93387" min="1" max="1" chance="2.71" /> <!-- Spellbook: Ultimate Death Knight -->
+					<item id="104121" min="1" max="1" chance="2.7" /> <!-- Spellbook: Queen's Garden -->
+					<item id="94862" min="1" max="1" chance="2.71" /> <!-- Spellbook: Exclusion -->
+					<item id="101146" min="1" max="1" chance="2.7" /> <!-- Spellbook: Sephiroth -->
+					<item id="97323" min="1" max="1" chance="2.7" /> <!-- Spellbook: Great Sweep -->
+					<item id="98481" min="1" max="1" chance="2.7" /> <!-- Spellbook: Time Distortion -->
+					<item id="97831" min="1" max="1" chance="2.7" /> <!-- Spellbook: Amadeus -->
+					<item id="97465" min="1" max="1" chance="2.7" /> <!-- Spellbook: Excess Charge -->
+					<item id="97183" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fairy Rainbow -->
+					<item id="97318" min="1" max="1" chance="2.7" /> <!-- Spellbook: Challenger -->
+					<item id="104947" min="1" max="1" chance="2.7" /> <!-- Heroic Prophecy - Omen -->
+					<item id="97111" min="1" max="1" chance="2.7" /> <!-- Spellbook: Wild Evolution -->
+				</group>
+				<group chance="2.6">
+					<item id="91550" min="1" max="1" chance="100" /> <!-- Frintezza's Necklace -->
+				</group>
+				<group chance="1">
+					<item id="103357" min="1" max="1" chance="10" /> <!-- Package: Heroic Doll Summon Coupon - Scarlet van Halisha (Sealed) -->
+					<item id="103356" min="1" max="1" chance="90" /> <!-- Package: Rare Doll Summon Coupon - Scarlet van Halisha (Sealed) -->
+				</group>
+				<group chance="1">
+					<item id="103359" min="1" max="1" chance="10" /> <!-- Package: Heroic Doll Summon Coupon - Frintezza (Sealed) -->
+					<item id="103358" min="1" max="1" chance="90" /> <!-- Package: Rare Doll Summon Coupon - Frintezza (Sealed) -->
+				</group>
+				<group chance="100">
+					<item id="97787" min="4" max="8" chance="10" /> <!-- Augmenting Stone: Special Equipment -->
+					<item id="94188" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Armor -->
+					<item id="94423" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Accessory -->
+					<item id="94186" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Weapon -->
+				</group>
+				<group chance="5">
+					<item id="102173" min="1" max="1" chance="16.67" /> <!-- Package: +6 ~ +8 Flaming Tunic - Sealed -->
+					<item id="102169" min="1" max="1" chance="16.67" /> <!-- Package: +6 ~ +8 Leather Armor of Lightning - Sealed -->
+					<item id="102174" min="1" max="1" chance="16.67" /> <!-- Package: +6 ~ +8 Flaming Stockings - Sealed -->
+					<item id="102172" min="1" max="1" chance="16.66" /> <!-- Package: +6 ~ +8 Ice Crystal Gaiters - Sealed -->
+					<item id="102171" min="1" max="1" chance="16.66" /> <!-- Package: +6 ~ +8 Ice Crystal Breastplate - Sealed -->
+					<item id="102170" min="1" max="1" chance="16.67" /> <!-- Package: +6 ~ +8 Leather Leggings of Lightning - Sealed -->
+				</group>
+				<group chance="1">
+					<item id="102209" min="1" max="1" chance="100" /> <!-- +6 ~ +8 Random Boss Weapon Pack - Sealed -->
+				</group>
+				<group chance="5">
+					<item id="103135" min="1" max="1" chance="100" /> <!-- Sealed Dye Coupon Lv. 3 -->
+				</group>
+				<group chance="100">
+					<item id="93256" min="1" max="1" chance="50" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="93258" min="1" max="1" chance="50" /> <!-- Cursed Scroll: Enchant Armor -->
+				</group>
+				<group chance="100">
+					<item id="94184" min="1" max="1" chance="50" /> <!-- Scroll of Blessing - Weapon -->
+					<item id="97338" min="1" max="1" chance="50" /> <!-- Scroll of Blessing - Armor -->
+				</group>
+				<group chance="0.03">
+					<item id="96915" min="1" max="1" chance="70" /> <!-- Aden's Soul Crystal Lv. 15 - Armor -->
+					<item id="95817" min="1" max="1" chance="5" /> <!-- Hardin's Soul Crystal Lv. 15 -->
+					<item id="95797" min="1" max="1" chance="25" /> <!-- Aden's Soul Crystal Lv. 15 - Weapon -->
+				</group>
+				<group chance="0.5">
+					<item id="101809" min="1" max="1" chance="50" /> <!-- Stable Scroll: Enchant Weapon -->
+					<item id="101810" min="1" max="1" chance="50" /> <!-- Stable Scroll: Enchant Armor -->
+				</group>
+				<group chance="1">
+					<item id="94385" min="1" max="1" chance="100" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29326" level="88" type="Monster" name="Creed Guardian">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="75949.3920891151" hpRegen="10.2" mp="2512.2" mpRegen="3.6" />
+			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3658" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="16" />
+			<height normal="32.5" />
+		</collision>
+	</npc>
+	<npc id="29327" level="88" type="Monster" name="Soul Reaper">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="75949.3920891151" hpRegen="10.2" mp="2512.2" mpRegen="3.6" />
+			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3658" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="14" />
+			<height normal="41" />
+		</collision>
+	</npc>
+	<npc id="29328" level="88" type="Monster" name="Blind Berserker">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="75949.3920891151" hpRegen="10.2" mp="2512.2" mpRegen="3.6" />
+			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3658" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="22" />
+			<height normal="28" />
+		</collision>
+	</npc>
+	<npc id="29329" level="88" type="Monster" name="Soul Breaker">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="75949.3920891151" hpRegen="10.2" mp="2512.2" mpRegen="3.6" />
+			<attack physical="6114" magical="4174" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3658" magical="1838" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="14" />
+			<height normal="34.5" />
+		</collision>
+	</npc>
+	<npc id="29330" level="80" type="Monster" name="Minore" title="Swordsman of Ordeal">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="469936.70886075945" hpRegen="10.2" mp="3349.6" mpRegen="3.6" />
+			<attack physical="1552.864" magical="795.304" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="409.65" magical="258.5499" />
+			<speed>
+				<walk ground="80" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+		</skillList>
+		<collision>
+			<radius normal="23" />
+			<height normal="64" />
+		</collision>
+	</npc>
+	<npc id="29331" level="95" type="RaidBoss" name="Tempest" title="Storm Executioner" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="16533227848.101265" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="19984" magical="13640" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="15072" magical="5440" />
+			<speed>
+				<walk ground="100" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="3" /> <!-- Beasts -->
+		</skillList>
+		<collision>
+			<radius normal="30" />
+			<height normal="112" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="102209" min="1" max="1" chance="100" /> <!-- +6 ~ +8 Random Boss Weapon Pack - Sealed -->
+				</group>
+				<group chance="32">
+					<item id="102192" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Boots of Protection - Sealed -->
+					<item id="102191" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Gauntlets of Protection - Sealed -->
+					<item id="102186" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Leather Armor of Protection - Sealed -->
+					<item id="102194" min="1" max="1" chance="9.1" /> <!-- Package: +6 ~ +8 Shield of Protection - Sealed -->
+					<item id="102185" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Gaiters of Protection - Sealed -->
+					<item id="102189" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Stockings of Protection - Sealed -->
+					<item id="102188" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Tunic of Protection - Sealed -->
+					<item id="102184" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Breastplate of Protection - Sealed -->
+					<item id="102190" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Helmet of Protection - Sealed -->
+					<item id="102187" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Leather Leggings of Protection - Sealed -->
+					<item id="102193" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Sigil of Protection - Sealed -->
+				</group>
+				<group chance="0.1">
+					<item id="96291" min="1" max="1" chance="2.7" /> <!-- Spellbook: Hell -->
+					<item id="94668" min="1" max="1" chance="2.71" /> <!-- Spellbook: Pa'agrio's Touch -->
+					<item id="94498" min="1" max="1" chance="2.71" /> <!-- Spellbook: Titan Champion -->
+					<item id="95861" min="1" max="1" chance="2.7" /> <!-- Spellbook: Prime Master -->
+					<item id="94508" min="1" max="1" chance="2.71" /> <!-- Spellbook: Cacophony of War -->
+					<item id="96670" min="1" max="1" chance="2.7" /> <!-- Spellbook: Critical Assault -->
+					<item id="97453" min="1" max="1" chance="2.7" /> <!-- Spellbook: Overwhelming Power -->
+					<item id="97184" min="1" max="1" chance="2.7" /> <!-- Spellbook: Lord Raise -->
+					<item id="93387" min="1" max="1" chance="2.71" /> <!-- Spellbook: Ultimate Death Knight -->
+					<item id="104121" min="1" max="1" chance="2.7" /> <!-- Spellbook: Queen's Garden -->
+					<item id="94862" min="1" max="1" chance="2.71" /> <!-- Spellbook: Exclusion -->
+					<item id="101146" min="1" max="1" chance="2.7" /> <!-- Spellbook: Sephiroth -->
+					<item id="97323" min="1" max="1" chance="2.7" /> <!-- Spellbook: Great Sweep -->
+					<item id="98481" min="1" max="1" chance="2.7" /> <!-- Spellbook: Time Distortion -->
+					<item id="97831" min="1" max="1" chance="2.7" /> <!-- Spellbook: Amadeus -->
+					<item id="97465" min="1" max="1" chance="2.7" /> <!-- Spellbook: Excess Charge -->
+					<item id="97183" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fairy Rainbow -->
+					<item id="97318" min="1" max="1" chance="2.7" /> <!-- Spellbook: Challenger -->
+					<item id="104947" min="1" max="1" chance="2.7" /> <!-- Heroic Prophecy - Omen -->
+					<item id="97111" min="1" max="1" chance="2.7" /> <!-- Spellbook: Wild Evolution -->
+					<item id="96672" min="1" max="1" chance="2.7" /> <!-- Spellbook: Mortal Piercing -->
+					<item id="96289" min="1" max="1" chance="2.7" /> <!-- Spellbook: Phoenix Shield -->
+					<item id="97182" min="1" max="1" chance="2.7" /> <!-- Spellbook: Cat Emperor -->
+					<item id="101173" min="1" max="1" chance="2.7" /> <!-- Spellbook: Holy Circle -->
+					<item id="96671" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fury Blade -->
+					<item id="96293" min="1" max="1" chance="2.7" /> <!-- Spellbook: Shelter -->
+					<item id="96873" min="1" max="1" chance="2.7" /> <!-- Spellbook: Legendary Archer -->
+					<item id="97837" min="1" max="1" chance="2.7" /> <!-- Spellbook: Crusader -->
+					<item id="96295" min="1" max="1" chance="2.7" /> <!-- Spellbook: Condemnation -->
+					<item id="95346" min="1" max="1" chance="2.71" /> <!-- Spellbook: Meteor -->
+					<item id="103009" min="1" max="1" chance="2.7" /> <!-- Spellbook: Ancient Power -->
+					<item id="94863" min="1" max="1" chance="2.71" /> <!-- Spellbook: Dark Disruption -->
+					<item id="94673" min="1" max="1" chance="2.71" /> <!-- Spellbook: Team Building -->
+					<item id="95354" min="1" max="1" chance="2.7" /> <!-- Spellbook: Dragon Strike -->
+					<item id="95347" min="1" max="1" chance="2.71" /> <!-- Spellbook: Rolling Dice -->
+					<item id="97832" min="1" max="1" chance="2.7" /> <!-- Spellbook: Flamenco -->
+					<item id="94861" min="1" max="1" chance="2.71" /> <!-- Spellbook: Tranquility -->
+				</group>
+				<group chance="0.1">
+					<item id="100780" min="1" max="1" chance="50" /> <!-- Red Flame Gauntlets -->
+					<item id="100214" min="1" max="1" chance="50" /> <!-- Wild Wind Helmet -->
+				</group>
+				<group chance="40">
+					<item id="94383" min="1" max="1" chance="100" /> <!-- Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="100">
+					<item id="98039" min="1" max="2" chance="100" /> <!-- Transcendent Upgrade Stone -->
+				</group>
+				<group chance="10">
+					<item id="106689" min="1" max="1" chance="90" /> <!-- Package: Summon Coupon: Rare Tempest Doll (Sealed) -->
+					<item id="106690" min="1" max="1" chance="10" /> <!-- Package: Summon Coupon: Heroic Tempest Doll (Sealed) -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29332" level="95" type="RaidBoss" name="Tempest" title="Storm Judge" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="24799841772.151897" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="19984" magical="13640" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="15072" magical="5440" />
+			<speed>
+				<walk ground="100" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="3" /> <!-- Beasts -->
+		</skillList>
+		<collision>
+			<radius normal="30" />
+			<height normal="112" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="102209" min="1" max="3" chance="100" /> <!-- +6 ~ +8 Random Boss Weapon Pack - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="102184" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Breastplate of Protection - Sealed -->
+					<item id="102190" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Helmet of Protection - Sealed -->
+					<item id="102187" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Leather Leggings of Protection - Sealed -->
+					<item id="102193" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Sigil of Protection - Sealed -->
+					<item id="102192" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Boots of Protection - Sealed -->
+					<item id="102191" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Gauntlets of Protection - Sealed -->
+					<item id="102186" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Leather Armor of Protection - Sealed -->
+					<item id="102194" min="1" max="1" chance="9.1" /> <!-- Package: +6 ~ +8 Shield of Protection - Sealed -->
+					<item id="102185" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Gaiters of Protection - Sealed -->
+					<item id="102189" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Stockings of Protection - Sealed -->
+					<item id="102188" min="1" max="1" chance="9.09" /> <!-- Package: +6 ~ +8 Tunic of Protection - Sealed -->
+				</group>
+				<group chance="1">
+					<item id="97832" min="1" max="1" chance="2.7" /> <!-- Spellbook: Flamenco -->
+					<item id="96289" min="1" max="1" chance="2.7" /> <!-- Spellbook: Phoenix Shield -->
+					<item id="97183" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fairy Rainbow -->
+					<item id="96295" min="1" max="1" chance="2.7" /> <!-- Spellbook: Condemnation -->
+					<item id="96291" min="1" max="1" chance="2.7" /> <!-- Spellbook: Hell -->
+					<item id="95347" min="1" max="1" chance="2.71" /> <!-- Spellbook: Rolling Dice -->
+					<item id="97465" min="1" max="1" chance="2.7" /> <!-- Spellbook: Excess Charge -->
+					<item id="101146" min="1" max="1" chance="2.7" /> <!-- Spellbook: Sephiroth -->
+					<item id="96672" min="1" max="1" chance="2.7" /> <!-- Spellbook: Mortal Piercing -->
+					<item id="96293" min="1" max="1" chance="2.7" /> <!-- Spellbook: Shelter -->
+					<item id="97111" min="1" max="1" chance="2.7" /> <!-- Spellbook: Wild Evolution -->
+					<item id="95354" min="1" max="1" chance="2.7" /> <!-- Spellbook: Dragon Strike -->
+					<item id="94673" min="1" max="1" chance="2.71" /> <!-- Spellbook: Team Building -->
+					<item id="97831" min="1" max="1" chance="2.7" /> <!-- Spellbook: Amadeus -->
+					<item id="97323" min="1" max="1" chance="2.7" /> <!-- Spellbook: Great Sweep -->
+					<item id="97318" min="1" max="1" chance="2.7" /> <!-- Spellbook: Challenger -->
+					<item id="94508" min="1" max="1" chance="2.71" /> <!-- Spellbook: Cacophony of War -->
+					<item id="94863" min="1" max="1" chance="2.71" /> <!-- Spellbook: Dark Disruption -->
+					<item id="95346" min="1" max="1" chance="2.71" /> <!-- Spellbook: Meteor -->
+					<item id="94861" min="1" max="1" chance="2.71" /> <!-- Spellbook: Tranquility -->
+					<item id="98481" min="1" max="1" chance="2.7" /> <!-- Spellbook: Time Distortion -->
+					<item id="94862" min="1" max="1" chance="2.71" /> <!-- Spellbook: Exclusion -->
+					<item id="97837" min="1" max="1" chance="2.7" /> <!-- Spellbook: Crusader -->
+					<item id="94498" min="1" max="1" chance="2.71" /> <!-- Spellbook: Titan Champion -->
+					<item id="96671" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fury Blade -->
+					<item id="104121" min="1" max="1" chance="2.7" /> <!-- Spellbook: Queen's Garden -->
+					<item id="96873" min="1" max="1" chance="2.7" /> <!-- Spellbook: Legendary Archer -->
+					<item id="101173" min="1" max="1" chance="2.7" /> <!-- Spellbook: Holy Circle -->
+					<item id="96670" min="1" max="1" chance="2.7" /> <!-- Spellbook: Critical Assault -->
+					<item id="95861" min="1" max="1" chance="2.7" /> <!-- Spellbook: Prime Master -->
+					<item id="103009" min="1" max="1" chance="2.7" /> <!-- Spellbook: Ancient Power -->
+					<item id="93387" min="1" max="1" chance="2.71" /> <!-- Spellbook: Ultimate Death Knight -->
+					<item id="104947" min="1" max="1" chance="2.7" /> <!-- Heroic Prophecy - Omen -->
+					<item id="97184" min="1" max="1" chance="2.7" /> <!-- Spellbook: Lord Raise -->
+					<item id="97182" min="1" max="1" chance="2.7" /> <!-- Spellbook: Cat Emperor -->
+					<item id="97453" min="1" max="1" chance="2.7" /> <!-- Spellbook: Overwhelming Power -->
+					<item id="94668" min="1" max="1" chance="2.71" /> <!-- Spellbook: Pa'agrio's Touch -->
+				</group>
+				<group chance="100">
+					<item id="98039" min="2" max="4" chance="100" /> <!-- Transcendent Upgrade Stone -->
+				</group>
+				<group chance="5">
+					<item id="100780" min="1" max="1" chance="50" /> <!-- Red Flame Gauntlets -->
+					<item id="100214" min="1" max="1" chance="50" /> <!-- Wild Wind Helmet -->
+				</group>
+				<group chance="35">
+					<item id="94385" min="1" max="1" chance="100" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="0.001">
+					<item id="104572" min="1" max="1" chance="4.41" /> <!-- Spellbook: Cantabile -->
+					<item id="104094" min="1" max="1" chance="4.21" /> <!-- Spellbook: Veil of Wind: Master -->
+					<item id="100433" min="1" max="1" chance="4.2" /> <!-- Spellbook: Challenger: Master -->
+					<item id="102290" min="1" max="1" chance="4.28" /> <!-- Spellbook: Cacophony of War: Master -->
+					<item id="100702" min="1" max="1" chance="4.19" /> <!-- Spellbook: Mystic Meteor: Master -->
+					<item id="106225" min="1" max="1" chance="4.32" /> <!-- Spellbook: Excess Charge: Master -->
+					<item id="99907" min="1" max="1" chance="4.88" /> <!-- Spellbook: Time Distortion: Master -->
+					<item id="102479" min="1" max="1" chance="4.18" /> <!-- Spellbook: Fairy Rainbow: Master -->
+					<item id="102951" min="1" max="1" chance="4.35" /> <!-- Spellbook: Eventide: Master -->
+					<item id="104427" min="1" max="1" chance="4.44" /> <!-- Spellbook: Titan Champion: Master -->
+					<item id="104122" min="1" max="1" chance="4.16" /> <!-- Spellbook: Queen's Garden: Master -->
+					<item id="104096" min="1" max="1" chance="4.29" /> <!-- Spellbook: Veil of Phantom: Master -->
+					<item id="100265" min="1" max="1" chance="5.04" /> <!-- Spellbook: Legendary Archer: Master -->
+					<item id="101174" min="1" max="1" chance="4.16" /> <!-- Spellbook: Holy Circle: Master -->
+					<item id="103010" min="1" max="1" chance="4.16" /> <!-- Spellbook: Ancient Power: Master -->
+					<item id="99908" min="1" max="1" chance="4.62" /> <!-- Spellbook: Ultimate Death Knight: Master -->
+					<item id="104949" min="1" max="1" chance="4.16" /> <!-- Legendary Prophecy - Advent -->
+					<item id="106223" min="1" max="1" chance="4.22" /> <!-- Spellbook: Overwhelming Power: Master -->
+					<item id="104092" min="1" max="1" chance="4.2" /> <!-- Spellbook: Veil of Darkness: Master -->
+					<item id="101764" min="1" max="1" chance="4.21" /> <!-- Spellbook: Condemnation: Master -->
+					<item id="104570" min="1" max="1" chance="4.95" /> <!-- Spellbook: Vivace -->
+					<item id="101147" min="1" max="1" chance="4.16" /> <!-- Spellbook: Sephiroth: Master -->
+					<item id="101758" min="1" max="1" chance="4.21" /> <!-- Spellbook: Shelter: Master -->
+				</group>
+				<group chance="30">
+					<item id="106689" min="1" max="1" chance="90" /> <!-- Package: Summon Coupon: Rare Tempest Doll (Sealed) -->
+					<item id="106690" min="1" max="1" chance="10" /> <!-- Package: Summon Coupon: Heroic Tempest Doll (Sealed) -->
+				</group>
+				<group chance="0.5">
+					<item id="98152" min="1" max="1" chance="100" /> <!-- Purified Sphere of Immortality -->
+				</group>
+				<group chance="10">
+					<item id="98136" min="1" max="1" chance="100" /> <!-- Aden Essence -->
+				</group>
+				<group chance="0.8">
+					<item id="106385" min="1" max="1" chance="18" /> <!-- Celestial Armor - Boots -->
+					<item id="106383" min="1" max="1" chance="20" /> <!-- Celestial Armor - Helmet -->
+					<item id="106384" min="1" max="1" chance="18" /> <!-- Celestial Armor - Gauntlets -->
+					<item id="106389" min="1" max="1" chance="22" /> <!-- Celestial Armor - Upper -->
+					<item id="106390" min="1" max="1" chance="22" /> <!-- Celestial Armor - Lower -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29333" level="90" type="RaidBoss" name="Andreas van Halter" title="Seeress">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>BEAST</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="97088" /> <!-- Sword of Immortality -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2648734177.21519" hpRegen="10.2" mp="18000" mpRegen="3.6" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
+			<speed>
+				<walk ground="80" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="3" /> <!-- Beasts -->
+		</skillList>
+		<collision>
+			<radius normal="20" />
+			<height normal="99" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="10">
+					<item id="102209" min="1" max="1" chance="100" /> <!-- +6 ~ +8 Random Boss Weapon Pack - Sealed -->
+				</group>
+				<group chance="10">
+					<item id="102174" min="1" max="1" chance="16.6" /> <!-- Package: +6 ~ +8 Flaming Stockings - Sealed -->
+					<item id="102172" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Ice Crystal Gaiters - Sealed -->
+					<item id="102171" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Ice Crystal Breastplate - Sealed -->
+					<item id="102170" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Leather Leggings of Lightning - Sealed -->
+					<item id="102173" min="1" max="1" chance="16.6" /> <!-- Package: +6 ~ +8 Flaming Tunic - Sealed -->
+					<item id="102169" min="1" max="1" chance="16.7" /> <!-- Package: +6 ~ +8 Leather Armor of Lightning - Sealed -->
+				</group>
+				<group chance="0.2">
+					<item id="97323" min="1" max="1" chance="2.7" /> <!-- Spellbook: Great Sweep -->
+					<item id="98481" min="1" max="1" chance="2.7" /> <!-- Spellbook: Time Distortion -->
+					<item id="97831" min="1" max="1" chance="2.7" /> <!-- Spellbook: Amadeus -->
+					<item id="97465" min="1" max="1" chance="2.7" /> <!-- Spellbook: Excess Charge -->
+					<item id="97183" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fairy Rainbow -->
+					<item id="97318" min="1" max="1" chance="2.7" /> <!-- Spellbook: Challenger -->
+					<item id="104947" min="1" max="1" chance="2.7" /> <!-- Heroic Prophecy - Omen -->
+					<item id="97111" min="1" max="1" chance="2.7" /> <!-- Spellbook: Wild Evolution -->
+					<item id="96672" min="1" max="1" chance="2.7" /> <!-- Spellbook: Mortal Piercing -->
+					<item id="96289" min="1" max="1" chance="2.7" /> <!-- Spellbook: Phoenix Shield -->
+					<item id="97182" min="1" max="1" chance="2.7" /> <!-- Spellbook: Cat Emperor -->
+					<item id="101173" min="1" max="1" chance="2.7" /> <!-- Spellbook: Holy Circle -->
+					<item id="96671" min="1" max="1" chance="2.7" /> <!-- Spellbook: Fury Blade -->
+					<item id="96293" min="1" max="1" chance="2.7" /> <!-- Spellbook: Shelter -->
+					<item id="96873" min="1" max="1" chance="2.7" /> <!-- Spellbook: Legendary Archer -->
+					<item id="97837" min="1" max="1" chance="2.7" /> <!-- Spellbook: Crusader -->
+					<item id="96295" min="1" max="1" chance="2.7" /> <!-- Spellbook: Condemnation -->
+					<item id="95346" min="1" max="1" chance="2.71" /> <!-- Spellbook: Meteor -->
+					<item id="103009" min="1" max="1" chance="2.7" /> <!-- Spellbook: Ancient Power -->
+					<item id="94863" min="1" max="1" chance="2.71" /> <!-- Spellbook: Dark Disruption -->
+					<item id="94673" min="1" max="1" chance="2.71" /> <!-- Spellbook: Team Building -->
+					<item id="95354" min="1" max="1" chance="2.7" /> <!-- Spellbook: Dragon Strike -->
+					<item id="95347" min="1" max="1" chance="2.71" /> <!-- Spellbook: Rolling Dice -->
+					<item id="97832" min="1" max="1" chance="2.7" /> <!-- Spellbook: Flamenco -->
+					<item id="94861" min="1" max="1" chance="2.71" /> <!-- Spellbook: Tranquility -->
+					<item id="96291" min="1" max="1" chance="2.7" /> <!-- Spellbook: Hell -->
+					<item id="94668" min="1" max="1" chance="2.71" /> <!-- Spellbook: Pa'agrio's Touch -->
+					<item id="94498" min="1" max="1" chance="2.71" /> <!-- Spellbook: Titan Champion -->
+					<item id="95861" min="1" max="1" chance="2.7" /> <!-- Spellbook: Prime Master -->
+					<item id="94508" min="1" max="1" chance="2.71" /> <!-- Spellbook: Cacophony of War -->
+					<item id="96670" min="1" max="1" chance="2.7" /> <!-- Spellbook: Critical Assault -->
+					<item id="97453" min="1" max="1" chance="2.7" /> <!-- Spellbook: Overwhelming Power -->
+					<item id="97184" min="1" max="1" chance="2.7" /> <!-- Spellbook: Lord Raise -->
+					<item id="93387" min="1" max="1" chance="2.71" /> <!-- Spellbook: Ultimate Death Knight -->
+					<item id="104121" min="1" max="1" chance="2.7" /> <!-- Spellbook: Queen's Garden -->
+					<item id="94862" min="1" max="1" chance="2.71" /> <!-- Spellbook: Exclusion -->
+					<item id="101146" min="1" max="1" chance="2.7" /> <!-- Spellbook: Sephiroth -->
+				</group>
+				<group chance="1">
+					<item id="95932" min="1" max="1" chance="5.5" /> <!-- Helmet of Protection -->
+					<item id="94845" min="1" max="1" chance="5.5" /> <!-- Leather Leggings of Protection -->
+					<item id="95663" min="1" max="1" chance="5.5" /> <!-- Sigil of Protection -->
+					<item id="96937" min="1" max="1" chance="17" /> <!-- Berserker's Sigil -->
+					<item id="95934" min="1" max="1" chance="5.5" /> <!-- Boots of Protection -->
+					<item id="106604" min="1" max="1" chance="0.05" /> <!-- Package: Summon Coupon: Legendary Andreas van Halter Doll (Sealed) -->
+					<item id="95933" min="1" max="1" chance="5.5" /> <!-- Gauntlets of Protection -->
+					<item id="96297" min="1" max="1" chance="5.5" /> <!-- Frost Lord's Weapon Pack - Sealed -->
+					<item id="94844" min="1" max="1" chance="5.5" /> <!-- Leather Armor of Protection -->
+					<item id="95665" min="1" max="1" chance="5.5" /> <!-- Shield of Protection -->
+					<item id="96936" min="1" max="1" chance="16.85" /> <!-- Berserker's Shield -->
+					<item id="103483" min="1" max="1" chance="0.1" /> <!-- Package: Heroic Doll Summon Coupon - Andreas van Halter (Sealed) -->
+					<item id="94841" min="1" max="1" chance="5.5" /> <!-- Gaiters of Protection -->
+					<item id="94849" min="1" max="1" chance="5.5" /> <!-- Stockings of Protection -->
+					<item id="94848" min="1" max="1" chance="5.5" /> <!-- Tunic of Protection -->
+					<item id="94840" min="1" max="1" chance="5.5" /> <!-- Breastplate of Protection -->
+				</group>
+				<group chance="100">
+					<item id="93258" min="1" max="1" chance="50" /> <!-- Cursed Scroll: Enchant Armor -->
+					<item id="93256" min="1" max="1" chance="50" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+				<group chance="100">
+					<item id="97338" min="1" max="1" chance="50" /> <!-- Scroll of Blessing - Armor -->
+					<item id="94184" min="1" max="1" chance="50" /> <!-- Scroll of Blessing - Weapon -->
+				</group>
+				<group chance="0.05">
+					<item id="95817" min="1" max="1" chance="5" /> <!-- Hardin's Soul Crystal Lv. 15 -->
+					<item id="95797" min="1" max="1" chance="25" /> <!-- Aden's Soul Crystal Lv. 15 - Weapon -->
+					<item id="96915" min="1" max="1" chance="70" /> <!-- Aden's Soul Crystal Lv. 15 - Armor -->
+				</group>
+				<group chance="0.2">
+					<item id="101810" min="1" max="1" chance="50" /> <!-- Stable Scroll: Enchant Armor -->
+					<item id="101809" min="1" max="1" chance="50" /> <!-- Stable Scroll: Enchant Weapon -->
+				</group>
+				<group chance="0.2">
+					<item id="94385" min="1" max="1" chance="100" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+				</group>
+				<group chance="100">
+					<item id="97787" min="4" max="8" chance="10" /> <!-- Augmenting Stone: Special Equipment -->
+					<item id="94188" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Armor -->
+					<item id="94423" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Accessory -->
+					<item id="94186" min="4" max="8" chance="30" /> <!-- Augmenting Stone: Weapon -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="29334" level="90" type="Monster" name="Andreas' Acolyte">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="8205" /> <!-- Monster Only (Heretic Priest's Sickle) -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="44149.8545147" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
+			<speed>
+				<walk ground="60" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="10.78" />
+			<height normal="40.96" />
+		</collision>
+	</npc>
+	<npc id="29335" level="90" type="Monster" name="Andreas' Acolyte">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="8206" /> <!-- Monster Only (Heretic Priest Sword) -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="44149.8545147" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="7222" magical="4930" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="4766" magical="2090" />
+			<speed>
+				<walk ground="80" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="11.2" />
+			<height normal="27.94" />
+		</collision>
+	</npc>
+	<npc id="29336" level="90" type="Monster" name="Andreas' Praetorian" title="Triol's Martyr">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="12422534.810126582" hpRegen="10.2" mp="3693.6" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="60" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+		<collision>
+			<radius normal="22" />
+			<height normal="67.125" />
+		</collision>
+	</npc>
+	<npc id="29337" level="90" type="Monster" name="Andreas' Praetorian" title="Triol's Martyr">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="12422534.810126582" hpRegen="10.2" mp="3693.6" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="60" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+		</skillList>
+		<collision>
+			<radius normal="26" />
+			<height normal="64.6" />
+		</collision>
+	</npc>
+</list>

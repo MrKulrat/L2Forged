@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +10 Sealed Special Armor -->
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106543" count="1" /> <!-- Package: +10 Ice Crystal Breastplate (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106544" count="1" /> <!-- Package: +10 Ice Crystal Gaiters (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106545" count="1" /> <!-- Package: +10 Leather Armor of Lightning (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106546" count="1" /> <!-- Package: +10 Leather Leggings of Lightning (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106547" count="1" /> <!-- Package: +10 Flaming Tunic (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106548" count="1" /> <!-- Package: +10 Flaming Stockings (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106549" count="1" /> <!-- Package: +10 Helmet of Mana (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106550" count="1" /> <!-- Package: +10 Stun Gauntlets (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106551" count="1" /> <!-- Package: +10 Boots of Evasion (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106556" count="1" /> <!-- +10 Special Armor Coupon (Sealed) - Sealed -->
+		<production id="106552" count="1" /> <!-- Package: +10 Gloves of Silence (Sealed) - Sealed -->
+	</item>
+</list>

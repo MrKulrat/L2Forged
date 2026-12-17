@@ -1,0 +1,2143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/npcs.xsd">
+	<npc id="19700" level="87" type="Monster" name="Red Chollima" title="Avatar of Speed">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ANIMAL</race>
+		<sex>FEMALE</sex>
+		<acquire exp="12948" sp="129" attributeExp="861" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="19386.5265" hpRegen="10.2" mp="11502" mpRegen="3.6" />
+			<attack physical="2780" magical="1898" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1552" magical="856" />
+			<speed>
+				<walk ground="41" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="28.9" />
+			<height normal="57.35" />
+		</collision>
+	</npc>
+	<npc id="19701" level="87" type="Monster" name="White Horse" title="Spirit of Swiftness">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ANIMAL</race>
+		<sex>FEMALE</sex>
+		<acquire exp="12948" sp="129" attributeExp="861" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="19386.5265" hpRegen="10.2" mp="11502" mpRegen="3.6" />
+			<attack physical="2780" magical="1898" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1552" magical="856" />
+			<speed>
+				<walk ground="41" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="28.9" />
+			<height normal="57.35" />
+		</collision>
+	</npc>
+	<npc id="19702" level="87" type="Monster" name="Wild Horse">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ANIMAL</race>
+		<sex>FEMALE</sex>
+		<acquire exp="12948" sp="129" attributeExp="861" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="19386.5265" hpRegen="10.2" mp="11502" mpRegen="3.6" />
+			<attack physical="2780" magical="1898" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1552" magical="856" />
+			<speed>
+				<walk ground="41" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="28.9" />
+			<height normal="57.35" />
+		</collision>
+	</npc>
+	<npc id="19703" level="88" type="Monster" name="Storm Wolf" title="Race Wrecker">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ANIMAL</race>
+		<sex>FEMALE</sex>
+		<acquire exp="60216" sp="132" attributeExp="861" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="43611.55063291139" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="41" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="20.58" />
+			<height normal="51.88" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="106068" min="65" max="65" chance="1" /> <!-- New Year Coin (Time-limited) -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19704" level="87" type="Monster" name="Centauros Shaman" title="Blessing Energy Catcher">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="38427" /> <!-- Monster Only: Centaur Weapon - Not Available -->
+		<acquire exp="17265" sp="171" attributeExp="861" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="51697.404" hpRegen="10.2" mp="11502" mpRegen="3.6" />
+			<attack physical="2780" magical="1898" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1552" magical="856" />
+			<speed>
+				<walk ground="40" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="19.5" />
+			<height normal="39.9" />
+		</collision>
+	</npc>
+	<npc id="19705" level="85" type="Monster" name="Storm Wolf" title="Race Wrecker">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="47790" sp="162" attributeExp="861" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="84774.36708860759" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2780" magical="1898" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1552" magical="856" />
+			<speed>
+				<walk ground="58" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="20.58" />
+			<height normal="51.88" />
+		</collision>
+	</npc>
+	<npc id="19706" level="90" type="Monster" name="Kamen's Order Member">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="15302" /> <!-- Transparent Bow (NPC) - Not Available -->
+		<acquire exp="3366" sp="33" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="86119.6773083603" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="75" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="6" />
+			<height normal="22.5" />
+		</collision>
+	</npc>
+	<npc id="19707" level="90" type="Monster" name="Kamen's Order Member">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="3366" sp="33" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="86119.6773083603" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="6" />
+			<height normal="22.5" />
+		</collision>
+	</npc>
+	<npc id="19708" level="90" type="Monster" name="Sworn to Kamen" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="202077" sp="2019" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="129179.746850772" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="40" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="27" />
+		</collision>
+	</npc>
+	<npc id="19709" level="90" type="Monster" name="Kamen's Adept" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="323325" sp="3231" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="155015.696220927" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="52" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="31" />
+		</collision>
+	</npc>
+	<npc id="19710" level="90" type="Monster" name="Kamen's Executioner" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<acquire exp="517320" sp="5172" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="180851.645591081" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="30" />
+				<run ground="110" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="16.8" />
+			<height normal="33.6" />
+		</collision>
+	</npc>
+	<npc id="19711" level="90" type="Monster" name="Kamen's Knight" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DIVINE</race>
+		<sex>FEMALE</sex>
+		<acquire exp="827712" sp="8277" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="206687.594961236" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- Angels -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="49.2" />
+		</collision>
+	</npc>
+	<npc id="19712" level="90" type="Monster" name="Kamen's Archon" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<acquire exp="1324341" sp="13242" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="232523.54433139" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="60" />
+				<run ground="90" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="19.8" />
+			<height normal="51" />
+		</collision>
+	</npc>
+	<npc id="19713" level="90" type="Monster" name="Kamen" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="98251" /> <!-- Monster Weapon_Monsters Only_Demonic Sword Zariche -->
+		<acquire exp="2118948" sp="21189" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="258359.493701545" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="52" />
+				<run ground="360" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="31.5725" />
+		</collision>
+	</npc>
+	<npc id="19714" level="85" type="Monster" name="Kamen's Order Member">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="15302" /> <!-- Transparent Bow (NPC) - Not Available -->
+		<acquire exp="2403" sp="21" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="86120.01596352" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="75" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="6" />
+			<height normal="22.5" />
+		</collision>
+	</npc>
+	<npc id="19715" level="85" type="Monster" name="Kamen's Order Member">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="2403" sp="21" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="86120.01596352" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="6" />
+			<height normal="22.5" />
+		</collision>
+	</npc>
+	<npc id="19716" level="85" type="Monster" name="Sworn to Kamen" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="192264" sp="1920" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="129180.02394528" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="40" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="27" />
+		</collision>
+	</npc>
+	<npc id="19717" level="85" type="Monster" name="Kamen's Adept" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="307623" sp="3075" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="155015.838860744" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="52" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="31" />
+		</collision>
+	</npc>
+	<npc id="19718" level="85" type="Monster" name="Kamen's Executioner" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<acquire exp="492198" sp="4920" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="180851.738164591" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="30" />
+				<run ground="110" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="16.8" />
+			<height normal="33.6" />
+		</collision>
+	</npc>
+	<npc id="19719" level="85" type="Monster" name="Kamen's Knight" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DIVINE</race>
+		<sex>FEMALE</sex>
+		<acquire exp="787521" sp="7875" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="206687.616371476" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- Angels -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="49.2" />
+		</collision>
+	</npc>
+	<npc id="19720" level="85" type="Monster" name="Kamen's Archon" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<acquire exp="1260033" sp="12600" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="232523.544683782" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="60" />
+				<run ground="90" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="19.8" />
+			<height normal="51" />
+		</collision>
+	</npc>
+	<npc id="19721" level="85" type="Monster" name="Kamen" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="98251" /> <!-- Monster Weapon_Monsters Only_Demonic Sword Zariche -->
+		<acquire exp="2016072" sp="20160" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="258359.494093091" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="52" />
+				<run ground="360" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="31.5725" />
+		</collision>
+	</npc>
+	<npc id="19722" level="88" type="Monster" name="Centauros Fighter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="1962" sp="18" attributeExp="946" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48710.6841700768" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="38" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="39.5" />
+		</collision>
+	</npc>
+	<npc id="19723" level="88" type="Monster" name="Centauros Shooter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="38446" /> <!-- Monster Only: Centaur Throwing Blade - Not Available -->
+		<acquire exp="1962" sp="18" attributeExp="946" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48710.6841700768" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="40" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="34.5" />
+		</collision>
+	</npc>
+	<npc id="19724" level="86" type="Monster" name="">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>FAIRY</race>
+		<sex>FEMALE</sex>
+		<acquire exp="10650" sp="105" attributeExp="946" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="19480.2256" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="2503" magical="1709" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1275" magical="793" />
+			<speed>
+				<walk ground="20" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="13" /> <!-- Fairies -->
+		</skillList>
+		<collision>
+			<radius normal="0.15" />
+			<height normal="1.65" />
+		</collision>
+	</npc>
+	<npc id="19725" level="88" type="Monster" name="Centauros Spearman" title="Christmas Mood Destroyer">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="11474748" sp="114747" attributeExp="946" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="9493670.88720254" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="40" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="57" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="0.4">
+					<item id="102336" min="1" max="1" chance="20" /> <!-- Lucky Package: +5 ~ +7 Special Armor Coupon (Time-limited) - Sealed -->
+					<item id="101962" min="1" max="1" chance="20" /> <!-- Lucky Package: +5 ~ +7 Boss Weapon Coupon (Sealed) (Time-limited) - Sealed -->
+					<item id="103940" min="1" max="1" chance="60" /> <!-- Enchant Scroll (Time-limited) - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="97447" min="1" max="1" chance="20" /> <!-- Blessed Augmenting Stone: Accessory - Sealed -->
+					<item id="97444" min="1" max="1" chance="15" /> <!-- Blessed Augmenting Stone: Weapon - Sealed -->
+					<item id="94208" min="1" max="1" chance="20" /> <!-- Scroll of Blessing - Weapon - Sealed -->
+					<item id="97790" min="1" max="1" chance="5" /> <!-- Blessed Augmenting Stone: Special Equipment - Sealed -->
+					<item id="97339" min="1" max="1" chance="20" /> <!-- Scroll of Blessing - Armor - Sealed -->
+					<item id="97445" min="1" max="1" chance="20" /> <!-- Blessed Augmenting Stone: Armor - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="95783" min="1" max="1" chance="48" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+					<item id="95803" min="1" max="1" chance="4" /> <!-- Hardin's Soul Crystal Lv. 1 -->
+					<item id="96901" min="1" max="1" chance="48" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19726" level="88" type="Monster" name="Centauros Scout" title="Energy Thief">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="38427" /> <!-- Monster Only: Centaur Weapon - Not Available -->
+		<acquire exp="60216" sp="600" attributeExp="946" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="116297.468368231" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="30" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="36.6" />
+		</collision>
+	</npc>
+	<npc id="19727" level="90" type="RaidBoss" name="Crook" title="Executioner">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="403163692.4050633" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="14444" magical="9860" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="9532" magical="4180" />
+			<speed>
+				<walk ground="95" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+		</skillList>
+		<collision>
+			<radius normal="46.2" />
+			<height normal="139.8" />
+		</collision>
+	</npc>
+	<npc id="19728" level="92" type="Monster" name="Warrior of Gloom" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<acquire exp="118323" sp="1182" attributeExp="1840" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="169011.161815939" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="150" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="13" />
+			<height normal="41" />
+		</collision>
+	</npc>
+	<npc id="19729" level="92" type="Monster" name="Knight of Gloom" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<acquire exp="71586" sp="714" attributeExp="1840" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="204503.16455696203" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="150" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="13" />
+			<height normal="41" />
+		</collision>
+	</npc>
+	<npc id="19730" level="92" type="Monster" name="Sniper of Gloom" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="15302" /> <!-- Transparent Bow (NPC) - Not Available -->
+		<acquire exp="71586" sp="714" attributeExp="1840" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="204503.16455696203" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+			<skill id="48589" level="6" /> <!-- AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="13" />
+			<height normal="41" />
+		</collision>
+	</npc>
+	<npc id="19731" level="85" type="RaidBoss" name="Core Slime" title="Cool Keeper">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ELEMENTAL</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="354627.450980392" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="7" /> <!-- Spirits -->
+		</skillList>
+		<collision>
+			<radius normal="51" />
+			<height normal="47.15" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="6660" min="1" max="1" chance="0.1" /> <!-- Queen Ant's Ring -->
+					<item id="6661" min="1" max="1" chance="0.1" /> <!-- Orfen's Earring -->
+					<item id="106060" min="1" max="1" chance="35" /> <!-- Doll Summon Coupon (Superior) - 1-time (Time-limited) -->
+					<item id="97415" min="10" max="10" chance="58.65" /> <!-- Red Lantern (Time-limited) - Sealed -->
+					<item id="96600" min="1" max="1" chance="0.05" /> <!-- Beleth's Ring -->
+					<item id="90992" min="1" max="1" chance="0.025" /> <!-- Antharas' Earring -->
+					<item id="90763" min="1" max="1" chance="0.075" /> <!-- Zaken's Earring -->
+					<item id="106062" min="1" max="1" chance="0.5" /> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) -->
+					<item id="49580" min="1" max="1" chance="0.05" /> <!-- Baium's Ring -->
+					<item id="106035" min="1" max="1" chance="0.35" /> <!-- Scroll: Enchant Rare Accessories (Time-limited) -->
+					<item id="98932" min="1" max="1" chance="0.05" /> <!-- Aztacan's Earring -->
+					<item id="106061" min="1" max="1" chance="5" /> <!-- Doll Summon Coupon (Rare) - 1-time (Time-limited) -->
+					<item id="91550" min="1" max="1" chance="0.05" /> <!-- Frintezza's Necklace -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19732" level="85" type="Monster" name="Binding Slime">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ELEMENTAL</race>
+		<sex>FEMALE</sex>
+		<acquire exp="22758" sp="225" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="30659.6211911" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="36" />
+				<run ground="39" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="7" /> <!-- Spirits -->
+		</skillList>
+		<collision>
+			<radius normal="30.6" />
+			<height normal="32.7" />
+		</collision>
+	</npc>
+	<npc id="19733" level="85" type="Monster" name="Centauros Fighter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="1416" sp="12" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="47096.88373005" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="38" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="39.5" />
+		</collision>
+	</npc>
+	<npc id="19734" level="85" type="Monster" name="Centauros Shooter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="38446" /> <!-- Monster Only: Centaur Throwing Blade - Not Available -->
+		<acquire exp="1416" sp="12" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="47096.88373005" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="40" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="34.5" />
+		</collision>
+	</npc>
+	<npc id="19735" level="85" type="RaidBoss" name="Giant Slime" title="Archlord of Cold">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ELEMENTAL</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2848101265.82278" hpRegen="10.2" mp="11290.8" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="48539" level="1" /> <!-- Will to Fight -->
+		</skillList>
+		<collision>
+			<radius normal="120" />
+			<height normal="115" />
+		</collision>
+	</npc>
+	<npc id="19736" level="85" type="Monster" name="Centauros Spearman" title="Christmas Mood Destroyer">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="3035721" sp="30357" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="8073751.49658" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="40" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="18" />
+			<height normal="57" />
+		</collision>
+	</npc>
+	<npc id="19737" level="85" type="Monster" name="Centauros Scout" title="Energy Thief">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="38427" /> <!-- Monster Only: Centaur Weapon - Not Available -->
+		<acquire exp="47790" sp="477" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="113032.52095212" hpRegen="10.2" mp="2364.81086311211" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="30" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="30" />
+		</collision>
+	</npc>
+	<npc id="19738" level="92" type="Monster" name="Agitator of Gloom">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="35561.1011843308" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="150" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+		</skillList>
+		<collision>
+			<radius normal="9" />
+			<height normal="25.8" />
+		</collision>
+	</npc>
+	<npc id="19739" level="88" type="Folk" name="Giran Holy Artifact">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="5333335.555555556" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+		</skillList>
+		<collision>
+			<radius normal="24" />
+			<height normal="97" />
+		</collision>
+	</npc>
+	<npc id="19740" level="85" type="RaidBoss" name="Mystic Pack">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2848101265.82278" hpRegen="10.2" mp="11290.8" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="1" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="19" /> <!-- Others -->
+			<skill id="48539" level="1" /> <!-- Will to Fight -->
+		</skillList>
+		<collision>
+			<radius normal="75" />
+			<height normal="74.5" />
+		</collision>
+	</npc>
+	<npc id="19741" level="85" type="RaidBoss" name="Ancient Book Collector" title="Magic Keeper">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="45569621.0704423" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+		<collision>
+			<radius normal="70" />
+			<height normal="109" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="106358" min="1" max="1" chance="20" /> <!-- Heroic Spelbook Cupon (Time-limited) - Sealed -->
+					<item id="100053" min="1" max="1" chance="10" /> <!-- Heroic Spellbook Coupon - Sealed -->
+					<item id="106357" min="1" max="1" chance="15" /> <!-- Herroic Spellbook Coupon (Time-limited) - Sealed -->
+					<item id="106360" min="1" max="1" chance="30" /> <!-- Heroik Spelbuk Coupon (Time-limited) - Sealed -->
+					<item id="106359" min="1" max="1" chance="25" /> <!-- Herroic Spellbuk Koupon (Time-limited) - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19742" level="85" type="RaidBoss" name="Ancient Book Collector" title="Magic Keeper">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ETC</race>
+		<sex>FEMALE</sex>
+		<acquire exp="8471760" sp="84717" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="683544.758283924" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+		<collision>
+			<radius normal="50" />
+			<height normal="77" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="0.02">
+					<item id="100053" min="1" max="1" chance="100" /> <!-- Heroic Spellbook Coupon - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19743" level="88" type="Monster" name="Kamen's Theologist" title="Kamen's Order">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="527556" sp="5274" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="155015.696220927" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="60" />
+				<run ground="130" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="10" />
+			<height normal="30" />
+		</collision>
+	</npc>
+	<npc id="19744" level="85" type="Monster" name="Red Lantern" title="Bearer of Valuable XP">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="44999901" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="949367.847983563" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="60" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+		</skillList>
+		<collision>
+			<radius normal="45" />
+			<height normal="61.5" />
+		</collision>
+	</npc>
+	<npc id="19745" level="85" type="RaidBoss" name="Slime" title="Luck Bringer">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ELEMENTAL</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="45569621.0704423" hpRegen="10.2" mp="2227.484" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="7" /> <!-- Spirits -->
+		</skillList>
+		<collision>
+			<radius normal="78" />
+			<height normal="73.7" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="94385" min="1" max="1" chance="0.1" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+					<item id="93258" min="1" max="1" chance="25" /> <!-- Cursed Scroll: Enchant Armor -->
+					<item id="94383" min="1" max="1" chance="0.9" /> <!-- Scroll: Enchant Rare Accessories -->
+					<item id="93256" min="1" max="1" chance="20" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="105672" min="1" max="1" chance="9" /> <!-- Doll Summon Coupon (Rare) - 1-time (Time-limited) - Sealed -->
+					<item id="93255" min="1" max="1" chance="20" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93257" min="1" max="1" chance="25" /> <!-- Cursed Scroll: Enchant Weapon -->
+				</group>
+				<group chance="100">
+					<item id="106351" min="1" max="1" chance="100" /> <!-- Lucky Package: Spirit Ore (500-10,000 pcs.) (Time-limited) - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19746" level="85" type="RaidBoss" name="Large Slime" title="Golden Crystal Bearer">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ELEMENTAL</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2848101265.82278" hpRegen="10.2" mp="11290.8" mpRegen="3.6" />
+			<attack physical="8905.0086" magical="6080.96658" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3992.40732" magical="2921.47044" />
+			<speed>
+				<walk ground="60" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="48539" level="1" /> <!-- Will to Fight -->
+		</skillList>
+		<collision>
+			<radius normal="126" />
+			<height normal="120.9" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="10">
+					<item id="102336" min="1" max="1" chance="15" /> <!-- Lucky Package: +5 ~ +7 Special Armor Coupon (Time-limited) - Sealed -->
+					<item id="101962" min="1" max="1" chance="15" /> <!-- Lucky Package: +5 ~ +7 Boss Weapon Coupon (Sealed) (Time-limited) - Sealed -->
+					<item id="103940" min="1" max="1" chance="60" /> <!-- Enchant Scroll (Time-limited) - Sealed -->
+					<item id="105995" min="1" max="1" chance="10" /> <!-- Rare Armor Pack (Time-limited) - Sealed -->
+				</group>
+				<group chance="100">
+					<item id="103403" min="1" max="1" chance="15" /> <!-- Scroll of Blessing - Special -->
+					<item id="97442" min="1" max="1" chance="15" /> <!-- Blessed Augmenting Stone: Accessory -->
+					<item id="97439" min="1" max="1" chance="15" /> <!-- Blessed Augmenting Stone: Weapon -->
+					<item id="97338" min="1" max="1" chance="15" /> <!-- Scroll of Blessing - Armor -->
+					<item id="97789" min="1" max="1" chance="10" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+					<item id="94184" min="1" max="1" chance="15" /> <!-- Scroll of Blessing - Weapon -->
+					<item id="97440" min="1" max="1" chance="15" /> <!-- Blessed Augmenting Stone: Armor -->
+				</group>
+				<group chance="100">
+					<item id="104147" min="50" max="50" chance="100" /> <!-- Master's Collection Mark Coupon - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19747" level="85" type="Monster" name="Guardsman" title="Giran">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CASTLE_GUARD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="94" /> <!-- Bec de Corbin -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="471751.764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="7" />
+			<height normal="24" />
+		</collision>
+	</npc>
+	<npc id="19748" level="85" type="Monster" name="Protector" title="Giran">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CASTLE_GUARD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="276" /> <!-- Elven Bow -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="471751.764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="23.5" />
+		</collision>
+	</npc>
+	<npc id="19749" level="85" type="Monster" name="Troop Wizard" title="Giran">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CASTLE_GUARD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="193" /> <!-- Stick of Faith -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="471751.764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="23" />
+		</collision>
+	</npc>
+	<npc id="19750" level="85" type="Monster" name="Troop Knight" title="Giran">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CASTLE_GUARD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="76" lhand="2497" /> <!-- Sword of Delusion / Full Plate Shield -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="471751.764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="7" />
+			<height normal="24" />
+		</collision>
+	</npc>
+	<npc id="19751" level="85" type="Monster" name="Protector" title="Giran">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CASTLE_GUARD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="93" /> <!-- Winged Spear -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="471751.764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="23.5" />
+		</collision>
+	</npc>
+	<npc id="19752" level="85" type="Monster" name="Protector" title="Giran">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CASTLE_GUARD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="2499" /> <!-- Elven Long Sword -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="471751.764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="23.5" />
+		</collision>
+	</npc>
+	<npc id="19753" level="85" type="Monster" name="Troop Wizard" title="Giran">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CASTLE_GUARD</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="471751.764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="22" /> <!-- Defending Army -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="8" />
+			<height normal="23.5" />
+		</collision>
+	</npc>
+	<npc id="19754" level="91" type="Monster" name="Lionel Hunter's Banner">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="996970.116271041" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="80" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="120" />
+		</collision>
+	</npc>
+	<npc id="19755" level="91" type="Monster" name="Herphah's Banner">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="996970.116271041" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="80" />
+				<run ground="1" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="4408" level="16" /> <!-- HP Increase (8x) -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="120" />
+		</collision>
+	</npc>
+	<npc id="19756" level="85" type="Monster" name="Garden Warrior">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="13005" sp="129" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="397638.238123076" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="45" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="10" />
+			<height normal="27" />
+		</collision>
+	</npc>
+	<npc id="19757" level="85" type="Monster" name="Garden Fighter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="13005" sp="129" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="397638.238123076" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="35" />
+			<height normal="46.5" />
+		</collision>
+	</npc>
+	<npc id="19758" level="85" type="Monster" name="Garden Hunter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ELEMENTAL</race>
+		<sex>FEMALE</sex>
+		<acquire exp="13005" sp="129" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="397638.238123076" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="39" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="14.4" />
+			<height normal="51" />
+		</collision>
+	</npc>
+	<npc id="19759" level="88" type="Monster" name="Veridia" title="Messenger">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="6969600" sp="69696" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="18987341.7744051" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="45" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="45" />
+			<height normal="70.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="106613" min="300" max="300" chance="100" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19760" level="88" type="Monster" name="Lillien" title="Elite Messenger">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="16262400" sp="162624" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="23734177.2180064" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="30" />
+			<height normal="67.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="106613" min="600" max="600" chance="100" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19761" level="88" type="Monster" name="Eluna" title="Flower Petal Queen">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="46464000" sp="464640" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="28481012.6616076" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="40" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="37.7" />
+			<height normal="101" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="100">
+					<item id="106613" min="1000" max="1000" chance="100" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="19762" level="85" type="Monster" name="Garden Warrior">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="13005" sp="129" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="238582.942873846" hpRegen="10.2" mp="1662.12" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="45" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="10" />
+			<height normal="27" />
+		</collision>
+	</npc>
+	<npc id="19763" level="85" type="Monster" name="Garden Fighter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="13005" sp="129" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="238582.942873846" hpRegen="10.2" mp="1662.12" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="50" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="35" />
+			<height normal="46.5" />
+		</collision>
+	</npc>
+	<npc id="19764" level="85" type="Monster" name="Garden Hunter">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>ELEMENTAL</race>
+		<sex>FEMALE</sex>
+		<acquire exp="13005" sp="129" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="238582.942873846" hpRegen="10.2" mp="1662.12" mpRegen="3.6" />
+			<attack physical="2226.2521499701" magical="1520.24164482038" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="998.10183" magical="730.36761" />
+			<speed>
+				<walk ground="39" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="7" /> <!-- Spirits -->
+			<skill id="5620" level="1" /> <!-- Melee Attack Vulnerability -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="14.4" />
+			<height normal="51" />
+		</collision>
+	</npc>
+	<npc id="19765" level="88" type="Monster" name="Veridia" title="Messenger">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="6969600" sp="69696" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="16147502.99316" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="45" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="45" />
+			<height normal="70.5" />
+		</collision>
+	</npc>
+	<npc id="19766" level="88" type="Monster" name="Lillien" title="Elite Messenger">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="16262400" sp="162624" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="24221254.48974" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="30" />
+			<height normal="67.5" />
+		</collision>
+	</npc>
+	<npc id="19767" level="88" type="Monster" name="Eluna" title="Flower Petal Queen">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>PLANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="46464000" sp="464640" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="32295005.98632" hpRegen="10.2" mp="2928.25" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="40" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- Plants -->
+			<skill id="48589" level="10" /> <!-- Superior AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="37.7" />
+			<height normal="101" />
+		</collision>
+	</npc>
+	<npc id="19781" level="75" type="Monster" name="Antharas">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DRAGON</race>
+		<sex>MALE</sex>
+		<stats str="164" int="188" dex="55" wit="78" con="111" men="149">
+			<vitals hp="2823.47946968528" hpRegen="8.5" mp="1507.8" mpRegen="3" />
+			<attack physical="794.70901" magical="542.68324" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="319.24623" magical="233.61053" evasion="14" />
+			<speed>
+				<walk ground="50" />
+				<run ground="186" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="230" magical="230" />
+		</stats>
+		<status attackable="true" noSleepMode="true" targetable="false" />
+		<collision>
+			<radius normal="300" />
+			<height normal="300" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="10" /> <!-- Dragons -->
+			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4410" level="11" /> <!-- Average Damage Dealer -->
+			<skill id="4411" level="11" /> <!-- Average M. Atk. -->
+			<skill id="4412" level="11" /> <!-- Average P. Def. -->
+			<skill id="4413" level="11" /> <!-- Average M. Def. -->
+			<skill id="4414" level="2" /> <!-- Standard Type -->
+			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+		</skillList>
+	</npc>
+	<npc id="19782" level="75" type="Monster" name="Baium">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<stats str="164" int="188" dex="55" wit="78" con="111" men="149">
+			<vitals hp="2823.47946968528" hpRegen="8.5" mp="1507.8" mpRegen="3" />
+			<attack physical="794.70901" magical="542.68324" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="319.24623" magical="233.61053" evasion="14" />
+			<speed>
+				<walk ground="80" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="230" magical="230" />
+		</stats>
+		<status attackable="true" noSleepMode="true" targetable="false" />
+		<collision>
+			<radius normal="65" />
+			<height normal="174" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4410" level="11" /> <!-- Average Damage Dealer -->
+			<skill id="4411" level="11" /> <!-- Average M. Atk. -->
+			<skill id="4412" level="11" /> <!-- Average P. Def. -->
+			<skill id="4413" level="11" /> <!-- Average M. Def. -->
+			<skill id="4414" level="2" /> <!-- Standard Type -->
+			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+		</skillList>
+	</npc>
+	<npc id="19783" level="75" type="Monster" name="Zaken">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<stats str="164" int="188" dex="55" wit="78" con="111" men="149">
+			<vitals hp="2823.47946968528" hpRegen="8.5" mp="1507.8" mpRegen="3" />
+			<attack physical="794.70901" magical="542.68324" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="319.24623" magical="233.61053" evasion="14" />
+			<speed>
+				<walk ground="42" />
+				<run ground="170" />
+			</speed>
+			<hitTime>590</hitTime>
+			<abnormalResist physical="230" magical="230" />
+		</stats>
+		<status attackable="true" targetable="false" />
+		<collision>
+			<radius normal="16" />
+			<height normal="32" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4410" level="11" /> <!-- Average Damage Dealer -->
+			<skill id="4411" level="11" /> <!-- Average M. Atk. -->
+			<skill id="4412" level="11" /> <!-- Average P. Def. -->
+			<skill id="4413" level="11" /> <!-- Average M. Def. -->
+			<skill id="4414" level="2" /> <!-- Standard Type -->
+			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+		</skillList>
+	</npc>
+	<npc id="19784" level="75" type="Monster" name="Queen Ant">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>BUG</race>
+		<sex>FEMALE</sex>
+		<stats str="164" int="188" dex="55" wit="78" con="111" men="149">
+			<vitals hp="2823.47946968528" hpRegen="8.5" mp="1507.8" mpRegen="3" />
+			<attack physical="794.70901" magical="542.68324" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="319.24623" magical="233.61053" evasion="14" />
+			<speed>
+				<walk ground="80" />
+				<run ground="130" />
+			</speed>
+			<hitTime>370</hitTime>
+			<abnormalResist physical="230" magical="230" />
+		</stats>
+		<status attackable="true" noSleepMode="true" targetable="false" />
+		<collision>
+			<radius normal="45" />
+			<height normal="53" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="12" /> <!-- Insects -->
+			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4410" level="11" /> <!-- Average Damage Dealer -->
+			<skill id="4411" level="11" /> <!-- Average M. Atk. -->
+			<skill id="4412" level="11" /> <!-- Average P. Def. -->
+			<skill id="4413" level="11" /> <!-- Average M. Def. -->
+			<skill id="4414" level="2" /> <!-- Standard Type -->
+			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+		</skillList>
+	</npc>
+	<npc id="19785" level="75" type="Monster" name="Orfen">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>FAIRY</race>
+		<sex>FEMALE</sex>
+		<stats str="164" int="188" dex="55" wit="78" con="111" men="149">
+			<vitals hp="2823.47946968528" hpRegen="8.5" mp="1507.8" mpRegen="3" />
+			<attack physical="794.70901" magical="542.68324" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="319.24623" magical="233.61053" evasion="14" />
+			<speed>
+				<walk ground="60" />
+				<run ground="190" />
+			</speed>
+			<hitTime>710</hitTime>
+			<abnormalResist physical="230" magical="230" />
+		</stats>
+		<status attackable="true" noSleepMode="true" targetable="false" />
+		<collision>
+			<radius normal="35" />
+			<height normal="143" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="13" /> <!-- Fairies -->
+			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4410" level="11" /> <!-- Average Damage Dealer -->
+			<skill id="4411" level="11" /> <!-- Average M. Atk. -->
+			<skill id="4412" level="11" /> <!-- Average P. Def. -->
+			<skill id="4413" level="11" /> <!-- Average M. Def. -->
+			<skill id="4414" level="2" /> <!-- Standard Type -->
+			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+		</skillList>
+	</npc>
+	<npc id="19786" level="75" type="Monster" name="Core">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CONSTRUCT</race>
+		<sex>MALE</sex>
+		<stats str="164" int="188" dex="55" wit="78" con="111" men="149">
+			<vitals hp="2823.47946968528" hpRegen="8.5" mp="1507.8" mpRegen="3" />
+			<attack physical="794.70901" magical="542.68324" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="319.24623" magical="233.61053" evasion="14" />
+			<speed>
+				<walk ground="50" />
+				<run ground="100" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="230" magical="230" />
+		</stats>
+		<status attackable="true" targetable="false" />
+		<collision>
+			<radius normal="140" />
+			<height normal="75" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4410" level="11" /> <!-- Average Damage Dealer -->
+			<skill id="4411" level="11" /> <!-- Average M. Atk. -->
+			<skill id="4412" level="11" /> <!-- Average P. Def. -->
+			<skill id="4413" level="11" /> <!-- Average M. Def. -->
+			<skill id="4414" level="2" /> <!-- Standard Type -->
+			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+		</skillList>
+	</npc>
+	<npc id="19787" level="75" type="Folk" name="">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>CONSTRUCT</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="27" men="20">
+			<vitals hp="2823" hpRegen="8.5" mp="1507.8" mpRegen="3" />
+			<attack physical="794.70901" magical="542.68324" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="319.24623" magical="233.61053" evasion="14" />
+			<speed>
+				<walk ground="1" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="0" magical="0" />
+		</stats>
+		<status attackable="false" undying="true" targetable="false" showName="false" />
+		<collision>
+			<radius normal="0.1" />
+			<height normal="0.1" />
+		</collision>
+		<skillList>
+			<skill id="4416" level="2" /> <!-- Magical Creatures -->
+			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+			<skill id="4409" level="1" /> <!-- MP Increase (1x) -->
+			<skill id="4410" level="11" /> <!-- Average Damage Dealer -->
+			<skill id="4411" level="11" /> <!-- Average M. Atk. -->
+			<skill id="4412" level="11" /> <!-- Average P. Def. -->
+			<skill id="4413" level="11" /> <!-- Average M. Def. -->
+			<skill id="4414" level="2" /> <!-- Standard Type -->
+			<skill id="4415" level="3" /> <!-- One-handed Sword -->
+			<skill id="4045" level="1" /> <!-- Boss Neutralization Resistance -->
+		</skillList>
+	</npc>
+</list>

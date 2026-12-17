@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Transcendent Crystals -->
+	<item>
+		<ingredient id="106310" count="1" /> <!-- Transcendent Crystal (Time-limited) - Sealed -->
+		<production id="94780" count="10" /> <!-- Growth Rune Fragment - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106310" count="1" /> <!-- Transcendent Crystal (Time-limited) - Sealed -->
+		<production id="103751" count="2" /> <!-- XP Growth Scroll (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106310" count="1" /> <!-- Transcendent Crystal (Time-limited) - Sealed -->
+		<production id="103755" count="1" /> <!-- Einhasad's Scroll of Blessing (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106310" count="1" /> <!-- Transcendent Crystal (Time-limited) - Sealed -->
+		<production id="104177" count="1" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+	</item>
+</list>

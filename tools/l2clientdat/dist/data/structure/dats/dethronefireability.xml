@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UBYTE" />
+		<for name="ability" size="#data" hidden="false">
+			<node name="name" reader="ASCF" />
+			<node name="val1" reader="UINT" />
+			<node name="val2" reader="UINT" />
+			<node name="cost_cnt" reader="CNTR" />
+			<for name="cost" size="#cost_cnt">
+				<node name="item_id" reader="UINT" />
+				<node name="count" reader="UINT" />
+			</for>
+			<node name="max_level" reader="UINT" />
+		</for>
+	</file>
+</list>
+

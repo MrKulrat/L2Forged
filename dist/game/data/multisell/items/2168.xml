@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Valakas' Cards -->
+	<item>
+		<ingredient id="105969" count="1" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<production id="105693" count="4" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="1" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="50" /> <!-- Giran Seal -->
+		<production id="98040" count="1" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="1" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="2500" /> <!-- Giran Seal -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="2" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="1750" /> <!-- Giran Seal -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="3" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="1000" /> <!-- Giran Seal -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="4" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="800" /> <!-- Giran Seal -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="5" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="700" /> <!-- Giran Seal -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="6" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="500" /> <!-- Giran Seal -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="7" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="250" /> <!-- Giran Seal -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105969" count="8" /> <!-- Valakas Card (Time-limited) - Sealed -->
+		<production id="105974" count="1" /> <!-- +9 Prestigious Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+</list>

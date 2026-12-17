@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1048300" toLevel="1" name="Legate's Power">
+		<!-- DEX +1. WIT +1. CON +1. MEN +1. HP Recovery Potions' Effect +10 -->
+		<icon>icon.s_commander_power</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>14400</abnormalTime>
+		<affectObject>FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<hitTime>1000</hitTime>
+		<isMagic>4</isMagic>
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>DEX</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>WIT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>CON</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>MEN</stat>
+			</effect>
+			<effect name="AdditionalPotionHp">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048301" toLevel="2" name="Enhancement Lv. 2">
+		<icon>icon.skill10274</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<effectPoint>100</effectPoint>
+		<hitTime>1000</hitTime>
+	</skill>
+	<skill id="1048302" toLevel="1" name="Dark Fear">
+		<!-- In Fear. -->
+		<icon>icon.skill11055</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>10</abnormalTime>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<effectPoint>-240</effectPoint>
+		<hitTime>2000</hitTime>
+		<isDebuff>true</isDebuff>
+		<trait>DERANGEMENT</trait>
+		<effects>
+			<effect name="Fear" />
+		</effects>
+	</skill>
+	<skill id="1048303" toLevel="5" name="Shiny Bee's Mysterious Energy">
+		<!-- Level 1: Acquired XP/ SP +200%. Speed +50 -->
+		<!-- Level 2: Acquired XP/ SP +400%. Speed +50 -->
+		<!-- Level 3: Acquired XP/ SP +600%. Speed +50 -->
+		<!-- Level 4: Acquired XP/ SP +800%. Speed +50 -->
+		<!-- Level 5: Acquired XP/ SP +1000%. Speed +50 -->
+		<icon>icon.s_ability_b_exp_sp_up</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>4</isMagic>
+		<effects>
+			<effect name="ExpModify">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">400</value>
+					<value level="3">600</value>
+					<value level="4">800</value>
+					<value level="5">1000</value>
+				</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">400</value>
+					<value level="3">600</value>
+					<value level="4">800</value>
+					<value level="5">1000</value>
+				</amount>
+			</effect>
+			<effect name="Speed">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048304" toLevel="4" name="XP Blessing Lv. 1">
+		<!-- Level 1: Acquired XP/ SP +100%. Speed +50 -->
+		<!-- Level 2: Acquired XP/ SP +300%. Speed +50 -->
+		<!-- Level 3: Acquired XP/ SP +500%. Speed +50 -->
+		<!-- Level 4: Acquired XP/ SP +1000%. Speed +50 -->
+		<icon>Icon.skill_i.s_ab_t4_exp_sp1</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>4</isMagic>
+		<effects>
+			<effect name="ExpModify">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">300</value>
+					<value level="3">500</value>
+					<value level="4">1000</value>
+				</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">300</value>
+					<value level="3">500</value>
+					<value level="4">1000</value>
+				</amount>
+			</effect>
+			<effect name="Speed">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048305" toLevel="1" name="Seal of Ruler">
+		<!-- Puts a seal imbued with the power of ancient ruler defending the castle. -->
+		<icon>icon.skill0246</icon>
+		<operateType>A1</operateType>
+		<targetType>TARGET</targetType>
+		<castRange>150</castRange>
+		<hitTime>15000</hitTime>
+		<isDebuff>true</isDebuff>
+		<reuseDelay>30000</reuseDelay>
+	</skill>
+	<skill id="1048306" toLevel="1" name="Successful Seal of Ruler">
+		<!-- Successful Sealing -->
+		<operateType>A1</operateType>
+		<targetType>TARGET</targetType>
+		<castRange>900</castRange>
+		<effectPoint>-500</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+	<skill id="1048307" toLevel="2" name="Legion's Blessing">
+		<!-- Level 1: Spirit Ore consumption -50%. Buffs/ debuffs remain after death. -->
+		<!-- Level 2: Spirit Ore consumption -50%. Buffs/ debuffs remain after death. Additional bonus effects are applied. -->
+		<icon>
+			<value level="1">icon.noblessskill1323</value>
+			<value level="2">icon.skill1323</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>TARGET</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<stayAfterDeath>true</stayAfterDeath>
+	</skill>
+	<skill id="1048308" toLevel="1" name="Legion's Curse">
+		<!-- Spirit Ore consumption -50%. Buffs/ debuffs remain after death. Kain's Mark prevents you from fighting for the Fortress. -->
+		<icon>icon.noblessskill1323</icon>
+		<operateType>A2</operateType>
+		<targetType>TARGET</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<stayAfterDeath>true</stayAfterDeath>
+	</skill>
+	<skill id="1048309" toLevel="1" name="Storm Sting">
+		<!-- Rush -->
+		<icon>icon.skill1555</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>2000</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>500</hitTime>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>1048310</skillId> <!-- Storm Sting -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1048311</skillId> <!-- Storm Sting -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048310" toLevel="1" name="Storm Sting">
+		<!-- Damage from a rush skill. -->
+		<icon>icon.skill1555</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-1000</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048311" toLevel="1" name="Storm Sting">
+		<!-- Anomalies from a rush skill. -->
+		<icon>icon.skill1555</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>1</abnormalTime>
+		<effectPoint>-1000</effectPoint>
+		<isDebuff>true</isDebuff>
+	</skill>
+	<skill id="1048312" toLevel="1" name="Storm Shower">
+		<!-- A strong gust of wind knocks everybody down. -->
+		<icon>icon.skill1395</icon>
+		<operateType>A1</operateType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>1000</hitTime>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1048313</skillId> <!-- Storm Shower -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048313" toLevel="1" name="Storm Shower">
+		<!-- You are knocked down. -->
+		<icon>icon.skill1395</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>KNOCKDOWN</abnormalType>
+		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
+		<effectPoint>-1000</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>KNOCKBACK</trait>
+		<effects>
+			<effect name="KnockBack">
+				<distance>0</distance>
+				<speed>400</speed>
+				<knockDown>true</knockDown>
+			</effect>
+			<effect name="BlockActions" />
+		</effects>
+	</skill>
+	<skill id="1048314" toLevel="1" name="Storm Chaos">
+		<!-- Fear in a large area. -->
+		<icon>icon.s_tempest_chaos</icon>
+		<operateType>A1</operateType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>600</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>15000</hitTime>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>1048315</skillId> <!-- Storm Chaos -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1048316</skillId> <!-- Storm Chaos -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048315" toLevel="1" name="Storm Chaos">
+		<!-- Fear is consuming your soul. -->
+		<icon>icon.s_tempest_chaos</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>10</abnormalTime>
+		<effectPoint>-1000</effectPoint>
+		<trait>DERANGEMENT</trait>
+		<effects>
+			<effect name="Fear" />
+		</effects>
+	</skill>
+	<skill id="1048316" toLevel="1" name="Storm Chaos">
+		<!-- A mounting dread prevents you from moving. -->
+		<icon>icon.s_tempest_chaos</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>10</abnormalTime>
+		<effectPoint>-1000</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="BlockMove" />
+		</effects>
+	</skill>
+	<skill id="1048317" toLevel="1" name="Storm Tornado">
+		<!-- Storm Tornado -->
+		<icon>icon.skill30026</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>30</abnormalTime>
+		<isDebuff>true</isDebuff>
+	</skill>
+	<skill id="1048318" toLevel="1" name="Storm Tornado">
+		<!-- Wind Attack. -->
+		<icon>icon.skill30026</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>-1000</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048319" toLevel="2" name="Vicious Storm Strike">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectScope>FAN</affectScope>
+		<castRange>40</castRange>
+		<coolTime>800</coolTime>
+		<effectPoint>-100</effectPoint>
+		<fanRange>0;0;200;180</fanRange>
+		<hitTime>1000</hitTime>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048320" toLevel="2" name="Mass Vicious Storm Strike">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>300</affectRange>
+		<affectScope>SQUARE</affectScope>
+		<castRange>400</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-1000</effectPoint>
+		<fanRange>0;0;300;100</fanRange>
+		<hitTime>1000</hitTime>
+		<isMagic>6</isMagic>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+			<effect name="PhysicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048321" toLevel="2" name="Ranged Vicious Storm Strike">
+		<operateType>A1</operateType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<coolTime>800</coolTime>
+		<effectPoint>-300</effectPoint>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<effects>
+			<effect name="MagicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048322" toLevel="2" name="Long-distance Storm Shot">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectScope>FAN</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-100</effectPoint>
+		<fanRange>0;0;600;50</fanRange>
+		<hitTime>1500</hitTime>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>999</power>
+				<overHit>true</overHit>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1048323" toLevel="1" name="Enhancing Storm Effect">
+		<!-- Enhancing Storm Effect -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>10800</abnormalTime>
+		<effectPoint>100</effectPoint>
+	</skill>
+</list>

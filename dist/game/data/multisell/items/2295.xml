@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Spirit Ore -->
+	<item>
+		<ingredient id="100244" count="1" /> <!-- Armor Diagram (Time-limited) - Sealed -->
+		<production id="3031" count="500" /> <!-- Spirit Ore - Sealed -->
+	</item>
+</list>

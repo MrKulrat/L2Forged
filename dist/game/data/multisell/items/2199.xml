@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Winter Tickets -->
+	<item>
+		<ingredient id="106049" count="1540" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="98597" count="1" /> <!-- Package: Berserker's Sigil - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106049" count="1540" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="98598" count="1" /> <!-- Package: Berserker's Shield - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106049" count="3200" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="106046" count="1" /> <!-- Rare Armor Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106049" count="1400" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="106047" count="1" /> <!-- Armor of Protection Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106049" count="1400" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="106048" count="1" /> <!-- +7 Boss Weapon Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106049" count="140" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="103939" count="1" /> <!-- Enchant Scroll -->
+	</item>
+	<item>
+		<ingredient id="106049" count="21" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="101530" count="1" /> <!-- Greater Upgrade Stone -->
+	</item>
+	<item>
+		<ingredient id="106049" count="10" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="95803" count="1" /> <!-- Hardin's Soul Crystal Lv. 1 -->
+	</item>
+	<item>
+		<ingredient id="106049" count="2" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="95783" count="1" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+	</item>
+	<item>
+		<ingredient id="106049" count="1" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="96901" count="1" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
+	</item>
+	<item>
+		<ingredient id="106049" count="6" /> <!-- Winter Ticket (Time-limited) -->
+		<production id="104179" count="1" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+	</item>
+</list>

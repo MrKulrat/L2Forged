@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="oren29_2218_23" minZ="-5400" maxZ="-5100">
+				<node x="85980" y="10492" />
+				<node x="89420" y="11424" />
+				<node x="89652" y="13040" />
+				<node x="87664" y="14836" />
+				<node x="85692" y="13784" />
+			</territory>
+		</territories>
+		<npc id="20563" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Manashen Gargoyle -->
+		<npc id="20564" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Monster Eye -->
+		<npc id="20565" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Stone Golem -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren29_2218_24" minZ="-5384" maxZ="-5184">
+				<node x="82384" y="10104" />
+				<node x="86048" y="10428" />
+				<node x="85752" y="13548" />
+				<node x="82912" y="14192" />
+				<node x="80600" y="14016" />
+			</territory>
+		</territories>
+		<npc id="20563" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Manashen Gargoyle -->
+		<npc id="20564" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Monster Eye -->
+		<npc id="20565" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Stone Golem -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren29_2218_25" minZ="-5348" maxZ="-5148">
+				<node x="80608" y="14032" />
+				<node x="82848" y="14204" />
+				<node x="82836" y="17716" />
+				<node x="79636" y="16232" />
+			</territory>
+		</territories>
+		<npc id="20564" count="10" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Monster Eye -->
+		<npc id="20565" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Stone Golem -->
+		<npc id="20566" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Steel Golem -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren29_2218_26" minZ="-5356" maxZ="-5156">
+				<node x="79664" y="16248" />
+				<node x="85768" y="19076" />
+				<node x="81972" y="22128" />
+				<node x="79012" y="18196" />
+			</territory>
+		</territories>
+		<npc id="20566" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Steel Golem -->
+		<npc id="20567" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Gargoyle -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren29_2218_27" minZ="-5360" maxZ="-5160">
+				<node x="87492" y="18724" />
+				<node x="88196" y="21964" />
+				<node x="85752" y="22296" />
+				<node x="81996" y="22184" />
+				<node x="85816" y="19128" />
+			</territory>
+		</territories>
+		<npc id="20565" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Stone Golem -->
+		<npc id="20567" count="15" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Gargoyle -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren29_2218_28" minZ="-5368" maxZ="-5068">
+				<node x="87980" y="17520" />
+				<node x="90184" y="18284" />
+				<node x="89864" y="20844" />
+				<node x="88228" y="21936" />
+				<node x="87536" y="18752" />
+			</territory>
+		</territories>
+		<npc id="20564" count="10" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Monster Eye -->
+		<npc id="20565" count="10" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Stone Golem -->
+		<npc id="20567" count="10" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Gargoyle -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren29_2218_29" minZ="-5436" maxZ="-5236">
+				<node x="91192" y="14192" />
+				<node x="91420" y="16760" />
+				<node x="90212" y="18308" />
+				<node x="88008" y="17488" />
+				<node x="87660" y="14836" />
+				<node x="89680" y="13016" />
+			</territory>
+		</territories>
+		<npc id="20564" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Monster Eye -->
+		<npc id="20565" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Stone Golem -->
+		<npc id="20566" count="13" respawnTime="3sec" respawnRandom="5sec" /> <!-- Reinforced Steel Golem -->
+	</spawn>
+	<spawn name="IvoryTower">
+		<group>
+			<npc id="34199" x="86894" y="15046" z="-3512" heading="12415" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34199" x="87012" y="15042" z="-3512" heading="13270" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34199" x="87136" y="15021" z="-3512" heading="12806" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34199" x="87237" y="14955" z="-3512" heading="10013" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34186" x="87536" y="14913" z="-3512" heading="27616" respawnTime="60sec" /> <!-- Karen - Magister -->
+			<npc id="34199" x="87336" y="15134" z="-3512" heading="45796" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34199" x="87239" y="15197" z="-3512" heading="39479" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34199" x="87093" y="15374" z="-3512" heading="38459" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34199" x="87156" y="15275" z="-3512" heading="41257" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="87087" y="16963" z="-3512" heading="24575" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="87158" y="17076" z="-3512" heading="22210" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="87247" y="17162" z="-3512" heading="29025" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="87380" y="17246" z="-3512" heading="21494" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="86890" y="17312" z="-3512" heading="56189" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="86998" y="17331" z="-3512" heading="55285" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="87130" y="17355" z="-3512" heading="51959" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34198" x="87278" y="17416" z="-3512" heading="53576" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34187" x="87405" y="17373" z="-3512" heading="38643" respawnTime="60sec" /> <!-- Berkh - Magister -->
+			<npc id="34197" x="83777" y="17310" z="-3512" heading="51210" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34197" x="83647" y="17322" z="-3512" heading="43678" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34197" x="83524" y="17345" z="-3512" heading="45247" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34197" x="83405" y="17412" z="-3512" heading="45676" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34197" x="83321" y="17228" z="-3512" heading="16383" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34197" x="83428" y="17167" z="-3512" heading="8886" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34197" x="83515" y="17094" z="-3512" heading="9059" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34197" x="83573" y="16982" z="-3512" heading="7718" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34188" x="83244" y="17386" z="-3512" heading="58641" respawnTime="60sec" /> <!-- Ferr - Magister -->
+			<npc id="34200" x="83685" y="15455" z="-3512" heading="59709" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34200" x="83567" y="15313" z="-3512" heading="55111" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34200" x="83427" y="15220" z="-3512" heading="51432" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34200" x="83386" y="14947" z="-3512" heading="17864" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34200" x="83701" y="15051" z="-3512" heading="15466" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34200" x="83273" y="15119" z="-3512" heading="50191" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34200" x="83877" y="15101" z="-3512" heading="17403" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34200" x="83527" y="15005" z="-3512" heading="18106" respawnTime="60sec" /> <!-- Elite Wizard -->
+			<npc id="34189" x="83192" y="14946" z="-3512" heading="5781" respawnTime="60sec" /> <!-- Kakhoot - Master -->
+			<npc id="31605" x="85686" y="16395" z="-2808" heading="38000" respawnTime="60sec" /> <!-- Kinsley - Head Summoner -->
+			<npc id="31585" x="85650" y="16380" z="-2288" heading="38795" respawnTime="60sec" /> <!-- Sparky the Cat - Keats Servitor -->
+		</group>
+	</spawn>
+</list>

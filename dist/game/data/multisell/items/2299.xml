@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +7 ~ +9 Head Accessories -->
+	<item>
+		<ingredient id="106589" count="1" /> <!-- +7 ~ +9 Head Accessory Coupon (Time-limited) - Sealed -->
+		<production id="106486" count="1" /> <!-- +7 Head Accessory Coupon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106589" count="1" /> <!-- +7 ~ +9 Head Accessory Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="106484" count="1" /> <!-- +8 ~ +9 Head Accessory Pack Coupon (Time-limited) - Sealed -->
+	</item>
+</list>

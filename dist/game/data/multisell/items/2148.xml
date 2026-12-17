@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Agathion Dragon Egg/ Einhasad's Pendant -->
+	<item>
+		<ingredient id="105812" count="1" /> <!-- Coupon: Einhasad's Pendant/ Agathion Dragon Egg (Time-limited) - Sealed -->
+		<production id="105813" count="1" /> <!-- Holiday Package: Agathion Dragon Egg (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105812" count="1" /> <!-- Coupon: Einhasad's Pendant/ Agathion Dragon Egg (Time-limited) - Sealed -->
+		<production id="105814" count="1" /> <!-- Holiday Package: Einhasad's Pendant (Time-limited) - Sealed -->
+	</item>
+</list>

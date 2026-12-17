@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Spirit Ore -->
+	<item>
+		<ingredient id="106350" count="1" /> <!-- Seasonal Spirit Ore Coupon - Sealed -->
+		<production id="3031" count="16000" /> <!-- Spirit Ore - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106350" count="1" /> <!-- Seasonal Spirit Ore Coupon - Sealed -->
+		<ingredient id="57" count="8000000" /> <!-- Adena -->
+		<production id="3031" count="50000" /> <!-- Spirit Ore - Sealed -->
+	</item>
+</list>

@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_01" minZ="-6172" maxZ="-5972">
+				<node x="14069" y="-81535" />
+				<node x="15195" y="-81533" />
+				<node x="15194" y="-80394" />
+				<node x="14068" y="-80380" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_02" minZ="-6164" maxZ="-5964">
+				<node x="19776" y="-81544" />
+				<node x="20911" y="-81539" />
+				<node x="20918" y="-80386" />
+				<node x="19778" y="-80318" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_03" minZ="-6177" maxZ="-5977">
+				<node x="17552" y="-80336" />
+				<node x="18696" y="-80341" />
+				<node x="18693" y="-79206" />
+				<node x="17556" y="-79205" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21945" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+		<npc id="21946" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Gunhilde - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_04" minZ="-6023" maxZ="-5823">
+				<node x="15120" y="-78554" />
+				<node x="16246" y="-78555" />
+				<node x="16239" y="-77407" />
+				<node x="15116" y="-77382" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21944" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_05" minZ="-6339" maxZ="-6139">
+				<node x="16969" y="-78537" />
+				<node x="18095" y="-78547" />
+				<node x="18112" y="-77393" />
+				<node x="16969" y="-77386" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+		<npc id="21946" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Gunhilde - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_06" minZ="-6336" maxZ="-6136">
+				<node x="18738" y="-78545" />
+				<node x="19863" y="-78545" />
+				<node x="19865" y="-77410" />
+				<node x="18739" y="-77403" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21945" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_07" minZ="-6021" maxZ="-5821">
+				<node x="15282" y="-76349" />
+				<node x="16437" y="-76354" />
+				<node x="16444" y="-75204" />
+				<node x="15281" y="-75207" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21944" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_08" minZ="-6325" maxZ="-6125">
+				<node x="18764" y="-76361" />
+				<node x="19894" y="-76363" />
+				<node x="19908" y="-75216" />
+				<node x="18766" y="-75203" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21944" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_09" minZ="-6341" maxZ="-6141">
+				<node x="20645" y="-75936" />
+				<node x="21786" y="-75904" />
+				<node x="21791" y="-74779" />
+				<node x="20650" y="-74776" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="2" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="3" respawnTime="35sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="35sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_a01" minZ="-6204" maxZ="-6004">
+				<node x="16546" y="-83975" />
+				<node x="17280" y="-83976" />
+				<node x="17305" y="-81359" />
+				<node x="16569" y="-81360" />
+			</territory>
+		</territories>
+		<npc id="21940" count="2" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+		<npc id="21944" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+		<npc id="21946" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Gunhilde - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_a02" minZ="-6202" maxZ="-6002">
+				<node x="17691" y="-83966" />
+				<node x="18449" y="-83968" />
+				<node x="18439" y="-81366" />
+				<node x="17729" y="-81366" />
+			</territory>
+		</territories>
+		<npc id="21940" count="4" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="2" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21944" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_b01" minZ="-6007" maxZ="-5807">
+				<node x="11437" y="-78403" />
+				<node x="14124" y="-78410" />
+				<node x="14095" y="-77691" />
+				<node x="11444" y="-77688" />
+			</territory>
+		</territories>
+		<npc id="21940" count="2" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="2" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+		<npc id="21944" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+		<npc id="21946" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Gunhilde - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_b02" minZ="-6040" maxZ="-5840">
+				<node x="11413" y="-79550" />
+				<node x="14113" y="-79529" />
+				<node x="14116" y="-78803" />
+				<node x="11434" y="-78812" />
+			</territory>
+		</territories>
+		<npc id="21940" count="4" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+		<npc id="21944" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_c01" minZ="-6341" maxZ="-6141">
+				<node x="20884" y="-79508" />
+				<node x="23467" y="-79516" />
+				<node x="23485" y="-78817" />
+				<node x="20881" y="-78794" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="2" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+		<npc id="21944" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+		<npc id="21946" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Gunhilde - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_c02" minZ="-6353" maxZ="-6153">
+				<node x="20888" y="-78411" />
+				<node x="23486" y="-78377" />
+				<node x="23488" y="-77693" />
+				<node x="20890" y="-77691" />
+			</territory>
+		</territories>
+		<npc id="21940" count="3" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Trooper -->
+		<npc id="21941" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shaman -->
+		<npc id="21942" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Pirate Shield Bearer -->
+		<npc id="21943" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Ryurik - Ancient Pirate -->
+		<npc id="21944" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Eric - Ancient Pirate -->
+		<npc id="21945" count="1" respawnTime="40sec" respawnRandom="5sec" /> <!-- Leif - Ancient Pirate -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_p01" minZ="-6335" maxZ="-6135">
+				<node x="18207" y="-76959" />
+				<node x="20842" y="-76969" />
+				<node x="20846" y="-76776" />
+				<node x="18209" y="-76785" />
+			</territory>
+		</territories>
+		<npc id="21939" count="4" respawnTime="30sec" respawnRandom="5sec" /> <!-- Pirate Janitor -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_p02" minZ="-6324" maxZ="-6124">
+				<node x="20303" y="-79954" />
+				<node x="20476" y="-79955" />
+				<node x="20477" y="-77104" />
+				<node x="20328" y="-77108" />
+			</territory>
+		</territories>
+		<npc id="21939" count="4" respawnTime="30sec" respawnRandom="5sec" /> <!-- Pirate Janitor -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_p03" minZ="-6329" maxZ="-5929">
+				<node x="19169" y="-81869" />
+				<node x="19330" y="-81859" />
+				<node x="19333" y="-79954" />
+				<node x="20100" y="-79960" />
+				<node x="20104" y="-79801" />
+				<node x="20104" y="-79801" />
+				<node x="19180" y="-79796" />
+			</territory>
+		</territories>
+		<npc id="21939" count="5" respawnTime="30sec" respawnRandom="5sec" /> <!-- Pirate Janitor -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_p04" minZ="-6184" maxZ="-5984">
+				<node x="15947" y="-80946" />
+				<node x="18998" y="-80936" />
+				<node x="19005" y="-80803" />
+				<node x="15942" y="-80798" />
+			</territory>
+		</territories>
+		<npc id="21939" count="6" respawnTime="30sec" respawnRandom="5sec" /> <!-- Pirate Janitor -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_p05" minZ="-6267" maxZ="-5867">
+				<node x="15646" y="-81894" />
+				<node x="15817" y="-81894" />
+				<node x="15795" y="-79808" />
+				<node x="14804" y="-79808" />
+				<node x="14809" y="-79971" />
+				<node x="14809" y="-79971" />
+				<node x="15658" y="-79977" />
+			</territory>
+		</territories>
+		<npc id="21939" count="5" respawnTime="30sec" respawnRandom="5sec" /> <!-- Pirate Janitor -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_p06" minZ="-6041" maxZ="-5841">
+				<node x="14495" y="-79971" />
+				<node x="14670" y="-79975" />
+				<node x="14657" y="-77083" />
+				<node x="14497" y="-77083" />
+			</territory>
+		</territories>
+		<npc id="21939" count="2" respawnTime="30sec" respawnRandom="5sec" /> <!-- Pirate Janitor -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden62_2015_p07" minZ="-6505" maxZ="-5905">
+				<node x="14237" y="-76956" />
+				<node x="16903" y="-76962" />
+				<node x="16912" y="-76807" />
+				<node x="14234" y="-76805" />
+			</territory>
+		</territories>
+		<npc id="21939" count="3" respawnTime="30sec" respawnRandom="5sec" /> <!-- Pirate Janitor -->
+	</spawn>
+	<spawn name="AncientPiratesTomb">
+		<group>
+			<npc id="21945" x="20698" y="-81141" z="-6105" heading="18637" respawnTime="60sec" /> <!-- Leif - Ancient Pirate -->
+			<npc id="21940" x="17356" y="-81817" z="-6139" heading="59528" respawnTime="60sec" /> <!-- Pirate Trooper -->
+			<npc id="21943" x="17687" y="-83669" z="-6139" heading="63296" respawnTime="60sec" /> <!-- Ryurik - Ancient Pirate -->
+			<npc id="21946" x="20984" y="-75007" z="-6265" heading="18184" respawnTime="60sec" /> <!-- Gunhilde - Ancient Pirate -->
+			<npc id="21944" x="19386" y="-77859" z="-6265" heading="9815" respawnTime="60sec" /> <!-- Eric - Ancient Pirate -->
+			<npc id="21944" x="14283" y="-81163" z="-6105" heading="36329" respawnTime="60sec" /> <!-- Eric - Ancient Pirate -->
+			<npc id="21946" x="15710" y="-75772" z="-5945" heading="11106" respawnTime="60sec" /> <!-- Gunhilde - Ancient Pirate -->
+		</group>
+	</spawn>
+</list>

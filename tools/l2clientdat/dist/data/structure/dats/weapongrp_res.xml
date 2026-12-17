@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="weapongrp_res" size="#data" hidden="false">
+			<node name="res_id" reader="USHORT" />
+			<node name="meshes_cnt" reader="UCHAR" />
+			<for name="meshes" size="#meshes_cnt">
+				<node name="mesh" reader="MAP_INT" />
+				<node name="unk" reader="UCHAR" />
+				<node name="val1" reader="FLOAT" />
+				<node name="val2" reader="FLOAT" />
+				<node name="val3" reader="FLOAT" />
+				<node name="val4" reader="FLOAT" />
+				<node name="val5" reader="FLOAT" />
+				<node name="val6" reader="FLOAT" />
+				<node name="val7" reader="FLOAT" />
+				<node name="val8" reader="FLOAT" />
+				<node name="val9" reader="FLOAT" />
+				<node name="val10" reader="FLOAT" />
+				<node name="val11" reader="FLOAT" />
+			</for>
+			<node name="textures_cnt" reader="UCHAR" />
+			<for name="textures" size="#textures_cnt">
+				<node name="texture" reader="MAP_INT" />
+			</for>
+		</for>
+	</file>
+</list>
+

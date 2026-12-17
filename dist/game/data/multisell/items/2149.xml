@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Transcendent Specimen's Special Coins -->
+	<item>
+		<ingredient id="105823" count="1" /> <!-- Transcendent Specimen's Special Coin (Time-limited) - Sealed -->
+		<ingredient id="57" count="10000" /> <!-- Adena -->
+		<production id="90907" count="10" /> <!-- Soulshot Ticket - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105823" count="1" /> <!-- Transcendent Specimen's Special Coin (Time-limited) - Sealed -->
+		<ingredient id="57" count="100000" /> <!-- Adena -->
+		<production id="92991" count="1" /> <!-- Einhasad's Scroll of Blessing - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105823" count="1" /> <!-- Transcendent Specimen's Special Coin (Time-limited) - Sealed -->
+		<ingredient id="57" count="100000" /> <!-- Adena -->
+		<production id="92478" count="10" /> <!-- Varnish -->
+	</item>
+	<item>
+		<ingredient id="105823" count="2" /> <!-- Transcendent Specimen's Special Coin (Time-limited) - Sealed -->
+		<ingredient id="57" count="3000000" /> <!-- Adena -->
+		<production id="105824" count="1" /> <!-- Transcendent Specimen's Treasure Chest - Sealed -->
+	</item>
+</list>

@@ -1,0 +1,2650 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="51400" toLevel="1" name="Purple Lantern - 2nd Place">
+		<icon>icon.etc_holy_grail_i01</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>2</isMagic>
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91669</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<effects>
+			<effect name="GiveExpAndSp">
+				<xp>300000</xp>
+				<sp>810</sp>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51401" toLevel="1" name="Blue Lantern - 3rd Place">
+		<icon>icon.etc_holy_grail_i02</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>2</isMagic>
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91670</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<effects>
+			<effect name="GiveExpAndSp">
+				<xp>100000</xp>
+				<sp>270</sp>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51402" toLevel="1" name="Green Lantern - 4th Place">
+		<icon>icon.etc_holy_grail_i03</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>2</isMagic>
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91671</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<effects>
+			<effect name="GiveExpAndSp">
+				<xp>50000</xp>
+				<sp>135</sp>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51403" toLevel="1" name="Fortune Pack: Adena">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<coolTime>500</coolTime>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>500</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91672</itemConsumeId> <!-- Adena Fortune Box -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<conditions>
+			<condition name="OpEncumbered">
+				<weightPercent>20</weightPercent>
+				<slotsPercent>10</slotsPercent>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="RestorationRandom">
+				<items>
+					<item chance="18.8">
+						<item id="57" count="50000" /> <!-- Adena -->
+					</item>
+					<item chance="18.8">
+						<item id="57" count="100000" /> <!-- Adena -->
+					</item>
+					<item chance="18.8">
+						<item id="57" count="200000" /> <!-- Adena -->
+					</item>
+					<item chance="18.8">
+						<item id="57" count="400000" /> <!-- Adena -->
+					</item>
+					<item chance="18.8">
+						<item id="57" count="800000" /> <!-- Adena -->
+					</item>
+					<item chance="5.0">
+						<item id="57" count="1500000" /> <!-- Adena -->
+					</item>
+					<item chance="1.0">
+						<item id="57" count="2000000" /> <!-- Adena -->
+					</item>
+				</items>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51404" toLevel="1" name="Reinforced Spear's Power">
+		<!-- Double-click to obtain D-grade Glaive enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. -->
+		<icon>icon.weapon_long_spear_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51405" toLevel="1" name="Reinforced Falchion's Power I">
+		<!-- Double-click to obtain D-grade Elven Long Sword enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. The skill affects the cooldown of Reinforced Falchion's Power II. -->
+		<icon>icon.weapon_falchion_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51406" toLevel="1" name="Reinforced Falchion's Power II">
+		<!-- Double-click to obtain D-grade Bastard Sword*Crimson Sword enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. The skill affects the cooldown of Reinforced Falchion's Power I. -->
+		<icon>icon.weapon_falchion_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51407" toLevel="1" name="Reinforced Iron Hammer's Power">
+		<!-- Double-click to obtain D-grade Bonebreaker enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. -->
+		<icon>icon.weapon_iron_hammer_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51408" toLevel="1" name="Reinforced Voodoo Doll's Power">
+		<!-- Double-click to obtain D-grade Staff of Life enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. -->
+		<icon>icon.weapon_voodoo_doll_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51409" toLevel="1" name="Reinforced Flanged Mace's Power">
+		<!-- Double-click to obtain D-grade Claymore enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. -->
+		<icon>icon.weapon_buzdygan_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51410" toLevel="1" name="Reinforced Sword Breaker's Power">
+		<!-- Double-click to obtain D-grade Mithril Dagger enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. -->
+		<icon>icon.weapon_sword_breaker_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51411" toLevel="1" name="Reinforced Viper Fang's Power">
+		<!-- Double-click to obtain D-grade Scallop Jamadhr enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. -->
+		<icon>icon.weapon_vipers_canine_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51412" toLevel="1" name="Reinforced Compound Bow's Power">
+		<!-- Double-click to obtain D-grade Light Bow enchanted from +8 to +16 with a certain chance. Requires 1 Summon Coupon: Weapon from L-Coin Store. The skill can only be used once a day. -->
+		<icon>icon.weapon_composition_bow_i00</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51413" toLevel="1" name="Blessed Scroll of Escape - Event">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitTime>1000</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91689</itemConsumeId> <!-- Blessed Scroll of Escape (Event) -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<conditions>
+			<condition name="OpCanEscape" />
+		</conditions>
+		<effects>
+			<effect name="Escape">
+				<escapeType>TOWN</escapeType>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51414" toLevel="1" name="Maliss' HP Recovery Potion - Event">
+		<icon>icon.etc_bm_hero_red_potion</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91690</itemConsumeId> <!-- Maliss' HP Recovery Potion - Event -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>400</reuseDelay>
+		<effects>
+			<effect name="HpCpHeal">
+				<power>500</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51415" toLevel="1" name="Maliss' MP Recovery Potion - Event">
+		<icon>icon.etc_bm_hero_red_potion</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91691</itemConsumeId> <!-- Maliss' MP Recovery Potion - Event -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>30000</reuseDelay>
+		<reuseDelayGroup>51415</reuseDelayGroup>
+		<effects>
+			<effect name="ManaHeal">
+				<power>1000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51416" toLevel="2" name="Blessing of Plenty - 100% (Event)">
+		<!-- Level 1: L-Coin drop rate +100%. -->
+		<!-- Level 2: Sayha's Grace Consumption -20%, L-Coin drop rate +100%, acquired XP/ SP +10%. -->
+		<icon>
+			<value level="1">icon.aden_bless_rune_i01</value>
+			<value level="2">icon.aden_bless_rune_i02</value>
+		</icon>
+		<operateType>P</operateType>
+		<hitCancelTime>0</hitCancelTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<effects>
+			<effect name="BonusDropRateLCoin">
+				<amount>100</amount>
+			</effect>
+			<effect name="ExpModify">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">10</value>
+				</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">10</value>
+				</amount>
+			</effect>
+			<effect name="VitalityPointsRate">
+				<amount>
+					<value level="1">-20</value>
+					<value level="2">-20</value>
+				</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51417" toLevel="1" name="Growth Treasure Chest">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<coolTime>500</coolTime>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>500</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91696</itemConsumeId> <!-- Growth Treasure Chest -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<conditions>
+			<condition name="OpEncumbered">
+				<weightPercent>10</weightPercent>
+				<slotsPercent>10</slotsPercent>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="RestorationRandom">
+				<items>
+					<item chance="20.0">
+						<item id="38154" count="1" /> <!-- Fishing Shot -->
+					</item>
+				</items>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51418" toLevel="1" name="+7 Samurai Long Sword">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51419" toLevel="1" name="+7 Demon's Staff">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51420" toLevel="1" name="+7 Mace of Underworld">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51421" toLevel="1" name="+7 Crystal Dagger">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51422" toLevel="1" name="+7 Eminence Bow">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51423" toLevel="1" name="+7 Orcish Poleaxe">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51424" toLevel="1" name="+7 Katana*Katana">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51425" toLevel="1" name="+7 Yaksa Mace">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51426" toLevel="1" name="+7 Berserker Blade">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51427" toLevel="1" name="+7 Great Pata">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51428" toLevel="1" name="+4 Top-grade C-grade Armor Set Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51429" toLevel="1" name="+4 Top-grade C-grade Armor Set Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51430" toLevel="1" name="+4 Top-grade C-grade Armor Set Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51431" toLevel="1" name="Sayha's Treasure">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<coolTime>500</coolTime>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>500</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>93873</itemConsumeId> <!-- Sayha's Treasure -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<conditions>
+			<condition name="OpEncumbered">
+				<weightPercent>20</weightPercent>
+				<slotsPercent>10</slotsPercent>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="RestorationRandom">
+				<items>
+					<item chance="8.211">
+						<item id="91028" count="10" /> <!-- Maliss' High-grade HP Recovery Potion -->
+					</item>
+					<item chance="8.209">
+						<item id="10649" count="3" /> <!-- Feather of Blessing -->
+					</item>
+					<item chance="8.209">
+						<item id="13016" count="3" /> <!-- My Teleport Scroll -->
+					</item>
+					<item chance="8.209">
+						<item id="92409" count="5" /> <!-- Special Dragon Fruit Lv. 2 - Sealed -->
+					</item>
+					<item chance="8.209">
+						<item id="92410" count="5" /> <!-- Special Dragon's Potion Lv. 2 - Sealed -->
+					</item>
+					<item chance="8.209">
+						<item id="49765" count="5" /> <!-- Life Control Tower's Scrolls of Blessing (Time-limited) -->
+					</item>
+					<item chance="8.209">
+						<item id="90143" count="5" /> <!-- Einhasad's protection -->
+					</item>
+					<item chance="8.209">
+						<item id="90520" count="3" /> <!-- Fire Dragon's Scroll of Blessing -->
+					</item>
+					<item chance="8.209">
+						<item id="91282" count="3" /> <!-- Mysterious Transformation Pack -->
+					</item>
+					<item chance="8.209">
+						<item id="91356" count="1" /> <!-- Jewel Energy -->
+					</item>
+					<item chance="8.209">
+						<item id="91634" count="1" /> <!-- Agathion's Soulstone -->
+					</item>
+					<item chance="8.209">
+						<item id="93874" count="1" /> <!-- Sayha's Special Treasure (Time-limited) -->
+					</item>
+					<item chance="0.1">
+						<item id="90963" count="1" /> <!-- Stable Scroll: Enchant Agathion -->
+					</item>
+					<item chance="0.1">
+						<item id="91623" count="1" /> <!-- Stable Scroll: Enchant High-grade Agathion -->
+					</item>
+					<item chance="0.1">
+						<item id="33810" count="1" /> <!-- Improved Scroll: Enchant S-grade Weapon -->
+					</item>
+					<item chance="0.1">
+						<item id="33816" count="1" /> <!-- Improved Scroll: Enchant S-grade Armor -->
+					</item>
+					<item chance="0.1">
+						<item id="91470" count="1" /> <!-- High-grade Stable Scroll: Enchant A-grade Weapon -->
+					</item>
+					<item chance="0.1">
+						<item id="91471" count="1" /> <!-- High-grade Stable Scroll: Enchant A-grade Armor -->
+					</item>
+					<item chance="0.1">
+						<item id="91717" count="1" /> <!-- High-grade Stable Scroll: Enchant S-grade Weapon -->
+					</item>
+					<item chance="0.1">
+						<item id="91718" count="1" /> <!-- High-grade Stable Scroll: Enchant S-grade Armor -->
+					</item>
+					<item chance="0.1">
+						<item id="93737" count="1" /> <!-- Top-grade Stable Scroll: Enchant S-grade Weapon -->
+					</item>
+					<item chance="0.1">
+						<item id="93738" count="1" /> <!-- Top-grade Stable Scroll: Enchant S-grade Armor -->
+					</item>
+					<item chance="0.1">
+						<item id="90998" count="1" /> <!-- Balthus Knights' Glittering Varnish -->
+					</item>
+					<item chance="0.1">
+						<item id="90935" count="1" /> <!-- Jewel Box Lv. 4 - Not available -->
+					</item>
+					<item chance="0.1">
+						<item id="91124" count="1" /> <!-- Radiant Spirit's Varnish -->
+					</item>
+					<item chance="0.1">
+						<item id="91161" count="1" /> <!-- Agathion Bracelet Lv. 5 -->
+					</item>
+					<item chance="0.01">
+						<item id="91075" count="1" /> <!-- Radiant Talisman of Authority Lv. 5 -->
+					</item>
+					<item chance="0.01">
+						<item id="49683" count="1" /> <!-- Talisman of Baium -->
+					</item>
+					<item chance="0.01">
+						<item id="90822" count="1" /> <!-- Sealed Doll of Border - Baium - 30-day -->
+					</item>
+					<item chance="0.01">
+						<item id="90823" count="1" /> <!-- Sealed Doll of Border - Queen Ant - 30-day -->
+					</item>
+					<item chance="0.01">
+						<item id="90824" count="1" /> <!-- Sealed Doll of Border - Orfen - 30-day -->
+					</item>
+					<item chance="0.01">
+						<item id="91602" count="1" /> <!-- Sealed Doll of Border - Frintezza - 30-day -->
+					</item>
+					<item chance="0.01">
+						<item id="91626" count="1" /> <!-- S-grade Armor Pack -->
+					</item>
+					<item chance="0.01">
+						<item id="92032" count="1" /> <!-- Talisman Bracelet Lv. 6 -->
+					</item>
+					<item chance="0.001">
+						<item id="91172" count="1" /> <!-- Anakim's Soul Crystal Lv. 10 -->
+					</item>
+					<item chance="0.001">
+						<item id="91182" count="1" /> <!-- Lilith's Soul Crystal Lv. 10 -->
+					</item>
+					<item chance="0.001">
+						<item id="91601" count="1" /> <!-- Dimensional Talisman Lv. 10 -->
+					</item>
+					<item chance="0.001">
+						<item id="94388" count="1" /> <!-- Package: +2 Queen Ant's Ring - Sealed -->
+					</item>
+					<item chance="0.001">
+						<item id="94393" count="1" /> <!-- Package: +2 Orfen's Earring - Sealed -->
+					</item>
+					<item chance="0.001">
+						<item id="94398" count="1" /> <!-- Package: +2 Core's Ring - Sealed -->
+					</item>
+					<item chance="0.001">
+						<item id="94403" count="1" /> <!-- Package: +2 Baium's Ring - Sealed -->
+					</item>
+					<item chance="0.001">
+						<item id="94408" count="1" /> <!-- Package: +2 Zaken's Earring - Sealed -->
+					</item>
+					<item chance="0.001">
+						<item id="94413" count="1" /> <!-- Package: +2 Frintezza's Necklace - Sealed -->
+					</item>
+					<item chance="0.001">
+						<item id="94418" count="1" /> <!-- Package: +2 Antharas' Earring - Sealed -->
+					</item>
+				</items>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51432" toLevel="1" name="Sayha's Shining Treasure">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51433" toLevel="1" name="High-grade Stable Scroll: Enchant S-grade Weapon">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51434" toLevel="1" name="High-grade Stable Scroll: Enchant S-grade Armor">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51435" toLevel="1" name="Sayha's Mark">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51436" toLevel="1" name="Sayha's Storm">
+		<!-- Sayha's Grace Consumption +100%. Acquired XP +200%. Acquired SP +200%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. You can cancel the effect by yourself. -->
+		<icon>icon.bm_sayha_storm</icon>
+		<operateType>A2</operateType>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>BR_EVENT_BUF6</abnormalType>
+		<isMagic>4</isMagic>
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>93073</itemConsumeId> <!-- Sayha's Storm Lv. 3 (Event) -->
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<conditions>
+			<condition name="HasVitalityPoints">
+				<amount>35000</amount>
+			</condition>
+			<condition name="OpNotAffectedBySkill">
+				<skillId>51437</skillId> <!-- Sayha's Storm -->
+			</condition>
+			<condition name="OpNotAffectedBySkill">
+				<skillId>54068</skillId> <!-- Sayha's Gust - Event -->
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="VitalityPointsRate">
+				<amount>100</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>200</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>200</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51437" toLevel="1" name="Sayha's Storm">
+		<!-- Sayha's Grace Consumption +100%. Acquired XP +200%. Acquired SP +200%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. You can cancel the effect by yourself. -->
+		<icon>icon.bm_sayha_storm</icon>
+		<operateType>A2</operateType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>BR_EVENT_BUF6</abnormalType>
+		<isMagic>4</isMagic>
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91713</itemConsumeId> <!-- Sayha's Storm Lv. 3 (Exchangeable) -->
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<conditions>
+			<condition name="HasVitalityPoints">
+				<amount>35000</amount>
+			</condition>
+			<condition name="OpNotAffectedBySkill">
+				<skillId>51436</skillId> <!-- Sayha's Storm -->
+			</condition>
+			<condition name="OpNotAffectedBySkill">
+				<skillId>54068</skillId> <!-- Sayha's Gust - Event -->
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="VitalityPointsRate">
+				<amount>100</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>200</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>200</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51438" toLevel="1" name="Sayha's Summoning Stick">
+		<!-- Required to summon various monsters. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<hitTime>2000</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="51439" toLevel="1" name="Scroll: Enchant Sayha's Special Cloak">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>ITEM</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+	</skill>
+	<skill id="51440" toLevel="6" name="Sayha's Dor Summon">
+		<!-- Level 1: Summons Sayha's Dor. -->
+		<!-- Level 2: Summons Sayha's Sylph. -->
+		<!-- Level 3: Summons Sayha's Ent. -->
+		<!-- Level 4: Summons Sayha's Rifia. -->
+		<!-- Level 5: Summons Sayha's Guardian. -->
+		<!-- Level 6: Summons Sayha's Procella. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<hitTime>2000</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="51441" toLevel="1" name="Scroll of Escape: Abandoned Camp">
+		<!-- A magic scroll that teleports to the Abandoned Camp. Cannot be exchanged, dropped or sold at the private store. Can be stored in the private warehouse. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitTime>0</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91725</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<conditions>
+			<condition name="OpAlignment">
+				<affectType>CASTER</affectType>
+				<alignment>LAWFUL</alignment>
+			</condition>
+			<condition name="OpCanEscape" />
+		</conditions>
+		<effects>
+			<effect name="Teleport">
+				<x>-46857</x>
+				<y>148096</y>
+				<z>-2968</z>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51442" toLevel="1" name="Scroll of Escape: Windmill Hill">
+		<!-- A magical scroll that teleports to the Windmill Hill. Cannot be exchanged, dropped, or sold. Can be stored in the private warehouse. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="51443" toLevel="1" name="Scroll of Escape: Ruins of Agony">
+		<!-- A magic scroll that teleports to the Ruins of Agony. Cannot be exchanged, dropped or sold at the private store. Can be stored in the private warehouse. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitTime>0</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91727</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<conditions>
+			<condition name="OpAlignment">
+				<affectType>CASTER</affectType>
+				<alignment>LAWFUL</alignment>
+			</condition>
+			<condition name="OpCanEscape" />
+		</conditions>
+		<effects>
+			<effect name="Teleport">
+				<x>-42307</x>
+				<y>120810</y>
+				<z>-3368</z>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51444" toLevel="1" name="Reinforced Spear Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51445" toLevel="1" name="Reinforced Falchion Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51446" toLevel="1" name="Reinforced Iron Hammer Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51447" toLevel="1" name="Reinforced Voodoo Doll Chest">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51448" toLevel="1" name="Reinforced Flanged Mace Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51449" toLevel="1" name="Reinforced Sword Breaker Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51450" toLevel="1" name="Reinforced Viper Fang Pack">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51451" toLevel="1" name="Reinforced Compound Bow Chest">
+		<icon>icon.etc_treasure_box_i04</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="51452" toLevel="1" name="Scroll of Escape: High Priest Raymond">
+		<!-- A magical scroll that relocates you to the High Priest Raymond in Gludio. Cannot be exchanged, dropped, or sold. Can be stored in a private warehouse. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitTime>0</hitTime>
+		<isMagic>4</isMagic>
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91736</itemConsumeId> <!-- Scroll of Escape: High Priest Raymond -->
+		<conditions>
+			<condition name="OpAlignment">
+				<affectType>CASTER</affectType>
+				<alignment>LAWFUL</alignment>
+			</condition>
+			<condition name="OpCanEscape" />
+		</conditions>
+		<effects>
+			<effect name="Teleport">
+				<x>-12828</x>
+				<y>121713</y>
+				<z>-2952</z>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51453" toLevel="1" name="Exuberance Amulet">
+		<!-- Acquired XP/ SP while hunting +20%, STR +1, CON +1, DEX +1, INT +1, WIT +1, MEN +1. -->
+		<icon>icon.bm_sayha_rune</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="51454" toLevel="1" name="Special Blessing Box">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<coolTime>500</coolTime>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>500</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91740</itemConsumeId> <!-- Special Blessing Box -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<conditions>
+			<condition name="OpEncumbered">
+				<weightPercent>20</weightPercent>
+				<slotsPercent>10</slotsPercent>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="RestorationRandom">
+				<items>
+					<item chance="80.0">
+						<item id="91641" count="3" /> <!-- Sayha's Blessing - Sealed -->
+					</item>
+					<item chance="9.4485">
+						<item id="91663" count="30" /> <!-- L-Coin -->
+					</item>
+					<item chance="9.4485">
+						<item id="91663" count="50" /> <!-- L-Coin -->
+					</item>
+					<item chance="1.0">
+						<item id="91663" count="100" /> <!-- L-Coin -->
+					</item>
+					<item chance="0.1">
+						<item id="91663" count="1000" /> <!-- L-Coin -->
+					</item>
+					<item chance="0.001">
+						<item id="49683" count="1" /> <!-- Talisman of Baium -->
+					</item>
+					<item chance="0.001">
+						<item id="90496" count="1" /> <!-- Earth Dragon Belt -->
+					</item>
+					<item chance="0.001">
+						<item id="90497" count="1" /> <!-- Fire Dragon Belt -->
+					</item>
+				</items>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51455" toLevel="1" name="Einhasad's Protection - Event">
+		<!-- Under the protection of Einhasad, for 1 h., acquired XP/ SP +100%. Cooldown: 1 min. The effect remains after death. -->
+		<icon>icon.bm_nebit_bonus_time_up</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3600</abnormalTime>
+		<abnormalType>BR_EVENT_BUF1</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<blockedInOlympiad>true</blockedInOlympiad>
+		<effectPoint>1</effectPoint>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>4</isMagic> <!-- Magic Skill -->
+		<itemConsumeCount>1</itemConsumeCount> <!-- Einhasad's Protection (Event) -->
+		<itemConsumeId>91741</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="ExpModify">
+				<amount>100</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>100</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51456" toLevel="1" name="Master Fisherman's Pack">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<coolTime>500</coolTime>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>500</hitTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<itemConsumeCount>1</itemConsumeCount>
+		<itemConsumeId>91742</itemConsumeId> <!-- Master Fisherman's Chest -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>500</reuseDelay>
+		<conditions>
+			<condition name="OpEncumbered">
+				<weightPercent>10</weightPercent>
+				<slotsPercent>10</slotsPercent>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="RestorationRandom">
+				<items>
+					<item chance="33.34">
+						<item id="38154" count="50" /> <!-- Fishing Shot -->
+					</item>
+					<item chance="33.33">
+						<item id="38154" count="100" /> <!-- Fishing Shot -->
+					</item>
+					<item chance="33.33">
+						<item id="90907" count="1" /> <!-- Soulshot Ticket - Sealed -->
+					</item>
+				</items>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51457" toLevel="1" name="Adventurer's Scroll: High Priest Transformation">
+		<!-- Grants the power of High Priest. For 20 min., acquired XP/ SP +5%, P. Atk. +63, M. Atk. +70. The transformation effect remains after death. <Special ability>. While the transformation is active, with a certain chance recovers 300 HP and 80 MP of party members after a successful attack or skill use. -->
+		<icon>icon.bm2018_healer_i01</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>CHANGEBODY</abnormalType>
+		<abnormalVisualEffect>TRANS_DECO_W</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<blockedInOlympiad>true</blockedInOlympiad>
+		<effectPoint>0</effectPoint>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>0</hitTime>
+		<isMagic>4</isMagic> <!-- Magic Skill -->
+		<itemConsumeId>1</itemConsumeId>
+		<!-- Adventurer's Scroll: High Priest Transformation -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>76</magicLevel>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>63</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>20</chance>
+				<targetType>MY_PARTY</targetType>
+				<isCritical>false</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51460</skillId> <!-- High Priest - Eva's Blessing -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>20</chance>
+				<targetType>MY_PARTY</targetType>
+				<isCritical>true</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51460</skillId> <!-- High Priest - Eva's Blessing -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>20</chance>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowNormalAttack>false</allowNormalAttack>
+				<isCritical>false</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51460</skillId> <!-- High Priest - Eva's Blessing -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51458" toLevel="1" name="Adventurer's Scroll: Valkyrie Transformation">
+		<!-- Grants the power of Valkyrie. For 20 min., P. Atk. +63, M. Atk. +70, P. Critical Rate/ M. Skill Critical Rate +20, Atk. Spd./ Casting Spd. +50, Speed +10, Sayha's Grace Consumption -5%. The transformation effect remains after death. <Special property>. While the transformation is active, with a certain chance, deals additional P. damage to the enemy on a basic attack or when using P. skills; when using M. skills, deals M. damage instead. -->
+		<icon>icon.bm2018_valkyrie_i01</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>CHANGEBODY</abnormalType>
+		<abnormalVisualEffect>TRANS_DECO_W</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<blockedInOlympiad>true</blockedInOlympiad>
+		<effectPoint>0</effectPoint>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>0</hitTime>
+		<isMagic>4</isMagic> <!-- Magic Skill -->
+		<itemConsumeId>1</itemConsumeId>
+		<!-- Adventurer's Scroll: Valkyrie Transformation -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>76</magicLevel>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>63</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="CriticalRate">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="VitalityPointsRate">
+				<amount>-5</amount>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<magicType>0</magicType>
+				<chance>20</chance>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>false</allowSkillAttack>
+				<allowNormalAttack>true</allowNormalAttack>
+				<isCritical>true</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51463</skillId> <!-- Valkyrie - Physical Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<magicType>0</magicType>
+				<chance>20</chance>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowNormalAttack>false</allowNormalAttack>
+				<isCritical>false</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51463</skillId> <!-- Valkyrie - Physical Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<magicType>1</magicType>
+				<chance>20</chance>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>false</allowSkillAttack>
+				<allowNormalAttack>true</allowNormalAttack>
+				<isCritical>true</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51464</skillId> <!-- Valkyrie - Magic Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<magicType>1</magicType>
+				<chance>20</chance>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowNormalAttack>false</allowNormalAttack>
+				<isCritical>false</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51464</skillId> <!-- Valkyrie - Magic Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51459" toLevel="1" name="Adventurer's Scroll: Dragon Berserker Transformation">
+		<!-- Grants the power of Dragon Berserker. For 20 min., P. Atk. +135, M. Atk. +150, P. Critical Rate/ M. Skill Critical Rate +50, Atk. Spd./ Casting Spd. +100, Speed +15, Sayha's Grace Consumption -10%. The transformation effect remains after death. <Special ability>. While the transformation is active, with a certain chance P. Atk. +300, M. Atk. +300, P./ M. Critical Damage +20 min.0, Atk. Spd./ Casting Spd. +20 min.1, Damage Reflection +20 min.2 after a successful attack or skill use. -->
+		<icon>icon.bm2018_dragon_i01</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>CHANGEBODY</abnormalType>
+		<abnormalVisualEffect>D_CHAOS_MATCH_DECO_SMALL</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<blockedInOlympiad>true</blockedInOlympiad>
+		<effectPoint>0</effectPoint>
+		<hitCancelTime>0</hitCancelTime>
+		<hitTime>0</hitTime>
+		<isMagic>4</isMagic> <!-- Magic Skill -->
+		<itemConsumeId>1</itemConsumeId>
+		<!-- Adventurer Scroll: Dragon Berserker Transformation -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>76</magicLevel>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>135</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>15</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="CriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="VitalityPointsRate">
+				<amount>-10</amount>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>20</chance>
+				<targetType>SELF</targetType>
+				<isCritical>false</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51462</skillId> <!-- Berserker Spirit -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>20</chance>
+				<targetType>SELF</targetType>
+				<isCritical>true</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51462</skillId> <!-- Berserker Spirit -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>20</chance>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowNormalAttack>false</allowNormalAttack>
+				<isCritical>false</isCritical>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>51462</skillId> <!-- Berserker Spirit -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51460" toLevel="1" name="High Priest - Eva's Blessing">
+		<!-- Recovers 300 HP and 80 MP of party members. -->
+		<icon>icon.skill1506</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectObject>FRIEND</affectObject>
+		<affectRange>1000</affectRange>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<effectPoint>20</effectPoint>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>4</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="Heal">
+				<power>300</power>
+			</effect>
+			<effect name="ManaHeal">
+				<power>80</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51461" toLevel="1" name="Valkyrie - Paralysis">
+		<!-- Paralyzes and temporary disables ability to move. -->
+		<icon>icon.skill1170</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>PARALYZE</abnormalType>
+		<abnormalVisualEffect>PARALYZE</abnormalVisualEffect>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
+		<castRange>900</castRange>
+		<effectPoint>-5</effectPoint>
+		<effectRange>200</effectRange>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<lvlBonusRate>2</lvlBonusRate>
+		<magicCriticalRate>-5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>60000</reuseDelay>
+		<trait>PARALYZE</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>10279;10517;10025;10776;11770;1904;11264;11093;13314;1912</allowedSkills>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51462" toLevel="1" name="Berserker Spirit">
+		<!-- Grants the power of Berserker. While the Berserker's effect is active, P. Atk. +300, M. Atk. +300, P. Critical Damage/ M. Skill Critical Damage +135, Atk. Spd./ Casting Spd. +100. Reflects 15% of received damage back to the enemy. -->
+		<icon>icon.bm2018_dragon_i02</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>20</abnormalTime>
+		<abnormalType>BERSERKER</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<effectPoint>20</effectPoint>
+		<isMagic>4</isMagic> <!-- Item Skill -->
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>80</magicLevel>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="CriticalDamage">
+				<amount>135</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>135</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DamageShield">
+				<amount>15</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51463" toLevel="1" name="Valkyrie - Physical Attack">
+		<!-- Hits the enemy with physical attack by 2000 Power. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>900</castRange>
+		<effectPoint>-5</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>30000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>2000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51464" toLevel="1" name="Valkyrie - Magic Attack">
+		<!-- Hits the enemy with magical attack by 112 Power. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>900</castRange>
+		<effectPoint>-5</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>0</hitTime>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>30000</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>112</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51470" toLevel="1" name="Magic Rune - Retaliation">
+		<operateType>A2</operateType>
+		<reuseDelay>500</reuseDelay>
+	</skill>
+	<skill id="51471" toLevel="1" name="Magic Rune - Retaliation">
+		<icon>icon.s_drawing1</icon>
+		<operateType>A1</operateType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<effectPoint>-1000</effectPoint>
+		<reuseDelay>500</reuseDelay>
+	</skill>
+	<skill id="51472" toLevel="1" name="Magic Rune - Leopold">
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A2</operateType>
+		<reuseDelay>2000</reuseDelay>
+	</skill>
+	<skill id="51473" toLevel="1" name="Magic Rune - Strength of Spirit">
+		<!-- <font color="FFFFFF">Maneuver/ Clever Maneuver</font>. - Resets cooldown. - Maneuver's/ Clever Maneuver's range +400 -->
+		<icon>icon.s_drawing2</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>5</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="SkillBonusRange">
+				<amount>400</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51474" toLevel="20" name="Magic Rune Lv. 1">
+		<!-- Level 1: P. Atk. +20. M. Atk. +20. MP Recovery Rate +1 -->
+		<!-- Level 2: P. Atk. +30. M. Atk. +30. MP Recovery Rate +2 -->
+		<!-- Level 3: P. Atk. +40. M. Atk. +40. MP Recovery Rate +3 -->
+		<!-- Level 4: P. Atk. +50. M. Atk. +50. MP Recovery Rate +4 -->
+		<!-- Level 5: P. Atk. +60. M. Atk. +60. MP Recovery Rate +5 -->
+		<!-- Level 6: P. Atk. +70. M. Atk. +70. MP Recovery Rate +6 -->
+		<!-- Level 7: P. Atk. +80. M. Atk. +80. MP Recovery Rate +7. Acquired XP +1%. Acquired SP +1% -->
+		<!-- Level 8: P. Atk. +90. M. Atk. +90. MP Recovery Rate +8. Acquired XP +2%. Acquired SP +2% -->
+		<!-- Level 9: P. Atk. +100. M. Atk. +100. MP Recovery Rate +9. Acquired XP +3%. Acquired SP +3% -->
+		<!-- Level 10: P. Atk. +110. M. Atk. +110. P. Def. +20. M. Def. +20. MP Recovery Rate +10. Acquired XP +4%. Acquired SP +4% -->
+		<!-- Level 11: P. Atk. +120. M. Atk. +120. P. Def. +30. M. Def. +30. MP Recovery Rate +11. Acquired XP +5%. Acquired SP +5% -->
+		<!-- Level 12: P. Atk. +130. M. Atk. +130. P. Def. +40. M. Def. +40. MP Recovery Rate +12. Acquired XP +6%. Acquired SP +6% -->
+		<!-- Level 13: P. Atk. +140. M. Atk. +140. P. Def. +60. M. Def. +60. MP Recovery Rate +13. Skill Power +0.4%. Acquired XP +7%. Acquired SP +7% -->
+		<!-- Level 14: P. Atk. +150. M. Atk. +150. P. Def. +80. M. Def. +80. MP Recovery Rate +14. Skill Power +0.7%. Acquired XP +8%. Acquired SP +8% -->
+		<!-- Level 15: P. Atk. +160. M. Atk. +160. P. Def. +100. M. Def. +100. MP Recovery Rate +15. Skill Power +0.9%. Acquired XP +9%. Acquired SP +9% -->
+		<!-- Level 16: P. Atk. +170. M. Atk. +170. P. Def. +150. M. Def. +150. MP Recovery Rate +16. Skill Power +1.2%. Acquired XP +10%. Acquired SP +10% -->
+		<!-- Level 17: P. Atk. +180. M. Atk. +180. P. Def. +200. M. Def. +200. MP Recovery Rate +17. Skill Power +1.7%. Acquired XP +15%. Acquired SP +15% -->
+		<!-- Level 18: P. Atk. +190. M. Atk. +190. P. Def. +250. M. Def. +250. MP Recovery Rate +18. Skill Power +2.5%. Acquired XP +20%. Acquired SP +20% -->
+		<!-- Level 19: P. Atk. +200. M. Atk. +200. P. Def. +300. M. Def. +300. MP Recovery Rate +19. Skill Power +3%. Acquired XP +25%. Acquired SP +25%. <<font color="00FF00">Special property</font>>. With a certain chance, triggers <font color="FFFF00">Overwhelming Force</font> on attack. Trigger rate: 0.5%, trigger cooldown: 2 min. <font color="FFFF00">Overwhelming Force</font>. Skill Critical Rate +20%. Skill Critical Damage +20%. Received Skill Critical Damage -100. Speed +2000. Duration: +2001 sec. Trigger rate: +2002, trigger cooldown: +2003 sec. Attacks the target. Power +2004. Ignores Shield Defense. Ignores +2005 of the target's defense. -->
+		<!-- Level 20: P. Atk. +210. M. Atk. +210. P. Def. +400. M. Def. +400. MP Recovery Rate +20. Skill Power +3.5%. Acquired XP +30%. Acquired SP +30%. <<font color="00FF00">Special property</font>>. With a certain chance, triggers one of the following skills: <font color="FFFF00">Overwhelming Force (50%) or Embodiment (50%)</font>. Trigger rate: 1%, trigger cooldown: 2 min. <font color="FFFF00">Overwhelming Force</font>. Skill Critical Rate +20%. Skill Critical Damage +20%. Received Skill Critical Damage +2100. Speed +20. Duration: +2101 sec. Trigger rate: 50%, trigger cooldown: +2102 sec. Attacks the target. Power +2103. Ignores Shield Defense. Ignores +2104 of the target's defense. <font color="FFFF00">Embodiment</font>. Debuff/ Anomaly Resistance +2105. Received Skill Critical Rate +2106. Received Skill Critical Damage +2107. Duration: +2108 sec. While Embodiment is active, triggers <font color="FFFFFF">Retaliation</font> on attack. Trigger rate: 50%, trigger cooldown: +2102 sec. Attacks nearby enemies. Power +2109. Ignores Shield Defense. Ignores +2104 of the target's defense. PvP: Attacks up to +4000 targets. PvE: Attacks up to +4000 targets. -->
+		<icon>
+			<value level="1">icon.ensoul_stone_eva</value>
+			<value level="2">icon.ensoul_stone_eva</value>
+			<value level="3">icon.ensoul_stone_eva</value>
+			<value level="4">icon.ensoul_stone_eva</value>
+			<value level="5">icon.ensoul_stone_eva</value>
+			<value level="6">icon.ensoul_stone_eva</value>
+			<value level="7">icon.ensoul_stone_eva</value>
+			<value level="8">icon.ensoul_stone_eva</value>
+			<value level="9">icon.ensoul_stone_eva</value>
+			<value level="10">icon.ensoul_stone_eva</value>
+			<value level="11">icon.ensoul_stone_eva</value>
+			<value level="12">icon.ensoul_stone_eva</value>
+			<value level="13">icon.ensoul_stone_eva</value>
+			<value level="14">icon.ensoul_stone_eva</value>
+			<value level="15">icon.ensoul_stone_paagrio</value>
+			<value level="16">icon.ensoul_stone_paagrio</value>
+			<value level="17">icon.ensoul_stone_paagrio</value>
+			<value level="18">icon.ensoul_stone_paagrio</value>
+			<value level="19">icon.ensoul_stone_paagrio</value>
+			<value level="20">icon.ensoul_stone_paagrio</value>
+		</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">30</value>
+					<value level="3">40</value>
+					<value level="4">50</value>
+					<value level="5">60</value>
+					<value level="6">70</value>
+					<value level="7">80</value>
+					<value level="8">90</value>
+					<value level="9">100</value>
+					<value level="10">110</value>
+					<value level="11">120</value>
+					<value level="12">130</value>
+					<value level="13">140</value>
+					<value level="14">150</value>
+					<value level="15">160</value>
+					<value level="16">170</value>
+					<value level="17">180</value>
+					<value level="18">190</value>
+					<value level="19">200</value>
+					<value level="20">210</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">30</value>
+					<value level="3">40</value>
+					<value level="4">50</value>
+					<value level="5">60</value>
+					<value level="6">70</value>
+					<value level="7">80</value>
+					<value level="8">90</value>
+					<value level="9">100</value>
+					<value level="10">110</value>
+					<value level="11">120</value>
+					<value level="12">130</value>
+					<value level="13">140</value>
+					<value level="14">150</value>
+					<value level="15">160</value>
+					<value level="16">170</value>
+					<value level="17">180</value>
+					<value level="18">190</value>
+					<value level="19">200</value>
+					<value level="20">210</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MpRegen">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+					<value level="16">16</value>
+					<value level="17">17</value>
+					<value level="18">18</value>
+					<value level="19">19</value>
+					<value level="20">20</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">0</value>
+					<value level="6">0</value>
+					<value level="7">0</value>
+					<value level="8">0</value>
+					<value level="9">0</value>
+					<value level="10">20</value>
+					<value level="11">30</value>
+					<value level="12">40</value>
+					<value level="13">60</value>
+					<value level="14">80</value>
+					<value level="15">100</value>
+					<value level="16">150</value>
+					<value level="17">200</value>
+					<value level="18">250</value>
+					<value level="19">300</value>
+					<value level="20">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">0</value>
+					<value level="6">0</value>
+					<value level="7">0</value>
+					<value level="8">0</value>
+					<value level="9">0</value>
+					<value level="10">20</value>
+					<value level="11">30</value>
+					<value level="12">40</value>
+					<value level="13">60</value>
+					<value level="14">80</value>
+					<value level="15">100</value>
+					<value level="16">150</value>
+					<value level="17">200</value>
+					<value level="18">250</value>
+					<value level="19">300</value>
+					<value level="20">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">0</value>
+					<value level="6">0</value>
+					<value level="7">0</value>
+					<value level="8">0</value>
+					<value level="9">0</value>
+					<value level="10">0</value>
+					<value level="11">0</value>
+					<value level="12">0</value>
+					<value level="13">0.4</value>
+					<value level="14">0.7</value>
+					<value level="15">0.9</value>
+					<value level="16">1.2</value>
+					<value level="17">1.7</value>
+					<value level="18">2.5</value>
+					<value level="19">3</value>
+					<value level="20">3.5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">0</value>
+					<value level="6">0</value>
+					<value level="7">0</value>
+					<value level="8">0</value>
+					<value level="9">0</value>
+					<value level="10">0</value>
+					<value level="11">0</value>
+					<value level="12">0</value>
+					<value level="13">0.4</value>
+					<value level="14">0.7</value>
+					<value level="15">0.9</value>
+					<value level="16">1.2</value>
+					<value level="17">1.7</value>
+					<value level="18">2.5</value>
+					<value level="19">3</value>
+					<value level="20">3.5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">0</value>
+					<value level="6">0</value>
+					<value level="7">1</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">4</value>
+					<value level="11">5</value>
+					<value level="12">6</value>
+					<value level="13">7</value>
+					<value level="14">8</value>
+					<value level="15">9</value>
+					<value level="16">10</value>
+					<value level="17">15</value>
+					<value level="18">20</value>
+					<value level="19">25</value>
+					<value level="20">30</value>
+				</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">0</value>
+					<value level="5">0</value>
+					<value level="6">0</value>
+					<value level="7">1</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">4</value>
+					<value level="11">5</value>
+					<value level="12">6</value>
+					<value level="13">7</value>
+					<value level="14">8</value>
+					<value level="15">9</value>
+					<value level="16">10</value>
+					<value level="17">15</value>
+					<value level="18">20</value>
+					<value level="19">25</value>
+					<value level="20">30</value>
+				</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51475" toLevel="1" name="Magic Rune Lv. 19 - Special Skill">
+		<icon>icon.ensoul_stone_paagrio</icon>
+		<operateType>A1</operateType>
+		<effectPoint>100</effectPoint>
+		<hitTime>2000</hitTime>
+		<reuseDelay>120000</reuseDelay>
+	</skill>
+	<skill id="51476" toLevel="1" name="Magic Rune Lv. 20 - Special Skill">
+		<icon>icon.ensoul_stone_paagrio</icon>
+		<operateType>A1</operateType>
+		<effectPoint>100</effectPoint>
+		<hitTime>2000</hitTime>
+		<reuseDelay>120000</reuseDelay>
+	</skill>
+	<skill id="51477" toLevel="1" name="Magic Rune - Leopold">
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>-2500</effectPoint>
+	</skill>
+	<skill id="51478" toLevel="1" name="Magic Rune - Leopold">
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-2500</effectPoint>
+	</skill>
+	<skill id="51479" toLevel="1" name="Magic Rune - Leopold">
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-2500</effectPoint>
+	</skill>
+	<skill id="51480" toLevel="1" name="Magic Rune - Soul Bind">
+		<!-- Teleportation block. -->
+		<icon>icon.skill11273</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>5</abnormalTime>
+		<effectPoint>-2500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic><effects>
+			<effect name="BlockEscape" />
+		</effects>
+	</skill>
+	<skill id="51481" toLevel="1" name="Magic Rune - Thunder Break">
+		<!-- Paralysis Resistance -40% -->
+		<icon>icon.skill10317new</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>10</abnormalTime>
+		<effectPoint>-2500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic><effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>-40</PARALYZE>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51482" toLevel="1" name="Magic Rune - Leopold">
+		<icon>icon.s_leopold_master</icon>
+		<operateType>A2</operateType>
+		<effectPoint>1000</effectPoint>
+	</skill>
+	<skill id="51483" toLevel="1" name="Magic Rune - Overwhelming Force">
+		<!-- Awakens the ultimate powers. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. Received Skill Critical Damage -100. Speed +20. <Special effect>. Triggers an <font color="FFBB00">additional hit</font> on attack. -->
+		<icon>icon.s_overwhelming_force_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>3</abnormalTime>
+		<effectPoint>1000</effectPoint>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51485" toLevel="1" name="Magic Rune - Overwhelming Force">
+		<icon>icon.skill5076_c</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-900</effectPoint>
+		<reuseDelay>500</reuseDelay>
+	</skill>
+	<skill id="51488" toLevel="1" name="Magic Rune - Embodiment">
+		<!-- Debuff/ Anomaly Resistance +40%. Received Skill Critical Rate -25%. Received Skill Critical Damage -20%. <font color="B39E7B">When using attack skills while Embodiment is active</font>, triggers <font color="FFFFFF">Retaliation</font> (trigger rate: 50%). Attacks nearby enemies. Power 8000. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. -->
+		<icon>icon.s_oni_has_come2</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>4</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="ResistAbnormalByCategory">
+				<amount>40</amount>
+				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalRate">
+				<amount>-25</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>-25</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<skillId>51471</skillId> <!-- Magic Rune - Retaliation -->
+				<skillLevel>1</skillLevel>
+				<targetType>SELF</targetType>
+				<allowNormalAttack>false</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<chance>50</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51489" toLevel="1" name="Magic Rune - CP Reduction">
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<effectPoint>-1600</effectPoint>
+	</skill>
+	<skill id="51490" toLevel="6" name="Celestial Armor - Helmet">
+		<!-- Level 1: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+2</font>. INT <font color="FFBB00">+2</font>. DEX <font color="FFBB00">+2</font>. WIT <font color="FFBB00">+2</font>. CON <font color="FFBB00">+2</font>. MEN <font color="FFBB00">+2</font>. P. Atk. <font color="FFBB00">+1000</font>. M. Atk. <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+5000</font>. M. Def. <font color="FFBB00">+5000</font>. Damage bonus <font color="FFBB00">+10%</font>. Skill Power <font color="FFBB00">+10%</font>. Received Skill Critical Damage <font color="FFBB00">-10%</font>. Gloves P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Time of Wonders</font>. Buff: When hit, recovers <font color="FFBB00">20,000</font> HP every 2 sec. Trigger rate: <font color="FFBB00">5%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 2: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+2</font>. INT <font color="FFBB00">+2</font>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. CON <font color="FFBB00">+3</font>. MEN <font color="FFBB00">+3</font>. P. Atk. <font color="FFBB00">+2000</font>. M. Atk. <font color="FFBB00">+2000</font>. P. Def. <font color="FFBB00">+5500</font>. M. Def. <font color="FFBB00">+5500</font>. Damage bonus <font color="FFBB00">+10%</font>. Skill Power <font color="FFBB00">+11%</font>. Received Skill Critical Damage <font color="FFBB00">-12%</font>. Gloves P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Time of Wonders</font>. Buff: When hit, recovers <font color="FFBB00">25,000</font> HP every 2 sec. Trigger rate: <font color="FFBB00">6%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 3: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+3</font>. INT <font color="FFBB00">+3</font>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. CON <font color="FFBB00">+3</font>. MEN <font color="FFBB00">+3</font>. P. Atk. <font color="FFBB00">+3000</font>. M. Atk. <font color="FFBB00">+3000</font>. P. Def. <font color="FFBB00">+6000</font>. M. Def. <font color="FFBB00">+6000</font>. Damage bonus <font color="FFBB00">+10%</font>. Skill Power <font color="FFBB00">+12%</font>. Received Skill Critical Damage <font color="FFBB00">-14%</font>. Gloves P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Time of Wonders</font>. Buff: When hit, recovers <font color="FFBB00">30,000</font> HP every 2 sec. Trigger rate: <font color="FFBB00">7%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 4: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+3</font>. INT <font color="FFBB00">+3</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. P. Atk. <font color="FFBB00">+4000</font>. M. Atk. <font color="FFBB00">+4000</font>. P. Def. <font color="FFBB00">+6500</font>. M. Def. <font color="FFBB00">+6500</font>. Damage bonus <font color="FFBB00">+10%</font>. Skill Power <font color="FFBB00">+13%</font>. Received Skill Critical Damage <font color="FFBB00">-16%</font>. Gloves P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Time of Wonders</font>. Buff: When hit, recovers <font color="FFBB00">40,000</font> HP every 2 sec. Trigger rate: <font color="FFBB00">8%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 5: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+4</font>. INT <font color="FFBB00">+4</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. P. Atk. <font color="FFBB00">+5000</font>. M. Atk. <font color="FFBB00">+5000</font>. P. Def. <font color="FFBB00">+7000</font>. M. Def. <font color="FFBB00">+7000</font>. Damage bonus <font color="FFBB00">+10%</font>. Skill Power <font color="FFBB00">+14%</font>. Received Skill Critical Damage <font color="FFBB00">-18%</font>. Gloves P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Time of Wonders</font>. Buff: When hit, recovers <font color="FFBB00">50,000</font> HP every 2 sec. Trigger rate: <font color="FFBB00">9%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 6: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+5</font>. INT <font color="FFBB00">+5</font>. DEX <font color="FFBB00">+5</font>. WIT <font color="FFBB00">+5</font>. CON <font color="FFBB00">+5</font>. MEN <font color="FFBB00">+5</font>. P. Atk. <font color="FFBB00">+6000</font>. M. Atk. <font color="FFBB00">+6000</font>. P. Def. <font color="FFBB00">+7500</font>. M. Def. <font color="FFBB00">+7500</font>. Damage bonus <font color="FFBB00">+10%</font>. Skill Power <font color="FFBB00">+15%</font>. Received Skill Critical Damage <font color="FFBB00">-20%</font>. Gloves P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Time of Wonders</font>. Buff: When hit, recovers <font color="FFBB00">60,000</font> HP every 2 sec. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<icon>icon.armor_R110_heavy_helmet_blessed</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">3</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>STR</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">3</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>INT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>DEX</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>WIT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>CON</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>MEN</stat>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">2000</value>
+					<value level="3">3000</value>
+					<value level="4">4000</value>
+					<value level="5">5000</value>
+					<value level="6">6000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">2000</value>
+					<value level="3">3000</value>
+					<value level="4">4000</value>
+					<value level="5">5000</value>
+					<value level="6">6000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">5000</value>
+					<value level="2">5500</value>
+					<value level="3">6000</value>
+					<value level="4">6500</value>
+					<value level="5">7000</value>
+					<value level="6">7500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">5000</value>
+					<value level="2">5500</value>
+					<value level="3">6000</value>
+					<value level="4">6500</value>
+					<value level="5">7000</value>
+					<value level="6">7500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">11</value>
+					<value level="3">12</value>
+					<value level="4">13</value>
+					<value level="5">14</value>
+					<value level="6">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">11</value>
+					<value level="3">12</value>
+					<value level="4">13</value>
+					<value level="5">14</value>
+					<value level="6">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-12</value>
+					<value level="3">-14</value>
+					<value level="4">-16</value>
+					<value level="5">-18</value>
+					<value level="6">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-12</value>
+					<value level="3">-14</value>
+					<value level="4">-16</value>
+					<value level="5">-18</value>
+					<value level="6">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<skillId>51491</skillId> <!-- Time of Wonders -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+				</skillLevel>
+				<targetType>SELF</targetType>
+				<chance>
+					<value level="1">5</value>
+					<value level="2">6</value>
+					<value level="3">7</value>
+					<value level="4">8</value>
+					<value level="5">9</value>
+					<value level="6">10</value>
+				</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51491" toLevel="6" name="Time of Wonders">
+		<!-- Level 1: Recovers 20,000 HP every 2 sec. -->
+		<!-- Level 2: Recovers 25,000 HP every 2 sec. -->
+		<!-- Level 3: Recovers 30,000 HP every 2 sec. -->
+		<!-- Level 4: Recovers 40,000 HP every 2 sec. -->
+		<!-- Level 5: Recovers 50,000 HP every 2 sec. -->
+		<!-- Level 6: Recovers 60,000 HP every 2 sec. -->
+		<icon>icon.s_miracle_time</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>5</abnormalTime>
+		<isMagic>5</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="HealOverTime">
+				<power>
+					<value level="1">20000</value>
+					<value level="2">25000</value>
+					<value level="3">30000</value>
+					<value level="4">40000</value>
+					<value level="5">50000</value>
+					<value level="6">60000</value>
+				</power>
+				<ticks>3</ticks>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51492" toLevel="6" name="Celestial Armor - Upper">
+		<!-- Level 1: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+2</font>. INT <font color="FFBB00">+2</font>. DEX <font color="FFBB00">+2</font>. WIT <font color="FFBB00">+2</font>. Max HP <font color="FFBB00">+1500</font>. Max MP <font color="FFBB00">+1000</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1500</font>. Received AoE Skill Damage <font color="FFBB00">-10%</font>. Skill Evasion <font color="FFBB00">+25%</font>. Lower Armor P. Def. <font color="FFBB00">+20</font>. <<font color="FFBB00">Special effect</font>>. <font color="FF8000">Aether Bind</font>. Debuff: <font color="00FF00">Immobilizes the target</font>, when hit. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. <font color="FF8000">Aether Defense</font>. Buff: With a 50% chance when hit, grants <font color="FFBB00">resistance to skill-interrupting effects and the Broken Weapon/ Armor Annihilation effects</font>. Trigger rate: <font color="FFBB00">5%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 2: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+3</font>. INT <font color="FFBB00">+3</font>. DEX <font color="FFBB00">+2</font>. WIT <font color="FFBB00">+2</font>. Max HP <font color="FFBB00">+2000</font>. Max MP <font color="FFBB00">+1500</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1500</font>. Received AoE Skill Damage <font color="FFBB00">-10%</font>. Skill Evasion <font color="FFBB00">+27%</font>. Lower Armor P. Def. <font color="FFBB00">+20</font>. <<font color="FFBB00">Special effect</font>>. <font color="FF8000">Aether Bind</font>. Debuff: <font color="00FF00">Immobilizes the target</font>, when hit. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. <font color="FF8000">Aether Defense</font>. Buff: With a 50% chance when hit, grants <font color="FFBB00">resistance to skill-interrupting effects and the Broken Weapon/ Armor Annihilation effects</font>. Trigger rate: <font color="FFBB00">6%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 3: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+3</font>. INT <font color="FFBB00">+3</font>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. Max HP <font color="FFBB00">+2500</font>. Max MP <font color="FFBB00">+2000</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1500</font>. Received AoE Skill Damage <font color="FFBB00">-10%</font>. Skill Evasion <font color="FFBB00">+29%</font>. Lower Armor P. Def. <font color="FFBB00">+20</font>. <<font color="FFBB00">Special effect</font>>. <font color="FF8000">Aether Bind</font>. Debuff: <font color="00FF00">Immobilizes the target</font>, when hit. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. <font color="FF8000">Aether Defense</font>. Buff: With a 50% chance when hit, grants <font color="FFBB00">resistance to skill-interrupting effects and the Broken Weapon/ Armor Annihilation effects</font>. Trigger rate: <font color="FFBB00">7%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 4: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+4</font>. INT <font color="FFBB00">+4</font>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. Max HP <font color="FFBB00">+3000</font>. Max MP <font color="FFBB00">+2500</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1500</font>. Received AoE Skill Damage <font color="FFBB00">-10%</font>. Skill Evasion <font color="FFBB00">+31%</font>. Lower Armor P. Def. <font color="FFBB00">+20</font>. <<font color="FFBB00">Special effect</font>>. <font color="FF8000">Aether Bind</font>. Debuff: <font color="00FF00">Immobilizes the target</font>, when hit. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. <font color="FF8000">Aether Defense</font>. Buff: With a 50% chance when hit, grants <font color="FFBB00">resistance to skill-interrupting effects and the Broken Weapon/ Armor Annihilation effects</font>. Trigger rate: <font color="FFBB00">8%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 5: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+4</font>. INT <font color="FFBB00">+4</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+4000</font>. Max MP <font color="FFBB00">+3000</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1500</font>. Received AoE Skill Damage <font color="FFBB00">-10%</font>. Skill Evasion <font color="FFBB00">+33%</font>. Lower Armor P. Def. <font color="FFBB00">+20</font>. <<font color="FFBB00">Special effect</font>>. <font color="FF8000">Aether Bind</font>. Debuff: <font color="00FF00">Immobilizes the target</font>, when hit. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. <font color="FF8000">Aether Defense</font>. Buff: With a 50% chance when hit, grants <font color="FFBB00">resistance to skill-interrupting effects and the Broken Weapon/ Armor Annihilation effects</font>. Trigger rate: <font color="FFBB00">9%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<!-- Level 6: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+5</font>. INT <font color="FFBB00">+5</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+5000</font>. Max MP <font color="FFBB00">+4000</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1500</font>. Received AoE Skill Damage <font color="FFBB00">-10%</font>. Skill Evasion <font color="FFBB00">+35%</font>. Lower Armor P. Def. <font color="FFBB00">+20</font>. <<font color="FFBB00">Special effect</font>>. <font color="FF8000">Aether Bind</font>. Debuff: <font color="00FF00">Immobilizes the target</font>, when hit. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. <font color="FF8000">Aether Defense</font>. Buff: With a 50% chance when hit, grants <font color="FFBB00">resistance to skill-interrupting effects and the Broken Weapon/ Armor Annihilation effects</font>. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">60 sec.</font> -->
+		<icon>icon.armor_t801_u_i00</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>STR</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">3</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>INT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>DEX</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">3</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>WIT</stat>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">1500</value>
+					<value level="2">2000</value>
+					<value level="3">2500</value>
+					<value level="4">3000</value>
+					<value level="5">4000</value>
+					<value level="6">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">1500</value>
+					<value level="3">2000</value>
+					<value level="4">2500</value>
+					<value level="5">3000</value>
+					<value level="6">4000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<PARALYZE>25</PARALYZE>
+				<SHOCK>25</SHOCK>
+				<SLEEP>25</SLEEP>
+				<HOLD>25</HOLD>
+				<SILENCE>25</SILENCE>
+				<FEAR>25</FEAR>
+				<KNOCKBACK>10</KNOCKBACK>
+				<KNOCKDOWN>10</KNOCKDOWN>
+			</effect>
+			<effect name="WeightLimit">
+				<amount>1500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>-10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SkillEvasion">
+				<amount>
+					<value level="1">25</value>
+					<value level="2">27</value>
+					<value level="3">29</value>
+					<value level="4">31</value>
+					<value level="5">33</value>
+					<value level="6">35</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<skillId>51493</skillId> <!-- Aether Bind -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+				</skillLevel>
+				<targetType>SELF</targetType>
+				<chance>
+					<value level="1">5</value>
+					<value level="2">6</value>
+					<value level="3">7</value>
+					<value level="4">8</value>
+					<value level="5">9</value>
+					<value level="6">10</value>
+				</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51493" toLevel="6" name="Aether Bind">
+		<!-- Temporarily makes you unable to move. -->
+		<icon>icon.s_ethereal_bind</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>5</abnormalTime>
+		<effectPoint>-1500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="BlockMove" />
+		</effects>
+	</skill>
+	<skill id="51494" toLevel="1" name="Aether Defense">
+		<!-- With a 50% chance, grants resistance to skill-interrupting effects and the Broken Weapon/ Armor Annihilation effects. -->
+		<icon>icon.s_ethereal_guard</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>10</abnormalTime>
+		<effectPoint>-1500</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="51495" toLevel="6" name="Celestial Armor - Lower">
+		<!-- Level 1: <<font color="00FF00">Base effect</font>>. DEX <font color="FFBB00">+2</font>. WIT <font color="FFBB00">+2</font>. CON <font color="FFBB00">+2</font>. MEN <font color="FFBB00">+2</font>. Max HP <font color="FFBB00">+2000</font>. Max MP <font color="FFBB00">+500</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1000</font>. Received AoE Skill Damage <font color="FFBB00">-15%</font>. Received damage <font color="FFBB00">-10%</font>. Helmet P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Aether Protection</font>. Buff: When hit, <font color="FFBB00">increases P./ M. Def. by 15% of Max HP. Also, damage from multiattack skills (2+ hits) -10%, received damage -20%</font>. Trigger rate: <font color="FFBB00">+20</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 2: <<font color="00FF00">Base effect</font>>. DEX <font color="FFBB00">+2</font>. WIT <font color="FFBB00">+2</font>. CON <font color="FFBB00">+3</font>. MEN <font color="FFBB00">+3</font>. Max HP <font color="FFBB00">+3000</font>. Max MP <font color="FFBB00">+1000</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1000</font>. Received AoE Skill Damage <font color="FFBB00">-15%</font>. Received damage <font color="FFBB00">-10%</font>. Helmet P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Aether Protection</font>. Buff: When hit, <font color="FFBB00">increases P./ M. Def. by 20% of Max HP. Also, damage from multiattack skills (2+ hits) -12%, received damage -21%</font>. Trigger rate: <font color="FFBB00">+20</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 3: <<font color="00FF00">Base effect</font>>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. CON <font color="FFBB00">+3</font>. MEN <font color="FFBB00">+3</font>. Max HP <font color="FFBB00">+4000</font>. Max MP <font color="FFBB00">+1500</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1000</font>. Received AoE Skill Damage <font color="FFBB00">-15%</font>. Received damage <font color="FFBB00">-10%</font>. Helmet P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Aether Protection</font>. Buff: When hit, <font color="FFBB00">increases P./ M. Def. by 25% of Max HP. Also, damage from multiattack skills (2+ hits) -14%, received damage -22%</font>. Trigger rate: <font color="FFBB00">+30</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 4: <<font color="00FF00">Base effect</font>>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+5000</font>. Max MP <font color="FFBB00">+2000</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1000</font>. Received AoE Skill Damage <font color="FFBB00">-15%</font>. Received damage <font color="FFBB00">-10%</font>. Helmet P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Aether Protection</font>. Buff: When hit, <font color="FFBB00">increases P./ M. Def. by 30% of Max HP. Also, damage from multiattack skills (2+ hits) -16%, received damage -23%</font>. Trigger rate: <font color="FFBB00">+30</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 5: <<font color="00FF00">Base effect</font>>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+6000</font>. Max MP <font color="FFBB00">+2500</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1000</font>. Received AoE Skill Damage <font color="FFBB00">-15%</font>. Received damage <font color="FFBB00">-10%</font>. Helmet P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Aether Protection</font>. Buff: When hit, <font color="FFBB00">increases P./ M. Def. by 35% of Max HP. Also, damage from multiattack skills (2+ hits) -18%, received damage -24%</font>. Trigger rate: <font color="FFBB00">+40</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 6: <<font color="00FF00">Base effect</font>>. DEX <font color="FFBB00">+5</font>. WIT <font color="FFBB00">+5</font>. CON <font color="FFBB00">+5</font>. MEN <font color="FFBB00">+5</font>. Max HP <font color="FFBB00">+7000</font>. Max MP <font color="FFBB00">+3000</font>. Paralysis Resistance <font color="FFBB00">+25%</font>. Shock Resistance <font color="FFBB00">+25%</font>. Sleep Resistance <font color="FFBB00">+25%</font>. Hold Resistance <font color="FFBB00">+25%</font>. Silence Resistance <font color="FFBB00">+25%</font>. Fear Resistance <font color="FFBB00">+25%</font>. Knockback/ Knockdown Resistance <font color="FFBB00">+10%</font>. Overweight limit <font color="FFBB00">+1000</font>. Received AoE Skill Damage <font color="FFBB00">-15%</font>. Received damage <font color="FFBB00">-10%</font>. Helmet P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Aether Protection</font>. Buff: When hit, <font color="FFBB00">increases P./ M. Def. by 40% of Max HP. Also, damage from multiattack skills (2+ hits) -20%, received damage -25%</font>. Trigger rate: <font color="FFBB00">+50</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<icon>icon.armor_t801_l_i00</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">3</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>DEX</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">3</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>WIT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>CON</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>MEN</stat>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">2000</value>
+					<value level="2">3000</value>
+					<value level="3">4000</value>
+					<value level="4">5000</value>
+					<value level="5">6000</value>
+					<value level="6">7000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>
+					<value level="1">500</value>
+					<value level="2">1000</value>
+					<value level="3">1500</value>
+					<value level="4">2000</value>
+					<value level="5">2500</value>
+					<value level="6">3000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<PARALYZE>25</PARALYZE>
+				<SHOCK>25</SHOCK>
+				<SLEEP>25</SLEEP>
+				<HOLD>25</HOLD>
+				<SILENCE>25</SILENCE>
+				<FEAR>25</FEAR>
+				<KNOCKBACK>10</KNOCKBACK>
+				<KNOCKDOWN>10</KNOCKDOWN>
+			</effect>
+			<effect name="WeightLimit">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>-15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-10</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-10</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<skillId>51496</skillId> <!-- Aether Protection -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+				</skillLevel>
+				<targetType>SELF</targetType>
+				<chance>
+					<value level="1">5</value>
+					<value level="2">6</value>
+					<value level="3">7</value>
+					<value level="4">8</value>
+					<value level="5">9</value>
+					<value level="6">10</value>
+				</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51496" toLevel="6" name="Aether Protection">
+		<!-- Level 1: Increases P./ M. Def by 15% of Max HP. Damage from multiattack skills (2+ hits) -10%. Received damage -20% -->
+		<!-- Level 2: Increases P./ M. Def by 20% of Max HP. Damage from multiattack skills (2+ hits) -12%. Received damage -21% -->
+		<!-- Level 3: Increases P./ M. Def by 25% of Max HP. Damage from multiattack skills (2+ hits) -14%. Received damage -22% -->
+		<!-- Level 4: Increases P./ M. Def by 30% of Max HP. Damage from multiattack skills (2+ hits) -16%. Received damage -23% -->
+		<!-- Level 5: Increases P./ M. Def by 35% of Max HP. Damage from multiattack skills (2+ hits) -18%. Received damage -24% -->
+		<!-- Level 6: Increases P./ M. Def by 40% of Max HP. Damage from multiattack skills (2+ hits) -20%. Received damage -25% -->
+		<icon>icon.s_ethereal_defence</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>10</abnormalTime>
+		<effectPoint>500</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>
+					<value level="1">-20</value>
+					<value level="2">-21</value>
+					<value level="3">-22</value>
+					<value level="4">-23</value>
+					<value level="5">-24</value>
+					<value level="6">-25</value>
+				</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>
+					<value level="1">-20</value>
+					<value level="2">-21</value>
+					<value level="3">-22</value>
+					<value level="4">-23</value>
+					<value level="5">-24</value>
+					<value level="6">-25</value>
+				</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51497" toLevel="6" name="Celestial Armor - Gauntlets">
+		<!-- Level 1: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+3</font>. INT <font color="FFBB00">+3</font>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. CON <font color="FFBB00">+3</font>. MEN <font color="FFBB00">+3</font>. Max HP <font color="FFBB00">+2000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+2500</font>. M. Def. <font color="FFBB00">+2500</font>. Skill Power <font color="FFBB00">+14.8%</font>. Skill Critical Damage <font color="FFBB00">+300</font>. Boots P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Guard Break</font>. Debuff: Removes <font color="FFBB00">a barrier</font> from the target on attack. All Critical Rate -50%, all Critical Damage -50%. Trigger rate: <font color="FFBB00">5%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 2: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+3</font>. INT <font color="FFBB00">+3</font>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+2500</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+3000</font>. M. Def. <font color="FFBB00">+3000</font>. Skill Power <font color="FFBB00">+16%</font>. Skill Critical Damage <font color="FFBB00">+400</font>. Boots P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Guard Break</font>. Debuff: Removes <font color="FFBB00">a barrier</font> from the target on attack. All Critical Rate -50%, all Critical Damage -50%. Trigger rate: <font color="FFBB00">6%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 3: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+3</font>. INT <font color="FFBB00">+3</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+3000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+3500</font>. M. Def. <font color="FFBB00">+3500</font>. Skill Power <font color="FFBB00">+17.2%</font>. Skill Critical Damage <font color="FFBB00">+500</font>. Boots P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Guard Break</font>. Debuff: Removes <font color="FFBB00">a barrier</font> from the target on attack. All Critical Rate -50%, all Critical Damage -50%. Trigger rate: <font color="FFBB00">7%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 4: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+4</font>. INT <font color="FFBB00">+4</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+3500</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+4000</font>. M. Def. <font color="FFBB00">+4000</font>. Skill Power <font color="FFBB00">+18.4%</font>. Skill Critical Damage <font color="FFBB00">+600</font>. Boots P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Guard Break</font>. Debuff: Removes <font color="FFBB00">a barrier</font> from the target on attack. All Critical Rate -50%, all Critical Damage -50%. Trigger rate: <font color="FFBB00">8%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 5: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+4</font>. INT <font color="FFBB00">+4</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+4000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+4500</font>. M. Def. <font color="FFBB00">+4500</font>. Skill Power <font color="FFBB00">+19.6%</font>. Skill Critical Damage <font color="FFBB00">+700</font>. Boots P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Guard Break</font>. Debuff: Removes <font color="FFBB00">a barrier</font> from the target on attack. All Critical Rate -50%, all Critical Damage -50%. Trigger rate: <font color="FFBB00">9%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<!-- Level 6: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+4</font>. INT <font color="FFBB00">+4</font>. DEX <font color="FFBB00">+4</font>. WIT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+5000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+5000</font>. M. Def. <font color="FFBB00">+5000</font>. Skill Power <font color="FFBB00">+21%</font>. Skill Critical Damage <font color="FFBB00">+800</font>. Boots P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Guard Break</font>. Debuff: Removes <font color="FFBB00">a barrier</font> from the target on attack. All Critical Rate -50%, all Critical Damage -50%. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">10 sec.</font>. Trigger cooldown: <font color="FFBB00">10 sec.</font> -->
+		<icon>icon.armor_t801_g_i00</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">3</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>STR</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">3</value>
+					<value level="3">4</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>INT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">3</value>
+					<value level="3">4</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>DEX</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">3</value>
+					<value level="3">4</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>WIT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">4</value>
+					<value level="3">4</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>CON</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">4</value>
+					<value level="3">4</value>
+					<value level="4">4</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
+				</amount>
+				<stat>MEN</stat>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">2000</value>
+					<value level="2">2500</value>
+					<value level="3">3000</value>
+					<value level="4">3500</value>
+					<value level="5">4000</value>
+					<value level="6">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="WeightLimit">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">2500</value>
+					<value level="2">3000</value>
+					<value level="3">3500</value>
+					<value level="4">4000</value>
+					<value level="5">4500</value>
+					<value level="6">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">2500</value>
+					<value level="2">3000</value>
+					<value level="3">3500</value>
+					<value level="4">4000</value>
+					<value level="5">4500</value>
+					<value level="6">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">14.8</value>
+					<value level="2">16</value>
+					<value level="3">17.2</value>
+					<value level="4">18.4</value>
+					<value level="5">19.6</value>
+					<value level="6">21</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">14.8</value>
+					<value level="2">16</value>
+					<value level="3">17.2</value>
+					<value level="4">18.4</value>
+					<value level="5">19.6</value>
+					<value level="6">21</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">300</value>
+					<value level="2">400</value>
+					<value level="3">500</value>
+					<value level="4">600</value>
+					<value level="5">700</value>
+					<value level="6">800</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">300</value>
+					<value level="2">400</value>
+					<value level="3">500</value>
+					<value level="4">600</value>
+					<value level="5">700</value>
+					<value level="6">800</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<skillId>51498</skillId> <!-- Guard Break -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+				</skillLevel>
+				<targetType>SELF</targetType>
+				<chance>
+					<value level="1">5</value>
+					<value level="2">6</value>
+					<value level="3">7</value>
+					<value level="4">8</value>
+					<value level="5">9</value>
+					<value level="6">10</value>
+				</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51498" toLevel="1" name="Guard Break">
+		<!-- All Critical Rate -50%. All Critical Damage -50% -->
+		<icon>icon.s_guard_break</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>10</abnormalTime>
+		<effectPoint>-999</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>5</isMagic>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="CriticalRate">
+				<amount>-50</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>-50</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>-50</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="CriticalDamage">
+				<amount>-50</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>-50</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>-50</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51499" toLevel="6" name="Celestial Armor - Boots">
+		<!-- Level 1: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+4</font>. INT <font color="FFBB00">+4</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+1000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+1000</font>. M. Def. <font color="FFBB00">+1000</font>. Speed <font color="FFBB00">+10</font>. Enhanced Body <font color="FFBB00">12%</font>. Skill cooldown <font color="FFBB00">-3%</font>. Upper Armor P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Cleanse of Destiny</font>. Buff: Removes debuffs/ anomalies, when hit. Debuff/ Anomaly Resistance <font color="FFBB00">+80%</font>, Skill Evasion <font color="FFBB00">+70%</font>, Received Healing <font color="FFBB00">+30%</font>. Trigger rate: <font color="FFBB00">5%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">30 sec.</font> -->
+		<!-- Level 2: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+5</font>. INT <font color="FFBB00">+5</font>. CON <font color="FFBB00">+4</font>. MEN <font color="FFBB00">+4</font>. Max HP <font color="FFBB00">+1500</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+1100</font>. M. Def. <font color="FFBB00">+1100</font>. Speed <font color="FFBB00">+11</font>. Enhanced Body <font color="FFBB00">14%</font>. Skill cooldown <font color="FFBB00">-5%</font>. Upper Armor P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Cleanse of Destiny</font>. Buff: Removes debuffs/ anomalies, when hit. Debuff/ Anomaly Resistance <font color="FFBB00">+80%</font>, Skill Evasion <font color="FFBB00">+70%</font>, Received Healing <font color="FFBB00">+30%</font>. Trigger rate: <font color="FFBB00">6%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">30 sec.</font> -->
+		<!-- Level 3: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+5</font>. INT <font color="FFBB00">+5</font>. CON <font color="FFBB00">+5</font>. MEN <font color="FFBB00">+5</font>. Max HP <font color="FFBB00">+2000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+1200</font>. M. Def. <font color="FFBB00">+1200</font>. Speed <font color="FFBB00">+12</font>. Enhanced Body <font color="FFBB00">16%</font>. Skill cooldown <font color="FFBB00">-7%</font>. Upper Armor P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Cleanse of Destiny</font>. Buff: Removes debuffs/ anomalies, when hit. Debuff/ Anomaly Resistance <font color="FFBB00">+80%</font>, Skill Evasion <font color="FFBB00">+70%</font>, Received Healing <font color="FFBB00">+30%</font>. Trigger rate: <font color="FFBB00">7%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">30 sec.</font> -->
+		<!-- Level 4: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+5</font>. INT <font color="FFBB00">+5</font>. DEX <font color="FFBB00">+1</font>. WIT <font color="FFBB00">+1</font>. CON <font color="FFBB00">+5</font>. MEN <font color="FFBB00">+5</font>. Max HP <font color="FFBB00">+2500</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+1300</font>. M. Def. <font color="FFBB00">+1300</font>. Speed <font color="FFBB00">+13</font>. Enhanced Body <font color="FFBB00">18%</font>. Skill cooldown <font color="FFBB00">-9%</font>. Upper Armor P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Cleanse of Destiny</font>. Buff: Removes debuffs/ anomalies, when hit. Debuff/ Anomaly Resistance <font color="FFBB00">+80%</font>, Skill Evasion <font color="FFBB00">+70%</font>, Received Healing <font color="FFBB00">+30%</font>. Trigger rate: <font color="FFBB00">8%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">30 sec.</font> -->
+		<!-- Level 5: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+5</font>. INT <font color="FFBB00">+5</font>. DEX <font color="FFBB00">+3</font>. WIT <font color="FFBB00">+3</font>. CON <font color="FFBB00">+5</font>. MEN <font color="FFBB00">+5</font>. Max HP <font color="FFBB00">+3000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+1400</font>. M. Def. <font color="FFBB00">+1400</font>. Speed <font color="FFBB00">+14</font>. Enhanced Body <font color="FFBB00">20%</font>. Skill cooldown <font color="FFBB00">-11%</font>. Upper Armor P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Cleanse of Destiny</font>. Buff: Removes debuffs/ anomalies, when hit. Debuff/ Anomaly Resistance <font color="FFBB00">+80%</font>, Skill Evasion <font color="FFBB00">+70%</font>, Received Healing <font color="FFBB00">+30%</font>. Trigger rate: <font color="FFBB00">9%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">30 sec.</font> -->
+		<!-- Level 6: <<font color="00FF00">Base effect</font>>. STR <font color="FFBB00">+5</font>. INT <font color="FFBB00">+5</font>. DEX <font color="FFBB00">+5</font>. WIT <font color="FFBB00">+5</font>. CON <font color="FFBB00">+5</font>. MEN <font color="FFBB00">+5</font>. Max HP <font color="FFBB00">+4000</font>. Overweight limit <font color="FFBB00">+1000</font>. P. Def. <font color="FFBB00">+1500</font>. M. Def. <font color="FFBB00">+1500</font>. Speed <font color="FFBB00">+15</font>. Enhanced Body <font color="FFBB00">25%</font>. Skill cooldown <font color="FFBB00">-13%</font>. Upper Armor P. Def. <font color="FFBB00">+20</font>. <<font color="00FF00">Special effect</font>>. <font color="FF8000">Cleanse of Destiny</font>. Buff: Removes debuffs/ anomalies, when hit. Debuff/ Anomaly Resistance <font color="FFBB00">+80%</font>, Skill Evasion <font color="FFBB00">+70%</font>, Received Healing <font color="FFBB00">+30%</font>. Trigger rate: <font color="FFBB00">10%</font>. Duration: <font color="FFBB00">5 sec.</font>. Trigger cooldown: <font color="FFBB00">30 sec.</font> -->
+		<icon>icon.armor_t801_b_i00</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">5</value>
+					<value level="5">5</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>STR</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">4</value>
+					<value level="2">4</value>
+					<value level="3">5</value>
+					<value level="4">5</value>
+					<value level="5">5</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>INT</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">4</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">5</value>
+					<value level="5">5</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>CON</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">4</value>
+					<value level="2">4</value>
+					<value level="3">5</value>
+					<value level="4">5</value>
+					<value level="5">5</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>MEN</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">1</value>
+					<value level="5">3</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>DEX</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">1</value>
+					<value level="5">3</value>
+					<value level="6">5</value>
+				</amount>
+				<stat>WIT</stat>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">1500</value>
+					<value level="3">2000</value>
+					<value level="4">2500</value>
+					<value level="5">3000</value>
+					<value level="6">4000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="WeightLimit">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">1100</value>
+					<value level="3">1200</value>
+					<value level="4">1300</value>
+					<value level="5">1400</value>
+					<value level="6">1500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">1100</value>
+					<value level="3">1200</value>
+					<value level="4">1300</value>
+					<value level="5">1400</value>
+					<value level="6">1500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">11</value>
+					<value level="3">12</value>
+					<value level="4">13</value>
+					<value level="5">14</value>
+					<value level="6">15</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Reuse">
+				<magicType>0</magicType>
+				<amount>
+					<value level="1">-3</value>
+					<value level="2">-5</value>
+					<value level="3">-7</value>
+					<value level="4">-9</value>
+					<value level="5">-11</value>
+					<value level="6">-13</value>
+				</amount>
+			</effect>
+			<effect name="Reuse">
+				<magicType>1</magicType>
+				<amount>
+					<value level="1">-3</value>
+					<value level="2">-5</value>
+					<value level="3">-7</value>
+					<value level="4">-9</value>
+					<value level="5">-11</value>
+					<value level="6">-13</value>
+				</amount>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<skillId>51500</skillId> <!-- Cleanse of Destiny -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+				</skillLevel>
+				<targetType>SELF</targetType>
+				<chance>
+					<value level="1">5</value>
+					<value level="2">6</value>
+					<value level="3">7</value>
+					<value level="4">8</value>
+					<value level="5">9</value>
+					<value level="6">10</value>
+				</chance>
+			</effect>
+		</effects>
+	</skill>
+</list>

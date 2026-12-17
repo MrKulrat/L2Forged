@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="armorgrp_res" size="#data" hidden="false">
+			<node name="res_id" reader="USHORT" />
+			<node name="race" reader="UBYTE" />
+			<node name="mesh_cnt" reader="UCHAR" />
+			<for name="mesh" size="#mesh_cnt">
+				<node name="mesh_val" reader="MAP_INT" />
+			</for>
+			<node name="add_mesh_cnt" reader="UCHAR" />
+			<for name="add_mesh" size="#add_mesh_cnt">
+				<node name="add_mesh_val" reader="MAP_INT" />
+			</for>
+			<node name="tex_cnt" reader="UCHAR" />
+			<for name="tex" size="#tex_cnt">
+				<node name="tex_val" reader="MAP_INT" />
+			</for>
+			<node name="add_tex_cnt" reader="UCHAR" />
+			<for name="add_tex" size="#add_tex_cnt">
+				<node name="add_tex_val" reader="MAP_INT" />
+			</for>
+			<for name="add_mesh_extra" size="#add_mesh_cnt" skipWriteSize="true">
+				<node name="val1" reader="UCHAR" />
+				<node name="val2" reader="UCHAR" />
+			</for>
+			<node name="unkA" reader="UCHAR" />
+			<node name="unkB" reader="UCHAR" />
+		</for>
+	</file>
+</list>
+

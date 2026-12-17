@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +2 Rare Accessories -->
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<production id="94398" count="1" /> <!-- Package: +2 Core's Ring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="250" /> <!-- Giran Seal -->
+		<production id="94388" count="1" /> <!-- Package: +2 Queen Ant's Ring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="213" /> <!-- Giran Seal -->
+		<production id="94393" count="1" /> <!-- Package: +2 Orfen's Earring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="363" /> <!-- Giran Seal -->
+		<production id="94408" count="1" /> <!-- Package: +2 Zaken's Earring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="663" /> <!-- Giran Seal -->
+		<production id="94403" count="1" /> <!-- Package: +2 Baium's Ring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="663" /> <!-- Giran Seal -->
+		<production id="94413" count="1" /> <!-- Package: +2 Frintezza's Necklace - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="663" /> <!-- Giran Seal -->
+		<production id="96870" count="1" /> <!-- Package: +2 Beleth's Ring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="813" /> <!-- Giran Seal -->
+		<production id="94418" count="1" /> <!-- Package: +2 Antharas' Earring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="813" /> <!-- Giran Seal -->
+		<production id="100358" count="1" /> <!-- Package: +2 Aztacan's Earring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105913" count="1" /> <!-- +2 Rare Accessory Coupon - Upgrade (Time-limited) - Sealed -->
+		<ingredient id="92314" count="1563" /> <!-- Giran Seal -->
+		<production id="101629" count="1" /> <!-- Package: +2 Ferion's Necklace - Sealed -->
+	</item>
+</list>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Stable Enchant Scrolls -->
+	<item>
+		<ingredient id="106191" count="1" /> <!-- Stable Enchant Scroll Coupon (Time-limited) -->
+		<production id="106194" count="1" /> <!-- Stable Scroll: Enchant Rare Accessories (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106191" count="1" /> <!-- Stable Enchant Scroll Coupon (Time-limited) -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="106194" count="10" /> <!-- Stable Scroll: Enchant Rare Accessories (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106191" count="1" /> <!-- Stable Enchant Scroll Coupon (Time-limited) -->
+		<ingredient id="57" count="100000000" /> <!-- Adena -->
+		<production id="106192" count="1" /> <!-- Stable Scroll: Enchant Weapon (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106191" count="1" /> <!-- Stable Enchant Scroll Coupon (Time-limited) -->
+		<ingredient id="57" count="100000000" /> <!-- Adena -->
+		<production id="106193" count="1" /> <!-- Stable Scroll: Enchant Armor (Time-limited) -->
+	</item>
+</list>

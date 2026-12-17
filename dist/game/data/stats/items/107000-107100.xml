@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+    <item id="107068" name="Fafurion's Belt" additionalName="Sealed" type="Armor">
+		<!-- A belt imbued with Fafurion's power. -->
+		<set name="icon" val="icon.fafurion_belt" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="LIGHT" />
+		<set name="bodypart" val="waist" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="CLOTH" />
+		<set name="weight" val="0" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_depositable" val="true" />
+		<set name="is_destroyable" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<stats>
+			<stat type="pDef">40</stat>
+		</stats>
+		<skills>
+			<skill id="50459" level="1" type="ON_EQUIP" /> <!-- Fafurion's Belt -->
+			<skill id="50459" level="2" type="ON_ENCHANT" type_value="1" />
+			<skill id="50459" level="3" type="ON_ENCHANT" type_value="2" />
+			<skill id="50459" level="4" type="ON_ENCHANT" type_value="3" />
+			<skill id="50459" level="5" type="ON_ENCHANT" type_value="4" />
+			<skill id="50459" level="6" type="ON_ENCHANT" type_value="5" />
+		</skills>
+	</item>
+</list>

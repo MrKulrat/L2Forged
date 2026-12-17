@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Item Boosters -->
+	<item>
+		<ingredient id="106719" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<production id="101534" count="10" /> <!-- Greater Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106719" count="1" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		<production id="103940" count="1" /> <!-- Enchant Scroll (Time-limited) - Sealed -->
+	</item>
+</list>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../xsd/skillTrees.xsd">
+	<skillTree type="classSkillTree" classId="126" parentClassId="192">
+		<skill skillName="Focus" skillId="45139" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="Death Whisper" skillId="45140" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="Soul Haste" skillId="45141" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="Soul Wind Walk" skillId="45142" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="Might" skillId="45144" skillLevel="2" getLevel="20" levelUpSp="1" />
+		<skill skillName="Shield" skillId="45145" skillLevel="2" getLevel="20" levelUpSp="1" />
+		<skill skillName="Soul Acumen" skillId="45146" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="Empower" skillId="45147" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="Clarity" skillId="45150" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="HP Recovery" skillId="45176" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="MP Recovery" skillId="45177" skillLevel="1" getLevel="20" levelUpSp="1" />
+		<skill skillName="Light Master" skillId="45178" skillLevel="1" getLevel="20" autoGet="true" />
+		<skill skillName="Cunning Shot" skillId="1145001" skillLevel="1" getLevel="20" autoGet="true" />
+		<skill skillName="Cunning Throw" skillId="1145007" skillLevel="1" getLevel="20">
+			<item id="105275,105276,105277,105278" count="1" /> <!-- Enhanced Spellbook -->
+		</skill>
+		<skill skillName="Expert Bow Mastery" skillId="1145081" skillLevel="1" getLevel="20" autoGet="true" />
+		<skill skillName="Expert Armor Mastery" skillId="1145082" skillLevel="1" getLevel="20" autoGet="true" />
+		
+		<skill skillName="Magic Immunity" skillId="466" skillLevel="1" getLevel="25" levelUpSp="6" />
+		<skill skillName="Expert Bow Mastery" skillId="1145081" skillLevel="2" getLevel="25" autoGet="true" />
+		<skill skillName="Expert Armor Mastery" skillId="1145082" skillLevel="2" getLevel="25" autoGet="true" />
+		
+		<skill skillName="Focus" skillId="45139" skillLevel="2" getLevel="30" levelUpSp="10" />
+		<skill skillName="Death Whisper" skillId="45140" skillLevel="2" getLevel="30" levelUpSp="10" />
+		<skill skillName="Soul Wind Walk" skillId="45142" skillLevel="2" getLevel="30" levelUpSp="10" />
+		<skill skillName="Soul Magic Barrier" skillId="45143" skillLevel="1" getLevel="30" levelUpSp="10" />
+		<skill skillName="Soul Acumen" skillId="45146" skillLevel="2" getLevel="30" levelUpSp="10" />
+		<skill skillName="Empower" skillId="45147" skillLevel="2" getLevel="30" levelUpSp="10" />
+		<skill skillName="Soul Wild Magic" skillId="45148" skillLevel="1" getLevel="30" levelUpSp="10" />
+		<skill skillName="Soul Berserker Spirit" skillId="45149" skillLevel="1" getLevel="30" levelUpSp="10" />
+		<skill skillName="Clarity" skillId="45150" skillLevel="2" getLevel="30" levelUpSp="10" />
+		<skill skillName="Cunning Shot" skillId="1145001" skillLevel="2" getLevel="30" autoGet="true" />
+		
+		<skill skillName="Death Mark" skillId="1435" skillLevel="2" getLevel="32" levelUpSp="10" />
+		
+		<skill skillName="Expert Bow Mastery" skillId="1145081" skillLevel="3" getLevel="35" autoGet="true" />
+		<skill skillName="Expert Armor Mastery" skillId="1145082" skillLevel="3" getLevel="35" autoGet="true" />
+	</skillTree>
+</list>

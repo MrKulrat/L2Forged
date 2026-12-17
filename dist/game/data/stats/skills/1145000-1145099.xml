@@ -1,0 +1,3272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1145001" toLevel="25" name="Cunning Shot">
+		<!-- Level 1: Attacks the enemy. Power 1000. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 2: Attacks the enemy. Power 1098. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 3: Attacks the enemy. Power 1206. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 4: Attacks the enemy. Power 1325. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 5: Attacks the enemy. Power 1455. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 6: Attacks the enemy. Power 1598. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 7: Attacks the enemy. Power 1755. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 8: Attacks the enemy. Power 1927. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 9: Attacks the enemy. Power 2116. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 10: Attacks the enemy. Power 2324. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 11: Attacks the enemy. Power 2552. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 12: Attacks the enemy. Power 2802. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 13: Attacks the enemy. Power 3077. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 14: Attacks the enemy. Power 3378. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 15: Attacks the enemy. Power 3709. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 16: Attacks the enemy. Power 4072. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 17: Attacks the enemy. Power 4471. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 18: Attacks the enemy. Power 4909. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 19: Attacks the enemy. Power 5390. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 20: Attacks the enemy. Power 5918. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 21: Attacks the enemy. Power 6497. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 22: Attacks the enemy. Power 7133. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 23: Attacks the enemy. Power 7831. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 24: Attacks the enemy. Power 8598. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 25: Attacks the enemy. Power 9440. With a 20% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<icon>icon.s_trickal_shot_basic</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-150</value>
+			<value level="3">-200</value>
+			<value level="4">-225</value>
+			<value level="5">-250</value>
+			<value level="6">-275</value>
+			<value level="7">-300</value>
+			<value level="8">-350</value>
+			<value level="9">-380</value>
+			<value level="10">-390</value>
+			<value level="11">-400</value>
+			<value level="12">-410</value>
+			<value level="13">-420</value>
+			<value level="14">-430</value>
+			<value level="15">-440</value>
+			<value level="16">-450</value>
+			<value level="17">-455</value>
+			<value level="18">-460</value>
+			<value level="19">-465</value>
+			<value level="20">-470</value>
+			<value level="21">-475</value>
+			<value level="22">-480</value>
+			<value level="23">-485</value>
+			<value level="24">-490</value>
+			<value level="25">-495</value>
+		</effectPoint>
+		<hitTime>4000</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">11</value>
+			<value level="3">13</value>
+			<value level="4">15</value>
+			<value level="5">17</value>
+			<value level="6">19</value>
+			<value level="7">21</value>
+			<value level="8">24</value>
+			<value level="9">27</value>
+			<value level="10">30</value>
+			<value level="11">33</value>
+			<value level="12">37</value>
+			<value level="13">41</value>
+			<value level="14">46</value>
+			<value level="15">51</value>
+			<value level="16">57</value>
+			<value level="17">63</value>
+			<value level="18">70</value>
+			<value level="19">77</value>
+			<value level="20">85</value>
+			<value level="21">94</value>
+			<value level="22">104</value>
+			<value level="23">115</value>
+			<value level="24">127</value>
+			<value level="25">140</value>
+		</mpConsume>
+		<reuseDelay>2000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1000</value>
+					<value level="2">1098</value>
+					<value level="3">1206</value>
+					<value level="4">1325</value>
+					<value level="5">1455</value>
+					<value level="6">1598</value>
+					<value level="7">1755</value>
+					<value level="8">1927</value>
+					<value level="9">2116</value>
+					<value level="10">2324</value>
+					<value level="11">2552</value>
+					<value level="12">2802</value>
+					<value level="13">3077</value>
+					<value level="14">3378</value>
+					<value level="15">3709</value>
+					<value level="16">4072</value>
+					<value level="17">4471</value>
+					<value level="18">4909</value>
+					<value level="19">5390</value>
+					<value level="20">5918</value>
+					<value level="21">6497</value>
+					<value level="22">7133</value>
+					<value level="23">7831</value>
+					<value level="24">8598</value>
+					<value level="25">9440</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>2</repeatCount>
+				<chanceToRepeat>20</chanceToRepeat>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145002" toLevel="25" name="Cunning Shot">
+		<icon>icon.s_trickal_shot_basic</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-150</value>
+			<value level="3">-200</value>
+			<value level="4">-225</value>
+			<value level="5">-250</value>
+			<value level="6">-275</value>
+			<value level="7">-300</value>
+			<value level="8">-350</value>
+			<value level="9">-380</value>
+			<value level="10">-390</value>
+			<value level="11">-400</value>
+			<value level="12">-410</value>
+			<value level="13">-420</value>
+			<value level="14">-430</value>
+			<value level="15">-440</value>
+			<value level="16">-450</value>
+			<value level="17">-455</value>
+			<value level="18">-460</value>
+			<value level="19">-465</value>
+			<value level="20">-470</value>
+			<value level="21">-475</value>
+			<value level="22">-480</value>
+			<value level="23">-485</value>
+			<value level="24">-490</value>
+			<value level="25">-495</value>
+		</effectPoint>
+		<hitTime>4000</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">11</value>
+			<value level="3">13</value>
+			<value level="4">15</value>
+			<value level="5">17</value>
+			<value level="6">19</value>
+			<value level="7">21</value>
+			<value level="8">24</value>
+			<value level="9">27</value>
+			<value level="10">30</value>
+			<value level="11">33</value>
+			<value level="12">37</value>
+			<value level="13">41</value>
+			<value level="14">46</value>
+			<value level="15">51</value>
+			<value level="16">57</value>
+			<value level="17">63</value>
+			<value level="18">70</value>
+			<value level="19">77</value>
+			<value level="20">85</value>
+			<value level="21">94</value>
+			<value level="22">104</value>
+			<value level="23">115</value>
+			<value level="24">127</value>
+			<value level="25">140</value>
+		</mpConsume>
+		<reuseDelay>2000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1000</value>
+					<value level="2">1098</value>
+					<value level="3">1206</value>
+					<value level="4">1325</value>
+					<value level="5">1455</value>
+					<value level="6">1598</value>
+					<value level="7">1755</value>
+					<value level="8">1927</value>
+					<value level="9">2116</value>
+					<value level="10">2324</value>
+					<value level="11">2552</value>
+					<value level="12">2802</value>
+					<value level="13">3077</value>
+					<value level="14">3378</value>
+					<value level="15">3709</value>
+					<value level="16">4072</value>
+					<value level="17">4471</value>
+					<value level="18">4909</value>
+					<value level="19">5390</value>
+					<value level="20">5918</value>
+					<value level="21">6497</value>
+					<value level="22">7133</value>
+					<value level="23">7831</value>
+					<value level="24">8598</value>
+					<value level="25">9440</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>2</repeatCount>
+				<chanceToRepeat>20</chanceToRepeat>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145003" toLevel="25" name="Cunning Shot: Advantage">
+		<!-- Level 1: Attacks the enemy twice. Power 1000. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 2: Attacks the enemy twice. Power 1098. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 3: Attacks the enemy twice. Power 1206. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 4: Attacks the enemy twice. Power 1325. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 5: Attacks the enemy twice. Power 1455. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 6: Attacks the enemy twice. Power 1598. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 7: Attacks the enemy twice. Power 1755. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 8: Attacks the enemy twice. Power 1927. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 9: Attacks the enemy twice. Power 2116. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 10: Attacks the enemy twice. Power 2324. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 11: Attacks the enemy twice. Power 2552. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 12: Attacks the enemy twice. Power 2802. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 13: Attacks the enemy twice. Power 3077. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 14: Attacks the enemy twice. Power 3378. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 15: Attacks the enemy twice. Power 3709. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 16: Attacks the enemy twice. Power 4072. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 17: Attacks the enemy twice. Power 4471. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 18: Attacks the enemy twice. Power 4909. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 19: Attacks the enemy twice. Power 5390. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 20: Attacks the enemy twice. Power 5918. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 21: Attacks the enemy twice. Power 6497. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 22: Attacks the enemy twice. Power 7133. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 23: Attacks the enemy twice. Power 7831. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 24: Attacks the enemy twice. Power 8598. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<!-- Level 25: Attacks the enemy twice. Power 9440. With a 40% chance, makes 1 additional attack. Ignores 10% of the target's defense. -->
+		<icon>icon.s_trickal_shot_advance</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-150</value>
+			<value level="3">-200</value>
+			<value level="4">-225</value>
+			<value level="5">-250</value>
+			<value level="6">-275</value>
+			<value level="7">-300</value>
+			<value level="8">-350</value>
+			<value level="9">-380</value>
+			<value level="10">-390</value>
+			<value level="11">-400</value>
+			<value level="12">-410</value>
+			<value level="13">-420</value>
+			<value level="14">-430</value>
+			<value level="15">-440</value>
+			<value level="16">-450</value>
+			<value level="17">-455</value>
+			<value level="18">-460</value>
+			<value level="19">-465</value>
+			<value level="20">-470</value>
+			<value level="21">-475</value>
+			<value level="22">-480</value>
+			<value level="23">-485</value>
+			<value level="24">-490</value>
+			<value level="25">-495</value>
+		</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">11</value>
+			<value level="3">13</value>
+			<value level="4">15</value>
+			<value level="5">17</value>
+			<value level="6">19</value>
+			<value level="7">21</value>
+			<value level="8">24</value>
+			<value level="9">27</value>
+			<value level="10">30</value>
+			<value level="11">33</value>
+			<value level="12">37</value>
+			<value level="13">41</value>
+			<value level="14">46</value>
+			<value level="15">51</value>
+			<value level="16">57</value>
+			<value level="17">63</value>
+			<value level="18">70</value>
+			<value level="19">77</value>
+			<value level="20">85</value>
+			<value level="21">94</value>
+			<value level="22">104</value>
+			<value level="23">115</value>
+			<value level="24">127</value>
+			<value level="25">140</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1000</value>
+					<value level="2">1098</value>
+					<value level="3">1206</value>
+					<value level="4">1325</value>
+					<value level="5">1455</value>
+					<value level="6">1598</value>
+					<value level="7">1755</value>
+					<value level="8">1927</value>
+					<value level="9">2116</value>
+					<value level="10">2324</value>
+					<value level="11">2552</value>
+					<value level="12">2802</value>
+					<value level="13">3077</value>
+					<value level="14">3378</value>
+					<value level="15">3709</value>
+					<value level="16">4072</value>
+					<value level="17">4471</value>
+					<value level="18">4909</value>
+					<value level="19">5390</value>
+					<value level="20">5918</value>
+					<value level="21">6497</value>
+					<value level="22">7133</value>
+					<value level="23">7831</value>
+					<value level="24">8598</value>
+					<value level="25">9440</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>3</repeatCount>
+				<chanceToRepeat>40</chanceToRepeat>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145004" toLevel="25" name="Cunning Shot: Advantage">
+		<icon>icon.s_trickal_shot_advance</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-150</value>
+			<value level="3">-200</value>
+			<value level="4">-225</value>
+			<value level="5">-250</value>
+			<value level="6">-275</value>
+			<value level="7">-300</value>
+			<value level="8">-350</value>
+			<value level="9">-380</value>
+			<value level="10">-390</value>
+			<value level="11">-400</value>
+			<value level="12">-410</value>
+			<value level="13">-420</value>
+			<value level="14">-430</value>
+			<value level="15">-440</value>
+			<value level="16">-450</value>
+			<value level="17">-455</value>
+			<value level="18">-460</value>
+			<value level="19">-465</value>
+			<value level="20">-470</value>
+			<value level="21">-475</value>
+			<value level="22">-480</value>
+			<value level="23">-485</value>
+			<value level="24">-490</value>
+			<value level="25">-495</value>
+		</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">11</value>
+			<value level="3">13</value>
+			<value level="4">15</value>
+			<value level="5">17</value>
+			<value level="6">19</value>
+			<value level="7">21</value>
+			<value level="8">24</value>
+			<value level="9">27</value>
+			<value level="10">30</value>
+			<value level="11">33</value>
+			<value level="12">37</value>
+			<value level="13">41</value>
+			<value level="14">46</value>
+			<value level="15">51</value>
+			<value level="16">57</value>
+			<value level="17">63</value>
+			<value level="18">70</value>
+			<value level="19">77</value>
+			<value level="20">85</value>
+			<value level="21">94</value>
+			<value level="22">104</value>
+			<value level="23">115</value>
+			<value level="24">127</value>
+			<value level="25">140</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1000</value>
+					<value level="2">1098</value>
+					<value level="3">1206</value>
+					<value level="4">1325</value>
+					<value level="5">1455</value>
+					<value level="6">1598</value>
+					<value level="7">1755</value>
+					<value level="8">1927</value>
+					<value level="9">2116</value>
+					<value level="10">2324</value>
+					<value level="11">2552</value>
+					<value level="12">2802</value>
+					<value level="13">3077</value>
+					<value level="14">3378</value>
+					<value level="15">3709</value>
+					<value level="16">4072</value>
+					<value level="17">4471</value>
+					<value level="18">4909</value>
+					<value level="19">5390</value>
+					<value level="20">5918</value>
+					<value level="21">6497</value>
+					<value level="22">7133</value>
+					<value level="23">7831</value>
+					<value level="24">8598</value>
+					<value level="25">9440</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>3</repeatCount>
+				<chanceToRepeat>40</chanceToRepeat>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145005" toLevel="25" name="Cunning Shot: Advantage">
+		<icon>icon.s_trickal_shot_advance</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-150</value>
+			<value level="3">-200</value>
+			<value level="4">-225</value>
+			<value level="5">-250</value>
+			<value level="6">-275</value>
+			<value level="7">-300</value>
+			<value level="8">-350</value>
+			<value level="9">-380</value>
+			<value level="10">-390</value>
+			<value level="11">-400</value>
+			<value level="12">-410</value>
+			<value level="13">-420</value>
+			<value level="14">-430</value>
+			<value level="15">-440</value>
+			<value level="16">-450</value>
+			<value level="17">-455</value>
+			<value level="18">-460</value>
+			<value level="19">-465</value>
+			<value level="20">-470</value>
+			<value level="21">-475</value>
+			<value level="22">-480</value>
+			<value level="23">-485</value>
+			<value level="24">-490</value>
+			<value level="25">-495</value>
+		</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">11</value>
+			<value level="3">13</value>
+			<value level="4">15</value>
+			<value level="5">17</value>
+			<value level="6">19</value>
+			<value level="7">21</value>
+			<value level="8">24</value>
+			<value level="9">27</value>
+			<value level="10">30</value>
+			<value level="11">33</value>
+			<value level="12">37</value>
+			<value level="13">41</value>
+			<value level="14">46</value>
+			<value level="15">51</value>
+			<value level="16">57</value>
+			<value level="17">63</value>
+			<value level="18">70</value>
+			<value level="19">77</value>
+			<value level="20">85</value>
+			<value level="21">94</value>
+			<value level="22">104</value>
+			<value level="23">115</value>
+			<value level="24">127</value>
+			<value level="25">140</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1000</value>
+					<value level="2">1098</value>
+					<value level="3">1206</value>
+					<value level="4">1325</value>
+					<value level="5">1455</value>
+					<value level="6">1598</value>
+					<value level="7">1755</value>
+					<value level="8">1927</value>
+					<value level="9">2116</value>
+					<value level="10">2324</value>
+					<value level="11">2552</value>
+					<value level="12">2802</value>
+					<value level="13">3077</value>
+					<value level="14">3378</value>
+					<value level="15">3709</value>
+					<value level="16">4072</value>
+					<value level="17">4471</value>
+					<value level="18">4909</value>
+					<value level="19">5390</value>
+					<value level="20">5918</value>
+					<value level="21">6497</value>
+					<value level="22">7133</value>
+					<value level="23">7831</value>
+					<value level="24">8598</value>
+					<value level="25">9440</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>3</repeatCount>
+				<chanceToRepeat>40</chanceToRepeat>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145006" toLevel="25" name="Transcendent Cunning Shot">
+		<!-- Level 1: Attacks the target thrice. Power 1000. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 2: Attacks the target thrice. Power 1098. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 3: Attacks the target thrice. Power 1206. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 4: Attacks the target thrice. Power 1325. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 5: Attacks the target thrice. Power 1455. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 6: Attacks the target thrice. Power 1598. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 7: Attacks the target thrice. Power 1755. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 8: Attacks the target thrice. Power 1927. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 9: Attacks the target thrice. Power 2116. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 10: Attacks the target thrice. Power 2324. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 11: Attacks the target thrice. Power 2552. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 12: Attacks the target thrice. Power 2802. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 13: Attacks the target thrice. Power 3077. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 14: Attacks the target thrice. Power 3378. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 15: Attacks the target thrice. Power 3709. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 16: Attacks the target thrice. Power 4072. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 17: Attacks the target thrice. Power 4471. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 18: Attacks the target thrice. Power 4909. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 19: Attacks the target thrice. Power 5390. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 20: Attacks the target thrice. Power 5918. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 21: Attacks the target thrice. Power 6497. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 22: Attacks the target thrice. Power 7133. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 23: Attacks the target thrice. Power 7831. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 24: Attacks the target thrice. Power 8598. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<!-- Level 25: Attacks the target thrice. Power 9440. Ignores 10% of the target's defense. With a 40% chance, attacks thrice. -->
+		<icon>icon.s_trickal_shot_advance</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-150</value>
+			<value level="3">-200</value>
+			<value level="4">-225</value>
+			<value level="5">-250</value>
+			<value level="6">-275</value>
+			<value level="7">-300</value>
+			<value level="8">-350</value>
+			<value level="9">-380</value>
+			<value level="10">-390</value>
+			<value level="11">-400</value>
+			<value level="12">-410</value>
+			<value level="13">-420</value>
+			<value level="14">-430</value>
+			<value level="15">-440</value>
+			<value level="16">-450</value>
+			<value level="17">-455</value>
+			<value level="18">-460</value>
+			<value level="19">-465</value>
+			<value level="20">-470</value>
+			<value level="21">-475</value>
+			<value level="22">-480</value>
+			<value level="23">-485</value>
+			<value level="24">-490</value>
+			<value level="25">-495</value>
+		</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">11</value>
+			<value level="3">13</value>
+			<value level="4">15</value>
+			<value level="5">17</value>
+			<value level="6">19</value>
+			<value level="7">21</value>
+			<value level="8">24</value>
+			<value level="9">27</value>
+			<value level="10">30</value>
+			<value level="11">33</value>
+			<value level="12">37</value>
+			<value level="13">41</value>
+			<value level="14">46</value>
+			<value level="15">51</value>
+			<value level="16">57</value>
+			<value level="17">63</value>
+			<value level="18">70</value>
+			<value level="19">77</value>
+			<value level="20">85</value>
+			<value level="21">94</value>
+			<value level="22">104</value>
+			<value level="23">115</value>
+			<value level="24">127</value>
+			<value level="25">140</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1000</value>
+					<value level="2">1098</value>
+					<value level="3">1206</value>
+					<value level="4">1325</value>
+					<value level="5">1455</value>
+					<value level="6">1598</value>
+					<value level="7">1755</value>
+					<value level="8">1927</value>
+					<value level="9">2116</value>
+					<value level="10">2324</value>
+					<value level="11">2552</value>
+					<value level="12">2802</value>
+					<value level="13">3077</value>
+					<value level="14">3378</value>
+					<value level="15">3709</value>
+					<value level="16">4072</value>
+					<value level="17">4471</value>
+					<value level="18">4909</value>
+					<value level="19">5390</value>
+					<value level="20">5918</value>
+					<value level="21">6497</value>
+					<value level="22">7133</value>
+					<value level="23">7831</value>
+					<value level="24">8598</value>
+					<value level="25">9440</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>6</repeatCount>
+				<chanceToRepeat>40</chanceToRepeat>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145007" toLevel="10" name="Cunning Throw">
+		<!-- Level 1: Attacks the target twice. Power 1510. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: Attacks the target twice. Power 1900. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: Attacks the target twice. Power 2390. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: Attacks the target twice. Power 3007. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: Attacks the target twice. Power 3783. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: Attacks the target twice. Power 4759. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: Attacks the target twice. Power 5987. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: Attacks the target twice. Power 7531. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: Attacks the target twice. Power 9474. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: Attacks the target twice. Power 11,918. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<icon>icon.s_trickal_dart</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-200</value>
+			<value level="3">-300</value>
+			<value level="4">-380</value>
+			<value level="5">-395</value>
+			<value level="6">-405</value>
+			<value level="7">-415</value>
+			<value level="8">-425</value>
+			<value level="9">-435</value>
+			<value level="10">-445</value>
+		</effectPoint>
+		<hitTime>3000</hitTime>
+		<mpConsume>
+			<value level="1">20</value>
+			<value level="2">24</value>
+			<value level="3">29</value>
+			<value level="4">35</value>
+			<value level="5">42</value>
+			<value level="6">51</value>
+			<value level="7">62</value>
+			<value level="8">75</value>
+			<value level="9">90</value>
+			<value level="10">108</value>
+		</mpConsume>
+		<reuseDelay>3000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1510</value>
+					<value level="2">1900</value>
+					<value level="3">2390</value>
+					<value level="4">3007</value>
+					<value level="5">3783</value>
+					<value level="6">4759</value>
+					<value level="7">5987</value>
+					<value level="8">7531</value>
+					<value level="9">9474</value>
+					<value level="10">11918</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145008" toLevel="10" name="Cunning Throw: Focus">
+		<!-- Level 1: Attacks the target twice. Power 1510. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 2: Attacks the target twice. Power 1900. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 3: Attacks the target twice. Power 2390. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 4: Attacks the target twice. Power 3007. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 5: Attacks the target twice. Power 3783. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 6: Attacks the target twice. Power 4759. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 7: Attacks the target twice. Power 5987. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 8: Attacks the target twice. Power 7531. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 9: Attacks the target twice. Power 9474. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<!-- Level 10: Attacks the target twice. Power 11,918. With a certain chance, applies <font color="7D7DFA">Shooting Domination</font> on the caster. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="7D7DFA">Shooting Domination</font> (trigger rate: 2%, duration: 6 sec.). P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back with a certain chance. -->
+		<icon>icon.s_trickal_dart_focus</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-200</value>
+			<value level="3">-300</value>
+			<value level="4">-380</value>
+			<value level="5">-395</value>
+			<value level="6">-405</value>
+			<value level="7">-415</value>
+			<value level="8">-425</value>
+			<value level="9">-435</value>
+			<value level="10">-445</value>
+		</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>
+			<value level="1">20</value>
+			<value level="2">24</value>
+			<value level="3">29</value>
+			<value level="4">35</value>
+			<value level="5">42</value>
+			<value level="6">51</value>
+			<value level="7">62</value>
+			<value level="8">75</value>
+			<value level="9">90</value>
+			<value level="10">108</value>
+		</mpConsume>
+		<reuseDelay>3000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1510</value>
+					<value level="2">1900</value>
+					<value level="3">2390</value>
+					<value level="4">3007</value>
+					<value level="5">3783</value>
+					<value level="6">4759</value>
+					<value level="7">5987</value>
+					<value level="8">7531</value>
+					<value level="9">9474</value>
+					<value level="10">11918</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+		<selfEffects>
+			<effect name="CallSkill">
+				<skillId>1145009</skillId> <!-- Shooting Domination -->
+				<skillLevel>1</skillLevel>
+				<chance>2</chance>
+			</effect>
+		</selfEffects>
+	</skill>
+	<skill id="1145009" toLevel="1" name="Shooting Domination">
+		<!-- P. Atk. +10%. When using Cunning Throw: Focus, knocks the enemy back. (Trigger rate: 40%) -->
+		<icon>icon.s_trickal_dart_focus</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>6</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145010" toLevel="1" name="Shooting Domination">
+		<icon>icon.s_trickal_dart_focus</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>1</abnormalTime>
+		<effectPoint>-495</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>KNOCKBACK</trait>
+		<effects>
+			<effect name="KnockBack">
+				<distance>300</distance>
+				<speed>400</speed>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145011" toLevel="5" name="Force Unleashed">
+		<!-- Level 1: <font color="FFFF00">Absolute skill</font>. Max HP +1200; momentarily recovers HP. P./ M. Def. +1000. Debuff/ Anomaly Resistance +30%. Skill Evasion +20%. Speed +30. Max Speed +20. Received P. Skill Critical Damage -20% -->
+		<!-- Level 2: <font color="FFFF00">Absolute skill</font>. Max HP +2400; momentarily recovers HP. P./ M. Def. +2000. Debuff/ Anomaly Resistance +30%. Skill Evasion +20%. Speed +30. Max Speed +20. Received P. Skill Critical Damage -20% -->
+		<!-- Level 3: <font color="FFFF00">Absolute skill</font>. Max HP +3600; momentarily recovers HP. P./ M. Def. +3000. Debuff/ Anomaly Resistance +30%. Skill Evasion +20%. Speed +30. Max Speed +20. Received P. Skill Critical Damage -20% -->
+		<!-- Level 4: <font color="FFFF00">Absolute skill</font>. Max HP +4800; momentarily recovers HP. P./ M. Def. +4000. Debuff/ Anomaly Resistance +30%. Skill Evasion +20%. Speed +30. Max Speed +20. Received P. Skill Critical Damage -20% -->
+		<!-- Level 5: <font color="FFFF00">Absolute skill</font>. Max HP +6000; momentarily recovers HP. P./ M. Def. +5000. Debuff/ Anomaly Resistance +30%. Skill Evasion +20%. Speed +30. Max Speed +20. Received P. Skill Critical Damage -20% -->
+		<icon>icon.s_unleashed</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>20</abnormalTime>
+		<hitTime>1000</hitTime>
+		<mpConsume>100</mpConsume>
+		<reuseDelay>240000</reuseDelay>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">1200</value>
+					<value level="2">2400</value>
+					<value level="3">3600</value>
+					<value level="4">4800</value>
+					<value level="5">6000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">2000</value>
+					<value level="3">3000</value>
+					<value level="4">4000</value>
+					<value level="5">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">2000</value>
+					<value level="3">3000</value>
+					<value level="4">4000</value>
+					<value level="5">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ResistAbnormalByCategory">
+				<amount>30</amount>
+				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="SkillEvasion">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="SpeedLimit">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-20</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145012" toLevel="5" name="Ruse">
+		<!-- Level 1: <font color="FFFFFF">Manual use</font>. Steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="FFFFFF">Auto-use</font>. After using a Rush skill, steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="7D7DFA">Relocation</font>. Trigger rate: 50%, duration: 3 sec. Skill range +20. PvP damage bonus +1% -->
+		<!-- Level 2: <font color="FFFFFF">Manual use</font>. Steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="FFFFFF">Auto-use</font>. After using a Rush skill, steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="7D7DFA">Relocation</font>. Trigger rate: 50%, duration: 3 sec. Skill range +40. PvP damage bonus +2% -->
+		<!-- Level 3: <font color="FFFFFF">Manual use</font>. Steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="FFFFFF">Auto-use</font>. After using a Rush skill, steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="7D7DFA">Relocation</font>. Trigger rate: 50%, duration: 3 sec. Skill range +60. PvP damage bonus +3% -->
+		<!-- Level 4: <font color="FFFFFF">Manual use</font>. Steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="FFFFFF">Auto-use</font>. After using a Rush skill, steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="7D7DFA">Relocation</font>. Trigger rate: 50%, duration: 3 sec. Skill range +80. PvP damage bonus +4% -->
+		<!-- Level 5: <font color="FFFFFF">Manual use</font>. Steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="FFFFFF">Auto-use</font>. After using a Rush skill, steps back from the target and applies <font color="7D7DFA">Relocation</font> on yourself. <font color="7D7DFA">Relocation</font>. Trigger rate: 50%, duration: 3 sec. Skill range +100. PvP damage bonus +5% -->
+		<icon>icon.s_deception</icon>
+		<operateType>A1</operateType>
+		<castRange>700</castRange>
+		<hitTime>1000</hitTime>
+		<reuseDelay>45000</reuseDelay>
+		<selfEffects>
+			<effect name="CallSkill">
+				<skillId>1145013</skillId> <!-- Relocation -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</skillLevel>
+			</effect>
+		</selfEffects>
+	</skill>
+	<skill id="1145013" toLevel="5" name="Relocation">
+		<!-- Level 1: Skill range +20. PvP damage bonus +1% -->
+		<!-- Level 2: Skill range +40. PvP damage bonus +2% -->
+		<!-- Level 3: Skill range +60. PvP damage bonus +3% -->
+		<!-- Level 4: Skill range +80. PvP damage bonus +4% -->
+		<!-- Level 5: Skill range +100. PvP damage bonus +5% -->
+		<icon>icon.s_deception</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>3</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="SkillBonusRange">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">40</value>
+					<value level="3">60</value>
+					<value level="4">80</value>
+					<value level="5">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvpPhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145014" toLevel="5" name="Cunning Arrow">
+		<!-- Level 1: Attacks the target and nearby enemies. Power 5124. Ignores 10% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 2: Attacks the target and nearby enemies. Power 6406. Ignores 10% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 3: Attacks the target and nearby enemies. Power 8008. Ignores 10% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 4: Attacks the target and nearby enemies. Power 10,010. Ignores 10% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<!-- Level 5: Attacks the target and nearby enemies. Power 12,513. Ignores 10% of the target's defense. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. -->
+		<icon>icon.s_trickal_arrow_basic</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>4-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-380</value>
+			<value level="2">-385</value>
+			<value level="3">-410</value>
+			<value level="4">-435</value>
+			<value level="5">-460</value>
+		</effectPoint>
+		<hitTime>3000</hitTime>
+		<mpConsume>
+			<value level="1">40</value>
+			<value level="2">60</value>
+			<value level="3">90</value>
+			<value level="4">135</value>
+			<value level="5">203</value>
+		</mpConsume>
+		<reuseDelay>20000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">5124</value>
+					<value level="2">6406</value>
+					<value level="3">8008</value>
+					<value level="4">10010</value>
+					<value level="5">12513</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145015" toLevel="5" name="Cunning Arrow: Sense">
+		<!-- Level 1: Attacks the target and nearby enemies. Power 5124. Triggers Arrow Fall. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="7D7DFA">Arrow Fall</font> (trigger rate: 25%). Makes 2 additional attacks to the target and nearby enemies. Power 7500. Ignores 15% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. -->
+		<!-- Level 2: Attacks the target and nearby enemies. Power 6406. Triggers Arrow Fall. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="7D7DFA">Arrow Fall</font> (trigger rate: 25%). Makes 2 additional attacks to the target and nearby enemies. Power 7500. Ignores 15% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. -->
+		<!-- Level 3: Attacks the target and nearby enemies. Power 8008. Triggers Arrow Fall. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="7D7DFA">Arrow Fall</font> (trigger rate: 25%). Makes 2 additional attacks to the target and nearby enemies. Power 7500. Ignores 15% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. -->
+		<!-- Level 4: Attacks the target and nearby enemies. Power 10,010. Triggers Arrow Fall. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="7D7DFA">Arrow Fall</font> (trigger rate: 25%). Makes 2 additional attacks to the target and nearby enemies. Power 7500. Ignores 15% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. -->
+		<!-- Level 5: Attacks the target and nearby enemies. Power 12,513. Triggers Arrow Fall. Ignores 15% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. <font color="7D7DFA">Arrow Fall</font> (trigger rate: 25%). Makes 2 additional attacks to the target and nearby enemies. Power 7500. Ignores 15% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. -->
+		<icon>icon.s_trickal_arrow</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>8-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-380</value>
+			<value level="2">-385</value>
+			<value level="3">-410</value>
+			<value level="4">-435</value>
+			<value level="5">-460</value>
+		</effectPoint>
+		<hitTime>3000</hitTime>
+		<mpConsume>
+			<value level="1">40</value>
+			<value level="2">60</value>
+			<value level="3">90</value>
+			<value level="4">135</value>
+			<value level="5">203</value>
+		</mpConsume>
+		<reuseDelay>20000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">5124</value>
+					<value level="2">6406</value>
+					<value level="3">8008</value>
+					<value level="4">10010</value>
+					<value level="5">12513</value>
+				</power>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145016</skillId> <!-- Arrow Fall -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</skillLevel>
+				<chance>25</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145016" toLevel="5" name="Arrow Fall">
+		<icon>icon.s_trickal_arrow</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>
+			<value level="1">-1</value>
+			<value level="2">0</value>
+			<value level="3">0</value>
+			<value level="4">0</value>
+			<value level="5">0</value>
+		</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>7500</power>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145017</skillId> <!-- Arrow Fall -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145017" toLevel="5" name="Arrow Fall">
+		<icon>icon.s_trickal_arrow</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>16-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>
+			<value level="1">-1</value>
+			<value level="2">-385</value>
+			<value level="3">-410</value>
+			<value level="4">-435</value>
+			<value level="5">-460</value>
+		</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>7500</power>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145018" toLevel="1" name="Cunning Arrest">
+		<!-- Attacks enemies thrice. Power 13,764. Applies <font color="FFFFFF">Cunning Method</font> (triggered in 6 sec.) on the target. Ignores 20% of the target's defense. <font color="FFFFFF">Cunning Method</font> (duration: 6 sec.). With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font>. Trigger rate: 40%. Makes an explosion. Power 13,764. Pulls enemies. - <font color="FFFFFF">Hold</font> (duration: 3 sec.). Trigger rate: 40%. Makes an explosion. Power 13,764. Immobilizes enemies. - <font color="FFFFFF">Pull and Hold</font> (duration: 3 sec.). Trigger rate: 20%. Makes an explosion. Power 13,764. Pulls and immobilizes enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ guardian/ monster/ servitor:</font>. Makes an explosion. Power 13,764. -->
+		<!-- Level 1 - SubLevel 1001: Attacks enemies thrice. Power 13,764. Applies <font color="FFFFFF">Cunning Method</font> (triggered in <font color="C270F6">5 sec.</font>) on the target. Ignores 20% of the target's defense. <font color="FFFFFF">Cunning Method</font> (duration: 5 sec.). With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font>. Trigger rate: 40%. Makes an explosion. Power 13,764. Pulls enemies. - <font color="FFFFFF">Hold</font> (duration: 3 sec.). Trigger rate: 40%. Makes an explosion. Power 13,764. Immobilizes enemies. - <font color="FFFFFF">Pull and Hold</font> (duration: 3 sec.). Trigger rate: 20%. Makes an explosion. Power 13,764. Pulls and immobilizes enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ guardian/ monster/ servitor:</font>. Makes an explosion. Power 13,764. <font color="C270F6"><Enchant effect>. Increases number of targets. Reduces the debuff duration. Decreases Spirit Ore consumption.</font> -->
+		<!-- Level 1 - SubLevel 1002: Attacks enemies thrice. Power 13,764. Applies <font color="FFFFFF">Cunning Method</font> (triggered in <font color="C270F6">4 sec.</font>) on the target. Ignores 20% of the target's defense. <font color="FFFFFF">Cunning Method</font> (duration: 4 sec.). With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font>. Trigger rate: 40%. Makes an explosion. Power 13,764. Pulls enemies. - <font color="FFFFFF">Hold</font> (duration: 3 sec.). Trigger rate: 40%. Makes an explosion. Power 13,764. Immobilizes enemies. - <font color="FFFFFF">Pull and Hold</font> (duration: 3 sec.). Trigger rate: 20%. Makes an explosion. Power 13,764. Pulls and immobilizes enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ guardian/ monster/ servitor:</font>. Makes an explosion. Power 13,764. <font color="C270F6"><Enchant effect>. Increases number of targets. Reduces the debuff duration. Decreases Spirit Ore consumption.</font> -->
+		<!-- Level 1 - SubLevel 1003: Attacks enemies thrice. Power 13,764. Applies <font color="FFFFFF">Cunning Method</font> (triggered in <font color="C270F6">3 sec.</font>) on the target. Ignores 20% of the target's defense. <font color="FFFFFF">Cunning Method</font> (duration: 3 sec.). With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font>. Trigger rate: 40%. Makes an explosion. Power 13,764. Pulls enemies. - <font color="FFFFFF">Hold</font> (duration: 3 sec.). Trigger rate: 40%. Makes an explosion. Power 13,764. Immobilizes enemies. - <font color="FFFFFF">Pull and Hold</font> (duration: 3 sec.). Trigger rate: 20%. Makes an explosion. Power 13,764. Pulls and immobilizes enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ guardian/ monster/ servitor:</font>. Makes an explosion. Power 13,764. <font color="C270F6"><Enchant effect>. Increases number of targets. Reduces the debuff duration. Decreases Spirit Ore consumption.</font> -->
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-495</effectPoint>
+		<hitTime>2500</hitTime>
+		<mpConsume>150</mpConsume>
+		<reuseDelay>36000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>13764</power>
+				<pDefMod>0.8</pDefMod>
+				<repeatCount>3</repeatCount>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145019</skillId> <!-- Cunning Method -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145019" toLevel="4" name="Cunning Method">
+		<!-- Level 1: <font color="FFFFFF">If the target is a character/ guardian/ servitor:</font>. When the debuff expires, attacks the enemies. Power 6000. With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font> (trigger rate: 40%). Pulls enemies. - <font color="FFFFFF">Hold</font> (trigger rate: 40%, duration: 3 sec.). Immobilizes the enemies. - <font color="FFFFFF">Pull and Hold</font> (trigger rate: 20%, duration: 3 sec.). Pulls and immobilizes the enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ monster:</font>. The anomaly is not applied; triggers an explosion that deals damage to the enemies. Power 6000. -->
+		<!-- Level 2: <font color="FFFFFF">If the target is a character/ guardian/ servitor:</font>. When the debuff expires, attacks the enemies. Power 6000. With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font> (trigger rate: 40%). Pulls enemies. - <font color="FFFFFF">Hold</font> (trigger rate: 40%, duration: 3 sec.). Immobilizes the enemies. - <font color="FFFFFF">Pull and Hold</font> (trigger rate: 20%, duration: 3 sec.). Pulls and immobilizes the enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ monster:</font>. The anomaly is not applied; triggers an explosion that deals damage to the enemies. Power 6000. <font color="C270F6"><Enchant effect>. Decreases cooldown. Increases number of targets. Reduces the debuff duration. Decreases Spirit Ore consumption.</font> -->
+		<!-- Level 3: <font color="FFFFFF">If the target is a character/ guardian/ servitor:</font>. When the debuff expires, attacks the enemies. Power 6000. With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font> (trigger rate: 40%). Pulls enemies. - <font color="FFFFFF">Hold</font> (trigger rate: 40%, duration: 3 sec.). Immobilizes the enemies. - <font color="FFFFFF">Pull and Hold</font> (trigger rate: 20%, duration: 3 sec.). Pulls and immobilizes the enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ monster:</font>. The anomaly is not applied; triggers an explosion that deals damage to the enemies. Power 6000. <font color="C270F6"><Enchant effect>. Decreases cooldown. Increases number of targets. Reduces the debuff duration. Decreases Spirit Ore consumption.</font> -->
+		<!-- Level 4: <font color="FFFFFF">If the target is a character/ guardian/ servitor:</font>. When the debuff expires, attacks the enemies. Power 6000. With a certain chance, applies one of the following effects. - <font color="FFFFFF">Pull</font> (trigger rate: 40%). Pulls enemies. - <font color="FFFFFF">Hold</font> (trigger rate: 40%, duration: 3 sec.). Immobilizes the enemies. - <font color="FFFFFF">Pull and Hold</font> (trigger rate: 20%, duration: 3 sec.). Pulls and immobilizes the enemies. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. <font color="FFFFFF">If the target is an NPC/ monster:</font>. The anomaly is not applied; triggers an explosion that deals damage to the enemies. Power 6000. <font color="C270F6"><Enchant effect>. Increases number of attacks. Increases number of targets. Reduces the debuff duration. Decreases Spirit Ore consumption.</font> -->
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145027</skillId> <!-- Cunning Method - Pull -->
+				<skillLevel>1</skillLevel>
+				<chance>40</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145026</skillId> <!-- Cunning Method - Hold -->
+				<skillLevel>1</skillLevel>
+				<chance>40</chance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145028</skillId> <!-- Cunning Method - Pull and Hold -->
+				<skillLevel>1</skillLevel>
+				<chance>20</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145020" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-495</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145021" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-495</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145022" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-495</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145023" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145024" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145025" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145026" toLevel="4" name="Cunning Method - Hold">
+		<!-- Impossible to move. -->
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-495</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="BlockMove" />
+		</effects>
+	</skill>
+	<skill id="1145027" toLevel="4" name="Cunning Method - Pull">
+		<!-- Pull. -->
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-495</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>PULL</trait>
+		<effects>
+			<effect name="PullBack">
+				<speed>90</speed>
+				<delay>600</delay>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145028" toLevel="4" name="Cunning Method - Pull and Hold">
+		<!-- Impossible to move. -->
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-495</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="BlockMove" />
+			<effect name="CallSkill">
+				<skillId>1145029</skillId> <!-- Cunning Method - Pull and Hold -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145029" toLevel="4" name="Cunning Method - Pull and Hold">
+		<!-- Pull. -->
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-495</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>PULL</trait>
+		<effects>
+			<effect name="PullBack">
+				<speed>90</speed>
+				<delay>600</delay>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145030" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145031" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145032" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145033" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145034" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145035" toLevel="4" name="Cunning Method">
+		<icon>icon.s_trickal_method</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>20-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>6000</power>
+				<pDefMod>0.8</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145036" toLevel="1" name="Expert Sense">
+		<!-- P. Atk. +5%. P. Atk. +1000. <font color="FFFFFF"><Skill upgrade></font>. Cunning Arrow → Cunning Arrow: Sense. - Increases number of targets. - With a certain chance, makes an additional attack. -->
+		<!-- Level 1 - SubLevel 1001: P. Atk. +5%. P. Atk. <font color="C270F6">+2000</font>. <font color="C270F6">PvE damage bonus +10%</font>. <font color="FFFFFF"><Skill upgrade></font>. Cunning Arrow → Cunning Arrow: Sense. - Increases number of targets. - With a certain chance, makes an additional attack. <font color="C270F6"><Enchant effect>. Increases P. Atk. Adds PvE damage bonus. Decreases Spirit Ore consumption.</font> -->
+		<!-- Level 1 - SubLevel 1002: P. Atk. +5%. P. Atk. <font color="C270F6">+3000</font>. PvE damage bonus <font color="C270F6">+20%</font>. <font color="C270F6">AoE Skill Damage +5%</font>. <font color="FFFFFF"><Skill upgrade></font>. Cunning Arrow → Cunning Arrow: Sense. - Increases number of targets. - With a certain chance, makes an additional attack. <font color="C270F6"><Enchant effect>. Increases P. Atk. Increases PvE damage bonus. Adds AoE Skill Damage. Decreases Spirit Ore consumption.</font> -->
+		<!-- Level 1 - SubLevel 1003: P. Atk. +5%. P. Atk. <font color="C270F6">+4000</font>. PvE damage bonus <font color="C270F6">+30%</font>. AoE Skill Damage <font color="C270F6">+10%</font>. <font color="FFFFFF"><Skill upgrade></font>. Cunning Arrow → Cunning Arrow: Sense. - Increases number of targets. - With a certain chance, makes an additional attack. <font color="C270F6"><Enchant effect>. Increases P. Atk. Increases PvE damage bonus. Increases AoE Skill Damage. Decreases Spirit Ore consumption.</font> -->
+		<icon>icon.s_tricky_sense</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<mpConsume>50</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>1145014</existingSkillId> <!-- Cunning Arrow -->
+				<replacementSkillId>1145015</replacementSkillId> <!-- Cunning Arrow: Sense -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145037" toLevel="2" name="Expert Focus">
+		<!-- Level 1: P. Atk. +1100. P. Accuracy +10. P. Skill Critical Rate +15%. P. Skill Critical Damage +10%. PvE damage bonus +2%. <font color="FFFFFF"><Skill upgrade></font>. Cunning Throw → Cunning Throw: Focus. - Reduces casting time. - Adds the Shooting Domination effect. -->
+		<!-- Level 2: P. Atk. +2200. P. Accuracy +20. P. Skill Critical Rate +30%. P. Skill Critical Damage +20%. PvE damage bonus +5%. <font color="FFFFFF"><Skill upgrade></font>. Cunning Throw → Cunning Throw: Focus. - Reduces casting time. - Adds the Shooting Domination effect. -->
+		<icon>icon.s_tricky_focus</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<mpConsume>100</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">1100</value>
+					<value level="2">2200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Accuracy">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>1145007</existingSkillId> <!-- Cunning Throw -->
+				<replacementSkillId>1145008</replacementSkillId> <!-- Cunning Throw: Focus -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145038" toLevel="2" name="Expert Advantage">
+		<!-- Level 1: Max HP +25%. P. Atk. +20%. Atk. Spd. +100. P. Skill Power +10%. Bow damage bonus +5%. <font color="FFFFFF"><Skill upgrade></font>. Cunning Shot → Cunning Shot: Advantage. - Reduces casting time. - Reduces cooldown. - Increases number of attacks. -->
+		<!-- Level 2: Max HP +30%. P. Atk. +25%. Atk. Spd. +200. P. Skill Power +15%. Bow damage bonus +10%. <font color="FFFFFF"><Skill upgrade></font>. Cunning Shot → Cunning Shot: Advantage. - Reduces casting time. - Reduces cooldown. - Increases number of attacks. -->
+		<icon>icon.s_tricky_advance</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<mpConsume>150</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">25</value>
+					<value level="2">30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">25</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait">
+				<BOW>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</BOW>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>1145001</existingSkillId> <!-- Cunning Shot -->
+				<replacementSkillId>1145003</replacementSkillId> <!-- Cunning Shot: Advantage -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145040" toLevel="5" name="Kamael Supremacy">
+		<!-- Level 1: Max HP +1000. P. Atk. +200. P./ M. Def. +200 -->
+		<!-- Level 2: Max HP +1100. P. Atk. +400. P./ M. Def. +400 -->
+		<!-- Level 3: Max HP +1300. P. Atk. +600. P./ M. Def. +600 -->
+		<!-- Level 4: Max HP +1600. P. Atk. +800. P./ M. Def. +800 -->
+		<!-- Level 5: Max HP +2000. P. Atk. +1000. P./ M. Def. +1000 -->
+		<icon>icon.s_kamaelic_resilience</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">1100</value>
+					<value level="3">1300</value>
+					<value level="4">1600</value>
+					<value level="5">2000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">400</value>
+					<value level="3">600</value>
+					<value level="4">800</value>
+					<value level="5">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">400</value>
+					<value level="3">600</value>
+					<value level="4">800</value>
+					<value level="5">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">400</value>
+					<value level="3">600</value>
+					<value level="4">800</value>
+					<value level="5">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145041" toLevel="1" name="Kamael Carnage">
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>1145042</skillId> <!-- Kamael Carnage -->
+				<skillLevel>1</skillLevel>
+				<min>1</min>
+				<max>999</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>1145043</skillId> <!-- Kamael Carnage -->
+				<skillLevel>1</skillLevel>
+				<min>1000</min>
+				<max>1499</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>1145044</skillId> <!-- Kamael Carnage -->
+				<skillLevel>1</skillLevel>
+				<min>1500</min>
+				<max>1999</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>1145045</skillId> <!-- Kamael Carnage -->
+				<skillLevel>1</skillLevel>
+				<min>2000</min>
+				<max>2499</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>1145046</skillId> <!-- Kamael Carnage -->
+				<skillLevel>1</skillLevel>
+				<min>2500</min>
+				<max>99999</max>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145042" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +100. PvE damage bonus +10%. Applies an effect based on combat power. Combat power 0-999:. PvE damage bonus +1%. P. Skill Power +3%. <font color="646464">Combat power 1000-1499:. PvE damage bonus +3%. P. Skill Power +4%. Combat power 1500-1999:. PvE damage bonus +5%. P. Skill Power +5%. Combat power 2000-2499:. PvE damage bonus +7%. P. Skill Power +6%. Combat power 2500+:. PvE damage bonus +9%. P. Skill Power +7%</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145043" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +100. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-999:. PvE damage bonus +1%. P. Skill Power +3%</font>. Combat power 1000-1499:. PvE damage bonus +3%. P. Skill Power +4%. <font color="646464">Combat power 1500-1999:. PvE damage bonus +5%. P. Skill Power +5%. Combat power 2000-2499:. PvE damage bonus +7%. P. Skill Power +6%. Combat power 2500+:. PvE damage bonus +9%. P. Skill Power +7%</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145044" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +100. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-999:. PvE damage bonus +1%. P. Skill Power +3%. Combat power 1000-1499:. PvE damage bonus +3%. P. Skill Power +4%</font>. Combat power 1500-1999:. PvE damage bonus +5%. P. Skill Power +5%. <font color="646464">Combat power 2000-2499:. PvE damage bonus +7%. P. Skill Power +6%. Combat power 2500+:. PvE damage bonus +9%. P. Skill Power +7%</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145045" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +100. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-999:. PvE damage bonus +1%. P. Skill Power +3%. Combat power 1000-1499:. PvE damage bonus +3%. P. Skill Power +4%. Combat power 1500-1999:. PvE damage bonus +5%. P. Skill Power +5%</font>. Combat power 2000-2499:. PvE damage bonus +7%. P. Skill Power +6%. <font color="646464">Combat power 2500+:. PvE damage bonus +9%. P. Skill Power +7%</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145046" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +100. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-999:. PvE damage bonus +1%. P. Skill Power +3%. Combat power 1000-1499:. PvE damage bonus +3%. P. Skill Power +4%. Combat power 1500-1999:. PvE damage bonus +5%. P. Skill Power +5%. Combat power 2000-2499:. PvE damage bonus +7%. P. Skill Power +6%</font>. Combat power 2500+:. PvE damage bonus +9%. P. Skill Power +7% -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145047" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +150. PvE damage bonus +10%. Applies an effect based on combat power. Combat power 0-899:. PvE damage bonus +3%. P. Skill Power +4%. Damage +1%. P. Atk. +100. <font color="646464">Combat power 900-1399:. PvE damage bonus +5%. P. Skill Power +5%. Damage +1%. P. Atk. +100. Combat power 1400-1899:. PvE damage bonus +7%. P. Skill Power +6%. Damage +1%. P. Atk. +100. Combat power 1900-2399:. PvE damage bonus +9%. P. Skill Power +7%. Damage +1%. P. Atk. +100. Combat power 2400+:. PvE damage bonus +11%. P. Skill Power +8%. Damage +1%. P. Atk. +100</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145048" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +150. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-899:. PvE damage bonus +3%. P. Skill Power +4%. Damage +1%. P. Atk. +100</font>. Combat power 900-1399:. PvE damage bonus +5%. P. Skill Power +5%. Damage +1%. P. Atk. +100. <font color="646464">Combat power 1400-1899:. PvE damage bonus +7%. P. Skill Power +6%. Damage +1%. P. Atk. +100. Combat power 1900-2399:. PvE damage bonus +9%. P. Skill Power +7%. Damage +1%. P. Atk. +100. Combat power 2400+:. PvE damage bonus +11%. P. Skill Power +8%. Damage +1%. P. Atk. +100</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145049" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +150. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-899:. PvE damage bonus +3%. P. Skill Power +4%. Damage +1%. P. Atk. +100. Combat power 900-1399:. PvE damage bonus +5%. P. Skill Power +5%. Damage +1%. P. Atk. +100</font>. Combat power 1400-1899:. PvE damage bonus +7%. P. Skill Power +6%. Damage +1%. P. Atk. +100. <font color="646464">Combat power 1900-2399:. PvE damage bonus +9%. P. Skill Power +7%. Damage +1%. P. Atk. +100. Combat power 2400+:. PvE damage bonus +11%. P. Skill Power +8%. Damage +1%. P. Atk. +100</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145050" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +150. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-899:. PvE damage bonus +3%. P. Skill Power +4%. Damage +1%. P. Atk. +100. Combat power 900-1399:. PvE damage bonus +5%. P. Skill Power +5%. Damage +1%. P. Atk. +100. Combat power 1400-1899:. PvE damage bonus +7%. P. Skill Power +6%. Damage +1%. P. Atk. +100</font>. Combat power 1900-2399:. PvE damage bonus +9%. P. Skill Power +7%. Damage +1%. P. Atk. +100. <font color="646464">Combat power 2400+:. PvE damage bonus +11%. P. Skill Power +8%. Damage +1%. P. Atk. +100</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145051" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +150. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-899:. PvE damage bonus +3%. P. Skill Power +4%. Damage +1%. P. Atk. +100. Combat power 900-1399:. PvE damage bonus +5%. P. Skill Power +5%. Damage +1%. P. Atk. +100. Combat power 1400-1899:. PvE damage bonus +7%. P. Skill Power +6%. Damage +1%. P. Atk. +100. Combat power 1900-2399:. PvE damage bonus +9%. P. Skill Power +7%. Damage +1%. P. Atk. +100</font>. Combat power 2400+:. PvE damage bonus +11%. P. Skill Power +8%. Damage +1%. P. Atk. +100 -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145052" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +250. PvE damage bonus +10%. Applies an effect based on combat power. Combat power 0-799:. PvE damage bonus +5%. P. Skill Power +5%. Damage +3%. P. Atk. +300. <font color="646464">Combat power 800-1299:. PvE damage bonus +7%. P. Skill Power +6%. Damage +3%. P. Atk. +300. Combat power 1300-1799:. PvE damage bonus +9%. P. Skill Power +7%. Damage +3%. P. Atk. +300. Combat power 1800-2299:. PvE damage bonus +11%. P. Skill Power +8%. Damage +3%. P. Atk. +300. Combat power 2300+:. PvE damage bonus +13%. P. Skill Power +9%. Damage +3%. P. Atk. +300</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145053" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +250. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-799:. PvE damage bonus +5%. P. Skill Power +5%. Damage +3%. P. Atk. +300</font>. Combat power 800-1299:. PvE damage bonus +7%. P. Skill Power +6%. Damage +3%. P. Atk. +300. <font color="646464">Combat power 1300-1799:. PvE damage bonus +9%. P. Skill Power +7%. Damage +3%. P. Atk. +300. Combat power 1800-2299:. PvE damage bonus +11%. P. Skill Power +8%. Damage +3%. P. Atk. +300. Combat power 2300+:. PvE damage bonus +13%. P. Skill Power +9%. Damage +3%. P. Atk. +300</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145054" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +250. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-799:. PvE damage bonus +5%. P. Skill Power +5%. Damage +3%. P. Atk. +300. Combat power 800-1299:. PvE damage bonus +7%. P. Skill Power +6%. Damage +3%. P. Atk. +300</font>. Combat power 1300-1799:. PvE damage bonus +9%. P. Skill Power +7%. Damage +3%. P. Atk. +300. <font color="646464">Combat power 1800-2299:. PvE damage bonus +11%. P. Skill Power +8%. Damage +3%. P. Atk. +300. Combat power 2300+:. PvE damage bonus +13%. P. Skill Power +9%. Damage +3%. P. Atk. +300</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145055" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +250. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-799:. PvE damage bonus +5%. P. Skill Power +5%. Damage +3%. P. Atk. +300. Combat power 800-1299:. PvE damage bonus +7%. P. Skill Power +6%. Damage +3%. P. Atk. +300. Combat power 1300-1799:. PvE damage bonus +9%. P. Skill Power +7%. Damage +3%. P. Atk. +300</font>. Combat power 1800-2299:. PvE damage bonus +11%. P. Skill Power +8%. Damage +3%. P. Atk. +300. <font color="646464">Combat power 2300+:. PvE damage bonus +13%. P. Skill Power +9%. Damage +3%. P. Atk. +300</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145056" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +250. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-799:. PvE damage bonus +5%. P. Skill Power +5%. Damage +3%. P. Atk. +300. Combat power 800-1299:. PvE damage bonus +7%. P. Skill Power +6%. Damage +3%. P. Atk. +300. Combat power 1300-1799:. PvE damage bonus +9%. P. Skill Power +7%. Damage +3%. P. Atk. +300. Combat power 1800-2299:. PvE damage bonus +11%. P. Skill Power +8%. Damage +3%. P. Atk. +300</font>. Combat power 2300+:. PvE damage bonus +13%. P. Skill Power +9%. Damage +3%. P. Atk. +300 -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>13</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>13</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>13</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145057" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +500. PvE damage bonus +10%. Applies an effect based on combat power. Combat power 0-499:. PvE damage bonus +7%. P. Skill Power +6%. Damage +5%. P. Atk. +500. <font color="646464">Combat power 500-999:. PvE damage bonus +9%. P. Skill Power +7%. Damage +5%. P. Atk. +500. Combat power 1000-1499:. PvE damage bonus +11%. P. Skill Power +8%. Damage +5%. P. Atk. +500. Combat power 1500-1999:. PvE damage bonus +13%. P. Skill Power +9%. Damage +5%. P. Atk. +500. Combat power 2000+:. PvE damage bonus +15%. P. Skill Power +10%. Damage +5%. P. Atk. +500</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145058" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +500. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-499:. PvE damage bonus +7%. P. Skill Power +6%. Damage +5%. P. Atk. +500</font>. Combat power 500-999:. PvE damage bonus +9%. P. Skill Power +7%. Damage +5%. P. Atk. +500. <font color="646464">Combat power 1000-1499:. PvE damage bonus +11%. P. Skill Power +8%. Damage +5%. P. Atk. +500. Combat power 1500-1999:. PvE damage bonus +13%. P. Skill Power +9%. Damage +5%. P. Atk. +500. Combat power 2000+:. PvE damage bonus +15%. P. Skill Power +10%. Damage +5%. P. Atk. +500</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145059" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +500. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-499:. PvE damage bonus +7%. P. Skill Power +6%. Damage +5%. P. Atk. +500. Combat power 500-999:. PvE damage bonus +9%. P. Skill Power +7%. Damage +5%. P. Atk. +500</font>. Combat power 1000-1499:. PvE damage bonus +11%. P. Skill Power +8%. Damage +5%. P. Atk. +500. <font color="646464">Combat power 1500-1999:. PvE damage bonus +13%. P. Skill Power +9%. Damage +5%. P. Atk. +500. Combat power 2000+:. PvE damage bonus +15%. P. Skill Power +10%. Damage +5%. P. Atk. +500</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>11</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145060" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +500. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-499:. PvE damage bonus +7%. P. Skill Power +6%. Damage +5%. P. Atk. +500. Combat power 500-999:. PvE damage bonus +9%. P. Skill Power +7%. Damage +5%. P. Atk. +500. Combat power 1000-1499:. PvE damage bonus +11%. P. Skill Power +8%. Damage +5%. P. Atk. +500</font>. Combat power 1500-1999:. PvE damage bonus +13%. P. Skill Power +9%. Damage +5%. P. Atk. +500. <font color="646464">Combat power 2000+:. PvE damage bonus +15%. P. Skill Power +10%. Damage +5%. P. Atk. +500</font> -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>13</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>13</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>13</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145061" toLevel="1" name="Kamael Carnage">
+		<!-- P. Atk. +500. PvE damage bonus +10%. Applies an effect based on combat power. <font color="646464">Combat power 0-499:. PvE damage bonus +7%. P. Skill Power +6%. Damage +5%. P. Atk. +500. Combat power 500-999:. PvE damage bonus +9%. P. Skill Power +7%. Damage +5%. P. Atk. +500. Combat power 1000-1499:. PvE damage bonus +11%. P. Skill Power +8%. Damage +5%. P. Atk. +500. Combat power 1500-1999:. PvE damage bonus +13%. P. Skill Power +9%. Damage +5%. P. Atk. +500</font>. Combat power 2000+:. PvE damage bonus +15%. P. Skill Power +10%. Damage +5%. P. Atk. +500 -->
+		<icon>icon.s_kamaelic_carnage</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145062" toLevel="5" name="Kamael Domination">
+		<!-- Level 1: P. Atk. +10%. Hold Atk. Rate +8%. Pull Atk. Rate +6%. Knockback/ Knockdown Atk. Rate +4% -->
+		<!-- Level 2: P. Atk. +11%. Hold Atk. Rate +16%. Pull Atk. Rate +12%. Knockback/ Knockdown Atk. Rate +8% -->
+		<!-- Level 3: P. Atk. +13%. Hold Atk. Rate +24%. Pull Atk. Rate +18%. Knockback/ Knockdown Atk. Rate +12% -->
+		<!-- Level 4: P. Atk. +15%. Hold Atk. Rate +32%. Pull Atk. Rate +24%. Knockback/ Knockdown Atk. Rate +16% -->
+		<!-- Level 5: P. Atk. +20%. Hold Atk. Rate +40%. Pull Atk. Rate +30%. Knockback/ Knockdown Atk. Rate +20% -->
+		<icon>icon.s_kamaelic_supremacy</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait">
+				<HOLD>8</HOLD>
+				<PULL>6</PULL>
+				<KNOCKBACK>4</KNOCKBACK>
+				<KNOCKDOWN>4</KNOCKDOWN>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145063" toLevel="2" name="Radiant Cross">
+		<icon>icon.s_shine_transform</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<coolTime>100</coolTime>
+		<effectPoint>-495</effectPoint>
+		<hitTime>1900</hitTime>
+	</skill>
+	<skill id="1145064" toLevel="2" name="Radiant Suppression">
+		<icon>icon.s_shine_transform</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>FAN</affectScope>
+		<castRange>700</castRange>
+		<coolTime>100</coolTime>
+		<effectPoint>-495</effectPoint>
+		<fanRange>0;0;600;50</fanRange>
+		<hitTime>1900</hitTime>
+	</skill>
+	<skill id="1145065" toLevel="2" name="Radiant Unity">
+		<icon>icon.s_shine_transform</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<coolTime>100</coolTime>
+		<effectPoint>-495</effectPoint>
+		<hitTime>1900</hitTime>
+	</skill>
+	<skill id="1145066" toLevel="2" name="Dusk Cross">
+		<icon>icon.s_shadow_transform</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<coolTime>100</coolTime>
+		<effectPoint>-495</effectPoint>
+		<hitTime>900</hitTime>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+	<skill id="1145067" toLevel="2" name="Dusk Suppression">
+		<icon>icon.s_shadow_transform</icon>
+		<operateType>A1</operateType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<coolTime>100</coolTime>
+		<effectPoint>-495</effectPoint>
+		<hitTime>900</hitTime>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+	<skill id="1145068" toLevel="2" name="Dusk Unity">
+		<icon>icon.s_shadow_transform</icon>
+		<operateType>A1</operateType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<coolTime>100</coolTime>
+		<effectPoint>-495</effectPoint>
+		<hitTime>900</hitTime>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+	<skill id="1145069" toLevel="1" name="Radiance - Escape">
+		<operateType>A1</operateType>
+		<castRange>700</castRange>
+		<coolTime>100</coolTime>
+		<hitTime>900</hitTime>
+	</skill>
+	<skill id="1145070" toLevel="1" name="Dusk - Escape">
+		<operateType>A1</operateType>
+		<castRange>700</castRange>
+		<coolTime>100</coolTime>
+		<hitTime>900</hitTime>
+	</skill>
+	<skill id="1145071" toLevel="1" name="Dusk - Charge">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<coolTime>100</coolTime>
+		<effectPoint>-1</effectPoint>
+		<hitTime>900</hitTime>
+	</skill>
+	<skill id="1145074" toLevel="4" name="Light Soul Absorption">
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="1145075" toLevel="4" name="Shadow Soul Absorption">
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="1145078" toLevel="5" name="Enhanced Critical Shot">
+		<!-- Level 1: <font color="00FF00">When using bows:</font>. P. Atk. +120. When using an attack skill, applies one of the following effects on the caster. <font color="7D7DFA">Enhanced Critical Shot - Chance</font>. Trigger rate: 1%, duration: 5 sec. P. Skill Critical Rate +8%. <font color="7D7DFA">Enhanced Critical Shot - Power</font>. Trigger rate: 1%, duration: 5 sec. P. Skill Critical Damage +4% -->
+		<!-- Level 2: <font color="00FF00">When using bows:</font>. P. Atk. +240. When using an attack skill, applies one of the following effects on the caster. <font color="7D7DFA">Enhanced Critical Shot - Chance</font>. Trigger rate: 2%, duration: 5 sec. P. Skill Critical Rate +8%. <font color="7D7DFA">Enhanced Critical Shot - Power</font>. Trigger rate: 2%, duration: 5 sec. P. Skill Critical Damage +4% -->
+		<!-- Level 3: <font color="00FF00">When using bows:</font>. P. Atk. +360. When using an attack skill, applies one of the following effects on the caster. <font color="7D7DFA">Enhanced Critical Shot - Chance</font>. Trigger rate: 3%, duration: 5 sec. P. Skill Critical Rate +8%. <font color="7D7DFA">Enhanced Critical Shot - Power</font>. Trigger rate: 3%, duration: 5 sec. P. Skill Critical Damage +4% -->
+		<!-- Level 4: <font color="00FF00">When using bows:</font>. P. Atk. +480. When using an attack skill, applies one of the following effects on the caster. <font color="7D7DFA">Enhanced Critical Shot - Chance</font>. Trigger rate: 4%, duration: 5 sec. P. Skill Critical Rate +8%. <font color="7D7DFA">Enhanced Critical Shot - Power</font>. Trigger rate: 4%, duration: 5 sec. P. Skill Critical Damage +4% -->
+		<!-- Level 5: <font color="00FF00">When using bows:</font>. P. Atk. +600. When using an attack skill, applies one of the following effects on the caster. <font color="7D7DFA">Enhanced Critical Shot - Chance</font>. Trigger rate: 5%, duration: 5 sec. P. Skill Critical Rate +8%. <font color="7D7DFA">Enhanced Critical Shot - Power</font>. Trigger rate: 5%, duration: 5 sec. P. Skill Critical Damage +4% -->
+		<icon>icon.s_increase_critical</icon>
+		<operateType>P</operateType>
+		<passiveConditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>BOW</item>
+				</weaponType>
+			</condition>
+		</passiveConditions>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">120</value>
+					<value level="2">240</value>
+					<value level="3">360</value>
+					<value level="4">480</value>
+					<value level="5">600</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<skillId>1145083</skillId> <!-- Enhanced Critical Shot - Chance -->
+				<skillLevel>1</skillLevel>
+				<targetType>SELF</targetType>
+				<allowNormalAttack>false</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<chance>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</chance>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<skillId>1145084</skillId> <!-- Enhanced Critical Shot - Power -->
+				<skillLevel>1</skillLevel>
+				<targetType>SELF</targetType>
+				<allowNormalAttack>false</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<chance>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+				</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145079" toLevel="5" name="Smart Aiming">
+		<!-- Level 1: <font color="00FF00">When using bows:</font>. P. Atk. +80. When using Cunning Shot, applies <font color="7D7DFA">Target Found</font> on the target. <font color="7D7DFA">Target Found</font> (trigger rate: 1%, duration: 4 sec.). Trigger cooldown: 10 sec. - If the target is a character/ guardian/ servitor:. Applies an effect that blocks Rush skills. - If the target is an NPC/ monster:. P. Def. -10%. (Does not work on bosses.) -->
+		<!-- Level 2: <font color="00FF00">When using bows:</font>. P. Atk. +160. When using Cunning Shot, applies <font color="7D7DFA">Target Found</font> on the target. <font color="7D7DFA">Target Found</font> (trigger rate: 1%, duration: 4 sec.). Trigger cooldown: 10 sec. - If the target is a character/ guardian/ servitor:. Applies an effect that blocks Rush skills. - If the target is an NPC/ monster:. P. Def. -10%. (Does not work on bosses.) -->
+		<!-- Level 3: <font color="00FF00">When using bows:</font>. P. Atk. +240. When using Cunning Shot, applies <font color="7D7DFA">Target Found</font> on the target. <font color="7D7DFA">Target Found</font> (trigger rate: 1%, duration: 4 sec.). Trigger cooldown: 10 sec. - If the target is a character/ guardian/ servitor:. Applies an effect that blocks Rush skills. - If the target is an NPC/ monster:. P. Def. -10%. (Does not work on bosses.) -->
+		<!-- Level 4: <font color="00FF00">When using bows:</font>. P. Atk. +320. When using Cunning Shot, applies <font color="7D7DFA">Target Found</font> on the target. <font color="7D7DFA">Target Found</font> (trigger rate: 1%, duration: 4 sec.). Trigger cooldown: 10 sec. - If the target is a character/ guardian/ servitor:. Applies an effect that blocks Rush skills. - If the target is an NPC/ monster:. P. Def. -10%. (Does not work on bosses.) -->
+		<!-- Level 5: <font color="00FF00">When using bows:</font>. P. Atk. +400. When using Cunning Shot, applies <font color="7D7DFA">Target Found</font> on the target. <font color="7D7DFA">Target Found</font> (trigger rate: 1%, duration: 4 sec.). Trigger cooldown: 10 sec. - If the target is a character/ guardian/ servitor:. Applies an effect that blocks Rush skills. - If the target is an NPC/ monster:. P. Def. -10%. (Does not work on bosses.) -->
+		<icon>icon.s_aim_intelligence</icon>
+		<operateType>P</operateType>
+		<passiveConditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>BOW</item>
+				</weaponType>
+			</condition>
+		</passiveConditions>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">80</value>
+					<value level="2">160</value>
+					<value level="3">240</value>
+					<value level="4">320</value>
+					<value level="5">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerSkillBySkill">
+				<castSkillId>1145001</castSkillId> <!-- Cunning Shot -->
+				<skillId>1145085</skillId> <!-- Target Found -->
+				<skillLevel>1</skillLevel>
+				<chance>1</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145080" toLevel="6" name="Soul Wound">
+		<!-- Level 1: Attacks the target and nearby enemies twice. Power 10,200. With a certain chance, applies <font color="7D7DFA">Soul Rift</font>. Ignores 15% of the target's defense. <font color="7D7DFA">Soul Rift</font> (duration: 12 sec.). P./ M. Atk. -4%. P. Skill Critical Damage -2%. P. Skill Power -1%. Bow Resistance -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 2: Attacks the target and nearby enemies twice. Power 10,350. With a certain chance, applies <font color="7D7DFA">Soul Rift</font>. Ignores 15% of the target's defense. <font color="7D7DFA">Soul Rift</font> (duration: 12 sec.). P./ M. Atk. -8%. P. Skill Critical Damage -4%. P. Skill Power -2%. Bow Resistance -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 3: Attacks the target and nearby enemies twice. Power 10,500. With a certain chance, applies <font color="7D7DFA">Soul Rift</font>. Ignores 15% of the target's defense. <font color="7D7DFA">Soul Rift</font> (duration: 12 sec.). P./ M. Atk. -12%. P. Skill Critical Damage -6%. P. Skill Power -3%. Bow Resistance -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 4: Attacks the target and nearby enemies twice. Power 10,650. With a certain chance, applies <font color="7D7DFA">Soul Rift</font>. Ignores 15% of the target's defense. <font color="7D7DFA">Soul Rift</font> (duration: 12 sec.). P./ M. Atk. -16%. P. Skill Critical Damage -8%. P. Skill Power -4%. Bow Resistance -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 5: Attacks the target and nearby enemies twice. Power 10,800. With a certain chance, applies <font color="7D7DFA">Soul Rift</font>. Ignores 15% of the target's defense. <font color="7D7DFA">Soul Rift</font> (duration: 12 sec.). P./ M. Atk. -20%. P. Skill Critical Damage -10%. P. Skill Power -5%. Bow Resistance -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 6: Attacks the target and nearby enemies twice. Power 10,950. With a certain chance, applies <font color="7D7DFA">Soul Rift</font>. Ignores 15% of the target's defense. <font color="7D7DFA">Soul Rift</font> (duration: 12 sec.). P./ M. Atk. -24%. P. Skill Critical Damage -12%. P. Skill Power -6%. Bow Resistance -10%. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>8-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-380</value>
+			<value level="2">-390</value>
+			<value level="3">-400</value>
+			<value level="4">-410</value>
+			<value level="5">-420</value>
+			<value level="6">-420</value>
+		</effectPoint>
+		<hitTime>1000</hitTime>
+		<isDebuff>true</isDebuff>
+		<mpConsume>
+			<value level="1">30</value>
+			<value level="2">42</value>
+			<value level="3">58</value>
+			<value level="4">81</value>
+			<value level="5">113</value>
+			<value level="6">158</value>
+		</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">10200</value>
+					<value level="2">10350</value>
+					<value level="3">10500</value>
+					<value level="4">10650</value>
+					<value level="5">10800</value>
+					<value level="6">10950</value>
+				</power>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>1145090</skillId> <!-- Soul Rift -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+				</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145081" toLevel="15" name="Expert Bow Mastery">
+		<!-- Level 1: <font color="00FF00">When using bows:</font>. P. Atk. +200. Atk. Spd. +1%. Attack range +50 -->
+		<!-- Level 2: <font color="00FF00">When using bows:</font>. P. Atk. +400. Atk. Spd. +2%. Attack range +50 -->
+		<!-- Level 3: <font color="00FF00">When using bows:</font>. P. Atk. +600. Atk. Spd. +3%. Attack range +50 -->
+		<!-- Level 4: <font color="00FF00">When using bows:</font>. P. Atk. +800. Atk. Spd. +4%. Attack range +100 -->
+		<!-- Level 5: <font color="00FF00">When using bows:</font>. P. Atk. +1000. Atk. Spd. +5%. Attack range +100 -->
+		<!-- Level 6: <font color="00FF00">When using bows:</font>. P. Atk. +1200. Atk. Spd. +6%. Attack range +100 -->
+		<!-- Level 7: <font color="00FF00">When using bows:</font>. P. Atk. +1400. Atk. Spd. +7%. Attack range +200 -->
+		<!-- Level 8: <font color="00FF00">When using bows:</font>. P. Atk. +1600. Atk. Spd. +8%. Attack range +200 -->
+		<!-- Level 9: <font color="00FF00">When using bows:</font>. P. Atk. +1800. Atk. Spd. +9%. Attack range +200 -->
+		<!-- Level 10: <font color="00FF00">When using bows:</font>. P. Atk. +2000. Atk. Spd. +10%. Attack range +200 -->
+		<!-- Level 11: <font color="00FF00">When using bows:</font>. P. Atk. +2200. Atk. Spd. +11%. Attack range +200 -->
+		<!-- Level 12: <font color="00FF00">When using bows:</font>. P. Atk. +2400. Atk. Spd. +12%. Attack range +200 -->
+		<!-- Level 13: <font color="00FF00">When using bows:</font>. P. Atk. +2600. Atk. Spd. +13%. Attack range +200 -->
+		<!-- Level 14: <font color="00FF00">When using bows:</font>. P. Atk. +2800. Atk. Spd. +14%. Attack range +200 -->
+		<!-- Level 15: <font color="00FF00">When using bows:</font>. P. Atk. +3000. Atk. Spd. +15%. Attack range +200 -->
+		<icon>icon.s_bow_trick_mastery</icon>
+		<operateType>P</operateType>
+		<passiveConditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>BOW</item>
+				</weaponType>
+			</condition>
+		</passiveConditions>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">400</value>
+					<value level="3">600</value>
+					<value level="4">800</value>
+					<value level="5">1000</value>
+					<value level="6">1200</value>
+					<value level="7">1400</value>
+					<value level="8">1600</value>
+					<value level="9">1800</value>
+					<value level="10">2000</value>
+					<value level="11">2200</value>
+					<value level="12">2400</value>
+					<value level="13">2600</value>
+					<value level="14">2800</value>
+					<value level="15">3000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttackRange">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">50</value>
+					<value level="3">50</value>
+					<value level="4">100</value>
+					<value level="5">100</value>
+					<value level="6">100</value>
+					<value level="7">200</value>
+					<value level="8">200</value>
+					<value level="9">200</value>
+					<value level="10">200</value>
+					<value level="11">200</value>
+					<value level="12">200</value>
+					<value level="13">200</value>
+					<value level="14">200</value>
+					<value level="15">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145082" toLevel="15" name="Expert Armor Mastery">
+		<!-- Level 1: <font color="00FF00">When using light armor:</font>. Max HP +200. P./ M. Def. +100. P. Evasion +5 -->
+		<!-- Level 2: <font color="00FF00">When using light armor:</font>. Max HP +400. P./ M. Def. +200. P. Evasion +5 -->
+		<!-- Level 3: <font color="00FF00">When using light armor:</font>. Max HP +600. P./ M. Def. +300. P. Evasion +5 -->
+		<!-- Level 4: <font color="00FF00">When using light armor:</font>. Max HP +800. P./ M. Def. +400. P. Evasion +10 -->
+		<!-- Level 5: <font color="00FF00">When using light armor:</font>. Max HP +1000. P./ M. Def. +500. P. Evasion +10 -->
+		<!-- Level 6: <font color="00FF00">When using light armor:</font>. Max HP +1200. P./ M. Def. +600. P. Evasion +10 -->
+		<!-- Level 7: <font color="00FF00">When using light armor:</font>. Max HP +1400. P./ M. Def. +700. P. Evasion +20 -->
+		<!-- Level 8: <font color="00FF00">When using light armor:</font>. Max HP +1600. P./ M. Def. +800. P. Evasion +20 -->
+		<!-- Level 9: <font color="00FF00">When using light armor:</font>. Max HP +1800. P./ M. Def. +900. P. Evasion +20 -->
+		<!-- Level 10: <font color="00FF00">When using light armor:</font>. Max HP +2000. P./ M. Def. +1000. P. Evasion +20 -->
+		<!-- Level 11: <font color="00FF00">When using light armor:</font>. Max HP +2200. P./ M. Def. +1100. P. Evasion +20 -->
+		<!-- Level 12: <font color="00FF00">When using light armor:</font>. Max HP +2400. P./ M. Def. +1200. P. Evasion +20 -->
+		<!-- Level 13: <font color="00FF00">When using light armor:</font>. Max HP +2600. P./ M. Def. +1300. P. Evasion +20 -->
+		<!-- Level 14: <font color="00FF00">When using light armor:</font>. Max HP +2800. P./ M. Def. +1400. P. Evasion +20 -->
+		<!-- Level 15: <font color="00FF00">When using light armor:</font>. Max HP +3000. P./ M. Def. +1500. P. Evasion +20 -->
+		<icon>icon.s_armor_trick_mastery</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">400</value>
+					<value level="3">600</value>
+					<value level="4">800</value>
+					<value level="5">1000</value>
+					<value level="6">1200</value>
+					<value level="7">1400</value>
+					<value level="8">1600</value>
+					<value level="9">1800</value>
+					<value level="10">2000</value>
+					<value level="11">2200</value>
+					<value level="12">2400</value>
+					<value level="13">2600</value>
+					<value level="14">2800</value>
+					<value level="15">3000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">200</value>
+					<value level="3">300</value>
+					<value level="4">400</value>
+					<value level="5">500</value>
+					<value level="6">600</value>
+					<value level="7">700</value>
+					<value level="8">800</value>
+					<value level="9">900</value>
+					<value level="10">1000</value>
+					<value level="11">1100</value>
+					<value level="12">1200</value>
+					<value level="13">1300</value>
+					<value level="14">1400</value>
+					<value level="15">1500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">200</value>
+					<value level="3">300</value>
+					<value level="4">400</value>
+					<value level="5">500</value>
+					<value level="6">600</value>
+					<value level="7">700</value>
+					<value level="8">800</value>
+					<value level="9">900</value>
+					<value level="10">1000</value>
+					<value level="11">1100</value>
+					<value level="12">1200</value>
+					<value level="13">1300</value>
+					<value level="14">1400</value>
+					<value level="15">1500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalEvasion">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+					<value level="4">10</value>
+					<value level="5">10</value>
+					<value level="6">10</value>
+					<value level="7">20</value>
+					<value level="8">20</value>
+					<value level="9">20</value>
+					<value level="10">20</value>
+					<value level="11">20</value>
+					<value level="12">20</value>
+					<value level="13">20</value>
+					<value level="14">20</value>
+					<value level="15">20</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145083" toLevel="1" name="Enhanced Critical Shot - Chance">
+		<!-- P. Skill Critical Rate +8% -->
+		<icon>icon.s_increase_critical</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>5</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145084" toLevel="1" name="Enhanced Critical Shot - Power">
+		<!-- P. Skill Critical Damage +4% -->
+		<icon>icon.s_increase_critical</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>5</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145085" toLevel="1" name="Target Found">
+		<!-- Unable to use rush skills. -->
+		<icon>icon.s_aim_intelligence</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>4</abnormalTime>
+		<effectPoint>-475</effectPoint>
+		<isDebuff>true</isDebuff>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="BlockRush" />
+		</effects>
+	</skill>
+	<skill id="1145086" toLevel="10" name="Transcendent Cunning Throw">
+		<!-- Level 1: Attacks the target twice. Power 1510. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 2: Attacks the target twice. Power 1900. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 3: Attacks the target twice. Power 2390. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 4: Attacks the target twice. Power 3007. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 5: Attacks the target twice. Power 3783. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 6: Attacks the target twice. Power 4759. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 7: Attacks the target twice. Power 5987. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 8: Attacks the target twice. Power 7531. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 9: Attacks the target twice. Power 9474. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 10: Attacks the target twice. Power 11,918. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<icon>icon.s_trickal_dart_focus</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>8-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-200</value>
+			<value level="3">-300</value>
+			<value level="4">-380</value>
+			<value level="5">-395</value>
+			<value level="6">-405</value>
+			<value level="7">-415</value>
+			<value level="8">-425</value>
+			<value level="9">-435</value>
+			<value level="10">-445</value>
+		</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>
+			<value level="1">20</value>
+			<value level="2">24</value>
+			<value level="3">29</value>
+			<value level="4">35</value>
+			<value level="5">42</value>
+			<value level="6">51</value>
+			<value level="7">62</value>
+			<value level="8">75</value>
+			<value level="9">90</value>
+			<value level="10">108</value>
+		</mpConsume>
+		<reuseDelay>3000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">1510</value>
+					<value level="2">1900</value>
+					<value level="3">2390</value>
+					<value level="4">3007</value>
+					<value level="5">3783</value>
+					<value level="6">4759</value>
+					<value level="7">5987</value>
+					<value level="8">7531</value>
+					<value level="9">9474</value>
+					<value level="10">11918</value>
+				</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145087" toLevel="2" name="Tactical Error">
+		<!-- Level 1: Skill range -100. <font color="FFFFFF">Upper/ lower armor's special effects'</font> trigger rate -25%. <font color="FFFFFF">Upper/ lower armor's special effects</font>. - Frozen Blessing. - Electric Defense. - Flame Shield. - Damage Limit/ Critical Damage Defense/ Protection: Barrier -->
+		<!-- Level 2: Skill range -200. <font color="FFFFFF">Upper/ lower armor's special effects'</font> trigger rate -50%. <font color="FFFFFF">Upper/ lower armor's special effects</font>. - Frozen Blessing. - Electric Defense. - Flame Shield. - Damage Limit/ Critical Damage Defense/ Protection: Barrier -->
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>4</abnormalTime>
+		<affectLimit>8-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>-1</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="SkillBonusRange">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145088" toLevel="12" name="Cunning Arrest">
+		<icon>icon.s_trickal_arrest</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>8-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+	</skill>
+	<skill id="1145089" toLevel="2" name="Tactical Error - Mediator 2">
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1</effectPoint>
+	</skill>
+	<skill id="1145090" toLevel="6" name="Soul Rift">
+		<!-- Level 1: P./ M. Atk. -4%. P. Skill Critical Damage -2%. P. Skill Power -1%. Bow Resistance -10% -->
+		<!-- Level 2: P./ M. Atk. -8%. P. Skill Critical Damage -4%. P. Skill Power -2%. Bow Resistance -10% -->
+		<!-- Level 3: P./ M. Atk. -12%. P. Skill Critical Damage -6%. P. Skill Power -3%. Bow Resistance -10% -->
+		<!-- Level 4: P./ M. Atk. -16%. P. Skill Critical Damage -8%. P. Skill Power -4%. Bow Resistance -10% -->
+		<!-- Level 5: P./ M. Atk. -20%. P. Skill Critical Damage -10%. P. Skill Power -5%. Bow Resistance -10% -->
+		<!-- Level 6: P./ M. Atk. -24%. P. Skill Critical Damage -12%. P. Skill Power -6%. Bow Resistance -10% -->
+		<icon>icon.skill0792</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>12</abnormalTime>
+		<effectPoint>-380</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">-4</value>
+					<value level="2">-8</value>
+					<value level="3">-12</value>
+					<value level="4">-16</value>
+					<value level="5">-20</value>
+					<value level="6">-24</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">-4</value>
+					<value level="2">-8</value>
+					<value level="3">-12</value>
+					<value level="4">-16</value>
+					<value level="5">-20</value>
+					<value level="6">-24</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">-2</value>
+					<value level="2">-4</value>
+					<value level="3">-6</value>
+					<value level="4">-8</value>
+					<value level="5">-10</value>
+					<value level="6">-12</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">-1</value>
+					<value level="2">-2</value>
+					<value level="3">-3</value>
+					<value level="4">-4</value>
+					<value level="5">-5</value>
+					<value level="6">-6</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<BOW>-10</BOW>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145091" toLevel="2" name="Tactical Error - Mediator 1">
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1</effectPoint>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+	<skill id="1145092" toLevel="1" name="Soul Wound - Presentation">
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="1145093" toLevel="12" name="Cunning Arrest">
+		<icon>icon.s_trickal_arrest</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145094" toLevel="2" name="Cancel">
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1</effectPoint>
+	</skill>
+	<skill id="1145095" toLevel="1" name="Arrow Fall">
+		<icon>icon.s_trickal_arrow</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>8-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>-380</effectPoint>
+	</skill>
+	<skill id="1145096" toLevel="2" name="Carpet Bombing - Mediator 1">
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1</effectPoint>
+		<reuseDelay>4000</reuseDelay>
+	</skill>
+	<skill id="1145097" toLevel="2" name="Carpet Bombing - Mediator 2">
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1</effectPoint>
+	</skill>
+	<skill id="1145098" toLevel="2" name="Carpet Bombing">
+		<!-- Level 1: Bow Resistance -15% -->
+		<!-- Level 2: Bow Resistance -30% -->
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>4</abnormalTime>
+		<affectLimit>8-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>-1</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DefenceTrait">
+				<BOW>-15</BOW>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1145099" toLevel="2" name="Roots">
+		<icon>
+			<value level="1">icon.s_legendary_archer_ka</value>
+			<value level="2">icon.s_legendary_archer_ka_master</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1</effectPoint>
+	</skill>
+</list>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- New Year Coins -->
+	<item>
+		<ingredient id="106068" count="2" /> <!-- New Year Coin (Time-limited) -->
+		<ingredient id="57" count="200000" /> <!-- Adena -->
+		<production id="94780" count="1" /> <!-- Growth Rune Fragment - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106068" count="1" /> <!-- New Year Coin (Time-limited) -->
+		<ingredient id="57" count="200000" /> <!-- Adena -->
+		<production id="104140" count="1" /> <!-- Aden's Golden Coin - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106068" count="50" /> <!-- New Year Coin (Time-limited) -->
+		<ingredient id="57" count="200000" /> <!-- Adena -->
+		<production id="106158" count="1" /> <!-- Package: Scroll: Boost Attack/ Defense (10 pcs.) (Time-limited) - Sealed -->
+	</item>
+</list>

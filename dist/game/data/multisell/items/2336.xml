@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Item Boosters -->
+	<item>
+		<ingredient id="106653" count="1" /> <!-- Item Booster Coupon (Time-limited) - Sealed -->
+		<production id="101531" count="10" /> <!-- Greater Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106653" count="1" /> <!-- Item Booster Coupon (Time-limited) - Sealed -->
+		<production id="98040" count="2" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106653" count="1" /> <!-- Item Booster Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="106193" count="2" /> <!-- Stable Scroll: Enchant Armor (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106653" count="1" /> <!-- Item Booster Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="106192" count="1" /> <!-- Stable Scroll: Enchant Weapon (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106653" count="1" /> <!-- Item Booster Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="106194" count="10" /> <!-- Stable Scroll: Enchant Rare Accessories (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106653" count="1" /> <!-- Item Booster Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="105856" count="1" /> <!-- Scroll: Enchant Rare Accessories (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106653" count="1" /> <!-- Item Booster Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="100000000" /> <!-- Adena -->
+		<production id="105857" count="1" /> <!-- Improved Scroll: Enchant Rare Accessories (Time-limited) -->
+	</item>
+</list>

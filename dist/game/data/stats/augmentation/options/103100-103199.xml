@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="103100" name="option_id_103100">
+		<!-- Damage limit break 100 -->
+	</option>
+	<option id="103101" name="option_id_103101">
+		<!-- Damage limit break 120 -->
+	</option>
+	<option id="103102" name="option_id_103102">
+		<!-- Damage limit break 140 -->
+	</option>
+	<option id="103103" name="option_id_103103">
+		<!-- Damage limit break 160 -->
+	</option>
+	<option id="103104" name="option_id_103104">
+		<!-- Damage limit break 200 -->
+	</option>
+	<option id="103105" name="option_id_103105">
+		<!-- Damage limit break 250 -->
+	</option>
+	<option id="103106" name="option_id_103106">
+		<!-- Damage limit break 300 -->
+	</option>
+	<option id="103107" name="option_id_103107">
+		<!-- Damage limit break 350 -->
+	</option>
+	<option id="103108" name="option_id_103108">
+		<!-- Damage limit break 500 -->
+	</option>
+	<option id="103109" name="option_id_103109">
+		<!-- Damage limit break 50 -->
+	</option>
+	<option id="103110" name="option_id_103110">
+		<!-- Damage limit break 60 -->
+	</option>
+	<option id="103111" name="option_id_103111">
+		<!-- Damage limit break 70 -->
+	</option>
+	<option id="103112" name="option_id_103112">
+		<!-- Damage limit break 80 -->
+	</option>
+	<option id="103113" name="option_id_103113">
+		<!-- Damage limit break 90 -->
+	</option>
+	<option id="103114" name="option_id_103114">
+		<!-- Damage limit break 100 -->
+	</option>
+	<option id="103115" name="option_id_103115">
+		<!-- Damage limit break 110 -->
+	</option>
+	<option id="103116" name="option_id_103116">
+		<!-- Damage limit break 120 -->
+	</option>
+	<option id="103117" name="option_id_103117">
+		<!-- Damage limit break 130 -->
+	</option>
+	<option id="103118" name="option_id_103118">
+		<!-- Damage limit break 140 -->
+	</option>
+	<option id="103119" name="option_id_103119">
+		<!-- Damage limit break 150 -->
+	</option>
+	<option id="103120" name="option_id_103120">
+		<!-- Damage limit break 170 -->
+	</option>
+	<option id="103121" name="option_id_103121">
+		<!-- Damage limit break 180 -->
+	</option>
+	<option id="103122" name="option_id_103122">
+		<!-- Damage limit break 190 -->
+	</option>
+	<option id="103123" name="option_id_103123">
+		<!-- Damage limit break 200 -->
+	</option>
+	<option id="103124" name="option_id_103124">
+		<!-- Damage limit break 210 -->
+	</option>
+	<option id="103125" name="option_id_103125">
+		<!-- Damage limit break 220 -->
+	</option>
+	<option id="103126" name="option_id_103126">
+		<!-- Damage limit break 230 -->
+	</option>
+	<option id="103127" name="option_id_103127">
+		<!-- Damage limit break 240 -->
+	</option>
+	<option id="103128" name="option_id_103128">
+		<!-- Damage limit break 250 -->
+	</option>
+	<option id="103129" name="option_id_103129">
+		<!-- Damage limit break 275 -->
+	</option>
+	<option id="103130" name="option_id_103130">
+		<!-- Damage limit break 320 -->
+	</option>
+	<option id="103131" name="option_id_103131">
+		<!-- Damage limit break 360 -->
+	</option>
+	<option id="103132" name="option_id_103132">
+		<!-- Damage limit break 420 -->
+	</option>
+	<option id="103133" name="option_id_103133">
+		<!-- Damage limit break 500 -->
+	</option>
+	<option id="103134" name="option_id_103134">
+		<!-- Damage limit break 50 -->
+	</option>
+	<option id="103135" name="option_id_103135">
+		<!-- Damage limit break 60 -->
+	</option>
+	<option id="103136" name="option_id_103136">
+		<!-- Damage limit break 70 -->
+	</option>
+	<option id="103137" name="option_id_103137">
+		<!-- Damage limit break 80 -->
+	</option>
+	<option id="103138" name="option_id_103138">
+		<!-- Damage limit break 90 -->
+	</option>
+	<option id="103139" name="option_id_103139">
+		<!-- Damage limit break 100 -->
+	</option>
+	<option id="103140" name="option_id_103140">
+		<!-- Damage limit break 110 -->
+	</option>
+	<option id="103141" name="option_id_103141">
+		<!-- Damage limit break 120 -->
+	</option>
+	<option id="103142" name="option_id_103142">
+		<!-- Damage limit break 130 -->
+	</option>
+	<option id="103143" name="option_id_103143">
+		<!-- Damage limit break 140 -->
+	</option>
+	<option id="103144" name="option_id_103144">
+		<!-- Damage limit break 150 -->
+	</option>
+	<option id="103145" name="option_id_103145">
+		<!-- Damage limit break 170 -->
+	</option>
+	<option id="103146" name="option_id_103146">
+		<!-- Damage limit break 180 -->
+	</option>
+	<option id="103147" name="option_id_103147">
+		<!-- Damage limit break 190 -->
+	</option>
+	<option id="103148" name="option_id_103148">
+		<!-- Damage limit break 200 -->
+	</option>
+	<option id="103149" name="option_id_103149">
+		<!-- Damage limit break 210 -->
+	</option>
+	<option id="103150" name="option_id_103150">
+		<!-- Damage limit break 220 -->
+	</option>
+	<option id="103151" name="option_id_103151">
+		<!-- Damage limit break 230 -->
+	</option>
+	<option id="103152" name="option_id_103152">
+		<!-- Damage limit break 240 -->
+	</option>
+	<option id="103153" name="option_id_103153">
+		<!-- Damage limit break 250 -->
+	</option>
+	<option id="103154" name="option_id_103154">
+		<!-- Damage limit break 275 -->
+	</option>
+	<option id="103155" name="option_id_103155">
+		<!-- Damage limit break 320 -->
+	</option>
+	<option id="103156" name="option_id_103156">
+		<!-- Damage limit break 360 -->
+	</option>
+	<option id="103157" name="option_id_103157">
+		<!-- Damage limit break 420 -->
+	</option>
+	<option id="103158" name="option_id_103158">
+		<!-- Damage limit break 500 -->
+	</option>
+	<option id="103159" name="option_id_103159">
+		<!-- All received Critical Rate -0.5% -->
+	</option>
+	<option id="103160" name="option_id_103160">
+		<!-- All received Critical Rate -0.6% -->
+	</option>
+	<option id="103161" name="option_id_103161">
+		<!-- All received Critical Rate -0.7% -->
+	</option>
+	<option id="103162" name="option_id_103162">
+		<!-- All received Critical Rate -0.8% -->
+	</option>
+	<option id="103163" name="option_id_103163">
+		<!-- All received Critical Rate -0.9% -->
+	</option>
+	<option id="103164" name="option_id_103164">
+		<!-- All received Critical Rate -1% -->
+	</option>
+	<option id="103165" name="option_id_103165">
+		<!-- All received Critical Rate -1.1% -->
+	</option>
+	<option id="103166" name="option_id_103166">
+		<!-- All received Critical Rate -1.2% -->
+	</option>
+	<option id="103167" name="option_id_103167">
+		<!-- All received Critical Rate -1.3% -->
+	</option>
+	<option id="103168" name="option_id_103168">
+		<!-- All received Critical Rate -1.4% -->
+	</option>
+	<option id="103169" name="option_id_103169">
+		<!-- All received Critical Rate -1.5% -->
+	</option>
+	<option id="103170" name="option_id_103170">
+		<!-- All received Critical Rate -1.8% -->
+	</option>
+	<option id="103171" name="option_id_103171">
+		<!-- All received Critical Rate -2% -->
+	</option>
+	<option id="103172" name="option_id_103172">
+		<!-- All received Critical Rate -2.2% -->
+	</option>
+	<option id="103173" name="option_id_103173">
+		<!-- All received Critical Rate -2.4% -->
+	</option>
+	<option id="103174" name="option_id_103174">
+		<!-- All received Critical Rate -2.6% -->
+	</option>
+	<option id="103175" name="option_id_103175">
+		<!-- All received Critical Rate -2.8% -->
+	</option>
+	<option id="103176" name="option_id_103176">
+		<!-- All received Critical Rate -3% -->
+	</option>
+	<option id="103177" name="option_id_103177">
+		<!-- All received Critical Rate -3.2% -->
+	</option>
+	<option id="103178" name="option_id_103178">
+		<!-- All received Critical Rate -3.4% -->
+	</option>
+	<option id="103179" name="option_id_103179">
+		<!-- All received Critical Rate -3.6% -->
+	</option>
+	<option id="103180" name="option_id_103180">
+		<!-- All received Critical Rate -3.8% -->
+	</option>
+	<option id="103181" name="option_id_103181">
+		<!-- All received Critical Rate -4% -->
+	</option>
+	<option id="103182" name="option_id_103182">
+		<!-- All received Critical Rate -4.2% -->
+	</option>
+	<option id="103183" name="option_id_103183">
+		<!-- All received Critical Rate -5% -->
+	</option>
+	<option id="103184" name="option_id_103184">
+		<!-- All received Critical Rate -0.5% -->
+	</option>
+	<option id="103185" name="option_id_103185">
+		<!-- All received Critical Rate -0.6% -->
+	</option>
+	<option id="103186" name="option_id_103186">
+		<!-- All received Critical Rate -0.7% -->
+	</option>
+	<option id="103187" name="option_id_103187">
+		<!-- All received Critical Rate -0.8% -->
+	</option>
+	<option id="103188" name="option_id_103188">
+		<!-- All received Critical Rate -0.9% -->
+	</option>
+	<option id="103189" name="option_id_103189">
+		<!-- All received Critical Rate -1% -->
+	</option>
+	<option id="103190" name="option_id_103190">
+		<!-- All received Critical Rate -1.1% -->
+	</option>
+	<option id="103191" name="option_id_103191">
+		<!-- All received Critical Rate -1.2% -->
+	</option>
+	<option id="103192" name="option_id_103192">
+		<!-- All received Critical Rate -1.3% -->
+	</option>
+	<option id="103193" name="option_id_103193">
+		<!-- All received Critical Rate -1.4% -->
+	</option>
+	<option id="103194" name="option_id_103194">
+		<!-- All received Critical Rate -1.5% -->
+	</option>
+	<option id="103195" name="option_id_103195">
+		<!-- All received Critical Rate -1.8% -->
+	</option>
+	<option id="103196" name="option_id_103196">
+		<!-- All received Critical Rate -2% -->
+	</option>
+	<option id="103197" name="option_id_103197">
+		<!-- All received Critical Rate -2.2% -->
+	</option>
+	<option id="103198" name="option_id_103198">
+		<!-- All received Critical Rate -2.4% -->
+	</option>
+	<option id="103199" name="option_id_103199">
+		<!-- All received Critical Rate -2.6% -->
+	</option>
+</list>

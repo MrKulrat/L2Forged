@@ -1,0 +1,689 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1282001" toLevel="1" name="Aden Laboratory - Frintezza 1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack"><amount>20</amount><mode>DIFF</mode></effect>
+			<effect name="MagicalAttack"><amount>20</amount><mode>DIFF</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282002" toLevel="1" name="Aden Laboratory - Frintezza 2">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack"><amount>50</amount><mode>DIFF</mode></effect>
+			<effect name="MagicalAttack"><amount>50</amount><mode>DIFF</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282003" toLevel="1" name="Aden Laboratory - Frintezza 3">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack"><amount>80</amount><mode>DIFF</mode></effect>
+			<effect name="MagicalAttack"><amount>80</amount><mode>DIFF</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282004" toLevel="1" name="Aden Laboratory - Frintezza 4">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack"><amount>100</amount><mode>DIFF</mode></effect>
+			<effect name="MagicalAttack"><amount>100</amount><mode>DIFF</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282005" toLevel="1" name="Aden Laboratory - Frintezza 5">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="CriticalRate"><amount>1</amount><mode>PER</mode></effect>
+			<effect name="MagicCriticalRate"><amount>1</amount><mode>PER</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282006" toLevel="1" name="Aden Laboratory - Frintezza 6">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="CriticalDamage"><amount>1</amount><mode>PER</mode></effect>
+			<effect name="MagicCriticalDamage"><amount>1</amount><mode>PER</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282007" toLevel="1" name="Aden Laboratory - Frintezza 7">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp"><amount>1</amount><stat>MEN</stat></effect>
+		</effects>
+	</skill>
+	<skill id="1282008" toLevel="1" name="Aden Laboratory - Frintezza 8">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp"><amount>1</amount><stat>CON</stat></effect>
+		</effects>
+	</skill>
+	<skill id="1282009" toLevel="1" name="Aden Laboratory - Frintezza 9">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp"><amount>1</amount><stat>WIT</stat></effect>
+		</effects>
+	</skill>
+	<skill id="1282010" toLevel="1" name="Aden Laboratory - Frintezza 10">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp"><amount>1</amount><stat>DEX</stat></effect>
+		</effects>
+	</skill>
+	<skill id="1282011" toLevel="1" name="Aden Laboratory - Frintezza 11">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp"><amount>1</amount><stat>INT</stat></effect>
+		</effects>
+	</skill>
+	<skill id="1282012" toLevel="1" name="Aden Laboratory - Frintezza 12">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp"><amount>1</amount><stat>STR</stat></effect>
+		</effects>
+	</skill>
+	<skill id="1282013" toLevel="1" name="Aden Laboratory - Frintezza 13">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="DefenceCriticalRate"><amount>-3</amount><mode>PER</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282014" toLevel="1" name="Aden Laboratory - Frintezza 14">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="DefenceCriticalDamage"><amount>-3</amount><mode>PER</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282015" toLevel="1" name="Aden Laboratory - Frintezza 15">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="DefenceCriticalRate"><amount>-5</amount><mode>PER</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282016" toLevel="1" name="Aden Laboratory - Frintezza 16">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="DefenceCriticalDamage"><amount>-5</amount><mode>PER</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282017" toLevel="1" name="Aden Laboratory - Frintezza 17">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack"><amount>150</amount><mode>DIFF</mode></effect>
+			<effect name="MagicalAttack"><amount>150</amount><mode>DIFF</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282018" toLevel="1" name="Aden Laboratory - Frintezza 18">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack"><amount>300</amount><mode>DIFF</mode></effect>
+			<effect name="MagicalAttack"><amount>300</amount><mode>DIFF</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282019" toLevel="1" name="Aden Laboratory - Frintezza 19">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="SkillPower"><amount>1</amount><mode>PER</mode></effect>
+		</effects>
+	</skill>
+	<skill id="1282020" toLevel="1" name="Aden Laboratory - Frintezza 20">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="StatUp"><amount>1</amount><stat>STR</stat></effect>
+			<effect name="StatUp"><amount>1</amount><stat>INT</stat></effect>
+			<effect name="StatUp"><amount>1</amount><stat>DEX</stat></effect>
+			<effect name="StatUp"><amount>1</amount><stat>WIT</stat></effect>
+			<effect name="StatUp"><amount>1</amount><stat>CON</stat></effect>
+			<effect name="StatUp"><amount>1</amount><stat>MEN</stat></effect>
+		</effects>
+	</skill>
+	<skill id="1282021" toLevel="50" name="Aden Laboratory - Frintezza Special1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">14</value>
+					<value level="2">28</value>
+					<value level="3">42</value>
+					<value level="4">56</value>
+					<value level="5">70</value>
+					<value level="6">84</value>
+					<value level="7">98</value>
+					<value level="8">112</value>
+					<value level="9">126</value>
+					<value level="10">140</value>
+					<value level="11">154</value>
+					<value level="12">168</value>
+					<value level="13">182</value>
+					<value level="14">196</value>
+					<value level="15">210</value>
+					<value level="16">224</value>
+					<value level="17">238</value>
+					<value level="18">252</value>
+					<value level="19">266</value>
+					<value level="20">280</value>
+					<value level="21">294</value>
+					<value level="22">308</value>
+					<value level="23">322</value>
+					<value level="24">336</value>
+					<value level="25">350</value>
+					<value level="26">364</value>
+					<value level="27">378</value>
+					<value level="28">392</value>
+					<value level="29">406</value>
+					<value level="30">420</value>
+					<value level="31">434</value>
+					<value level="32">448</value>
+					<value level="33">462</value>
+					<value level="34">476</value>
+					<value level="35">490</value>
+					<value level="36">504</value>
+					<value level="37">518</value>
+					<value level="38">532</value>
+					<value level="39">546</value>
+					<value level="40">560</value>
+					<value level="41">574</value>
+					<value level="42">588</value>
+					<value level="43">602</value>
+					<value level="44">616</value>
+					<value level="45">630</value>
+					<value level="46">644</value>
+					<value level="47">658</value>
+					<value level="48">672</value>
+					<value level="49">686</value>
+					<value level="50">700</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">14</value>
+					<value level="2">28</value>
+					<value level="3">42</value>
+					<value level="4">56</value>
+					<value level="5">70</value>
+					<value level="6">84</value>
+					<value level="7">98</value>
+					<value level="8">112</value>
+					<value level="9">126</value>
+					<value level="10">140</value>
+					<value level="11">154</value>
+					<value level="12">168</value>
+					<value level="13">182</value>
+					<value level="14">196</value>
+					<value level="15">210</value>
+					<value level="16">224</value>
+					<value level="17">238</value>
+					<value level="18">252</value>
+					<value level="19">266</value>
+					<value level="20">280</value>
+					<value level="21">294</value>
+					<value level="22">308</value>
+					<value level="23">322</value>
+					<value level="24">336</value>
+					<value level="25">350</value>
+					<value level="26">364</value>
+					<value level="27">378</value>
+					<value level="28">392</value>
+					<value level="29">406</value>
+					<value level="30">420</value>
+					<value level="31">434</value>
+					<value level="32">448</value>
+					<value level="33">462</value>
+					<value level="34">476</value>
+					<value level="35">490</value>
+					<value level="36">504</value>
+					<value level="37">518</value>
+					<value level="38">532</value>
+					<value level="39">546</value>
+					<value level="40">560</value>
+					<value level="41">574</value>
+					<value level="42">588</value>
+					<value level="43">602</value>
+					<value level="44">616</value>
+					<value level="45">630</value>
+					<value level="46">644</value>
+					<value level="47">658</value>
+					<value level="48">672</value>
+					<value level="49">686</value>
+					<value level="50">700</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1282022" toLevel="50" name="Aden Laboratory - Frintezza Special2">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">16</value>
+					<value level="2">32</value>
+					<value level="3">48</value>
+					<value level="4">64</value>
+					<value level="5">80</value>
+					<value level="6">96</value>
+					<value level="7">112</value>
+					<value level="8">128</value>
+					<value level="9">144</value>
+					<value level="10">160</value>
+					<value level="11">176</value>
+					<value level="12">192</value>
+					<value level="13">208</value>
+					<value level="14">224</value>
+					<value level="15">240</value>
+					<value level="16">256</value>
+					<value level="17">272</value>
+					<value level="18">288</value>
+					<value level="19">304</value>
+					<value level="20">320</value>
+					<value level="21">336</value>
+					<value level="22">352</value>
+					<value level="23">368</value>
+					<value level="24">384</value>
+					<value level="25">400</value>
+					<value level="26">416</value>
+					<value level="27">432</value>
+					<value level="28">448</value>
+					<value level="29">464</value>
+					<value level="30">480</value>
+					<value level="31">496</value>
+					<value level="32">512</value>
+					<value level="33">528</value>
+					<value level="34">544</value>
+					<value level="35">560</value>
+					<value level="36">576</value>
+					<value level="37">592</value>
+					<value level="38">608</value>
+					<value level="39">624</value>
+					<value level="40">640</value>
+					<value level="41">656</value>
+					<value level="42">672</value>
+					<value level="43">688</value>
+					<value level="44">704</value>
+					<value level="45">720</value>
+					<value level="46">736</value>
+					<value level="47">752</value>
+					<value level="48">768</value>
+					<value level="49">784</value>
+					<value level="50">800</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">16</value>
+					<value level="2">32</value>
+					<value level="3">48</value>
+					<value level="4">64</value>
+					<value level="5">80</value>
+					<value level="6">96</value>
+					<value level="7">112</value>
+					<value level="8">128</value>
+					<value level="9">144</value>
+					<value level="10">160</value>
+					<value level="11">176</value>
+					<value level="12">192</value>
+					<value level="13">208</value>
+					<value level="14">224</value>
+					<value level="15">240</value>
+					<value level="16">256</value>
+					<value level="17">272</value>
+					<value level="18">288</value>
+					<value level="19">304</value>
+					<value level="20">320</value>
+					<value level="21">336</value>
+					<value level="22">352</value>
+					<value level="23">368</value>
+					<value level="24">384</value>
+					<value level="25">400</value>
+					<value level="26">416</value>
+					<value level="27">432</value>
+					<value level="28">448</value>
+					<value level="29">464</value>
+					<value level="30">480</value>
+					<value level="31">496</value>
+					<value level="32">512</value>
+					<value level="33">528</value>
+					<value level="34">544</value>
+					<value level="35">560</value>
+					<value level="36">576</value>
+					<value level="37">592</value>
+					<value level="38">608</value>
+					<value level="39">624</value>
+					<value level="40">640</value>
+					<value level="41">656</value>
+					<value level="42">672</value>
+					<value level="43">688</value>
+					<value level="44">704</value>
+					<value level="45">720</value>
+					<value level="46">736</value>
+					<value level="47">752</value>
+					<value level="48">768</value>
+					<value level="49">784</value>
+					<value level="50">800</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1282023" toLevel="50" name="Aden Laboratory - Frintezza Special3">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">40</value>
+					<value level="3">60</value>
+					<value level="4">80</value>
+					<value level="5">100</value>
+					<value level="6">120</value>
+					<value level="7">140</value>
+					<value level="8">160</value>
+					<value level="9">180</value>
+					<value level="10">200</value>
+					<value level="11">220</value>
+					<value level="12">240</value>
+					<value level="13">260</value>
+					<value level="14">280</value>
+					<value level="15">300</value>
+					<value level="16">320</value>
+					<value level="17">340</value>
+					<value level="18">360</value>
+					<value level="19">380</value>
+					<value level="20">400</value>
+					<value level="21">420</value>
+					<value level="22">440</value>
+					<value level="23">460</value>
+					<value level="24">480</value>
+					<value level="25">500</value>
+					<value level="26">520</value>
+					<value level="27">540</value>
+					<value level="28">560</value>
+					<value level="29">580</value>
+					<value level="30">600</value>
+					<value level="31">620</value>
+					<value level="32">640</value>
+					<value level="33">660</value>
+					<value level="34">680</value>
+					<value level="35">700</value>
+					<value level="36">720</value>
+					<value level="37">740</value>
+					<value level="38">760</value>
+					<value level="39">780</value>
+					<value level="40">800</value>
+					<value level="41">820</value>
+					<value level="42">840</value>
+					<value level="43">860</value>
+					<value level="44">880</value>
+					<value level="45">900</value>
+					<value level="46">920</value>
+					<value level="47">940</value>
+					<value level="48">960</value>
+					<value level="49">980</value>
+					<value level="50">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">40</value>
+					<value level="3">60</value>
+					<value level="4">80</value>
+					<value level="5">100</value>
+					<value level="6">120</value>
+					<value level="7">140</value>
+					<value level="8">160</value>
+					<value level="9">180</value>
+					<value level="10">200</value>
+					<value level="11">220</value>
+					<value level="12">240</value>
+					<value level="13">260</value>
+					<value level="14">280</value>
+					<value level="15">300</value>
+					<value level="16">320</value>
+					<value level="17">340</value>
+					<value level="18">360</value>
+					<value level="19">380</value>
+					<value level="20">400</value>
+					<value level="21">420</value>
+					<value level="22">440</value>
+					<value level="23">460</value>
+					<value level="24">480</value>
+					<value level="25">500</value>
+					<value level="26">520</value>
+					<value level="27">540</value>
+					<value level="28">560</value>
+					<value level="29">580</value>
+					<value level="30">600</value>
+					<value level="31">620</value>
+					<value level="32">640</value>
+					<value level="33">660</value>
+					<value level="34">680</value>
+					<value level="35">700</value>
+					<value level="36">720</value>
+					<value level="37">740</value>
+					<value level="38">760</value>
+					<value level="39">780</value>
+					<value level="40">800</value>
+					<value level="41">820</value>
+					<value level="42">840</value>
+					<value level="43">860</value>
+					<value level="44">880</value>
+					<value level="45">900</value>
+					<value level="46">920</value>
+					<value level="47">940</value>
+					<value level="48">960</value>
+					<value level="49">980</value>
+					<value level="50">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1282024" toLevel="50" name="Aden Laboratory - Frintezza Special4_1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>
+					<value level="1">-0.1</value>
+					<value level="2">-0.2</value>
+					<value level="3">-0.3</value>
+					<value level="4">-0.4</value>
+					<value level="5">-0.5</value>
+					<value level="6">-0.6</value>
+					<value level="7">-0.7</value>
+					<value level="8">-0.8</value>
+					<value level="9">-0.9</value>
+					<value level="10">-1</value>
+					<value level="11">-1.1</value>
+					<value level="12">-1.2</value>
+					<value level="13">-1.3</value>
+					<value level="14">-1.4</value>
+					<value level="15">-1.5</value>
+					<value level="16">-1.6</value>
+					<value level="17">-1.7</value>
+					<value level="18">-1.8</value>
+					<value level="19">-1.9</value>
+					<value level="20">-2</value>
+					<value level="21">-2.1</value>
+					<value level="22">-2.2</value>
+					<value level="23">-2.3</value>
+					<value level="24">-2.4</value>
+					<value level="25">-2.5</value>
+					<value level="26">-2.6</value>
+					<value level="27">-2.7</value>
+					<value level="28">-2.8</value>
+					<value level="29">-2.9</value>
+					<value level="30">-3</value>
+					<value level="31">-3.1</value>
+					<value level="32">-3.2</value>
+					<value level="33">-3.3</value>
+					<value level="34">-3.4</value>
+					<value level="35">-3.5</value>
+					<value level="36">-3.6</value>
+					<value level="37">-3.7</value>
+					<value level="38">-3.8</value>
+					<value level="39">-3.9</value>
+					<value level="40">-4</value>
+					<value level="41">-4.1</value>
+					<value level="42">-4.2</value>
+					<value level="43">-4.3</value>
+					<value level="44">-4.4</value>
+					<value level="45">-4.5</value>
+					<value level="46">-4.6</value>
+					<value level="47">-4.7</value>
+					<value level="48">-4.8</value>
+					<value level="49">-4.9</value>
+					<value level="50">-5</value>
+				</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1282025" toLevel="50" name="Aden Laboratory - Frintezza Special4_2">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">20</value>
+					<value level="3">30</value>
+					<value level="4">40</value>
+					<value level="5">50</value>
+					<value level="6">60</value>
+					<value level="7">70</value>
+					<value level="8">80</value>
+					<value level="9">90</value>
+					<value level="10">100</value>
+					<value level="11">110</value>
+					<value level="12">120</value>
+					<value level="13">130</value>
+					<value level="14">140</value>
+					<value level="15">150</value>
+					<value level="16">160</value>
+					<value level="17">170</value>
+					<value level="18">180</value>
+					<value level="19">190</value>
+					<value level="20">200</value>
+					<value level="21">210</value>
+					<value level="22">220</value>
+					<value level="23">230</value>
+					<value level="24">240</value>
+					<value level="25">250</value>
+					<value level="26">260</value>
+					<value level="27">270</value>
+					<value level="28">280</value>
+					<value level="29">290</value>
+					<value level="30">300</value>
+					<value level="31">310</value>
+					<value level="32">320</value>
+					<value level="33">330</value>
+					<value level="34">340</value>
+					<value level="35">350</value>
+					<value level="36">360</value>
+					<value level="37">370</value>
+					<value level="38">380</value>
+					<value level="39">390</value>
+					<value level="40">400</value>
+					<value level="41">410</value>
+					<value level="42">420</value>
+					<value level="43">430</value>
+					<value level="44">440</value>
+					<value level="45">450</value>
+					<value level="46">460</value>
+					<value level="47">470</value>
+					<value level="48">480</value>
+					<value level="49">490</value>
+					<value level="50">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">20</value>
+					<value level="3">30</value>
+					<value level="4">40</value>
+					<value level="5">50</value>
+					<value level="6">60</value>
+					<value level="7">70</value>
+					<value level="8">80</value>
+					<value level="9">90</value>
+					<value level="10">100</value>
+					<value level="11">110</value>
+					<value level="12">120</value>
+					<value level="13">130</value>
+					<value level="14">140</value>
+					<value level="15">150</value>
+					<value level="16">160</value>
+					<value level="17">170</value>
+					<value level="18">180</value>
+					<value level="19">190</value>
+					<value level="20">200</value>
+					<value level="21">210</value>
+					<value level="22">220</value>
+					<value level="23">230</value>
+					<value level="24">240</value>
+					<value level="25">250</value>
+					<value level="26">260</value>
+					<value level="27">270</value>
+					<value level="28">280</value>
+					<value level="29">290</value>
+					<value level="30">300</value>
+					<value level="31">310</value>
+					<value level="32">320</value>
+					<value level="33">330</value>
+					<value level="34">340</value>
+					<value level="35">350</value>
+					<value level="36">360</value>
+					<value level="37">370</value>
+					<value level="38">380</value>
+					<value level="39">390</value>
+					<value level="40">400</value>
+					<value level="41">410</value>
+					<value level="42">420</value>
+					<value level="43">430</value>
+					<value level="44">440</value>
+					<value level="45">450</value>
+					<value level="46">460</value>
+					<value level="47">470</value>
+					<value level="48">480</value>
+					<value level="49">490</value>
+					<value level="50">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1282026" toLevel="3" name="Frintezza's Transcendent Research: Base Effect">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="1282027" toLevel="14" name="Frintezza's Transcendent Research: Special Effect">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+</list>

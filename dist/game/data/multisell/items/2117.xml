@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Special Crystals - Equipment -->
+	<item>
+		<ingredient id="105706" count="480" /> <!-- Special Crystal - Equipment - Sealed -->
+		<production id="97133" count="1" /> <!-- Frost Lord's Weapon Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105706" count="480" /> <!-- Special Crystal - Equipment - Sealed -->
+		<production id="97132" count="1" /> <!-- Armor of Protection Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105706" count="40" /> <!-- Special Crystal - Equipment - Sealed -->
+		<production id="94119" count="1" /> <!-- Talisman of Baium - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105706" count="20" /> <!-- Special Crystal - Equipment - Sealed -->
+		<production id="97449" count="1" /> <!-- Scroll: Enchant Talisman of Baium - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105706" count="20" /> <!-- Special Crystal - Equipment - Sealed -->
+		<production id="103891" count="1" /> <!-- Enchant Scroll - Sealed -->
+	</item>
+</list>

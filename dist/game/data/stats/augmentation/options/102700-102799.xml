@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="102700" name="option_id_102700">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102701" name="option_id_102701">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102702" name="option_id_102702">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102703" name="option_id_102703">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102704" name="option_id_102704">
+		<!-- Debuff/ Anomaly Resistance +6% -->
+	</option>
+	<option id="102705" name="option_id_102705">
+		<!-- Debuff/ Anomaly Resistance +7% -->
+	</option>
+	<option id="102706" name="option_id_102706">
+		<!-- Debuff/ Anomaly Resistance +8% -->
+	</option>
+	<option id="102707" name="option_id_102707">
+		<!-- Debuff/ Anomaly Resistance +10% -->
+	</option>
+	<option id="102708" name="option_id_102708">
+		<!-- Debuff/ Anomaly Resistance +12% -->
+	</option>
+	<option id="102709" name="option_id_102709">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102710" name="option_id_102710">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102711" name="option_id_102711">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102712" name="option_id_102712">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102713" name="option_id_102713">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102714" name="option_id_102714">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102715" name="option_id_102715">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102716" name="option_id_102716">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102717" name="option_id_102717">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102718" name="option_id_102718">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102719" name="option_id_102719">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102720" name="option_id_102720">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102721" name="option_id_102721">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102722" name="option_id_102722">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102723" name="option_id_102723">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102724" name="option_id_102724">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102725" name="option_id_102725">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102726" name="option_id_102726">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102727" name="option_id_102727">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102728" name="option_id_102728">
+		<!-- Debuff/ Anomaly Resistance +6% -->
+	</option>
+	<option id="102729" name="option_id_102729">
+		<!-- Debuff/ Anomaly Resistance +7% -->
+	</option>
+	<option id="102730" name="option_id_102730">
+		<!-- Debuff/ Anomaly Resistance +8% -->
+	</option>
+	<option id="102731" name="option_id_102731">
+		<!-- Debuff/ Anomaly Resistance +9% -->
+	</option>
+	<option id="102732" name="option_id_102732">
+		<!-- Debuff/ Anomaly Resistance +10% -->
+	</option>
+	<option id="102733" name="option_id_102733">
+		<!-- Debuff/ Anomaly Resistance +12% -->
+	</option>
+	<option id="102734" name="option_id_102734">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102735" name="option_id_102735">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102736" name="option_id_102736">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102737" name="option_id_102737">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102738" name="option_id_102738">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102739" name="option_id_102739">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102740" name="option_id_102740">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102741" name="option_id_102741">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102742" name="option_id_102742">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102743" name="option_id_102743">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102744" name="option_id_102744">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102745" name="option_id_102745">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102746" name="option_id_102746">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102747" name="option_id_102747">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102748" name="option_id_102748">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102749" name="option_id_102749">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102750" name="option_id_102750">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102751" name="option_id_102751">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102752" name="option_id_102752">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102753" name="option_id_102753">
+		<!-- Debuff/ Anomaly Resistance +6% -->
+	</option>
+	<option id="102754" name="option_id_102754">
+		<!-- Debuff/ Anomaly Resistance +7% -->
+	</option>
+	<option id="102755" name="option_id_102755">
+		<!-- Debuff/ Anomaly Resistance +8% -->
+	</option>
+	<option id="102756" name="option_id_102756">
+		<!-- Debuff/ Anomaly Resistance +9% -->
+	</option>
+	<option id="102757" name="option_id_102757">
+		<!-- Debuff/ Anomaly Resistance +10% -->
+	</option>
+	<option id="102758" name="option_id_102758">
+		<!-- Debuff/ Anomaly Resistance +12% -->
+	</option>
+	<option id="102759" name="option_id_102759">
+		<!-- P. Skill Cooldown -0.2% -->
+	</option>
+	<option id="102760" name="option_id_102760">
+		<!-- P. Skill Cooldown -0.3% -->
+	</option>
+	<option id="102761" name="option_id_102761">
+		<!-- P. Skill Cooldown -0.4% -->
+	</option>
+	<option id="102762" name="option_id_102762">
+		<!-- P. Skill Cooldown -0.5% -->
+	</option>
+	<option id="102763" name="option_id_102763">
+		<!-- P. Skill Cooldown -0.6% -->
+	</option>
+	<option id="102764" name="option_id_102764">
+		<!-- P. Skill Cooldown -0.7% -->
+	</option>
+	<option id="102765" name="option_id_102765">
+		<!-- P. Skill Cooldown -0.8% -->
+	</option>
+	<option id="102766" name="option_id_102766">
+		<!-- P. Skill Cooldown -0.9% -->
+	</option>
+	<option id="102767" name="option_id_102767">
+		<!-- P. Skill Cooldown -1% -->
+	</option>
+	<option id="102768" name="option_id_102768">
+		<!-- P. Skill Cooldown -1.2% -->
+	</option>
+	<option id="102769" name="option_id_102769">
+		<!-- P. Skill Cooldown -1.4% -->
+	</option>
+	<option id="102770" name="option_id_102770">
+		<!-- P. Skill Cooldown -1.6% -->
+	</option>
+	<option id="102771" name="option_id_102771">
+		<!-- P. Skill Cooldown -1.8% -->
+	</option>
+	<option id="102772" name="option_id_102772">
+		<!-- P. Skill Cooldown -2% -->
+	</option>
+	<option id="102773" name="option_id_102773">
+		<!-- P. Skill Cooldown -2.2% -->
+	</option>
+	<option id="102774" name="option_id_102774">
+		<!-- P. Skill Cooldown -2.4% -->
+	</option>
+	<option id="102775" name="option_id_102775">
+		<!-- P. Skill Cooldown -2.6% -->
+	</option>
+	<option id="102776" name="option_id_102776">
+		<!-- P. Skill Cooldown -2.8% -->
+	</option>
+	<option id="102777" name="option_id_102777">
+		<!-- P. Skill Cooldown -3% -->
+	</option>
+	<option id="102778" name="option_id_102778">
+		<!-- P. Skill Cooldown -3.2% -->
+	</option>
+	<option id="102779" name="option_id_102779">
+		<!-- P. Skill Cooldown -3.4% -->
+	</option>
+	<option id="102780" name="option_id_102780">
+		<!-- P. Skill Cooldown -3.6% -->
+	</option>
+	<option id="102781" name="option_id_102781">
+		<!-- P. Skill Cooldown -3.8% -->
+	</option>
+	<option id="102782" name="option_id_102782">
+		<!-- P. Skill Cooldown -4% -->
+	</option>
+	<option id="102783" name="option_id_102783">
+		<!-- P. Skill Cooldown -5% -->
+	</option>
+	<option id="102784" name="option_id_102784">
+		<!-- P. Skill Cooldown -0.2% -->
+	</option>
+	<option id="102785" name="option_id_102785">
+		<!-- P. Skill Cooldown -0.3% -->
+	</option>
+	<option id="102786" name="option_id_102786">
+		<!-- P. Skill Cooldown -0.4% -->
+	</option>
+	<option id="102787" name="option_id_102787">
+		<!-- P. Skill Cooldown -0.5% -->
+	</option>
+	<option id="102788" name="option_id_102788">
+		<!-- P. Skill Cooldown -0.6% -->
+	</option>
+	<option id="102789" name="option_id_102789">
+		<!-- P. Skill Cooldown -0.7% -->
+	</option>
+	<option id="102790" name="option_id_102790">
+		<!-- P. Skill Cooldown -0.8% -->
+	</option>
+	<option id="102791" name="option_id_102791">
+		<!-- P. Skill Cooldown -0.9% -->
+	</option>
+	<option id="102792" name="option_id_102792">
+		<!-- P. Skill Cooldown -1% -->
+	</option>
+	<option id="102793" name="option_id_102793">
+		<!-- P. Skill Cooldown -1.2% -->
+	</option>
+	<option id="102794" name="option_id_102794">
+		<!-- P. Skill Cooldown -1.4% -->
+	</option>
+	<option id="102795" name="option_id_102795">
+		<!-- P. Skill Cooldown -1.6% -->
+	</option>
+	<option id="102796" name="option_id_102796">
+		<!-- P. Skill Cooldown -1.8% -->
+	</option>
+	<option id="102797" name="option_id_102797">
+		<!-- P. Skill Cooldown -2% -->
+	</option>
+	<option id="102798" name="option_id_102798">
+		<!-- P. Skill Cooldown -2.2% -->
+	</option>
+	<option id="102799" name="option_id_102799">
+		<!-- P. Skill Cooldown -2.4% -->
+	</option>
+</list>

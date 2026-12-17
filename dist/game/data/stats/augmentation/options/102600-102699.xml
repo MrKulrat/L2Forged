@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="102600" name="option_id_102600">
+		<!-- Max MP +220 -->
+	</option>
+	<option id="102601" name="option_id_102601">
+		<!-- Max MP +230 -->
+	</option>
+	<option id="102602" name="option_id_102602">
+		<!-- Max MP +240 -->
+	</option>
+	<option id="102603" name="option_id_102603">
+		<!-- Max MP +250 -->
+	</option>
+	<option id="102604" name="option_id_102604">
+		<!-- Max MP +275 -->
+	</option>
+	<option id="102605" name="option_id_102605">
+		<!-- Max MP +320 -->
+	</option>
+	<option id="102606" name="option_id_102606">
+		<!-- Max MP +360 -->
+	</option>
+	<option id="102607" name="option_id_102607">
+		<!-- Max MP +420 -->
+	</option>
+	<option id="102608" name="option_id_102608">
+		<!-- Max MP +500 -->
+	</option>
+	<option id="102609" name="option_id_102609">
+		<!-- P. Def. +60 -->
+	</option>
+	<option id="102610" name="option_id_102610">
+		<!-- P. Def. +70 -->
+	</option>
+	<option id="102611" name="option_id_102611">
+		<!-- P. Def. +80 -->
+	</option>
+	<option id="102612" name="option_id_102612">
+		<!-- P. Def. +90 -->
+	</option>
+	<option id="102613" name="option_id_102613">
+		<!-- P. Def. +100 -->
+	</option>
+	<option id="102614" name="option_id_102614">
+		<!-- P. Def. +110 -->
+	</option>
+	<option id="102615" name="option_id_102615">
+		<!-- P. Def. +120 -->
+	</option>
+	<option id="102616" name="option_id_102616">
+		<!-- P. Def. +130 -->
+	</option>
+	<option id="102617" name="option_id_102617">
+		<!-- P. Def. +140 -->
+	</option>
+	<option id="102618" name="option_id_102618">
+		<!-- P. Def. +150 -->
+	</option>
+	<option id="102619" name="option_id_102619">
+		<!-- P. Def. +160 -->
+	</option>
+	<option id="102620" name="option_id_102620">
+		<!-- P. Def. +170 -->
+	</option>
+	<option id="102621" name="option_id_102621">
+		<!-- P. Def. +180 -->
+	</option>
+	<option id="102622" name="option_id_102622">
+		<!-- P. Def. +190 -->
+	</option>
+	<option id="102623" name="option_id_102623">
+		<!-- P. Def. +200 -->
+	</option>
+	<option id="102624" name="option_id_102624">
+		<!-- P. Def. +210 -->
+	</option>
+	<option id="102625" name="option_id_102625">
+		<!-- P. Def. +220 -->
+	</option>
+	<option id="102626" name="option_id_102626">
+		<!-- P. Def. +230 -->
+	</option>
+	<option id="102627" name="option_id_102627">
+		<!-- P. Def. +240 -->
+	</option>
+	<option id="102628" name="option_id_102628">
+		<!-- P. Def. +250 -->
+	</option>
+	<option id="102629" name="option_id_102629">
+		<!-- P. Def. +275 -->
+	</option>
+	<option id="102630" name="option_id_102630">
+		<!-- P. Def. +320 -->
+	</option>
+	<option id="102631" name="option_id_102631">
+		<!-- P. Def. +360 -->
+	</option>
+	<option id="102632" name="option_id_102632">
+		<!-- P. Def. +420 -->
+	</option>
+	<option id="102633" name="option_id_102633">
+		<!-- P. Def. +500 -->
+	</option>
+	<option id="102634" name="option_id_102634">
+		<!-- M. Def. +60 -->
+	</option>
+	<option id="102635" name="option_id_102635">
+		<!-- M. Def. +70 -->
+	</option>
+	<option id="102636" name="option_id_102636">
+		<!-- M. Def. +80 -->
+	</option>
+	<option id="102637" name="option_id_102637">
+		<!-- M. Def. +90 -->
+	</option>
+	<option id="102638" name="option_id_102638">
+		<!-- M. Def. +100 -->
+	</option>
+	<option id="102639" name="option_id_102639">
+		<!-- M. Def. +110 -->
+	</option>
+	<option id="102640" name="option_id_102640">
+		<!-- M. Def. +120 -->
+	</option>
+	<option id="102641" name="option_id_102641">
+		<!-- M. Def. +130 -->
+	</option>
+	<option id="102642" name="option_id_102642">
+		<!-- M. Def. +140 -->
+	</option>
+	<option id="102643" name="option_id_102643">
+		<!-- M. Def. +150 -->
+	</option>
+	<option id="102644" name="option_id_102644">
+		<!-- M. Def. +160 -->
+	</option>
+	<option id="102645" name="option_id_102645">
+		<!-- M. Def. +170 -->
+	</option>
+	<option id="102646" name="option_id_102646">
+		<!-- M. Def. +180 -->
+	</option>
+	<option id="102647" name="option_id_102647">
+		<!-- M. Def. +190 -->
+	</option>
+	<option id="102648" name="option_id_102648">
+		<!-- M. Def. +200 -->
+	</option>
+	<option id="102649" name="option_id_102649">
+		<!-- M. Def. +210 -->
+	</option>
+	<option id="102650" name="option_id_102650">
+		<!-- M. Def. +220 -->
+	</option>
+	<option id="102651" name="option_id_102651">
+		<!-- M. Def. +230 -->
+	</option>
+	<option id="102652" name="option_id_102652">
+		<!-- M. Def. +240 -->
+	</option>
+	<option id="102653" name="option_id_102653">
+		<!-- M. Def. +250 -->
+	</option>
+	<option id="102654" name="option_id_102654">
+		<!-- M. Def. +275 -->
+	</option>
+	<option id="102655" name="option_id_102655">
+		<!-- M. Def. +320 -->
+	</option>
+	<option id="102656" name="option_id_102656">
+		<!-- M. Def. +360 -->
+	</option>
+	<option id="102657" name="option_id_102657">
+		<!-- M. Def. +420 -->
+	</option>
+	<option id="102658" name="option_id_102658">
+		<!-- M. Def. +500 -->
+	</option>
+	<option id="102659" name="option_id_102659">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102660" name="option_id_102660">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102661" name="option_id_102661">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102662" name="option_id_102662">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102663" name="option_id_102663">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102664" name="option_id_102664">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102665" name="option_id_102665">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102666" name="option_id_102666">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102667" name="option_id_102667">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102668" name="option_id_102668">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102669" name="option_id_102669">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102670" name="option_id_102670">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102671" name="option_id_102671">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102672" name="option_id_102672">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102673" name="option_id_102673">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102674" name="option_id_102674">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102675" name="option_id_102675">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102676" name="option_id_102676">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102677" name="option_id_102677">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+	<option id="102678" name="option_id_102678">
+		<!-- Debuff/ Anomaly Resistance +5% -->
+	</option>
+	<option id="102679" name="option_id_102679">
+		<!-- Debuff/ Anomaly Resistance +6% -->
+	</option>
+	<option id="102680" name="option_id_102680">
+		<!-- Debuff/ Anomaly Resistance +7% -->
+	</option>
+	<option id="102681" name="option_id_102681">
+		<!-- Debuff/ Anomaly Resistance +8% -->
+	</option>
+	<option id="102682" name="option_id_102682">
+		<!-- Debuff/ Anomaly Resistance +10% -->
+	</option>
+	<option id="102683" name="option_id_102683">
+		<!-- Debuff/ Anomaly Resistance +12% -->
+	</option>
+	<option id="102684" name="option_id_102684">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102685" name="option_id_102685">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102686" name="option_id_102686">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102687" name="option_id_102687">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102688" name="option_id_102688">
+		<!-- Debuff/ Anomaly Resistance +1% -->
+	</option>
+	<option id="102689" name="option_id_102689">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102690" name="option_id_102690">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102691" name="option_id_102691">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102692" name="option_id_102692">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102693" name="option_id_102693">
+		<!-- Debuff/ Anomaly Resistance +2% -->
+	</option>
+	<option id="102694" name="option_id_102694">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102695" name="option_id_102695">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102696" name="option_id_102696">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102697" name="option_id_102697">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102698" name="option_id_102698">
+		<!-- Debuff/ Anomaly Resistance +3% -->
+	</option>
+	<option id="102699" name="option_id_102699">
+		<!-- Debuff/ Anomaly Resistance +4% -->
+	</option>
+</list>

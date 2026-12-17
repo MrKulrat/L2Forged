@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_01" minZ="-1157" maxZ="-457">
+				<node x="-117513" y="49166" />
+				<node x="-116312" y="49382" />
+				<node x="-115832" y="50577" />
+				<node x="-116940" y="51157" />
+				<node x="-118426" y="51028" />
+				<node x="-118737" y="50107" />
+			</territory>
+		</territories>
+		<npc id="21981" count="12" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="12" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_02" minZ="-1535" maxZ="-635">
+				<node x="-119924" y="51936" />
+				<node x="-118891" y="52070" />
+				<node x="-119997" y="54763" />
+				<node x="-121412" y="54113" />
+				<node x="-121244" y="52200" />
+			</territory>
+		</territories>
+		<npc id="21981" count="15" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="14" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_03" minZ="-1290" maxZ="-690">
+				<node x="-120354" y="49985" />
+				<node x="-120262" y="51865" />
+				<node x="-121253" y="52756" />
+				<node x="-121935" y="51928" />
+				<node x="-121116" y="49983" />
+			</territory>
+		</territories>
+		<npc id="21981" count="10" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="11" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_04" minZ="-688" maxZ="-388">
+				<node x="-122897" y="50925" />
+				<node x="-122879" y="51687" />
+				<node x="-124311" y="52840" />
+				<node x="-125770" y="51968" />
+				<node x="-124792" y="51260" />
+			</territory>
+		</territories>
+		<npc id="21981" count="10" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="10" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_05" minZ="-1977" maxZ="-777">
+				<node x="-127240" y="50987" />
+				<node x="-124649" y="54236" />
+				<node x="-126671" y="54229" />
+				<node x="-127561" y="52358" />
+				<node x="-127652" y="51205" />
+			</territory>
+		</territories>
+		<npc id="21981" count="10" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="10" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="10" respawnTime="3sec" /> <!-- Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_06" minZ="-2045" maxZ="-1245">
+				<node x="-121640" y="53918" />
+				<node x="-121612" y="55163" />
+				<node x="-123490" y="56374" />
+				<node x="-124469" y="55687" />
+				<node x="-123907" y="54569" />
+			</territory>
+		</territories>
+		<npc id="21981" count="10" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="10" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="10" respawnTime="3sec" /> <!-- Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_07" minZ="-2218" maxZ="-1018">
+				<node x="-119502" y="54647" />
+				<node x="-118809" y="56111" />
+				<node x="-119527" y="59289" />
+				<node x="-120788" y="59903" />
+				<node x="-121785" y="58385" />
+				<node x="-121024" y="56393" />
+			</territory>
+		</territories>
+		<npc id="21981" count="7" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="8" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="15" respawnTime="3sec" /> <!-- Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_08" minZ="-2853" maxZ="-1853">
+				<node x="-122262" y="59059" />
+				<node x="-120796" y="60408" />
+				<node x="-123101" y="65222" />
+				<node x="-124346" y="63313" />
+			</territory>
+		</territories>
+		<npc id="21982" count="8" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="8" respawnTime="3sec" /> <!-- Black Wolf -->
+		<npc id="21984" count="18" respawnTime="3sec" /> <!-- Elder Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_09" minZ="-2738" maxZ="-1838">
+				<node x="-124672" y="57108" />
+				<node x="-123076" y="57850" />
+				<node x="-124185" y="60824" />
+				<node x="-125168" y="60403" />
+			</territory>
+		</territories>
+		<npc id="21982" count="7" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="8" respawnTime="3sec" /> <!-- Black Wolf -->
+		<npc id="21984" count="16" respawnTime="3sec" /> <!-- Elder Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_10" minZ="-2817" maxZ="-2317">
+				<node x="-126289" y="60421" />
+				<node x="-124947" y="60151" />
+				<node x="-125311" y="63048" />
+				<node x="-126349" y="63992" />
+				<node x="-128347" y="63251" />
+			</territory>
+		</territories>
+		<npc id="21982" count="7" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="8" respawnTime="3sec" /> <!-- Black Wolf -->
+		<npc id="21984" count="14" respawnTime="3sec" /> <!-- Elder Black Wolf -->
+	</spawn>
+</list>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Legendary Doll (chance)/ Heroic Doll Selection -->
+	<item>
+		<ingredient id="106004" count="1" /> <!-- Legendary Doll Ticket/ Selection Coupon: Heroic Doll (Time-limited) - Sealed -->
+		<production id="106003" count="1" /> <!-- Legendary Doll Ticket - 1-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106004" count="1" /> <!-- Legendary Doll Ticket/ Selection Coupon: Heroic Doll (Time-limited) - Sealed -->
+		<production id="106001" count="1" /> <!-- Selection Coupon: Heroic Doll (Time-limited) - Sealed -->
+	</item>
+</list>

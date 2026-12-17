@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Prestigious Rare Dolls -->
+	<item>
+		<ingredient id="106599" count="1" /> <!-- Prestigious Selection Coupon: Rare Doll (Time-limited) - Sealed -->
+		<production id="100925" count="1" /> <!-- Rare Doll Summon Coupon - Andreas van Halter - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106599" count="1" /> <!-- Prestigious Selection Coupon: Rare Doll (Time-limited) - Sealed -->
+		<production id="100926" count="1" /> <!-- Rare Doll Summon Coupon - Kelbim - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106599" count="1" /> <!-- Prestigious Selection Coupon: Rare Doll (Time-limited) - Sealed -->
+		<ingredient id="57" count="20000000" /> <!-- Adena -->
+		<production id="101392" count="1" /> <!-- Rare Doll Summon Coupon - Ferion - Sealed -->
+	</item>
+</list>

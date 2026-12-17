@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Star Essences -->
+	<item>
+		<ingredient id="106919" count="1" /> <!-- Star Essence (Time-limited) - Sealed -->
+		<production id="93708" count="10000" /> <!-- Mid-grade HP Recovery Potion (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106919" count="1" /> <!-- Star Essence (Time-limited) - Sealed -->
+		<production id="94814" count="200" /> <!-- Transformation Scroll (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106919" count="1" /> <!-- Star Essence (Time-limited) - Sealed -->
+		<production id="3031" count="50000" /> <!-- Spirit Ore - Sealed -->
+	</item>
+</list>

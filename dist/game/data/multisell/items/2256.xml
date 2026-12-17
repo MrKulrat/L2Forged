@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Pack Exchange -->
+	<item>
+		<ingredient id="106304" count="1" /> <!-- Mystic Surprise Pack Coupon (Time-limited) -->
+		<production id="106353" count="1" /> <!-- Mystic Surprise Pack (Time-limited) - Sealed -->
+	</item>
+</list>

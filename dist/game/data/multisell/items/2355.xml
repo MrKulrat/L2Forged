@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Enchant Scrolls -->
+	<item>
+		<ingredient id="106768" count="1" /> <!-- Selection Coupon: Enchant Scroll (Time-limited) - Sealed -->
+		<production id="94208" count="10" /> <!-- Scroll of Blessing - Weapon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106768" count="1" /> <!-- Selection Coupon: Enchant Scroll (Time-limited) - Sealed -->
+		<production id="97339" count="10" /> <!-- Scroll of Blessing - Armor - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106768" count="1" /> <!-- Selection Coupon: Enchant Scroll (Time-limited) - Sealed -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="94184" count="20" /> <!-- Scroll of Blessing - Weapon -->
+	</item>
+	<item>
+		<ingredient id="106768" count="1" /> <!-- Selection Coupon: Enchant Scroll (Time-limited) - Sealed -->
+		<ingredient id="57" count="30000000" /> <!-- Adena -->
+		<production id="97338" count="20" /> <!-- Scroll of Blessing - Armor -->
+	</item>
+	<item>
+		<ingredient id="106768" count="1" /> <!-- Selection Coupon: Enchant Scroll (Time-limited) - Sealed -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="106766" count="2" /> <!-- Scroll: Enchant Talisman of Baium (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106768" count="1" /> <!-- Selection Coupon: Enchant Scroll (Time-limited) - Sealed -->
+		<ingredient id="57" count="50000000" /> <!-- Adena -->
+		<production id="106767" count="10" /> <!-- Stable Scroll: Enchant Rare Accessories (Time-limited) -->
+	</item>
+</list>

@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="xsd/AppearanceStones.xsd">
+	<!-- Scroll: Restore Equipment -->
+	<appearance_stone id="94041" type="RESTORE">
+		<grade>D</grade>
+		<grade>C</grade>
+		<grade>B</grade>
+		<grade>A</grade>
+		<grade>S</grade>
+		<targetType>WEAPON</targetType>
+		<targetType>ARMOR</targetType>
+	</appearance_stone>
+
+	<!-- Emerald Chest -->
+	<appearance_stone id="91367" targetType="ARMOR" type="FIXED" visualId="94000">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- Greater Topaz Jewelry Box Lv. 5 - 30-day -->
+	<appearance_stone id="91443" targetType="ARMOR" type="FIXED" visualId="100026">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- High-grade Stable Scroll: Enchant D-grade Armor -->
+	<appearance_stone id="91465" targetType="ARMOR" type="FIXED" visualId="95916">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- Basalt Battlehammer Crafting Pack -->
+	<appearance_stone id="91500" targetType="ARMOR" type="FIXED" visualId="97050">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- Imperial Staff Crafting Pack -->
+	<appearance_stone id="91501" targetType="ARMOR" type="FIXED" visualId="97051" bodyPart="legs" />
+
+	<!-- Angel Slayer Crafting Pack -->
+	<appearance_stone id="91502" targetType="ARMOR" type="FIXED" visualId="97052" bodyPart="gloves" />
+
+	<!-- Dragon Hunter Axe Crafting Pack -->
+	<appearance_stone id="91503" targetType="ARMOR" type="FIXED" visualId="97053" bodyPart="feet" />
+
+	<!-- Demon Splinter Crafting Pack -->
+	<appearance_stone id="91505" targetType="ARMOR" type="FIXED" visualId="97054">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- Heaven's Divider Crafting Pack -->
+	<appearance_stone id="91506" targetType="ARMOR" type="FIXED" visualId="97055" bodyPart="legs" />
+
+	<!-- Arcana Mace Crafting Pack -->
+	<appearance_stone id="91507" targetType="ARMOR" type="FIXED" visualId="97056" bodyPart="gloves" />
+
+	<!-- Draconic Bow Crafting Pack -->
+	<appearance_stone id="91508" targetType="ARMOR" type="FIXED" visualId="97057" bodyPart="feet" />
+
+	<!-- Sealed Imperial Crusader Breastplate Crafting Pack -->
+	<appearance_stone id="91509" targetType="ARMOR" type="FIXED" visualId="97503">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- Sealed Imperial Crusader Gaiters Crafting Pack -->
+	<appearance_stone id="91510" targetType="ARMOR" type="FIXED" visualId="97058">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- Sealed Imperial Crusader Gauntlets Crafting Pack -->
+	<appearance_stone id="91511" targetType="ARMOR" type="FIXED" visualId="97059" bodyPart="legs" />
+
+	<!-- Sealed Imperial Crusader Boots Crafting Pack -->
+	<appearance_stone id="91512" targetType="ARMOR" type="FIXED" visualId="97060" bodyPart="gloves" />
+
+	<!-- Sealed Imperial Crusader Shield Crafting Pack -->
+	<appearance_stone id="91513" targetType="ARMOR" type="FIXED" visualId="97061" bodyPart="feet" />
+
+	<!-- Sealed Imperial Crusader Helmet Crafting Pack -->
+	<appearance_stone id="91514" targetType="ARMOR" type="FIXED" visualId="100025">
+		<bodyPart>chest</bodyPart>
+		<bodyPart>fullarmor</bodyPart>
+	</appearance_stone>
+
+	<!-- +10 B-grade Armor Pack -->
+	<appearance_stone id="91628" targetType="WEAPON" type="FIXED" visualId="95725" weaponType="SWORD" />
+
+	<!-- +10 A-grade Accessory Pack -->
+	<appearance_stone id="91629" targetType="WEAPON" type="FIXED" visualId="95726" weaponType="SWORD" />
+
+	<!-- +10 B-grade Accessory Pack -->
+	<appearance_stone id="91630" targetType="WEAPON" type="FIXED" visualId="95727" weaponType="BLUNT" />
+
+	<!-- Crafting Supplies Coupon -->
+	<appearance_stone id="91631" targetType="WEAPON" type="FIXED" visualId="95728" weaponType="DAGGER" />
+
+	<!-- Fire Dragon's Soulstone -->
+	<appearance_stone id="91632" targetType="WEAPON" type="FIXED" visualId="95729" weaponType="POLE" />
+
+	<!-- Earth Dragon's Soulstone -->
+	<appearance_stone id="91633" targetType="WEAPON" type="FIXED" visualId="95730" weaponType="BOW" />
+
+	<!-- Agathion's Soulstone -->
+	<appearance_stone id="91634" targetType="WEAPON" type="FIXED" visualId="95731" weaponType="DUALFIST" />
+
+	<!-- Master Fisherman's Treasure Chest -->
+	<appearance_stone id="91635" targetType="WEAPON" type="FIXED" visualId="95732" weaponType="BLUNT" />
+
+	<!-- Chronicle Cube - Sealed -->
+	<appearance_stone id="91638" targetType="WEAPON" type="FIXED" visualId="95737" weaponType="DUAL" />
+
+	<!-- Scroll of Escape: Unbearable Wolves' Howling - Sealed -->
+	<appearance_stone id="91646" targetType="WEAPON" type="FIXED" visualId="96927" weaponType="BLUNT" />
+
+	<!-- Scroll of Escape: Troubled Forest - Sealed -->
+	<appearance_stone id="91647" targetType="WEAPON" type="FIXED" visualId="96928" weaponType="SWORD" />
+
+	<!-- Scroll of Escape: Cleaning-up the Grounds - Sealed -->
+	<appearance_stone id="91648" targetType="WEAPON" type="FIXED" visualId="96929" weaponType="SWORD" magicType="MAGICAL" />
+
+	<!-- Scroll of Escape: Plundered Graves - Sealed -->
+	<appearance_stone id="91649" targetType="WEAPON" type="FIXED" visualId="96930" weaponType="DUALFIST" />
+
+	<!-- Scroll of Escape: Captain Bathis - Sealed -->
+	<appearance_stone id="91651" targetType="WEAPON" type="FIXED" visualId="96932" weaponType="RAPIER" />
+
+	<!-- Giant Cobweb -->
+	<appearance_stone id="91652" targetType="WEAPON" type="FIXED" visualId="96933" weaponType="BLUNT" />
+
+	<!-- Tarantula's Venom Sac -->
+	<appearance_stone id="91653" targetType="WEAPON" type="FIXED" visualId="96934" weaponType="CROSSBOW" />
+
+	<!-- Adventurer's Mark Lv. 1 - Sealed -->
+	<appearance_stone id="91654" targetType="WEAPON" type="FIXED" visualId="96935" weaponType="DAGGER" />
+
+	<!-- Adventurer's Mark Lv. 2 - Sealed -->
+	<appearance_stone id="91655" targetType="WEAPON" type="FIXED" visualId="96936" armorType="SHIELD" />
+
+	<!-- Adventurer's Mark Lv. 3 - Sealed -->
+	<appearance_stone id="91656" targetType="WEAPON" type="FIXED" visualId="96938" weaponType="SWORD" />
+
+	<!-- Adventurer's Mark Lv. 4 - Sealed -->
+	<appearance_stone id="91657" targetType="WEAPON" type="FIXED" visualId="96939" weaponType="POLE" />
+
+	<!-- Chicken Box - Sealed -->
+	<appearance_stone id="91658" targetType="WEAPON" type="FIXED" visualId="96940" weaponType="BOW" />
+
+	<!-- Yummy Chicken -->
+	<appearance_stone id="91659" targetType="WEAPON" type="FIXED" visualId="97088" weaponType="SWORD" />
+
+	<!-- Shining Scroll of Mood Melody (1-hour) -->
+	<appearance_stone id="91660" targetType="WEAPON" type="FIXED" visualId="97089" weaponType="DUAL" />
+
+	<!-- Emerald Weapon Appearance Stone - Sealed -->
+	<appearance_stone id="94042" targetType="WEAPON" type="FIXED">
+		<visual id="94026" weaponType="SWORD" handType="ONE_HANDED" />
+		<visual id="94027" weaponType="DAGGER" handType="ONE_HANDED" />
+		<visual id="94028" weaponType="SWORD" handType="TWO_HANDED" />
+		<visual id="94029" weaponType="FIST" handType="ONE_HANDED" />
+		<visual id="94029" weaponType="DUALFIST" handType="TWO_HANDED" />
+		<visual id="94030" weaponType="POLE" handType="TWO_HANDED" />
+		<visual id="94031" weaponType="BOW" handType="TWO_HANDED" />
+		<visual id="94032" weaponType="CROSSBOW" handType="TWO_HANDED" />
+		<visual id="94033" weaponType="BLUNT" handType="ONE_HANDED" />
+		<visual id="94034" weaponType="DUALBLUNT" handType="TWO_HANDED" />
+		<visual id="94035" weaponType="BLUNT" handType="ONE_HANDED" />
+		<visual id="94036" weaponType="DUALBLUNT" handType="TWO_HANDED" />
+		<visual id="94037" weaponType="DUAL" handType="TWO_HANDED" />
+		<visual id="94038" weaponType="DUALDAGGER" handType="TWO_HANDED" />
+		<visual id="94039" weaponType="DUALBLUNT" handType="TWO_HANDED" />
+	</appearance_stone>
+</list>

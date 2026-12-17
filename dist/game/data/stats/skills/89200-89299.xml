@@ -1,0 +1,1395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="89200" toLevel="1" name="Rush Jump">
+		<!-- P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<icon>icon.s_crow_rush</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>4</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Accuracy">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89208" toLevel="1" name="Transcendent A Buff">
+		<icon>icon.s_oni_has_come2</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="89209" toLevel="1" name="Transcendent B Buff">
+		<icon>icon.s_oni_has_come2</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="89210" toLevel="12" name="Transcendent Clever Maneuver">
+		<!-- Level 1: <Rush skill>. Charges at the target and attacks them twice. Power 6200. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 2: <Rush skill>. Charges at the target and attacks them twice. Power 6600. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 3: <Rush skill>. Charges at the target and attacks them twice. Power 6940. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 4: <Rush skill>. Charges at the target and attacks them twice. Power 7600. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 5: <Rush skill>. Charges at the target and attacks them twice. Power 7900. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 6: <Rush skill>. Charges at the target and attacks them twice. Power 8300. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 7: <Rush skill>. Charges at the target and attacks them twice. Power 8500. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 8: <Rush skill>. Charges at the target and attacks them twice. Power 8700. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 9: <Rush skill>. Charges at the target and attacks them twice. Power 8900. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 10: <Rush skill>. Charges at the target and attacks them twice. Power 9100. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 11: <Rush skill>. Charges at the target and attacks them twice. Power 9300. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<!-- Level 12: <Rush skill>. Charges at the target and attacks them twice. Power 9500. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="B39E7B">On using the skill,</font> applies <font color="FFFFFF">Rush Jump</font> on the caster (duration: 4 sec.). P. Atk. +300. Atk. Spd. +120. Speed +20. P. Accuracy +10 -->
+		<icon>icon.s_crow_rush</icon>
+		<operateType>DA1</operateType>
+		<basicProperty>PHYSICAL</basicProperty>
+		<isMagic>0</isMagic>
+		<castRange>700</castRange>
+		<effectRange>900</effectRange>
+		<hitTime>800</hitTime>
+		<coolTime>200</coolTime>
+		<reuseDelay>10000</reuseDelay>
+		<effectPoint>
+			<value level="1">-760</value>
+			<value level="2">-780</value>
+			<value level="3">-810</value>
+			<value level="4">-840</value>
+			<value level="5">-870</value>
+			<value level="6">-890</value>
+			<value level="7">-900</value>
+			<value level="8">-910</value>
+			<value level="9">-920</value>
+			<value level="10">-930</value>
+			<value level="11">-940</value>
+			<value level="12">-950</value>
+		</effectPoint>
+		<mpConsume>
+			<value level="1">40</value>
+			<value level="2">45</value>
+			<value level="3">50</value>
+			<value level="4">55</value>
+			<value level="5">60</value>
+			<value level="6">65</value>
+			<value level="7">70</value>
+			<value level="8">75</value>
+			<value level="9">80</value>
+			<value level="10">85</value>
+			<value level="11">90</value>
+			<value level="12">95</value>
+		</mpConsume>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">78</value>
+			<value level="3">81</value>
+			<value level="4">84</value>
+			<value level="5">87</value>
+			<value level="6">89</value>
+			<value level="7">90</value>
+			<value level="8">91</value>
+			<value level="9">92</value>
+			<value level="10">93</value>
+			<value level="11">94</value>
+			<value level="12">95</value>
+		</magicLevel>
+		<affectRange>300</affectRange>
+		<affectLimit>5-12</affectLimit>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>SWORD</item>
+				</weaponType>
+			</condition>
+		</conditions>
+		<selfEffects>
+			<effect name="CallSkill">
+				<skillId>89200</skillId> <!-- Rush Jump -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</selfEffects>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">6200</value>
+					<value level="2">6600</value>
+					<value level="3">6940</value>
+					<value level="4">7600</value>
+					<value level="5">7900</value>
+					<value level="6">8300</value>
+					<value level="7">8500</value>
+					<value level="8">8700</value>
+					<value level="9">8900</value>
+					<value level="10">9100</value>
+					<value level="11">9300</value>
+					<value level="12">9500</value>
+				</power>
+				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89211" toLevel="25" name="Transcendent Battojutsu">
+		<!-- Level 1: Attacks the target twice. Power 400. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 2: Attacks the target twice. Power 474. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 3: Attacks the target twice. Power 562. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 4: Attacks the target twice. Power 985. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 5: Attacks the target twice. Power 1540. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 6: Attacks the target twice. Power 2080. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 7: Attacks the target twice. Power 3030. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 8: Attacks the target twice. Power 4380. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 9: Attacks the target twice. Power 4700. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 10: Attacks the target twice. Power 5020. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 11: Attacks the target twice. Power 5800. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 12: Attacks the target twice. Power 6201. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 13: Attacks the target twice. Power 6602. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 14: Attacks the target twice. Power 7004. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 15: Attacks the target twice. Power 7407. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 16: Attacks the target twice. Power 7809. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 17: Attacks the target twice. Power 8002. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 18: Attacks the target twice. Power 8205. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 19: Attacks the target twice. Power 8410. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 20: Attacks the target twice. Power 8630. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 21: Attacks the target twice. Power 8830. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 22: Attacks the target twice. Power 9030. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 23: Attacks the target twice. Power 9230. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 24: Attacks the target twice. Power 9430. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 25: Attacks the target twice. Power 9630. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<icon>icon.s_drawing1</icon>
+		<operateType>A2</operateType>
+		<castRange>300</castRange>
+		<coolTime>200</coolTime>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-300</value>
+			<value level="3">-450</value>
+			<value level="4">-470</value>
+			<value level="5">-580</value>
+			<value level="6">-660</value>
+			<value level="7">-700</value>
+			<value level="8">-750</value>
+			<value level="9">-810</value>
+			<value level="10">-820</value>
+			<value level="11">-830</value>
+			<value level="12">-910</value>
+			<value level="13">-920</value>
+			<value level="14">-930</value>
+			<value level="15">-940</value>
+			<value level="16">-950</value>
+			<value level="17">-950</value>
+			<value level="18">-950</value>
+			<value level="19">-950</value>
+			<value level="20">-950</value>
+			<value level="21">-950</value>
+			<value level="22">-950</value>
+			<value level="23">-950</value>
+			<value level="24">-950</value>
+			<value level="25">-950</value>
+		</effectPoint>
+		<hitTime>800</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">20</value>
+			<value level="3">25</value>
+			<value level="4">30</value>
+			<value level="5">35</value>
+			<value level="6">39</value>
+			<value level="7">41</value>
+			<value level="8">43</value>
+			<value level="9">44</value>
+			<value level="10">45</value>
+			<value level="11">46</value>
+			<value level="12">47</value>
+			<value level="13">48</value>
+			<value level="14">49</value>
+			<value level="15">52</value>
+			<value level="16">52</value>
+			<value level="17">53</value>
+			<value level="18">55</value>
+			<value level="19">56</value>
+			<value level="20">57</value>
+			<value level="21">58</value>
+			<value level="22">59</value>
+			<value level="23">60</value>
+			<value level="24">61</value>
+			<value level="25">62</value>
+		</mpConsume>
+	</skill>
+	<skill id="89212" toLevel="25" name="Transcendent Battojutsu">
+		<!-- Level 1: Attacks the target twice. Power 400. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 2: Attacks the target twice. Power 474. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 3: Attacks the target twice. Power 562. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 4: Attacks the target twice. Power 985. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 5: Attacks the target twice. Power 1540. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 6: Attacks the target twice. Power 2080. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 7: Attacks the target twice. Power 3030. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 8: Attacks the target twice. Power 4380. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 9: Attacks the target twice. Power 4700. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 10: Attacks the target twice. Power 5020. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 11: Attacks the target twice. Power 5800. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 12: Attacks the target twice. Power 6201. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 13: Attacks the target twice. Power 6602. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 14: Attacks the target twice. Power 7004. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 15: Attacks the target twice. Power 7407. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 16: Attacks the target twice. Power 7809. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 17: Attacks the target twice. Power 8002. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 18: Attacks the target twice. Power 8205. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 19: Attacks the target twice. Power 8410. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 20: Attacks the target twice. Power 8630. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 21: Attacks the target twice. Power 8830. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 22: Attacks the target twice. Power 9030. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 23: Attacks the target twice. Power 9230. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 24: Attacks the target twice. Power 9430. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 25: Attacks the target twice. Power 9630. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<icon>icon.s_drawing1</icon>
+		<operateType>A1</operateType>
+		<basicProperty>PHYSICAL</basicProperty>
+		<isMagic>0</isMagic>
+		<effectPoint>
+			<value level="1">-100</value>
+			<value level="2">-200</value>
+			<value level="3">-300</value>
+			<value level="4">-400</value>
+			<value level="5">-470</value>
+			<value level="6">-540</value>
+			<value level="7">-610</value>
+			<value level="8">-680</value>
+			<value level="9">-700</value>
+			<value level="10">-730</value>
+			<value level="11">-760</value>
+			<value level="12">-780</value>
+			<value level="13">-800</value>
+			<value level="14">-820</value>
+			<value level="15">-840</value>
+			<value level="16">-860</value>
+			<value level="17">-870</value>
+			<value level="18">-880</value>
+			<value level="19">-890</value>
+			<value level="20">-900</value>
+			<value level="21">-910</value>
+			<value level="22">-920</value>
+			<value level="23">-930</value>
+			<value level="24">-940</value>
+			<value level="25">-950</value>
+		</effectPoint>
+		<affectRange>300</affectRange>
+		<affectLimit>5-12</affectLimit>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">400</value>
+					<value level="2">474</value>
+					<value level="3">562</value>
+					<value level="4">985</value>
+					<value level="5">1540</value>
+					<value level="6">2080</value>
+					<value level="7">3030</value>
+					<value level="8">4380</value>
+					<value level="9">4700</value>
+					<value level="10">5020</value>
+					<value level="11">5800</value>
+					<value level="12">6201</value>
+					<value level="13">6602</value>
+					<value level="14">7004</value>
+					<value level="15">7407</value>
+					<value level="16">7809</value>
+					<value level="17">8002</value>
+					<value level="18">8205</value>
+					<value level="19">8410</value>
+					<value level="20">8630</value>
+					<value level="21">8830</value>
+					<value level="22">9030</value>
+					<value level="23">9230</value>
+					<value level="24">9430</value>
+					<value level="25">9630</value>
+				</power>
+				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89213" toLevel="3" name="Returned Life - Rate">
+		<icon>icon.s_fighting_spirit</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>89116</skillId> <!-- Returned Life - Knockback -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+				</skillLevel>
+				<chance>
+					<value level="1">100</value> <!-- 1 -->
+					<value level="2">100</value> <!-- 2 -->
+					<value level="3">100</value> <!-- 6 -->
+				</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89214" toLevel="1" name="Strength of Spirit">
+		<!-- <font color="FFFFFF">Maneuver/ Clever Maneuver</font>. - Resets cooldown. - Maneuver's/ Clever Maneuver's range +400 -->
+		<icon>icon.s_drawing2</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="89215" toLevel="3" name="Ultimate Defense">
+		<!-- Level 1: <font color="FFFF00">Absolute skill</font>. P. Def. +1800. M. Def. +1620. Buff Cancel Resistance +80%. The target is unable to move. -->
+		<!-- Level 2: <font color="FFFF00">Absolute skill</font>. P. Def. +3600. M. Def. +3240. Buff Cancel Resistance +80%. The target is unable to move. -->
+		<!-- Level 3: <font color="FFFF00">Absolute skill</font>. When used, recovers 6000 HP. P. Def. +4500. M. Def. +4500. Buff Cancel Resistance +90%. Max HP +6000. Enhanced Body 35%. Defense Ignore Resistance 40%. All received Critical Rate -5%. Received AoE skill damage -5% -->
+		<icon>
+			<value level="1">icon.skill0110</value>
+			<value level="2">icon.skill0110</value>
+			<value level="3">icon.s_ultimate_defence3_fortress</value>
+		</icon>
+		<operateType>A1</operateType>
+		<hitTime>1000</hitTime>
+		<mpConsume>
+			<value level="1">10</value>
+			<value level="2">21</value>
+			<value level="3">33</value>
+		</mpConsume>
+		<reuseDelay>900000</reuseDelay>
+	</skill>
+	<skill id="89220" toLevel="20" name="Flame Explosion: Mastery">
+		<!-- Level 1: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 169. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 2: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 174. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 3: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 179. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 4: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 184. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 5: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 189. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 6: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 195. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 7: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 199. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 8: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 204. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 9: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 211. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 10: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 216. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 11: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 222. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 12: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 230. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 13: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 236. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 14: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 244. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 15: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 251. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 16: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 262. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 17: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 288. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 18: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 301. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 19: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 313. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 20: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 329. Enemies with debuffs/ anomalies receive more damage. -->
+		<icon>icon.flame_burst</icon>
+		<operateType>A1</operateType>
+		<basicProperty>MAGIC</basicProperty>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<castRange>700</castRange>
+		<effectRange>1200</effectRange>
+		<hitTime>3000</hitTime>
+		<reuseDelay>1000</reuseDelay>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-405</value>
+			<value level="3">-410</value>
+			<value level="4">-415</value>
+			<value level="5">-420</value>
+			<value level="6">-425</value>
+			<value level="7">-430</value>
+			<value level="8">-435</value>
+			<value level="9">-440</value>
+			<value level="10">-445</value>
+			<value level="11">-450</value>
+			<value level="12">-455</value>
+			<value level="13">-460</value>
+			<value level="14">-465</value>
+			<value level="15">-470</value>
+			<value level="16">-475</value>
+			<value level="17">-480</value>
+			<value level="18">-485</value>
+			<value level="19">-490</value>
+			<value level="20">-495</value>
+		</effectPoint>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">77</value>
+			<value level="3">78</value>
+			<value level="4">79</value>
+			<value level="5">80</value>
+			<value level="6">81</value>
+			<value level="7">82</value>
+			<value level="8">83</value>
+			<value level="9">84</value>
+			<value level="10">85</value>
+			<value level="11">86</value>
+			<value level="12">87</value>
+			<value level="13">88</value>
+			<value level="14">89</value>
+			<value level="15">90</value>
+			<value level="16">91</value>
+			<value level="17">92</value>
+			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
+		</magicLevel>
+		<mpConsume>
+			<value level="1">56</value>
+			<value level="2">57</value>
+			<value level="3">58</value>
+			<value level="4">58</value>
+			<value level="5">59</value>
+			<value level="6">59</value>
+			<value level="7">60</value>
+			<value level="8">60</value>
+			<value level="9">62</value>
+			<value level="10">62</value>
+			<value level="11">63</value>
+			<value level="12">63</value>
+			<value level="13">64</value>
+			<value level="14">64</value>
+			<value level="15">65</value>
+			<value level="16">68</value>
+			<value level="17">71</value>
+			<value level="18">74</value>
+			<value level="19">77</value>
+			<value level="20">80</value>
+		</mpConsume>
+		<magicCriticalRate>5</magicCriticalRate>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">169</value>
+					<value level="2">174</value>
+					<value level="3">179</value>
+					<value level="4">184</value>
+					<value level="5">189</value>
+					<value level="6">195</value>
+					<value level="7">199</value>
+					<value level="8">204</value>
+					<value level="9">211</value>
+					<value level="10">216</value>
+					<value level="11">222</value>
+					<value level="12">230</value>
+					<value level="13">236</value>
+					<value level="14">244</value>
+					<value level="15">251</value>
+					<value level="16">262</value>
+					<value level="17">288</value>
+					<value level="18">301</value>
+					<value level="19">313</value>
+					<value level="20">329</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<!-- <abnormalType>MD_DOWN;PA_DOWN;SLEEP;DOT_ATTR</abnormalType> -->
+				<debuffModifier>1.1</debuffModifier>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89221" toLevel="20" name="Thunder Explosion: Mastery">
+		<!-- Level 1: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 169. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 2: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 174. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 3: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 179. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 4: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 184. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 5: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 189. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 6: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 195. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 7: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 199. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 8: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 204. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 9: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 211. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 10: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 216. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 11: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 222. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 12: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 230. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 13: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 236. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 14: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 244. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 15: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 251. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 16: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 262. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 17: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 288. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 18: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 301. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 19: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 313. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 20: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target 2 times. Power 329. Enemies with debuffs/ anomalies receive more damage. -->
+		<icon>icon.gale_burst</icon>
+		<operateType>A1</operateType>
+		<basicProperty>MAGIC</basicProperty>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<castRange>700</castRange>
+		<effectRange>1200</effectRange>
+		<hitTime>4000</hitTime>
+		<reuseDelay>1000</reuseDelay>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-405</value>
+			<value level="3">-410</value>
+			<value level="4">-415</value>
+			<value level="5">-420</value>
+			<value level="6">-425</value>
+			<value level="7">-430</value>
+			<value level="8">-435</value>
+			<value level="9">-440</value>
+			<value level="10">-445</value>
+			<value level="11">-450</value>
+			<value level="12">-455</value>
+			<value level="13">-460</value>
+			<value level="14">-465</value>
+			<value level="15">-470</value>
+			<value level="16">-475</value>
+			<value level="17">-480</value>
+			<value level="18">-485</value>
+			<value level="19">-490</value>
+			<value level="20">-495</value>
+		</effectPoint>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">77</value>
+			<value level="3">78</value>
+			<value level="4">79</value>
+			<value level="5">80</value>
+			<value level="6">81</value>
+			<value level="7">82</value>
+			<value level="8">83</value>
+			<value level="9">84</value>
+			<value level="10">85</value>
+			<value level="11">86</value>
+			<value level="12">87</value>
+			<value level="13">88</value>
+			<value level="14">89</value>
+			<value level="15">90</value>
+			<value level="16">91</value>
+			<value level="17">92</value>
+			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
+		</magicLevel>
+		<mpConsume>
+			<value level="1">56</value>
+			<value level="2">57</value>
+			<value level="3">58</value>
+			<value level="4">58</value>
+			<value level="5">59</value>
+			<value level="6">59</value>
+			<value level="7">60</value>
+			<value level="8">60</value>
+			<value level="9">62</value>
+			<value level="10">62</value>
+			<value level="11">63</value>
+			<value level="12">63</value>
+			<value level="13">64</value>
+			<value level="14">64</value>
+			<value level="15">65</value>
+			<value level="16">68</value>
+			<value level="17">71</value>
+			<value level="18">74</value>
+			<value level="19">77</value>
+			<value level="20">80</value>
+		</mpConsume>
+		<magicCriticalRate>5</magicCriticalRate>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">152</value>
+					<value level="2">155</value>
+					<value level="3">157</value>
+					<value level="4">159</value>
+					<value level="5">161</value>
+					<value level="6">164</value>
+					<value level="7">166</value>
+					<value level="8">168</value>
+					<value level="9">171</value>
+					<value level="10">173</value>
+					<value level="11">176</value>
+					<value level="12">180</value>
+					<value level="13">183</value>
+					<value level="14">187</value>
+					<value level="15">190</value>
+					<value level="16">196</value>
+					<value level="17">213</value>
+					<value level="18">220</value>
+					<value level="19">227</value>
+					<value level="20">235</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<!-- <abnormalType>MD_DOWN;ATTACK_TIME_UP;SLEEP;SILENCE;HEAL_EFFECT_DOWN</abnormalType> -->
+				<debuffModifier>1.1</debuffModifier>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89222" toLevel="20" name="Void Explosion: Mastery">
+		<!-- Level 1: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 169. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 2: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 174. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 3: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 179. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 4: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 184. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 5: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 189. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 6: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 195. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 7: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 199. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 8: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 204. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 9: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 211. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 10: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 216. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 11: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 222. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 12: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 230. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 13: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 236. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 14: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 244. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 15: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 251. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 16: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 262. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 17: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 288. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 18: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 301. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 19: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 313. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 20: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target 2 times. Power 329. Enemies with debuffs/ anomalies receive more damage. -->
+		<icon>icon.skill11817</icon>
+		<operateType>A1</operateType>
+		<basicProperty>MAGIC</basicProperty>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<castRange>700</castRange>
+		<effectRange>1200</effectRange>
+		<hitTime>3000</hitTime>
+		<reuseDelay>1000</reuseDelay>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-405</value>
+			<value level="3">-410</value>
+			<value level="4">-415</value>
+			<value level="5">-420</value>
+			<value level="6">-425</value>
+			<value level="7">-430</value>
+			<value level="8">-435</value>
+			<value level="9">-440</value>
+			<value level="10">-445</value>
+			<value level="11">-450</value>
+			<value level="12">-455</value>
+			<value level="13">-460</value>
+			<value level="14">-465</value>
+			<value level="15">-470</value>
+			<value level="16">-475</value>
+			<value level="17">-480</value>
+			<value level="18">-485</value>
+			<value level="19">-490</value>
+			<value level="20">-495</value>
+		</effectPoint>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">77</value>
+			<value level="3">78</value>
+			<value level="4">79</value>
+			<value level="5">80</value>
+			<value level="6">81</value>
+			<value level="7">82</value>
+			<value level="8">83</value>
+			<value level="9">84</value>
+			<value level="10">85</value>
+			<value level="11">86</value>
+			<value level="12">87</value>
+			<value level="13">88</value>
+			<value level="14">89</value>
+			<value level="15">90</value>
+			<value level="16">91</value>
+			<value level="17">92</value>
+			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
+		</magicLevel>
+		<mpConsume>
+			<value level="1">56</value>
+			<value level="2">57</value>
+			<value level="3">58</value>
+			<value level="4">58</value>
+			<value level="5">59</value>
+			<value level="6">59</value>
+			<value level="7">60</value>
+			<value level="8">60</value>
+			<value level="9">62</value>
+			<value level="10">62</value>
+			<value level="11">63</value>
+			<value level="12">63</value>
+			<value level="13">64</value>
+			<value level="14">64</value>
+			<value level="15">65</value>
+			<value level="16">68</value>
+			<value level="17">71</value>
+			<value level="18">74</value>
+			<value level="19">77</value>
+			<value level="20">80</value>
+		</mpConsume>
+		<magicCriticalRate>5</magicCriticalRate>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">169</value>
+					<value level="2">174</value>
+					<value level="3">179</value>
+					<value level="4">184</value>
+					<value level="5">189</value>
+					<value level="6">195</value>
+					<value level="7">199</value>
+					<value level="8">204</value>
+					<value level="9">211</value>
+					<value level="10">216</value>
+					<value level="11">222</value>
+					<value level="12">230</value>
+					<value level="13">236</value>
+					<value level="14">244</value>
+					<value level="15">251</value>
+					<value level="16">262</value>
+					<value level="17">288</value>
+					<value level="18">301</value>
+					<value level="19">313</value>
+					<value level="20">329</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<debuffModifier>1.1</debuffModifier>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89223" toLevel="20" name="Transcendent Flame Explosion: Mastery">
+		<!-- Level 1: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 169. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 2: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 174. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 3: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 179. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 4: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 184. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 5: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 189. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 6: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 195. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 7: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 199. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 8: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 204. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 9: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 211. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 10: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 216. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 11: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 222. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 12: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 230. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 13: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 236. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 14: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 244. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 15: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 251. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 16: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 262. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 17: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 288. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 18: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 301. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 19: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 313. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 20: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target and nearby enemies 2 times. Power 329. Enemies with debuffs/ anomalies receive more damage. -->
+		<icon>icon.flame_burst</icon>
+		<operateType>A1</operateType>
+		<basicProperty>MAGIC</basicProperty>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<castRange>700</castRange>
+		<effectRange>1200</effectRange>
+		<hitTime>4000</hitTime>
+		<reuseDelay>1000</reuseDelay>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-405</value>
+			<value level="3">-410</value>
+			<value level="4">-415</value>
+			<value level="5">-420</value>
+			<value level="6">-425</value>
+			<value level="7">-430</value>
+			<value level="8">-435</value>
+			<value level="9">-440</value>
+			<value level="10">-445</value>
+			<value level="11">-450</value>
+			<value level="12">-455</value>
+			<value level="13">-460</value>
+			<value level="14">-465</value>
+			<value level="15">-470</value>
+			<value level="16">-475</value>
+			<value level="17">-480</value>
+			<value level="18">-485</value>
+			<value level="19">-490</value>
+			<value level="20">-495</value>
+		</effectPoint>
+		<mpConsume>
+			<value level="1">56</value>
+			<value level="2">57</value>
+			<value level="3">58</value>
+			<value level="4">58</value>
+			<value level="5">59</value>
+			<value level="6">59</value>
+			<value level="7">60</value>
+			<value level="8">60</value>
+			<value level="9">62</value>
+			<value level="10">62</value>
+			<value level="11">63</value>
+			<value level="12">63</value>
+			<value level="13">64</value>
+			<value level="14">64</value>
+			<value level="15">65</value>
+			<value level="16">68</value>
+			<value level="17">71</value>
+			<value level="18">74</value>
+			<value level="19">77</value>
+			<value level="20">80</value>
+		</mpConsume>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">77</value>
+			<value level="3">78</value>
+			<value level="4">79</value>
+			<value level="5">80</value>
+			<value level="6">81</value>
+			<value level="7">82</value>
+			<value level="8">83</value>
+			<value level="9">84</value>
+			<value level="10">85</value>
+			<value level="11">86</value>
+			<value level="12">87</value>
+			<value level="13">88</value>
+			<value level="14">89</value>
+			<value level="15">90</value>
+			<value level="16">91</value>
+			<value level="17">92</value>
+			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
+		</magicLevel>
+		<magicCriticalRate>5</magicCriticalRate>
+		<affectRange>300</affectRange>
+		<affectLimit>5-12</affectLimit>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">169</value>
+					<value level="2">174</value>
+					<value level="3">179</value>
+					<value level="4">184</value>
+					<value level="5">189</value>
+					<value level="6">195</value>
+					<value level="7">199</value>
+					<value level="8">204</value>
+					<value level="9">211</value>
+					<value level="10">216</value>
+					<value level="11">222</value>
+					<value level="12">230</value>
+					<value level="13">236</value>
+					<value level="14">244</value>
+					<value level="15">251</value>
+					<value level="16">262</value>
+					<value level="17">288</value>
+					<value level="18">301</value>
+					<value level="19">313</value>
+					<value level="20">329</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<debuffModifier>1.1</debuffModifier>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89224" toLevel="20" name="Transcendent Thunder Explosion: Mastery">
+		<!-- Level 1: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 169. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 2: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 174. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 3: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 179. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 4: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 184. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 5: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 189. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 6: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 195. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 7: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 199. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 8: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 204. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 9: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 211. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 10: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 216. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 11: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 222. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 12: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 230. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 13: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 236. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 14: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 244. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 15: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 251. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 16: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 262. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 17: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 288. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 18: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 301. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 19: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 313. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 20: <font color="FFFF00">Master of Thunder effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Wind energy. Deals M. damage to the target and nearby enemies 2 times. Power 329. Enemies with debuffs/ anomalies receive more damage. -->
+		<icon>icon.gale_burst</icon>
+		<operateType>A1</operateType>
+		<basicProperty>MAGIC</basicProperty>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<castRange>700</castRange>
+		<effectRange>1200</effectRange>
+		<hitTime>4000</hitTime>
+		<reuseDelay>1000</reuseDelay>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-405</value>
+			<value level="3">-410</value>
+			<value level="4">-415</value>
+			<value level="5">-420</value>
+			<value level="6">-425</value>
+			<value level="7">-430</value>
+			<value level="8">-435</value>
+			<value level="9">-440</value>
+			<value level="10">-445</value>
+			<value level="11">-450</value>
+			<value level="12">-455</value>
+			<value level="13">-460</value>
+			<value level="14">-465</value>
+			<value level="15">-470</value>
+			<value level="16">-475</value>
+			<value level="17">-480</value>
+			<value level="18">-485</value>
+			<value level="19">-490</value>
+			<value level="20">-495</value>
+		</effectPoint>
+		<mpConsume>
+			<value level="1">56</value>
+			<value level="2">57</value>
+			<value level="3">58</value>
+			<value level="4">58</value>
+			<value level="5">59</value>
+			<value level="6">59</value>
+			<value level="7">60</value>
+			<value level="8">60</value>
+			<value level="9">62</value>
+			<value level="10">62</value>
+			<value level="11">63</value>
+			<value level="12">63</value>
+			<value level="13">64</value>
+			<value level="14">64</value>
+			<value level="15">65</value>
+			<value level="16">68</value>
+			<value level="17">71</value>
+			<value level="18">74</value>
+			<value level="19">77</value>
+			<value level="20">80</value>
+		</mpConsume>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">77</value>
+			<value level="3">78</value>
+			<value level="4">79</value>
+			<value level="5">80</value>
+			<value level="6">81</value>
+			<value level="7">82</value>
+			<value level="8">83</value>
+			<value level="9">84</value>
+			<value level="10">85</value>
+			<value level="11">86</value>
+			<value level="12">87</value>
+			<value level="13">88</value>
+			<value level="14">89</value>
+			<value level="15">90</value>
+			<value level="16">91</value>
+			<value level="17">92</value>
+			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
+		</magicLevel>
+		<magicCriticalRate>5</magicCriticalRate>
+		<affectRange>300</affectRange>
+		<affectLimit>5-12</affectLimit>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">169</value>
+					<value level="2">174</value>
+					<value level="3">179</value>
+					<value level="4">184</value>
+					<value level="5">189</value>
+					<value level="6">195</value>
+					<value level="7">199</value>
+					<value level="8">204</value>
+					<value level="9">211</value>
+					<value level="10">216</value>
+					<value level="11">222</value>
+					<value level="12">230</value>
+					<value level="13">236</value>
+					<value level="14">244</value>
+					<value level="15">251</value>
+					<value level="16">262</value>
+					<value level="17">288</value>
+					<value level="18">301</value>
+					<value level="19">313</value>
+					<value level="20">329</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<debuffModifier>1.1</debuffModifier>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89225" toLevel="20" name="Transcendent Void Explosion: Mastery">
+		<!-- Level 1: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 169. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 2: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 174. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 3: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 179. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 4: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 184. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 5: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 189. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 6: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 195. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 7: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 199. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 8: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 204. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 9: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 211. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 10: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 216. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 11: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 222. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 12: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 230. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 13: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 236. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 14: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 244. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 15: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 251. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 16: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 262. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 17: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 288. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 18: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 301. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 19: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 313. Enemies with debuffs/ anomalies receive more damage. -->
+		<!-- Level 20: <font color="FFFF00">Master of Void effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Dark energy. Deals M. damage to the target and nearby enemies 2 times. Power 329. Enemies with debuffs/ anomalies receive more damage. -->
+		<icon>icon.skill11817</icon>
+		<operateType>A1</operateType>
+		<basicProperty>MAGIC</basicProperty>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<castRange>700</castRange>
+		<effectRange>1200</effectRange>
+		<hitTime>4000</hitTime>
+		<reuseDelay>1000</reuseDelay>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-405</value>
+			<value level="3">-410</value>
+			<value level="4">-415</value>
+			<value level="5">-420</value>
+			<value level="6">-425</value>
+			<value level="7">-430</value>
+			<value level="8">-435</value>
+			<value level="9">-440</value>
+			<value level="10">-445</value>
+			<value level="11">-450</value>
+			<value level="12">-455</value>
+			<value level="13">-460</value>
+			<value level="14">-465</value>
+			<value level="15">-470</value>
+			<value level="16">-475</value>
+			<value level="17">-480</value>
+			<value level="18">-485</value>
+			<value level="19">-490</value>
+			<value level="20">-495</value>
+		</effectPoint>
+		<mpConsume>
+			<value level="1">56</value>
+			<value level="2">57</value>
+			<value level="3">58</value>
+			<value level="4">58</value>
+			<value level="5">59</value>
+			<value level="6">59</value>
+			<value level="7">60</value>
+			<value level="8">60</value>
+			<value level="9">62</value>
+			<value level="10">62</value>
+			<value level="11">63</value>
+			<value level="12">63</value>
+			<value level="13">64</value>
+			<value level="14">64</value>
+			<value level="15">65</value>
+			<value level="16">68</value>
+			<value level="17">71</value>
+			<value level="18">74</value>
+			<value level="19">77</value>
+			<value level="20">80</value>
+		</mpConsume>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">77</value>
+			<value level="3">78</value>
+			<value level="4">79</value>
+			<value level="5">80</value>
+			<value level="6">81</value>
+			<value level="7">82</value>
+			<value level="8">83</value>
+			<value level="9">84</value>
+			<value level="10">85</value>
+			<value level="11">86</value>
+			<value level="12">87</value>
+			<value level="13">88</value>
+			<value level="14">89</value>
+			<value level="15">90</value>
+			<value level="16">91</value>
+			<value level="17">92</value>
+			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
+		</magicLevel>
+		<magicCriticalRate>5</magicCriticalRate>
+		<affectRange>300</affectRange>
+		<affectLimit>5-12</affectLimit>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">169</value>
+					<value level="2">174</value>
+					<value level="3">179</value>
+					<value level="4">184</value>
+					<value level="5">189</value>
+					<value level="6">195</value>
+					<value level="7">199</value>
+					<value level="8">204</value>
+					<value level="9">211</value>
+					<value level="10">216</value>
+					<value level="11">222</value>
+					<value level="12">230</value>
+					<value level="13">236</value>
+					<value level="14">244</value>
+					<value level="15">251</value>
+					<value level="16">262</value>
+					<value level="17">288</value>
+					<value level="18">301</value>
+					<value level="19">313</value>
+					<value level="20">329</value>
+				</power>
+				<repeatCount>2</repeatCount>
+				<debuffModifier>1.1</debuffModifier>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89226" toLevel="1" name="Master of Flame">
+		<!-- Empowers your magic. <Base effect>. M. Skill Power +10%. PvE damage bonus +15%. Max MP +15%. <Skill upgrade>. <font color="FF6666">Flame Explosion</font>. - Number of attacks: 1 → 2. - Increases skill power. -->
+		<icon>icon.s_flame_expert1</icon>
+		<operateType>A2</operateType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<abnormalTime>1200</abnormalTime>
+		<!-- <abnormalType></abnormalType> -->
+		<!-- <abnormalVisualEffect></abnormalVisualEffect> -->
+		<hitTime>1000</hitTime>
+		<coolTime>500</coolTime>
+		<reuseDelay>10000</reuseDelay>
+		<effectPoint>760</effectPoint>
+		<mpConsume>120</mpConsume>
+		<magicLevel>76</magicLevel>
+		<itemConsumeCount>200</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<basicProperty>NONE</basicProperty>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>45378</existingSkillId> <!-- Flame Explosion -->
+				<replacementSkillId>89220</replacementSkillId> <!-- Flame Explosion: Mastery -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89227" toLevel="1" name="Master of Thunder">
+		<!-- Empowers your magic. <Base effect>. M. Skill Power +10%. PvE damage bonus +15%. Max MP +15%. <Skill upgrade>. <font color="77FF99">Thunder Explosion</font>. - Number of attacks: 1 → 2. - Increases skill power. -->
+		<icon>icon.s_gale_expert1</icon>
+		<operateType>A2</operateType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<abnormalTime>1200</abnormalTime>
+		<!-- <abnormalType></abnormalType> -->
+		<!-- <abnormalVisualEffect></abnormalVisualEffect> -->
+		<hitTime>1000</hitTime>
+		<coolTime>500</coolTime>
+		<reuseDelay>10000</reuseDelay>
+		<effectPoint>760</effectPoint>
+		<mpConsume>120</mpConsume>
+		<magicLevel>76</magicLevel>
+		<itemConsumeCount>200</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<basicProperty>NONE</basicProperty>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>45380</existingSkillId> <!-- Thunder Explosion -->
+				<replacementSkillId>89221</replacementSkillId> <!-- Thunder Explosion: Mastery -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89228" toLevel="1" name="Master of Void">
+		<!-- Empowers your magic. <Base effect>. M. Skill Power +10%. PvE damage bonus +15%. Max MP +15%. <Skill upgrade>. <font color="D29BF6">Void Explosion</font>. - Number of attacks: 1 → 2. - Increases skill power. -->
+		<icon>icon.s_abyssal_expert1</icon>
+		<operateType>A2</operateType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<abnormalTime>1200</abnormalTime>
+		<!-- <abnormalType></abnormalType> -->
+		<!-- <abnormalVisualEffect></abnormalVisualEffect> -->
+		<hitTime>1000</hitTime>
+		<coolTime>500</coolTime>
+		<reuseDelay>10000</reuseDelay>
+		<effectPoint>760</effectPoint>
+		<mpConsume>120</mpConsume>
+		<magicLevel>76</magicLevel>
+		<itemConsumeCount>200</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<basicProperty>NONE</basicProperty>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="MagicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>45381</existingSkillId> <!-- Void Explosion -->
+				<replacementSkillId>89222</replacementSkillId> <!-- Void Explosion: Mastery -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89229" toLevel="1" name="Spell Mastery">
+		<!-- The skill of spellmaking is a matter of habit. M. Atk. +3000. M. Atk. +15%. M. Skill Critical Rate +10%. Increases max M. Skill Critical Rate. -->
+		<icon>icon.skill1292</icon>
+		<operateType>P</operateType>
+		<magicLevel>76</magicLevel>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>3000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89230" toLevel="1" name="Spell Mastery">
+		<!-- The skill of spellmaking is a matter of habit. M. Atk. +3000. M. Atk. +15%. M. Skill Critical Rate +10%. Increases max M. Skill Critical Rate. -->
+		<icon>icon.skill1292</icon>
+		<operateType>P</operateType>
+		<magicLevel>76</magicLevel>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>3000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89231" toLevel="1" name="Spell Mastery">
+		<!-- The skill of spellmaking is a matter of habit. M. Atk. +3000. M. Atk. +15%. M. Skill Critical Rate +10%. Increases max M. Skill Critical Rate. -->
+		<icon>icon.skill1292</icon>
+		<operateType>P</operateType>
+		<magicLevel>76</magicLevel>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>3000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AddMaxMagicCriticalRate">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89232" toLevel="1" name="Spell Mastery">
+		<!-- The skill of spellmaking is a matter of habit. M. Atk. +3000. M. Atk. +15%. M. Skill Critical Rate +10%. Increases max M. Skill Critical Rate. -->
+		<icon>icon.skill1292</icon>
+		<operateType>A2</operateType>
+	</skill>
+</list>

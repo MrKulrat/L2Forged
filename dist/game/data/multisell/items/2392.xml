@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Einhasad's Pendants -->
+	<item>
+		<ingredient id="106920" count="1" /> <!-- Coupon: Einhasad's Pendant (Time-limited) - Sealed -->
+		<production id="94261" count="1" /> <!-- Package: Einhasad's Pendant Lv. 4 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106920" count="1" /> <!-- Coupon: Einhasad's Pendant (Time-limited) - Sealed -->
+		<ingredient id="57" count="300000000" /> <!-- Adena -->
+		<production id="106921" count="1" /> <!-- Challenge Pack: Package: Einhasad's Pendant Lv. 5 (Time-limited) - Sealed -->
+	</item>
+</list>

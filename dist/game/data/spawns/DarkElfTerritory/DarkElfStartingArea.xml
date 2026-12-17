@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="oren_t20_18_006" minZ="-3656" maxZ="-2706">
+				<node x="12808" y="4404" />
+				<node x="18760" y="5752" />
+				<node x="16808" y="8040" />
+				<node x="11224" y="7332" />
+			</territory>
+		</territories>
+		<npc id="20003" count="6" respawnTime="3sec" /> <!-- Goblin -->
+		<npc id="20456" count="8" respawnTime="3sec" /> <!-- Ashen Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren_t20_18_007" minZ="-3168" maxZ="-2418">
+				<node x="8468" y="2476" />
+				<node x="12692" y="4392" />
+				<node x="10668" y="7916" />
+				<node x="6240" y="8240" />
+				<node x="4324" y="3544" />
+			</territory>
+		</territories>
+		<npc id="20003" count="48" respawnTime="3sec" /> <!-- Goblin -->
+		<npc id="20004" count="17" respawnTime="3sec" /> <!-- Imp -->
+		<npc id="20456" count="33" respawnTime="3sec" /> <!-- Ashen Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren_t20_18_008" minZ="-3436" maxZ="-2786">
+				<node x="2472" y="3168" />
+				<node x="4252" y="3448" />
+				<node x="6028" y="7676" />
+				<node x="2504" y="13380" />
+				<node x="236" y="13532" />
+				<node x="324" y="4196" />
+			</territory>
+		</territories>
+		<npc id="20003" count="3" respawnTime="3sec" /> <!-- Goblin -->
+		<npc id="20004" count="2" respawnTime="3sec" /> <!-- Imp -->
+		<npc id="20456" count="2" respawnTime="3sec" /> <!-- Ashen Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren_t20_18_023" minZ="-3000" maxZ="-2500">
+				<node x="5080" y="3864" />
+				<node x="7768" y="3972" />
+				<node x="10772" y="6620" />
+				<node x="6764" y="7604" />
+			</territory>
+		</territories>
+		<npc id="20456" count="26" respawnTime="3sec" /> <!-- Ashen Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren_t20_18_024" minZ="-3396" maxZ="-2796">
+				<node x="13076" y="5176" />
+				<node x="17512" y="5832" />
+				<node x="14452" y="7160" />
+			</territory>
+		</territories>
+		<npc id="20003" count="1" respawnTime="3sec" /> <!-- Goblin -->
+		<npc id="20456" count="2" respawnTime="3sec" /> <!-- Ashen Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="oren_t20_18_025" minZ="-3372" maxZ="-2922">
+				<node x="868" y="4424" />
+				<node x="3808" y="3984" />
+				<node x="5064" y="7108" />
+				<node x="3400" y="8736" />
+				<node x="876" y="7392" />
+			</territory>
+		</territories>
+		<npc id="20003" count="1" respawnTime="3sec" /> <!-- Goblin -->
+	</spawn>
+	<spawn name="DarkElfStartingArea">
+		<group>
+			<npc id="34606" x="29593" y="11034" z="-4258" heading="32442" respawnTime="60sec" /> <!-- Rosania - Abyss Warrior -->
+			<npc id="32478" x="13436" y="17248" z="-4568" heading="46596" respawnTime="60sec" /> <!-- Game Assistant - Special -->
+			<npc id="30134" x="9734" y="15511" z="-4552" heading="5826" respawnTime="60sec" /> <!-- Jasmine - Gatekeeper -->
+			<npc id="20456" x="4247" y="3333" z="-3144" heading="64534" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20003" x="4718" y="3359" z="-3042" heading="61971" respawnTime="60sec" /> <!-- Goblin -->
+			<npc id="20004" x="5234" y="3275" z="-2949" heading="1561" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20456" x="5341" y="3271" z="-2929" heading="62458" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20003" x="5830" y="3027" z="-2839" heading="61158" respawnTime="60sec" /> <!-- Goblin -->
+			<npc id="20004" x="6362" y="3005" z="-2757" heading="1372" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20456" x="9426" y="2851" z="-2499" heading="1260" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20003" x="9962" y="2983" z="-2500" heading="4215" respawnTime="60sec" /> <!-- Goblin -->
+			<npc id="20456" x="10252" y="3137" z="-2502" heading="6430" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20003" x="10749" y="3369" z="-2502" heading="4583" respawnTime="60sec" /> <!-- Goblin -->
+			<npc id="20004" x="11252" y="3588" z="-2513" heading="4555" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20456" x="11456" y="3672" z="-2531" heading="3983" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20003" x="11957" y="3888" z="-2604" heading="3659" respawnTime="60sec" /> <!-- Goblin -->
+			<npc id="20004" x="12464" y="4087" z="-2684" heading="4130" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20456" x="12611" y="4156" z="-2709" heading="4780" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20003" x="13118" y="4345" z="-2791" heading="5441" respawnTime="60sec" /> <!-- Goblin -->
+			<npc id="20004" x="13587" y="4614" z="-2871" heading="3330" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20004" x="14622" y="5211" z="-2996" heading="6837" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20004" x="12701" y="6221" z="-2923" heading="31498" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20456" x="12026" y="5786" z="-2819" heading="39934" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20456" x="4705" y="4491" z="-3007" heading="43903" respawnTime="60sec" /> <!-- Ashen Wolf -->
+			<npc id="20004" x="13687" y="5395" z="-2937" heading="15503" respawnTime="60sec" /> <!-- Imp -->
+			<npc id="20004" x="12644" y="4696" z="-2774" heading="35018" respawnTime="60sec" /> <!-- Imp -->
+		</group>
+	</spawn>
+</list>

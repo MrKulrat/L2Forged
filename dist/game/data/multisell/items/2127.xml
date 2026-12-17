@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Guardians -->
+	<item>
+		<ingredient id="105771" count="1" /> <!-- Guardian's Growth Support Ticket (Time-limited) - Sealed -->
+		<production id="98992" count="1" /> <!-- Guardian Ring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105771" count="1" /> <!-- Guardian's Growth Support Ticket (Time-limited) - Sealed -->
+		<production id="98991" count="1" /> <!-- Guardian Earring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105771" count="1" /> <!-- Guardian's Growth Support Ticket (Time-limited) - Sealed -->
+		<production id="103391" count="1" /> <!-- Guardian's Skillbook - Volume 1 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105771" count="1" /> <!-- Guardian's Growth Support Ticket (Time-limited) - Sealed -->
+		<production id="103392" count="1" /> <!-- Guardian's Skillbook - Volume 2 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105771" count="1" /> <!-- Guardian's Growth Support Ticket (Time-limited) - Sealed -->
+		<ingredient id="57" count="10000000" /> <!-- Adena -->
+		<production id="102030" count="1" /> <!-- Rare Guardian Book - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105771" count="1" /> <!-- Guardian's Growth Support Ticket (Time-limited) - Sealed -->
+		<ingredient id="57" count="10000000" /> <!-- Adena -->
+		<production id="104492" count="1" /> <!-- Guardian Book - Pet's Protection - Sealed -->
+	</item>
+</list>

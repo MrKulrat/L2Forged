@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Interlude" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="recipe" size="#data" hidden="false">
+			<node name="name" reader="ASCF" />
+			<node name="id" reader="UINT" />
+			<node name="recipe_id" reader="UINT" />
+			<node name="level" reader="UINT" />
+			<node name="product_id" reader="UINT" />
+			<node name="product_num" reader="UINT" />
+			<node name="mp_consume" reader="UINT" />
+			<node name="success_rate" reader="UINT" />
+			<node name="material" reader="UINT" />
+			<for name="material" size="#material">
+				<node name="itemId" reader="UINT" />
+				<node name="count" reader="UINT" />
+			</for>
+		</for>
+	</file>
+	<file pattern="HighFive" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="recipe" size="#data" hidden="false">
+			<node name="name" reader="ASCF" />
+			<node name="id" reader="UINT" />
+			<node name="recipe_id" reader="UINT" />
+			<node name="level" reader="UINT" />
+			<node name="product_id" reader="UINT" />
+			<node name="product_num" reader="UINT" />
+			<node name="mp_consume" reader="UINT" />
+			<node name="success_rate" reader="UINT" />
+			<node name="material" reader="UINT" />
+			<node name="unk" reader="UINT" />
+			<for name="material" size="#material">
+				<node name="itemId" reader="UINT" />
+				<node name="count" reader="UINT" />
+			</for>
+		</for>
+	</file>
+	<file pattern="Ertheia" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="recipe" size="#data" hidden="false">
+			<node name="name" reader="ASCF" />
+			<node name="id" reader="UINT" />
+			<node name="recipe_id" reader="UINT" />
+			<node name="level" reader="UINT" />
+			<node name="product_id" reader="UINT" />
+			<node name="product_num" reader="UINT" />
+			<node name="is_showtree" reader="UINT" />
+			<node name="is_multiple_product" reader="UINT" />
+			<node name="mp_consume" reader="UINT" />
+			<node name="success_rate" reader="UINT" />
+			<node name="material" reader="UINT" />
+			<for name="material" size="#material">
+				<node name="itemId" reader="UINT" />
+				<node name="count" reader="UINT" />
+				<node name="unk" reader="UINT" />
+			</for>
+		</for>
+	</file>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="CNTR" />
+		<for name="recipe" size="#data" hidden="false">
+			<node name="id_mk" reader="UINT" />
+			<node name="id_recipe" reader="UINT" />
+			<node name="level" reader="UINT" />
+			<node name="id_item" reader="UINT" />
+			<node name="count" reader="UINT" />
+			<node name="mp_cost" reader="UINT" />
+			<node name="success_rate" reader="UINT" />
+			<node name="mc_cnt" reader="CNTR" />
+			<for name="materials" size="#mc_cnt">
+				<node name="m_type" reader="UBYTE" />
+				<node name="m_id" reader="UINT" />
+				<node name="m_count" reader="UINT" />
+				<node name="m_unk" reader="UINT" />
+			</for>
+			<node name="unk1" reader="UINT" />
+			<node name="unk2" reader="UINT" />
+		</for>
+		<for name="recipe_trailer" size="1" hidden="false">
+			<node name="t_unk1" reader="UINT" />
+			<node name="t_unk2" reader="UINT" />
+			<node name="t_cnt" reader="CNTR" />
+			<node name="offset_0" reader="UINT" />
+			<for name="offsets" size="#t_cnt">
+				<node name="offset" reader="UINT" />
+			</for>
+			<for name="recipe_index" size="#t_cnt" skipWriteSize="true">
+				<node name="p_id_mk" reader="UINT" />
+				<node name="p_idx" reader="UINT" />
+			</for>
+		</for>
+	</file>
+</list>
+

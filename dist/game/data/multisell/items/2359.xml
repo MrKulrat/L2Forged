@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Prestigious Dolls -->
+	<item>
+		<ingredient id="106774" count="1" /> <!-- Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited) - Sealed -->
+		<production id="106775" count="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106774" count="1" /> <!-- Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited) - Sealed -->
+		<production id="106777" count="1" /> <!-- Season Summon Coupon: Doll (Heroic) - 1-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106774" count="1" /> <!-- Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited) - Sealed -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="100926" count="1" /> <!-- Rare Doll Summon Coupon - Kelbim - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106774" count="1" /> <!-- Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited) - Sealed -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="100925" count="1" /> <!-- Rare Doll Summon Coupon - Andreas van Halter - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106774" count="1" /> <!-- Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited) - Sealed -->
+		<ingredient id="57" count="300000000" /> <!-- Adena -->
+		<production id="101392" count="1" /> <!-- Rare Doll Summon Coupon - Ferion - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106774" count="1" /> <!-- Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited) - Sealed -->
+		<ingredient id="57" count="500000000" /> <!-- Adena -->
+		<production id="106778" count="1" /> <!-- Prestigious Pack: Summon Coupon: Rare - Heroic Doll (Time-limited) - Sealed -->
+	</item>
+</list>

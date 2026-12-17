@@ -1,0 +1,534 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1047911" toLevel="4" name="Attack of Secrets">
+		<icon>
+			<value level="1">icon.skill0000</value>
+			<value level="2">icon.skill0000</value>
+			<value level="3">icon.skill19565</value>
+			<value level="4">icon.skill0000</value>
+		</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-500</effectPoint>
+	</skill>
+	<skill id="1047913" toLevel="4" name="Attribute Attack">
+		<icon>
+			<value level="1">icon.skill0000</value>
+			<value level="2">icon.skill0000</value>
+			<value level="3">icon.skill10073_2</value>
+			<value level="4">icon.skill0000</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effectPoint>-500</effectPoint>
+		<hitCancelTime>0</hitCancelTime>
+		<magicCriticalRate>-5</magicCriticalRate>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">85</value>
+			<value level="3">88</value>
+			<value level="4">91</value>
+		</magicLevel>
+		<reuseDelay>
+			<value level="1">15000</value>
+			<value level="2">8000</value>
+			<value level="3">8000</value>
+			<value toLevel="2" fromLevel="3" toSubLevel="1001" fromSubLevel="1001">7000</value>
+			<value level="4">7000</value>
+			<value toLevel="4" fromLevel="4" toSubLevel="1001" fromSubLevel="1001">6000</value>
+		</reuseDelay>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>
+					<value level="1">245</value>
+					<value level="2">262</value>
+					<value level="3">279</value>
+					<value level="4">304</value>
+				</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047915" toLevel="4" name="Phantom Attack">
+		<icon>
+			<value level="1">icon.skill0000</value>
+			<value level="2">icon.skill0000</value>
+			<value level="3">icon.skill10079_3</value>
+			<value level="4">icon.skill0000</value>
+		</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-500</effectPoint>
+	</skill>
+	<skill id="1047937" toLevel="4" name="Not used - Sword Spirit Lv. 1">
+		<!-- Level 1 - SubLevel 1001: Sword Spirit charge has reached Lv. 1. Use basic attacks and attack skills. to charge Sword Spirit to the next level. -->
+		<!-- Level 2 - SubLevel 1001: Sword Spirit charge has reached Lv. 2. Use basic attacks and attack skills. to charge Sword Spirit to the next level. -->
+		<!-- Level 3 - SubLevel 1001: Sword Spirit charge has reached Lv. 3. Use basic attacks and attack skills. to charge Sword Spirit to the next level. -->
+		<!-- Level 4 - SubLevel 1001: Sword Spirit charge has reached Lv. 4. Use basic attacks and attack skills. to charge Sword Spirit to the next level. -->
+		<icon>
+			<value level="1">icon.skill0000</value>
+			<value level="2">icon.s_sword_art1</value>
+			<value level="3">icon.skill0000</value>
+			<value level="4">icon.s_sword_art2</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+		</abnormalLevel>
+		<abnormalTime>120</abnormalTime>
+		<abnormalType>SWORD_SPIRIT</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>3000</reuseDelay>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>1047969</skillId> <!-- Not used - Sword Spirit Lv. 5 -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047938" toLevel="1" name="Not used - Sword Spirit's Attack">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>5-12</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>150</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>-210</effectPoint>
+		<isMagic>1</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>76</magicLevel>
+		<selfEffects>
+			<effect name="DispelBySlotMyself">
+				<dispel>SWORD_SPIRIT</dispel>
+			</effect>
+		</selfEffects>
+		<effects>
+			<effect name="AdditionalPhysicalDamage">
+				<power>4067</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047941" toLevel="3" name="Spear Cage">
+		<icon>
+			<value level="1">icon.skill0000</value>
+			<value level="2">icon.s_spear_prison</value>
+			<value level="3">icon.skill0000</value>
+		</icon>
+		<operateType>A1</operateType>
+		<effectPoint>
+			<value level="1">-1000</value>
+			<value level="2">-1100</value>
+			<value level="3">-1200</value>
+		</effectPoint>
+	</skill>
+	<skill id="1047957" toLevel="1" name="Not used - Cancel Sword Spirit">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="DispelBySkillId">
+				<skillId>1047937</skillId> <!-- Not used - Sword Spirit Lv. 1 -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047963" toLevel="3" name="Spear Cage">
+		<!-- Level 1 - SubLevel 1001: Imprisons into Spear Cage making the prisoner unable to move. -->
+		<!-- Level 2 - SubLevel 1001: Imprisons into Spear Cage making the prisoner unable to move. -->
+		<!-- Level 3 - SubLevel 1001: Imprisons into Spear Cage making the prisoner unable to move. -->
+		<icon>
+			<value level="1">icon.skill0000</value>
+			<value level="2">icon.s_spear_prison</value>
+			<value level="3">icon.skill0000</value>
+		</icon>
+		<operateType>A1</operateType>
+		<effectPoint>
+			<value level="1">-1000</value>
+			<value level="2">-1100</value>
+			<value level="3">-1200</value>
+		</effectPoint>
+	</skill>
+	<skill id="1047967" toLevel="3" name="Spear Cage">
+		<!-- Level 1 - SubLevel 1001: P./ M. Def. -30% -->
+		<!-- Level 2 - SubLevel 1001: P./ M. Def. -30% -->
+		<!-- Level 3 - SubLevel 1001: P./ M. Def. -30% -->
+		<icon>
+			<value level="1">icon.skill0000</value>
+			<value level="2">icon.s_spear_prison</value>
+			<value level="3">icon.skill0000</value>
+		</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-14800</effectPoint>
+	</skill>
+	<skill id="1047969" toLevel="1" name="Not used - Sword Spirit Lv. 5">
+		<!-- Level 1 - SubLevel 1001: Sword Spirit charge has reached Lv. 5. An <font color="FFBB00">additional attack</font> is triggered upon a single target hit. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>5</abnormalLevel>
+		<abnormalTime>120</abnormalTime>
+		<abnormalType>SWORD_SPIRIT</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<effects>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>false</isCritical>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>true</isCritical>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackSkillId>1</attackSkillId> <!-- Blade Strike -->
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackSkillId>45364</attackSkillId> <!-- Not used - Amazing Rising Attack -->
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackSkillId>5</attackSkillId> <!-- Not used - Double Sonic Slash -->
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackSkillId>190</attackSkillId> <!-- Fatal Strike -->
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackSkillId>261</attackSkillId> <!-- Slashing Blade -->
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackSkillId>47965</attackSkillId> <!-- Slashing Blade: Slash -->
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<allowWeapons>DUAL</allowWeapons>
+				<skillId>1047938</skillId> <!-- Not used - Sword Spirit's Attack -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047975" toLevel="1" name="Test - Spirit Ore Consumption 10">
+		<!-- Spirit Ore for A1&DA1 skills -10% -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047976" toLevel="1" name="Test - Spirit Ore Consumption 9">
+		<!-- Spirit Ore for A1&DA1 skills -1 -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047977" toLevel="1" name="Test - Spirit Ore Consumption 8">
+		<!-- Spirit Ore for A2 debuff skills -40% -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047978" toLevel="1" name="Test - Spirit Ore Consumption 7">
+		<!-- Spirit Ore for A2 debuff skills -1 -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047979" toLevel="1" name="Test - Spirit Ore Consumption 6">
+		<!-- Spirit Ore for A2 buff skills -20% -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047980" toLevel="1" name="Test - Barrier 50,000 HP">
+		<!-- Barrier 50,000 HP -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047981" toLevel="1" name="Test - Bonus Damage to Barriers 1">
+		<!-- Attacks the enemy. Power 5000. Bonus damage to barriers +35% -->
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-35</effectPoint>
+		<mpConsume>5</mpConsume>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>5000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047982" toLevel="1" name="Test - Bonus Damage to Barriers 2">
+		<!-- Attacks the enemy. Power 5000. Bonus damage to barriers +8500 -->
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-35</effectPoint>
+		<mpConsume>5</mpConsume>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>5000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047983" toLevel="1" name="Test - Bonus Damage to Barriers 3">
+		<!-- Attacks the enemy. Power 5000. Bonus damage to barriers +55%. Bonus damage to barriers +3300 -->
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-35</effectPoint>
+		<mpConsume>5</mpConsume>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>5000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047984" toLevel="1" name="Test - Buff Block">
+		<!-- Blocks buffs from allies and neutral characters. -->
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<castRange>700</castRange>
+		<effectPoint>-655</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<effects>
+			<effect name="BuffBlock" />
+		</effects>
+	</skill>
+	<skill id="1047985" toLevel="1" name="Test - Teleport to Caster">
+		<!-- Forced teleportation to the caster. -->
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-10</effectPoint>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<effects>
+			<effect name="PullToTarget" />
+		</effects>
+	</skill>
+	<skill id="1047986" toLevel="1" name="Test - NPC Only Attack affect object">
+		<!-- Attacks up to 10 targets (NPC only). Power 8500. Does not affect NPC summoned by players. -->
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<effectPoint>-600</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>8500</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1047987" toLevel="1" name="Test - Spirit Ore Consumption 1">
+		<!-- Spirit Ore for all skills -1 -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047988" toLevel="1" name="Test - Spirit Ore Consumption 2">
+		<!-- Spirit Ore for all skills -50% -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047989" toLevel="1" name="Test - Spirit Ore Consumption 3">
+		<!-- Spirit Ore for A1 skills -2 -->
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047990" toLevel="1" name="Test - Spirit Ore Consumption 4">
+		<!-- Spirit Ore for A1 skills -30% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047991" toLevel="1" name="Test - Spirit Ore Consumption 5">
+		<!-- Spirit Ore for A2 buff skills -1 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>1</effectPoint>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047992" toLevel="11" name="Test - Damage Limit 1">
+		<!-- Level 1: Received damage limit: 1000 -->
+		<!-- Level 2: Received damage limit: 2000 -->
+		<!-- Level 3: Received damage limit: 3000 -->
+		<!-- Level 4: Received damage limit: 4000 -->
+		<!-- Level 5: Received damage limit: 5000 -->
+		<!-- Level 6: Received damage limit: 6000 -->
+		<!-- Level 7: Received damage limit: 7000 -->
+		<!-- Level 8: Received damage limit: 8000 -->
+		<!-- Level 9: Received damage limit: 9000 -->
+		<!-- Level 10: Received damage limit: 10,000 -->
+		<!-- Level 11: Received damage limit: 35,000 -->
+		<operateType>A1</operateType>
+		<effectPoint>1</effectPoint>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047993" toLevel="24" name="Test - Damage Limit Break 1">
+		<!-- Level 1: Damage limit break +50%. Target: pk -->
+		<!-- Level 2: Damage limit break +125%. Target: pk -->
+		<!-- Level 3: Damage limit break +30%. Target: hostile npc -->
+		<!-- Level 4: Damage limit break +300%. Target: hostile npc -->
+		<!-- Level 5: Damage limit break +20%. Target: boss -->
+		<!-- Level 6: Damage limit break +260%. Target: boss -->
+		<!-- Level 7: Damage limit break +500. Target: pk -->
+		<!-- Level 8: Damage limit break +1200. Target: pk -->
+		<!-- Level 9: Damage limit break +300. Target: hostile npc -->
+		<!-- Level 10: Damage limit break +3000. Target: hostile npc -->
+		<!-- Level 11: Damage limit break +200. Target: boss -->
+		<!-- Level 12: Damage limit break +2600. Target: boss -->
+		<!-- Level 13: Damage limit break +40%. Combat power bonus 10%. Target: pk -->
+		<!-- Level 14: Damage limit break +115%. Combat power bonus 15%. Target: pk -->
+		<!-- Level 15: Damage limit break +20%. Combat power bonus 20%. Target: hostile npc -->
+		<!-- Level 16: Damage limit break +290%. Combat power bonus 35%. Target: hostile npc -->
+		<!-- Level 17: Damage limit break +10%. Combat power bonus 30%. Target: boss -->
+		<!-- Level 18: Damage limit break +240%. Combat power bonus 40%. Target: boss -->
+		<!-- Level 19: Damage limit break +550. Combat power bonus 15%. Target: pk -->
+		<!-- Level 20: Damage limit break +700. Combat power bonus 50%. Target: pk -->
+		<!-- Level 21: Damage limit break +350. Combat power bonus 70%. Target: hostile npc -->
+		<!-- Level 22: Damage limit break +1700. Combat power bonus 5%. Target: hostile npc -->
+		<!-- Level 23: Damage limit break +230. Combat power bonus 20%. Target: boss -->
+		<!-- Level 24: Damage limit break +2650. Combat power bonus 45%. Target: boss -->
+		<operateType>A1</operateType>
+		<effectPoint>1</effectPoint>
+		<reuseDelay>5000</reuseDelay>
+	</skill>
+	<skill id="1047994" toLevel="1" name="Test - Protection: Guardian - Reuse 2">
+		<icon>icon.skill10020_2</icon>
+		<operateType>A1</operateType>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="1047995" toLevel="1" name="Test - Protection: Guardian - Reuse 3">
+		<icon>icon.skill10020_2</icon>
+		<operateType>A1</operateType>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="1047996" toLevel="1" name="Shock Impact">
+		<!-- Level 1 - SubLevel 1001: Stuns making unable to move. -->
+		<icon>icon.skill30526</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-900</effectPoint>
+	</skill>
+	<skill id="1047997" toLevel="1" name="Test - Protection: Guardian - Reuse 1">
+		<!-- Increases P./ M. Def. by 20% of Max HP. -->
+		<icon>icon.skill10020_2</icon>
+		<operateType>A1</operateType>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="1047998" toLevel="11" name="Test - Protection: Guardian">
+		<!-- Level 1: Increases P./ M. Def by 20% of Max HP. Skill Critical Damage -300. Received skill damage -5% -->
+		<!-- Level 2: Increases P./ M. Def by 20% of Max HP. Skill Critical Damage -300. Received skill damage -5% -->
+		<!-- Level 3: Increases P./ M. Def by 20% of Max HP. Skill Critical Damage -300. Received skill damage -5% -->
+		<!-- Level 4: Increases P./ M. Def by 20% of Max HP. Skill Critical Damage -300. Received skill damage -5% -->
+		<!-- Level 5: Increases P./ M. Def by 20% of Max HP. Skill Critical Damage -300. Received skill damage -5% -->
+		<!-- Level 6: Increases P./ M. Def by 25% of Max HP. Skill Critical Damage -500. Received skill damage -9%. Damage from multiattack skills (2+ hits) -5% -->
+		<!-- Level 7: Increases P./ M. Def by 30% of Max HP. Skill Critical Damage -700. Received skill damage -13%. Damage from multiattack skills (2+ hits) -5.5% -->
+		<!-- Level 8: Increases P./ M. Def by 35% of Max HP. Skill Critical Damage -900. Received skill damage -17%. Damage from multiattack skills (2+ hits) -6% -->
+		<!-- Level 9: Increases P./ M. Def by 40% of Max HP. Skill Critical Damage -1000. Received skill damage -18%. Damage from multiattack skills (2+ hits) -6.5% -->
+		<!-- Level 10: Increases P./ M. Def by 50% of Max HP. Skill Critical Damage -1100. Received skill damage -19%. Damage from multiattack skills (2+ hits) -7% -->
+		<!-- Level 11: Increases P./ M. Def by 60% of Max HP. Skill Critical Damage -1200. Received skill damage -20%. Damage from multiattack skills (2+ hits) -8% -->
+		<icon>icon.skill10020_2</icon>
+		<operateType>A1</operateType>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="1047999" toLevel="1" name="Test - Spirit Ore Random Decrease">
+		<icon>icon.s_knight_assault_eva2</icon>
+		<operateType>A1</operateType>
+		<castRange>250</castRange>
+		<coolTime>400</coolTime>
+		<effectPoint>-3800</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+</list>

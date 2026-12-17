@@ -1,0 +1,1924 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="89900" toLevel="23" name="Ultimate Soul Smash">
+		<!-- Level 1: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 310. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 430. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 550. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 807. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 954. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 1267. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 1583. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 1791. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 2006. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 2356. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 11: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 2947. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 12: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 3470. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 13: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 3846. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 14: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 4113. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 15: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target. Power 4688. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 16: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 5694. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 17: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 6409. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 18: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 7045. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 19: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 7186. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 20: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 7329. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 21: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 7476. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 22: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 7625. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 23: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the light soul power. Attacks the target twice. Power 7778. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<icon>icon.s_ark_soul_smash_w</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>250</castRange>
+		<effectPoint>-200</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">18</value>
+			<value level="2">21</value>
+			<value level="3">24</value>
+			<value level="4">27</value>
+			<value level="5">30</value>
+			<value level="6">33</value>
+			<value level="7">36</value>
+			<value level="8">38</value>
+			<value level="9">40</value>
+			<value level="10">42</value>
+			<value level="11">44</value>
+			<value level="12">46</value>
+			<value level="13">48</value>
+			<value level="14">50</value>
+			<value level="15">52</value>
+			<value level="16">55</value>
+			<value level="17">58</value>
+			<value level="18">61</value>
+			<value level="19">64</value>
+			<value level="20">67</value>
+			<value level="21">70</value>
+			<value level="22">73</value>
+			<value level="23">76</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>310</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89901" toLevel="23" name="Ultimate Soul Smash">
+		<!-- Level 1: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 310. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 430. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 550. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 807. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 954. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 1267. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 1583. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 1791. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 2006. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 2356. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 11: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 2947. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 12: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 3470. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 13: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 3846. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 14: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 4113. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 15: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target. Power 4688. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 16: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 5694. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 17: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 6409. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 18: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 7045. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 19: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 7186. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 20: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 7329. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 21: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 7476. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 22: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 7625. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 23: <<font color="F657C4">Ultimate skill</font>>. Deals bonus damage to barriers. Crushes enemies with the dark soul power. Attacks the target twice. Power 7778. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<icon>icon.s_ark_soul_smash_b</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>250</castRange>
+		<effectPoint>-200</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">18</value>
+			<value level="2">21</value>
+			<value level="3">24</value>
+			<value level="4">27</value>
+			<value level="5">30</value>
+			<value level="6">33</value>
+			<value level="7">36</value>
+			<value level="8">38</value>
+			<value level="9">40</value>
+			<value level="10">42</value>
+			<value level="11">44</value>
+			<value level="12">46</value>
+			<value level="13">48</value>
+			<value level="14">50</value>
+			<value level="15">52</value>
+			<value level="16">55</value>
+			<value level="17">58</value>
+			<value level="18">61</value>
+			<value level="19">64</value>
+			<value level="20">67</value>
+			<value level="21">70</value>
+			<value level="22">73</value>
+			<value level="23">76</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>310</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89902" toLevel="23" name="Force Soul Smash">
+		<!-- Level 1: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1010. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1130. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1250. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1507. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1654. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1967. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 2283. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 2491. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 2706. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 3056. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 11: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 3647. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 12: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 4170. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 13: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 4546. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 14: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 4813. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 15: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 5388. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 16: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 6394. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 17: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 7109. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 18: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 7745. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 19: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 7886. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 20: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8029. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 21: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8176. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 22: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8325. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 23: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8478. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<icon>icon.s_ark_soul_smash_f</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>250</castRange>
+		<effectPoint>-200</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">18</value>
+			<value level="2">21</value>
+			<value level="3">24</value>
+			<value level="4">27</value>
+			<value level="5">30</value>
+			<value level="6">33</value>
+			<value level="7">36</value>
+			<value level="8">38</value>
+			<value level="9">40</value>
+			<value level="10">42</value>
+			<value level="11">44</value>
+			<value level="12">46</value>
+			<value level="13">48</value>
+			<value level="14">50</value>
+			<value level="15">52</value>
+			<value level="16">55</value>
+			<value level="17">58</value>
+			<value level="18">61</value>
+			<value level="19">64</value>
+			<value level="20">67</value>
+			<value level="21">70</value>
+			<value level="22">73</value>
+			<value level="23">76</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>1010</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89903" toLevel="1" name="Soul Stamp">
+		<!-- Absorbed HP rate -20%. Absorbed MP rate -20% -->
+		<!-- Level 1 - SubLevel 1001: Skill Power -3%. HP absorption rate -25%. MP absorption rate -25% -->
+		<!-- Level 1 - SubLevel 1002: Skill Power -6%. HP absorption rate -25%. MP absorption rate -25% -->
+		<!-- Level 1 - SubLevel 1003: Skill Power -10%. HP absorption rate -30%. MP absorption rate -30% -->
+		<icon>icon.s_soul_sign</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>7</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="PhysicalSkillPower">
+				<amount>-10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>-10</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89904" toLevel="1" name="Soul Stamp">
+		<!-- P. Def. -30% -->
+		<icon>icon.s_soul_sign</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>7</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>-30</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89905" toLevel="20" name="Ultimate Soul Impulse">
+		<!-- Level 1: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 1184. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 2076. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 2999. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 3949. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 4432. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 5692. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 6078. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 6466. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 6858. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 7063. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 11: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 7274. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 12: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 7492. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 13: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 8017. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 14: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 8338. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 15: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 8588. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 16: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 8759. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 17: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 8935. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 18: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 9113. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 19: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 9296. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 20: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power 9481. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 13 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">9017</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 13 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">10,517</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 13 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 10,517. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 14 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">9338</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 14 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">10,838</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 14 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 10,838. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 15 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">9588</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 15 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,088</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 15 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 11,088. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 16 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">9759</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 16 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,259</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 16 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 11,259. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 17 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">9935</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 17 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,435</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 17 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 11,435. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 18 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">10,113</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 18 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,613</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 18 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 11,613. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 19 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">10,296</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 19 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,796</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 19 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 11,796. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 20 - SubLevel 1001: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target. Power <font color="C270F6">10,481</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 20 - SubLevel 1002: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,981</font>. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 20 - SubLevel 1003: <<font color="F7F965">Ultimate skill</font>>. Deals bonus damage to barriers. Deals massive damage to enemies with the light soul power. Attacks the target twice. Power 11,981. Bonus damage to barriers +30%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<icon>icon.s_soul_impact_w</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>250</castRange>
+		<effectPoint>-400</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>
+			<value level="1">33</value>
+			<value level="2">36</value>
+			<value level="3">39</value>
+			<value level="4">42</value>
+			<value level="5">45</value>
+			<value level="6">47</value>
+			<value level="7">49</value>
+			<value level="8">51</value>
+			<value level="9">53</value>
+			<value level="10">55</value>
+			<value level="11">57</value>
+			<value level="12">59</value>
+			<value level="13">61</value>
+			<value level="14">63</value>
+			<value level="15">65</value>
+			<value level="16">67</value>
+			<value level="17">69</value>
+			<value level="18">71</value>
+			<value level="19">74</value>
+			<value level="20">77</value>
+		</mpConsume>
+		<reuseDelay>7000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>1184</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89906" toLevel="20" name="Force Soul Impulse">
+		<!-- Level 1: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 1884. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 2776. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 3699. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 4649. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 5132. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 6392. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 6778. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7166. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7558. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7763. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 11: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7974. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 12: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 8192. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 13: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 8717. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 14: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9038. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 15: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9288. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 16: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9459. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 17: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9635. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 18: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9813. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 19: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9996. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 20: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 10,181. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 13 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">9717</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 13 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,217</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 13 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,217. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 14 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,038</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 14 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,538</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 14 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,538. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 15 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,288</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 15 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,788</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 15 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,788. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 16 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,459</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 16 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,959</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 16 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,959. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 17 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,635</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 17 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,135</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 17 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,135. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 18 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,813</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 18 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,313</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 18 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,313. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 19 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,996</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 19 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,496</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 19 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,496. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 20 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">11,181</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 20 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,681</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 20 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,681. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<icon>icon.s_soul_impact_f</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>250</castRange>
+		<effectPoint>-400</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>
+			<value level="1">33</value>
+			<value level="2">36</value>
+			<value level="3">39</value>
+			<value level="4">42</value>
+			<value level="5">45</value>
+			<value level="6">47</value>
+			<value level="7">49</value>
+			<value level="8">51</value>
+			<value level="9">53</value>
+			<value level="10">55</value>
+			<value level="11">57</value>
+			<value level="12">59</value>
+			<value level="13">61</value>
+			<value level="14">63</value>
+			<value level="15">65</value>
+			<value level="16">67</value>
+			<value level="17">69</value>
+			<value level="18">71</value>
+			<value level="19">74</value>
+			<value level="20">77</value>
+		</mpConsume>
+		<reuseDelay>7000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>1884</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89907" toLevel="1" name="Soul Weapon">
+		<!-- Imbues an ancient weapon with the soul power. P. Atk. +20%. P. Skill Critical Rate +10%. Ancient sword damage bonus +10%. PvE damage +5%. <Skill upgrade>. <font color="FFBB00">Enuma Elish</font> → <font color="FFBB00">Soul Enuma Elish</font>. - Increases power. - Number of attacks: 1 → 2. - Increases number of targets. - Increases defense ignore. - Adds a debuff that decreases Shock Resistance. -->
+		<icon>icon.s_ark_soul_sword</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>100</effectPoint>
+		<hitTime>2000</hitTime>
+		<itemConsumeCount>100</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<mpConsume>75</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait">
+				<ANCIENTSWORD>10</ANCIENTSWORD>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>45157</existingSkillId> <!-- Enuma Elish -->
+				<replacementSkillId>45158</replacementSkillId> <!-- Soul Enuma Elish -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89908" toLevel="1" name="Soul Prison">
+		<!-- <<font color="FF8800">Pull skill</font>>. Pulls the enemy towards the caster binding them with soul shackles. <PvP effect>. Pulls the mutually hostile target towards the caster dealing P. damage. Power 8500. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FF6666">Debuff</font>. Speed 100 (fixed). Rush skills cannot be used. Duration: 5 sec. <PvE effect>. Pulls the target and nearby enemies towards the caster dealing P. damage twice. Power 8500. Ignores Shield Defense. Ignores 15% of the target's defense. PvE: Attacks up to 6 targets. -->
+		<icon>icon.s_soul_prison2</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>6-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>85</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+		<trait>PULL</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>8500</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+			<effect name="PullBack">
+				<speed>90</speed>
+				<delay>600</delay>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89909</skillId> <!-- Soul Prison -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89909" toLevel="3" name="Soul Prison">
+		<!-- Level 1: Speed 100 (fixed). Rush skills cannot be used. -->
+		<!-- Level 2: Speed 30 (fixed). Rush skills cannot be used. Received Healing -75% -->
+		<!-- Level 3: Speed 30 (fixed). Rush skills cannot be used. Received Healing -100%. Blocks buffs from other players/ guardians/ servitors. -->
+		<icon>
+			<value level="1">icon.s_soul_prison2</value>
+			<value level="2">icon.s_soul_prison</value>
+			<value level="3">icon.s_soul_prison</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>
+			<value level="1">5</value>
+			<value level="2">7</value>
+			<value level="3">7</value>
+		</abnormalTime>
+		<effectPoint>-1000</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="BlockRush" />
+			<effect name="StaticSpeed">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">30</value>
+					<value level="3">30</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="HealEffect" fromLevel="2" toLevel="3">
+				<amount>
+					<value level="2">-75</value>
+					<value level="3">-100</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="BuffBlock" fromLevel="3" toLevel="3" />
+		</effects>
+	</skill>
+	<skill id="89910" toLevel="3" name="Force Soul Prison">
+		<icon>
+			<value level="1">icon.s_soul_prison2</value>
+			<value level="2">icon.s_soul_prison</value>
+			<value level="3">icon.s_soul_prison</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+		<isDebuff>true</isDebuff>
+	</skill>
+	<skill id="89911" toLevel="3" name="Force Soul Prison">
+		<icon>
+			<value level="1">icon.s_soul_prison2</value>
+			<value level="2">icon.s_soul_prison</value>
+			<value level="3">icon.s_soul_prison</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89912" toLevel="1" name="Force Soul Prison">
+		<!-- <<font color="FF8800">Pull/ force skill</font>>. Increases power. Increases Pull Atk. Rate. Enhances the PvP debuff. Increases the number of targets in PvE. Pulls the enemy towards the caster binding them with soul shackles. <PvP effect>. Pulls the mutually hostile target towards the caster dealing P. damage. Power 10,000. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FF6666">Debuff</font>. Speed 30 (fixed). Rush skills cannot be used. Received Healing -75%. Duration: 7 sec. <PvE effect>. Pulls the target and nearby enemies towards the caster dealing P. damage twice. Power 10,000. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. PvE: Attacks up to 8 targets. -->
+		<icon>icon.s_soul_prison</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>85</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+		<trait>PULL</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>10000</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="PullBack">
+				<speed>90</speed>
+				<delay>600</delay>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89909</skillId> <!-- Soul Prison -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89913" toLevel="1" name="Force Soul Prison">
+		<!-- <<font color="FF8800">Pull/ force skill</font>>. Increases power. Increases Pull Atk. Rate. Enhances the PvP debuff. Increases the number of targets in PvE. Pulls the enemy towards the caster binding them with soul shackles. <PvP effect>. Pulls the mutually hostile target towards the caster dealing P. damage. Power 10,000. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="FF6666">Debuff</font>. Speed 30 (fixed). Rush skills cannot be used. Received Healing -100%. Blocks buffs from other players/ guardians/ servitors. Duration: 7 sec. <PvE effect>. Pulls the target and nearby enemies towards the caster dealing P. damage twice. Power 10,000. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. PvE: Attacks up to 8 targets. -->
+		<icon>icon.s_soul_prison</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>85</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+		<trait>PULL</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>10000</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="PullBack">
+				<speed>90</speed>
+				<delay>600</delay>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89909</skillId> <!-- Soul Prison -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89914" toLevel="1" name="Soul Rush - Effect Presentation">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89915" toLevel="10" name="Rush Impact">
+		<icon>icon.s_rush_impact</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89916" toLevel="10" name="Soul Rush Impact">
+		<icon>icon.s_ark_soul_rush_impact2</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89917" toLevel="4" name="Disability">
+		<!-- Level 1: When Rush Impact is used uninterrupted:. Max MP -1%. On hitting the target, MP Drain -15%. -->
+		<!-- Level 2: On hitting the target, MP Drain -15%. When Rush Impact is used uninterrupted:. Max MP -1%. On hitting the target, MP Drain -20%. -->
+		<!-- Level 3: On hitting the target, MP Drain -20%. When Rush Impact is used uninterrupted:. Max MP -2%. On hitting the target, MP Drain -30%. -->
+		<!-- Level 4: On hitting the target, MP Drain -30%. When Rush Impact is used uninterrupted:. Max MP -3%. On hitting the target, MP Drain -30%. -->
+		<icon>icon.skill11536_a</icon>
+		<operateType>T</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>3</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="MaxMp">
+				<amount>-1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89918" toLevel="2" name="Light Master">
+		<!-- Level 1: Absorbs <font color="F7F965">Light Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when acquiring XP. When 100 <font color="F7F965">Light Souls</font> are absorbed, triggers <font color="F7F965">Shining Transformation</font>. <font color="F7F965">Shining Transformation</font>. Duration: 30 sec. <Base effect>. P. Atk. +300. Atk. Spd. +80. P. Def. +5%. M. Def. +5%. Speed +15. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, makes an <font color="FFBB00">additional attack</font> with a 50% chance. -->
+		<!-- Level 2: Absorbs <font color="F7F965">Light Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when acquiring XP. When 100 <font color="F7F965">Light Souls</font> are absorbed, triggers <font color="F7F965">Shining Transformation</font>. <font color="F7F965">Shining Transformation</font>. Duration: 30 sec. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. P. Def. +10%. M. Def. +10%. Speed +20. Skill Critical Damage +200. Received Skill Critical Rate -3%. Received Skill Critical Damage -3%. Recovers 40 HP per 0.67 sec. Recovers 2 MP per 0.67 sec. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers an <font color="FFBB00">additional attack</font> with a 50% chance. The following skills are enhanced to their <font color="FF8800">Ultimate</font> versions:. <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>. - Bonus damage to barriers +30% -->
+		<icon>icon.skill_jinkama_white1</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="89919" toLevel="2" name="Shadow Master">
+		<!-- Level 1: Absorbs <font color="F657C4">Shadow Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when hit. - With a certain chance, triggers on evasion. When 100 <font color="F657C4">Shadow Souls</font> are absorbed, triggers <font color="F657C4">Shadow Transformation</font>. <font color="F657C4">Shadow Transformation</font>. Duration: 60 sec. <Base effect>. P. Atk. +300. Atk. Spd. +80. Speed +15. Skill Power +1%. Ancient sword damage bonus +2%. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers an <font color="FFBB00">additional attack</font> with a 50% chance. -->
+		<!-- Level 2: Absorbs <font color="F657C4">Shadow Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when hit. - With a certain chance, triggers on evasion. When 100 <font color="F657C4">Shadow Souls</font> are absorbed, triggers <font color="F657C4">Shadow Transformation</font>. <font color="F657C4">Shadow Transformation</font>. Duration: 60 sec. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. Speed +20. Skill Critical Damage +200. Skill Power +3%. Ancient sword damage bonus +5%. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers an <font color="FFBB00">additional attack</font> with a 50% chance. The following skills are enhanced to their <font color="FF8800">Ultimate</font> versions:. <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>. - Bonus damage to barriers +30% -->
+		<icon>icon.skill_jinkama_black1</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="89920" toLevel="2" name="Shining Transformation">
+		<!-- Level 1: You have absorbed enough <font color="F7F965">Light Souls</font> to use the power of light. <Base effect>. P. Atk. +300. Atk. Spd. +80. P. Def. +5%. M. Def. +5%. Speed +15. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers <font color="FFBB00">an additional hit</font> with a 50% chance. -->
+		<!-- Level 2: You have absorbed enough <font color="F7F965">Light Souls</font> to use the power of light. <Base effect>. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. P. Def. +10%. M. Def. +10%. Speed +20. Skill Critical Damage +200. Received Skill Critical Rate -3%. Received Skill Critical Damage -3%. Recovers 40 HP per 0.67 sec. Recovers 2 MP per 0.67 sec. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers <font color="FFBB00">an additional hit</font> with a 50% chance. The following skills are enhanced to their <font color="FF8800">Ultimate</font> versions:. <font color="00FF00">Soul Smash</font> and <font color="00FF00">Soul Impulse</font>. - Bonus damage to barriers +30% -->
+		<icon>icon.s_shine_transform</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>30</abnormalTime>
+		<effectPoint>1000</effectPoint>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="MaxHp" fromLevel="2" toLevel="2">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">300</value>
+					<value level="2">800</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>
+					<value level="1">80</value>
+					<value level="2">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalRate" fromLevel="2" toLevel="2">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate" fromLevel="2" toLevel="2">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="HealOverTime" fromLevel="2" toLevel="2">
+				<power>40</power>
+				<ticks>1</ticks>
+			</effect>
+			<effect name="ManaHealOverTime" fromLevel="2" toLevel="2">
+				<power>2</power>
+				<ticks>1</ticks>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89921" toLevel="2" name="Shadow Transformation">
+		<!-- Level 1: You have absorbed enough <font color="F657C4">Shadow Souls</font> to use the power of darkness. <Base effect>. P. Atk. +300. Atk. Spd. +80. Speed +15. Skill Power +1%. Ancient sword damage bonus +2%. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers <font color="FFBB00">an additional hit</font> with a 50% chance. -->
+		<!-- Level 2: You have absorbed enough <font color="F657C4">Shadow Souls</font> to use the power of darkness. <Base effect>. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. Speed +20. Skill Critical Damage +200. Skill Power +3%. Ancient sword damage bonus +5%. <Special effect>. When using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers <font color="FFBB00">an additional hit</font> with a 50% chance. The following skills are enhanced to their <font color="FF8800">Ultimate</font> versions:. <font color="00FF00">Soul Smash</font> and <font color="00FF00">Soul Impulse</font>. - Bonus damage to barriers +30% -->
+		<icon>icon.s_shadow_transform</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>60</abnormalTime>
+		<effectPoint>1000</effectPoint>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="MaxHp" fromLevel="2" toLevel="2">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">300</value>
+					<value level="2">800</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>
+					<value level="1">80</value>
+					<value level="2">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="AttackTrait">
+				<ANCIENTSWORD>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</ANCIENTSWORD>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89922" toLevel="1" name="Shadow Veil">
+		<icon>icon.s_shadow_transform</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89923" toLevel="1" name="Shining Impulse">
+		<icon>icon.s_shine_transform</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89924" toLevel="1" name="Kamael Symbol">
+		<!-- P. Skill Critical Rate +5%. P. Skill Power +10%. P. Skill Damage bonus +5%. PvE damage bonus +3% -->
+		<icon>icon.s_symbol_of_kamael</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>30</abnormalTime>
+		<effectPoint>1000</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>41</mpConsume>
+		<reuseDelay>150000</reuseDelay>
+		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower"> <!-- P. Skill Damage bonus +5% -->
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89925" toLevel="1" name="Overwhelming Force: Master">
+		<!-- Awakens the ultimate powers. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. Received Skill Critical Damage -100. Speed +20. On killing a hostile character, resets the skill once with a 50% chance. <Special effect>. On using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers an <font color="FFBB00">additional attack</font>. The following skills are enhanced to their <font color="FF8800">Force</font> versions:. <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>. - Increases power. - Bonus damage to barriers +50%. <font color="00FF00">Soul Prison</font>. - Increases power. - Increases Pull Atk. Rate. - Enhances the PvP debuff. - Increases the number of targets in PvE. -->
+		<icon>icon.s_overwhelming_force_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>13</abnormalTime>
+		<abnormalType>OVERWHELMING_FORCE</abnormalType>
+		<effectPoint>1000</effectPoint>
+		<isMagic>5</isMagic>
+		<reuseDelay>14000</reuseDelay>
+		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89926" toLevel="2" name="Overwhelming Force: Master">
+		<icon>
+			<value level="1">icon.skill5076_b</value>
+			<value level="2">icon.skill5076_c</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-900</effectPoint>
+	</skill>
+	<skill id="89927" toLevel="2" name="Overwhelming Force: Master">
+		<icon>
+			<value level="1">icon.skill5076_b</value>
+			<value level="2">icon.skill5076_c</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-900</effectPoint>
+	</skill>
+	<skill id="89928" toLevel="1" name="Overwhelming Force: Master">
+		<!-- Echo Skill s_overwhelming_force3 -->
+		<icon>icon.s_overwhelming_force_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1</abnormalTime>
+		<effectPoint>-1</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>5</isMagic>
+	</skill>
+	<skill id="89929" toLevel="1" name="Soul Prison">
+		<icon>icon.s_soul_prison2</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectScope>SINGLE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>85</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+		<trait>PULL</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>8500</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="PullBack">
+				<speed>90</speed>
+				<delay>600</delay>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>89909</skillId> <!-- Soul Prison -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89930" toLevel="1" name="Force Soul Prison">
+		<icon>icon.s_soul_prison</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>85</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="89931" toLevel="1" name="Force Soul Prison">
+		<icon>icon.s_soul_prison</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-1000</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>85</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="89932" toLevel="2" name="Overwhelming Force: Master">
+		<icon>
+			<value level="1">icon.skill5076_b</value>
+			<value level="2">icon.skill5076_c</value>
+		</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-900</effectPoint>
+	</skill>
+	<skill id="89933" toLevel="23" name="Force Soul Smash">
+		<!-- Level 1: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1010. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1130. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1250. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1507. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1654. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 1967. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 2283. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 2491. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 2706. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 3056. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 11: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 3647. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 12: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 4170. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 13: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 4546. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 14: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 4813. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 15: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target. Power 5388. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 16: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 6394. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 17: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 7109. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 18: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 7745. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 19: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 7886. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 20: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8029. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 21: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8176. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 22: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8325. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 23: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Crushes enemies with the ultimate soul power. Attacks the target twice. Power 8478. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<icon>icon.s_ark_soul_smash_f</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>250</castRange>
+		<effectPoint>-200</effectPoint>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">18</value>
+			<value level="2">21</value>
+			<value level="3">24</value>
+			<value level="4">27</value>
+			<value level="5">30</value>
+			<value level="6">33</value>
+			<value level="7">36</value>
+			<value level="8">38</value>
+			<value level="9">40</value>
+			<value level="10">42</value>
+			<value level="11">44</value>
+			<value level="12">46</value>
+			<value level="13">48</value>
+			<value level="14">50</value>
+			<value level="15">52</value>
+			<value level="16">55</value>
+			<value level="17">58</value>
+			<value level="18">61</value>
+			<value level="19">64</value>
+			<value level="20">67</value>
+			<value level="21">70</value>
+			<value level="22">73</value>
+			<value level="23">76</value>
+		</mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>1010</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89934" toLevel="20" name="Force Soul Impulse">
+		<!-- Level 1: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 1884. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 2776. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 3: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 3699. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 4: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 4649. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 5: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 5132. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 6: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 6392. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 7: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 6778. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 8: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7166. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 9: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7558. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 10: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7763. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 11: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 7974. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 12: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 8192. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 13: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 8717. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 14: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9038. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 15: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9288. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 16: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9459. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 17: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9635. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 18: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9813. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 19: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 9996. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 20: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power 10,181. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 13 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">9717</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 13 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,217</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 13 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,217. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 14 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,038</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 14 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,538</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 14 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,538. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 15 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,288</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 15 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,788</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 15 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,788. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 16 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,459</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 16 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">11,959</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 16 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 11,959. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 17 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,635</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 17 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,135</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 17 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,135. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 18 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,813</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 18 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,313</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 18 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,313. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 19 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">10,996</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 19 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,496</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 19 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,496. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<!-- Level 20 - SubLevel 1001: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target. Power <font color="C270F6">11,181</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Reduces casting time.</font> -->
+		<!-- Level 20 - SubLevel 1002: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target <font color="C270F6">twice</font>. Power <font color="C270F6">12,681</font>. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores 15% of the target's defense. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks.</font> -->
+		<!-- Level 20 - SubLevel 1003: <<font color="FF8800">Force skill</font>>. Increases power. Deals bonus damage to barriers. Deals massive damage to enemies with the ultimate soul power. Attacks the target twice. Power 12,681. Bonus damage to barriers +50%. Ignores Shield Defense. Ignores <font color="C270F6">20%</font> of the target's defense. <font color="C270F6"><Enchant effect>. Increases defense ignore. Reduces cooldown.</font> -->
+		<icon>icon.s_soul_impact_f</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>250</castRange>
+		<effectPoint>-400</effectPoint>
+		<hitTime>2000</hitTime>
+		<mpConsume>
+			<value level="1">33</value>
+			<value level="2">36</value>
+			<value level="3">39</value>
+			<value level="4">42</value>
+			<value level="5">45</value>
+			<value level="6">47</value>
+			<value level="7">49</value>
+			<value level="8">51</value>
+			<value level="9">53</value>
+			<value level="10">55</value>
+			<value level="11">57</value>
+			<value level="12">59</value>
+			<value level="13">61</value>
+			<value level="14">63</value>
+			<value level="15">65</value>
+			<value level="16">67</value>
+			<value level="17">69</value>
+			<value level="18">71</value>
+			<value level="19">74</value>
+			<value level="20">77</value>
+		</mpConsume>
+		<reuseDelay>7000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>1884</power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89935" toLevel="1" name="Soul Enuma Elish">
+		<!-- Shock Resistance -20% -->
+		<icon>icon.s_enuma_elish_s2</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>5</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DefenceTrait">
+				<SHOCK>-20</SHOCK>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89936" toLevel="2" name="Overwhelming Force">
+		<!-- Level 1: Shock Resistance -20% -->
+		<!-- Level 2: Shock Resistance -30% -->
+		<icon>
+			<value level="1">icon.skill5076_b</value>
+			<value level="2">icon.skill5076_c</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>3</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DefenceTrait">
+				<SHOCK>-20</SHOCK>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89937" toLevel="11" name="Effective Disarm">
+		<icon>icon.skill0794</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>
+			<value level="1">-760</value>
+			<value level="2">-780</value>
+			<value level="3">-800</value>
+			<value level="4">-820</value>
+			<value level="5">-840</value>
+			<value level="6">-860</value>
+			<value level="7">-870</value>
+			<value level="8">-880</value>
+			<value level="9">-890</value>
+			<value level="10">-900</value>
+			<value level="11">-910</value>
+		</effectPoint>
+		<isDebuff>true</isDebuff>
+	</skill>
+	<skill id="89938" toLevel="1" name="Effective Disarm">
+		<!-- Shock Resistance -20% -->
+		<icon>icon.skill0794</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>5</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DefenceTrait">
+				<SHOCK>-20</SHOCK>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89939" toLevel="1" name="Overwhelming Force: Master">
+		<!-- Awakens the ultimate powers. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. Received Skill Critical Damage -100. Speed +20. <Special effect>. On using <font color="00FF00">Soul Smash</font>/ <font color="00FF00">Soul Impulse</font>, triggers <font color="FFBB00">an additional hit</font>. The following skills are enhanced to their <font color="FF8800">Force</font> versions:. <font color="00FF00">Soul Smash</font> and <font color="00FF00">Soul Impulse</font>. - Increases power. - Bonus damage to barriers +50%. <font color="00FF00">Soul Prison</font>. - Increases power. - Increases Pull Atk. Rate. - Enhances the PvP debuff. - Increases the number of targets in PvE. -->
+		<icon>icon.s_overwhelming_force_master</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>13</abnormalTime>
+		<abnormalType>OVERWHELMING_FORCE</abnormalType>
+		<effectPoint>1000</effectPoint>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>20</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89940" toLevel="60" name="Double Shot">
+		<!-- Level 1: With a 50% chance, deals 840 damage to the target. -->
+		<!-- Level 2: With a 50% chance, deals 905 damage to the target. -->
+		<!-- Level 3: With a 50% chance, deals 970 damage to the target. -->
+		<!-- Level 4: With a 50% chance, deals 1036 damage to the target. -->
+		<!-- Level 5: With a 50% chance, deals 1101 damage to the target. -->
+		<!-- Level 6: With a 50% chance, deals 1168 damage to the target. -->
+		<!-- Level 7: With a 50% chance, deals 1234 damage to the target. -->
+		<!-- Level 8: With a 50% chance, deals 1301 damage to the target. -->
+		<!-- Level 9: With a 50% chance, deals 1368 damage to the target. -->
+		<!-- Level 10: With a 50% chance, deals 1436 damage to the target. -->
+		<!-- Level 11: With a 50% chance, deals 1503 damage to the target. -->
+		<!-- Level 12: With a 50% chance, deals 1571 damage to the target. -->
+		<!-- Level 13: With a 50% chance, deals 1640 damage to the target. -->
+		<!-- Level 14: With a 50% chance, deals 1709 damage to the target. -->
+		<!-- Level 15: With a 50% chance, deals 1778 damage to the target. -->
+		<!-- Level 16: With a 50% chance, deals 1846 damage to the target. -->
+		<!-- Level 17: With a 50% chance, deals 1916 damage to the target. -->
+		<!-- Level 18: With a 50% chance, deals 1986 damage to the target. -->
+		<!-- Level 19: With a 50% chance, deals 2055 damage to the target. -->
+		<!-- Level 20: With a 50% chance, deals 2126 damage to the target. -->
+		<!-- Level 21: With a 50% chance, deals 2196 damage to the target. -->
+		<!-- Level 22: With a 50% chance, deals 2268 damage to the target. -->
+		<!-- Level 23: With a 50% chance, deals 2338 damage to the target. -->
+		<!-- Level 24: With a 50% chance, deals 2410 damage to the target. -->
+		<!-- Level 25: With a 50% chance, deals 2482 damage to the target. -->
+		<!-- Level 26: With a 50% chance, deals 2553 damage to the target. -->
+		<!-- Level 27: With a 50% chance, deals 2625 damage to the target. -->
+		<!-- Level 28: With a 50% chance, deals 2697 damage to the target. -->
+		<!-- Level 29: With a 50% chance, deals 2769 damage to the target. -->
+		<!-- Level 30: With a 50% chance, deals 2842 damage to the target. -->
+		<!-- Level 31: With a 50% chance, deals 2916 damage to the target. -->
+		<!-- Level 32: With a 50% chance, deals 2988 damage to the target. -->
+		<!-- Level 33: With a 50% chance, deals 3062 damage to the target. -->
+		<!-- Level 34: With a 50% chance, deals 3136 damage to the target. -->
+		<!-- Level 35: With a 50% chance, deals 3209 damage to the target. -->
+		<!-- Level 36: With a 50% chance, deals 3283 damage to the target. -->
+		<!-- Level 37: With a 50% chance, deals 3357 damage to the target. -->
+		<!-- Level 38: With a 50% chance, deals 3432 damage to the target. -->
+		<!-- Level 39: With a 50% chance, deals 3506 damage to the target. -->
+		<!-- Level 40: With a 50% chance, deals 3581 damage to the target. -->
+		<!-- Level 41: With a 50% chance, deals 3646 damage to the target. -->
+		<!-- Level 42: With a 50% chance, deals 3705 damage to the target. -->
+		<!-- Level 43: With a 50% chance, deals 3766 damage to the target. -->
+		<!-- Level 44: With a 50% chance, deals 3826 damage to the target. -->
+		<!-- Level 45: With a 50% chance, deals 3886 damage to the target. -->
+		<!-- Level 46: With a 50% chance, deals 3947 damage to the target. -->
+		<!-- Level 47: With a 50% chance, deals 4009 damage to the target. -->
+		<!-- Level 48: With a 50% chance, deals 4070 damage to the target. -->
+		<!-- Level 49: With a 50% chance, deals 4131 damage to the target. -->
+		<!-- Level 50: With a 50% chance, deals 4193 damage to the target. -->
+		<!-- Level 51: With a 50% chance, deals 4255 damage to the target. -->
+		<!-- Level 52: With a 50% chance, deals 4317 damage to the target. -->
+		<!-- Level 53: With a 50% chance, deals 4380 damage to the target. -->
+		<!-- Level 54: With a 50% chance, deals 4442 damage to the target. -->
+		<!-- Level 55: With a 50% chance, deals 4506 damage to the target. -->
+		<!-- Level 56: With a 50% chance, deals 4570 damage to the target. -->
+		<!-- Level 57: With a 50% chance, deals 4634 damage to the target. -->
+		<!-- Level 58: With a 50% chance, deals 4698 damage to the target. -->
+		<!-- Level 59: With a 50% chance, deals 4764 damage to the target. -->
+		<!-- Level 60: With a 50% chance, deals 4831 damage to the target. -->
+		<icon>icon.s_double_shot_new</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>
+			<value level="1">-210</value>
+			<value level="2">-215</value>
+			<value level="3">-220</value>
+			<value level="4">-225</value>
+			<value level="5">-230</value>
+			<value level="6">-235</value>
+			<value level="7">-240</value>
+			<value level="8">-245</value>
+			<value level="9">-250</value>
+			<value level="10">-255</value>
+			<value level="11">-260</value>
+			<value level="12">-265</value>
+			<value level="13">-270</value>
+			<value level="14">-275</value>
+			<value level="15">-280</value>
+			<value level="16">-285</value>
+			<value level="17">-290</value>
+			<value level="18">-295</value>
+			<value level="19">-300</value>
+			<value level="20">-305</value>
+			<value level="21">-310</value>
+			<value level="22">-315</value>
+			<value level="23">-320</value>
+			<value level="24">-325</value>
+			<value level="25">-330</value>
+			<value level="26">-335</value>
+			<value level="27">-340</value>
+			<value level="28">-345</value>
+			<value level="29">-350</value>
+			<value level="30">-355</value>
+			<value level="31">-360</value>
+			<value level="32">-365</value>
+			<value level="33">-370</value>
+			<value level="34">-375</value>
+			<value level="35">-380</value>
+			<value level="36">-385</value>
+			<value level="37">-390</value>
+			<value level="38">-400</value>
+			<value level="39">-405</value>
+			<value level="40">-410</value>
+			<value level="41">-420</value>
+			<value level="42">-425</value>
+			<value level="43">-430</value>
+			<value level="44">-435</value>
+			<value level="45">-440</value>
+			<value level="46">-440</value>
+			<value level="47">-440</value>
+			<value level="48">-440</value>
+			<value level="49">-440</value>
+			<value level="50">-440</value>
+			<value level="51">-440</value>
+			<value level="52">-440</value>
+			<value level="53">-440</value>
+			<value level="54">-440</value>
+			<value level="55">-440</value>
+			<value level="56">-440</value>
+			<value level="57">-440</value>
+			<value level="58">-440</value>
+			<value level="59">-440</value>
+			<value level="60">-440</value>
+		</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">840</value>
+					<value level="2">905</value>
+					<value level="3">970</value>
+					<value level="4">1036</value>
+					<value level="5">1101</value>
+					<value level="6">1168</value>
+					<value level="7">1234</value>
+					<value level="8">1301</value>
+					<value level="9">1368</value>
+					<value level="10">1436</value>
+					<value level="11">1503</value>
+					<value level="12">1571</value>
+					<value level="13">1640</value>
+					<value level="14">1709</value>
+					<value level="15">1778</value>
+					<value level="16">1846</value>
+					<value level="17">1916</value>
+					<value level="18">1986</value>
+					<value level="19">2055</value>
+					<value level="20">2126</value>
+					<value level="21">2196</value>
+					<value level="22">2268</value>
+					<value level="23">2338</value>
+					<value level="24">2410</value>
+					<value level="25">2482</value>
+					<value level="26">2553</value>
+					<value level="27">2625</value>
+					<value level="28">2697</value>
+					<value level="29">2769</value>
+					<value level="30">2842</value>
+					<value level="31">2916</value>
+					<value level="32">2988</value>
+					<value level="33">3062</value>
+					<value level="34">3136</value>
+					<value level="35">3209</value>
+					<value level="36">3283</value>
+					<value level="37">3357</value>
+					<value level="38">3432</value>
+					<value level="39">3506</value>
+					<value level="40">3581</value>
+					<value level="41">3646</value>
+					<value level="42">3705</value>
+					<value level="43">3766</value>
+					<value level="44">3826</value>
+					<value level="45">3886</value>
+					<value level="46">3947</value>
+					<value level="47">4009</value>
+					<value level="48">4070</value>
+					<value level="49">4131</value>
+					<value level="50">4193</value>
+					<value level="51">4255</value>
+					<value level="52">4317</value>
+					<value level="53">4380</value>
+					<value level="54">4442</value>
+					<value level="55">4506</value>
+					<value level="56">4570</value>
+					<value level="57">4634</value>
+					<value level="58">4698</value>
+					<value level="59">4764</value>
+					<value level="60">4831</value>
+				</power>
+				<pDefMod>1.0</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89941" toLevel="60" name="Transcendent Double Shot">
+		<!-- Level 1: Shoots 2 arrows one by one. Attacks the target twice. Power 840. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 2: Shoots 2 arrows one by one. Attacks the target twice. Power 905. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 3: Shoots 2 arrows one by one. Attacks the target twice. Power 970. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 4: Shoots 2 arrows one by one. Attacks the target twice. Power 1036. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 5: Shoots 2 arrows one by one. Attacks the target twice. Power 1101. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 6: Shoots 2 arrows one by one. Attacks the target twice. Power 1168. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 7: Shoots 2 arrows one by one. Attacks the target twice. Power 1234. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 8: Shoots 2 arrows one by one. Attacks the target twice. Power 1301. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 9: Shoots 2 arrows one by one. Attacks the target twice. Power 1368. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 10: Shoots 2 arrows one by one. Attacks the target twice. Power 1436. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 11: Shoots 2 arrows one by one. Attacks the target twice. Power 1503. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 12: Shoots 2 arrows one by one. Attacks the target twice. Power 1571. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 13: Shoots 2 arrows one by one. Attacks the target twice. Power 1640. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 14: Shoots 2 arrows one by one. Attacks the target twice. Power 1709. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 15: Shoots 2 arrows one by one. Attacks the target twice. Power 1778. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 16: Shoots 2 arrows one by one. Attacks the target twice. Power 1846. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 17: Shoots 2 arrows one by one. Attacks the target twice. Power 1916. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 18: Shoots 2 arrows one by one. Attacks the target twice. Power 1986. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 19: Shoots 2 arrows one by one. Attacks the target twice. Power 2055. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 20: Shoots 2 arrows one by one. Attacks the target twice. Power 2126. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 21: Shoots 2 arrows one by one. Attacks the target twice. Power 2196. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 22: Shoots 2 arrows one by one. Attacks the target twice. Power 2268. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 23: Shoots 2 arrows one by one. Attacks the target twice. Power 2338. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 24: Shoots 2 arrows one by one. Attacks the target twice. Power 2410. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 25: Shoots 2 arrows one by one. Attacks the target twice. Power 2482. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 26: Shoots 2 arrows one by one. Attacks the target twice. Power 2553. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 27: Shoots 2 arrows one by one. Attacks the target twice. Power 2625. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 28: Shoots 2 arrows one by one. Attacks the target twice. Power 2697. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 29: Shoots 2 arrows one by one. Attacks the target twice. Power 2769. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 30: Shoots 2 arrows one by one. Attacks the target twice. Power 2842. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 31: Shoots 2 arrows one by one. Attacks the target twice. Power 2916. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 32: Shoots 2 arrows one by one. Attacks the target twice. Power 2988. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 33: Shoots 2 arrows one by one. Attacks the target twice. Power 3062. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 34: Shoots 2 arrows one by one. Attacks the target twice. Power 3136. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 35: Shoots 2 arrows one by one. Attacks the target twice. Power 3209. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 36: Shoots 2 arrows one by one. Attacks the target twice. Power 3283. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 37: Shoots 2 arrows one by one. Attacks the target twice. Power 3357. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 38: Shoots 2 arrows one by one. Attacks the target twice. Power 3432. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 39: Shoots 2 arrows one by one. Attacks the target twice. Power 3506. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 40: Shoots 2 arrows one by one. Attacks the target twice. Power 3581. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 41: Shoots 2 arrows one by one. Attacks the target twice. Power 3646. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 42: Shoots 2 arrows one by one. Attacks the target twice. Power 3705. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 43: Shoots 2 arrows one by one. Attacks the target twice. Power 3766. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 44: Shoots 2 arrows one by one. Attacks the target twice. Power 3826. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 45: Shoots 2 arrows one by one. Attacks the target twice. Power 3886. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 46: Shoots 2 arrows one by one. Attacks the target twice. Power 3947. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 47: Shoots 2 arrows one by one. Attacks the target twice. Power 4009. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 48: Shoots 2 arrows one by one. Attacks the target twice. Power 4070. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 49: Shoots 2 arrows one by one. Attacks the target twice. Power 4131. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 50: Shoots 2 arrows one by one. Attacks the target twice. Power 4193. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 51: Shoots 2 arrows one by one. Attacks the target twice. Power 4255. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 52: Shoots 2 arrows one by one. Attacks the target twice. Power 4317. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 53: Shoots 2 arrows one by one. Attacks the target twice. Power 4380. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 54: Shoots 2 arrows one by one. Attacks the target twice. Power 4442. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 55: Shoots 2 arrows one by one. Attacks the target twice. Power 4506. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 56: Shoots 2 arrows one by one. Attacks the target twice. Power 4570. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 57: Shoots 2 arrows one by one. Attacks the target twice. Power 4634. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 58: Shoots 2 arrows one by one. Attacks the target twice. Power 4698. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 59: Shoots 2 arrows one by one. Attacks the target twice. Power 4764. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 60: Shoots 2 arrows one by one. Attacks the target twice. Power 4831. The skill can only be used in transcendent instance zones. -->
+		<icon>icon.s_double_shot_new</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-210</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>840</power>
+				<pDefMod>1.0</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89942" toLevel="1" name="Arrow Focus">
+		<icon>icon.s_focus_arrow</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-100</effectPoint>
+	</skill>
+	<skill id="89943" toLevel="1" name="Hamstring Shot">
+		<!-- Inflicts Hold. -->
+		<icon>icon.skill0354</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>3</abnormalTime>
+		<castRange>700</castRange>
+		<effectPoint>-405</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="BlockMove" />
+		</effects>
+	</skill>
+	<skill id="89944" toLevel="1" name="Binding Shot">
+		<!-- Inflicts Hold. -->
+		<icon>icon.s_binding_shot</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>3</abnormalTime>
+		<castRange>700</castRange>
+		<effectPoint>-820</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="BlockMove" />
+		</effects>
+	</skill>
+	<skill id="89970" toLevel="1" name="Dexterous Body: Archer">
+		<!-- When using a bow, P. Atk. +10%. P. Def. +100. M. Def. +100. Received Skill Critical Rate -5%. Received Skill Critical Damage -5%. PvE damage bonus +10%. Grants bonus effects based on DEX. <<font color="FFFFFF">DEX</font> 55-64>. - P. Atk. +3%. - PvE damage bonus +5%. <<font color="FFFFFF">DEX</font> 65-74>. - P. Atk. +6%. - PvE damage bonus +10%. <<font color="FFFFFF">DEX</font> 75+>. - P. Atk. +10%. - PvE damage bonus +15% -->
+		<!-- Level 1 - SubLevel 1001: When using a bow, P. Atk. <font color="C270F6">+13%</font>. P. Def. <font color="C270F6">+300</font>. M. Def. <font color="C270F6">+300</font>. Received Skill Critical Rate <font color="C270F6">-6%</font>. Received Skill Critical Damage <font color="C270F6">-6%</font>. PvE damage bonus +10%. Grants bonus effects based on DEX. <<font color="FFFFFF">DEX</font> 55-64>. - P. Atk. +3%. - PvE damage bonus +5%. <<font color="FFFFFF">DEX</font> 65-74>. - P. Atk. +6%. - PvE damage bonus +10%. <<font color="FFFFFF">DEX</font> 75+>. - P. Atk. +10%. - PvE damage bonus +15%. <font color="C270F6"><Enchant effect>. Increases P. Atk., when using a bow. Increases P. Def. Increases M. Def. Decreases received Skill Critical Rate. Decreases received Skill Critical Damage.</font> -->
+		<!-- Level 1 - SubLevel 1002: When using a bow, P. Atk. <font color="C270F6">+16%</font>. P. Def. <font color="C270F6">+600</font>. M. Def. <font color="C270F6">+600</font>. Received Skill Critical Rate <font color="C270F6">-7%</font>. Received Skill Critical Damage <font color="C270F6">-7%</font>. PvE damage bonus +10%. Grants bonus effects based on DEX. <<font color="FFFFFF">DEX</font> 55-64>. - P. Atk. +3%. - PvE damage bonus +5%. <<font color="FFFFFF">DEX</font> 65-74>. - P. Atk. +6%. - PvE damage bonus +10%. <<font color="FFFFFF">DEX</font> 75+>. - P. Atk. +10%. - PvE damage bonus +15%. <font color="C270F6"><Enchant effect>. Increases P. Atk., when using a bow. Increases P. Def. Increases M. Def. Decreases received Skill Critical Rate. Decreases received Skill Critical Damage.</font> -->
+		<!-- Level 1 - SubLevel 1003: When using a bow, P. Atk. <font color="C270F6">+20%</font>. P. Def. <font color="C270F6">+1000</font>. M. Def. <font color="C270F6">+1000</font>. Received Skill Critical Rate <font color="C270F6">-10%</font>. Received Skill Critical Damage <font color="C270F6">-10%</font>. PvE damage bonus +10%. Grants bonus effects based on DEX. <<font color="FFFFFF">DEX</font> 55-64>. - P. Atk. +3%. - PvE damage bonus +5%. <<font color="FFFFFF">DEX</font> 65-74>. - P. Atk. +6%. - PvE damage bonus +10%. <<font color="FFFFFF">DEX</font> 75+>. - P. Atk. +10%. - PvE damage bonus +15%. <font color="C270F6"><Enchant effect>. Increases P. Atk., when using a bow. Increases P. Def. Increases M. Def. Decreases received Skill Critical Rate. Decreases received Skill Critical Damage.</font> -->
+		<icon>icon.s_agile</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">13</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">16</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">20</value>
+				</amount>
+				<mode>PER</mode>
+				<weaponType>
+					<item>BOW</item>
+				</weaponType>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">100</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">300</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">600</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">100</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">300</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">600</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">6</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>
+					<value level="1">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">6</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">6</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>
+					<value level="1">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">6</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">7</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89971" toLevel="1" name="Dexterous Body: Archer Lv. 1">
+		<!-- <DEX 55-64>. - P. Atk. +3%. - PvE damage bonus +5% -->
+		<icon>icon.s_agile</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89972" toLevel="1" name="Dexterous Body: Archer Lv. 2">
+		<!-- <DEX 65-74>. - P. Atk. +6%. - PvE damage bonus +10% -->
+		<icon>icon.s_agile</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>6</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89973" toLevel="1" name="Dexterous Body: Archer Lv. 3">
+		<!-- <DEX 75+>. - P. Atk. +10%. - PvE damage bonus +15% -->
+		<icon>icon.s_agile</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89974" toLevel="1" name="Lethal Shot: Legendary Archer">
+		<icon>icon.s_tripple_lethal_shot_hu</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89975" toLevel="2" name="True Aim">
+		<!-- Level 1: Max HP +1000. When using a bow, P. Atk. +20%. P. Skill Power +1%. PvE damage bonus +5%. Pull Atk. Rate +5%. Hold Atk. Rate +5%. Applies <font color="FFBB00">Bow Vulnerability</font> on the target on attack. <font color="FFBB00">Bow Vulnerability</font>. The target's Bow Resistance -36%. Duration: 10 sec. Trigger cooldown: 10 sec. <font color="FFFFFF"><Skill upgrade></font>. Lethal Shot → Lethal Shot: Reinforce. Increases number of attacks. -->
+		<!-- Level 2: Max HP +2000. When using a bow, P. Atk. +20%. P. Skill Power +2%. PvE damage bonus +15%. Pull Atk. Rate +10%. Hold Atk. Rate +20%. Applies <font color="FFBB00">Bow Vulnerability</font> on the target on attack. <font color="FFBB00">Bow Vulnerability</font>. The target's Bow Resistance -40%. Duration: 10 sec. Trigger cooldown: 10 sec. <font color="FFFFFF"><Skill upgrade></font>. Lethal Shot → Lethal Shot: Reinforce. Increases number of attacks. -->
+		<icon>icon.s_true_target</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">67</value>
+			<value level="2">70</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">2000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait">
+				<PULL>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</PULL>
+				<HOLD>
+					<value level="1">5</value>
+					<value level="2">20</value>
+				</HOLD>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89976" toLevel="2" name="True Aim">
+		<!-- Level 1: Max HP +1000. When using a bow, P. Atk. +20%. P. Skill Power +1%. PvE damage bonus +5%. Pull Atk. Rate +5%. Hold Atk. Rate +5%. Applies <font color="FFBB00">Bow Vulnerability</font> on the target on attack. <font color="FFBB00">Bow Vulnerability</font>. The target's Bow Resistance -36%. Duration: 10 sec. Trigger cooldown: 10 sec. <font color="FFFFFF"><Skill upgrade></font>. Lethal Shot → Lethal Shot: Reinforce. Increases number of attacks. -->
+		<!-- Level 2: Max HP +2000. When using a bow, P. Atk. +20%. P. Skill Power +2%. PvE damage bonus +15%. Pull Atk. Rate +10%. Hold Atk. Rate +20%. Applies <font color="FFBB00">Bow Vulnerability</font> on the target on attack. <font color="FFBB00">Bow Vulnerability</font>. The target's Bow Resistance -40%. Duration: 10 sec. Trigger cooldown: 10 sec. <font color="FFFFFF"><Skill upgrade></font>. Lethal Shot → Lethal Shot: Reinforce. Increases number of attacks. -->
+		<icon>icon.s_true_target</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1500</hitTime>
+		<mpConsume>
+			<value level="1">67</value>
+			<value level="2">70</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">1000</value>
+					<value level="2">2000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait">
+				<PULL>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</PULL>
+				<HOLD>
+					<value level="1">5</value>
+					<value level="2">20</value>
+				</HOLD>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89977" toLevel="1" name="Lethal Shot: Legendary Archer">
+		<icon>icon.s_tripple_lethal_shot_hu</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1200</effectPoint>
+	</skill>
+	<skill id="89978" toLevel="1" name="Lethal Shot: Legendary Archer">
+		<icon>icon.s_tripple_lethal_shot_el</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89979" toLevel="1" name="Lethal Shot: Legendary Archer">
+		<icon>icon.s_tripple_lethal_shot_el</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1200</effectPoint>
+	</skill>
+	<skill id="89980" toLevel="1" name="Lethal Shot: Legendary Archer">
+		<icon>icon.s_tripple_lethal_shot_da</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89981" toLevel="1" name="Lethal Shot: Legendary Archer">
+		<icon>icon.s_tripple_lethal_shot_da</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-1200</effectPoint>
+	</skill>
+	<skill id="89982" toLevel="10" name="Spiral Piercing">
+		<!-- Inflicts Hold. -->
+		<icon>icon.s_archer_sprial_piercing</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>3</abnormalTime>
+		<castRange>700</castRange>
+		<effectPoint>
+			<value level="1">-800</value>
+			<value level="2">-820</value>
+			<value level="3">-850</value>
+			<value level="4">-880</value>
+			<value level="5">-900</value>
+			<value level="6">-910</value>
+			<value level="7">-920</value>
+			<value level="8">-930</value>
+			<value level="9">-940</value>
+			<value level="10">-950</value>
+		</effectPoint>
+		<isDebuff>true</isDebuff>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="BlockMove" />
+		</effects>
+	</skill>
+	<skill id="89983" toLevel="10" name="Gust Piercing">
+		<!-- Level 1: Attacks the target <font color="FF8000">twice</font>. Power 4824. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 2: Attacks the target <font color="FF8000">twice</font>. Power 5111. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 3: Attacks the target <font color="FF8000">twice</font>. Power 5402. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 4: Attacks the target <font color="FF8000">twice</font>. Power 5699. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 5: Attacks the target <font color="FF8000">twice</font>. Power 7128. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 6: Attacks the target <font color="FF8000">twice</font>. Power 5847. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 7: Attacks the target <font color="FF8000">twice</font>. Power 6008. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 8: Attacks the target <font color="FF8000">twice</font>. Power 6173. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 9: Attacks the target <font color="FF8000">twice</font>. Power 6519. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<!-- Level 10: Attacks the target <font color="FF8000">twice</font>. Power 6865. Ignores 10% of the target's defense. The skill affects a single target due to the Target Lock effect. -->
+		<icon>icon.s_gust_shot_lock_on</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<castRange>700</castRange>
+		<effectPoint>-440</effectPoint>
+		<hitTime>2500</hitTime>
+		<mpConsume>
+			<value level="1">98</value>
+			<value level="2">101</value>
+			<value level="3">104</value>
+			<value level="4">105</value>
+			<value level="5">106</value>
+			<value level="6">107</value>
+			<value level="7">108</value>
+			<value level="8">109</value>
+			<value level="9">110</value>
+			<value level="10">111</value>
+		</mpConsume>
+		<reuseDelay>3000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">4824</value>
+					<value level="2">5111</value>
+					<value level="3">5402</value>
+					<value level="4">5699</value>
+					<value level="5">7128</value>
+					<value level="6">5847</value>
+					<value level="7">6008</value>
+					<value level="8">6173</value>
+					<value level="9">6519</value>
+					<value level="10">6865</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89984" toLevel="1" name="Moonlight Arrow">
+		<icon>icon.s_fullmoon_arrow</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<effectPoint>-100</effectPoint>
+	</skill>
+	<skill id="89985" toLevel="1" name="Dexterous Body: Archer">
+		<icon>icon.s_agile</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isMagic>5</isMagic>
+	</skill>
+</list>

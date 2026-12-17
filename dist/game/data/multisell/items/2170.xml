@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Baium's Cards -->
+	<item>
+		<ingredient id="105971" count="1" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<production id="105693" count="2" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="1" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="300" /> <!-- Giran Seal -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="2" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="250" /> <!-- Giran Seal -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="3" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="200" /> <!-- Giran Seal -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="4" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="150" /> <!-- Giran Seal -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="5" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="100" /> <!-- Giran Seal -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="6" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="50" /> <!-- Giran Seal -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="7" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<ingredient id="92314" count="25" /> <!-- Giran Seal -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105971" count="8" /> <!-- Baium Card (Time-limited) - Sealed -->
+		<production id="104738" count="3" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+</list>

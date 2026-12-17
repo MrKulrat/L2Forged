@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="62200" toLevel="1" name="Test - P. Skill Critical Damage PvE diff">
+		<!-- P. Skill Critical Damage PvE diff +5 -->
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62201" toLevel="1" name="Test - P. Skill Critical Damage PvE per">
+		<!-- P. Skill Critical Damage PvE per +5% -->
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62202" toLevel="1" name="Test - Received P. Skill Critical Damage PvE diff">
+		<!-- Received P. Skill Critical Damage PvE diff -5 -->
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62203" toLevel="1" name="Test - Received P. Skill Critical Damage PvE per">
+		<!-- Received P. Skill Critical Damage PvE per -5% -->
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62204" toLevel="1" name="Test - P. Skill Critical Damage PvP diff">
+		<!-- P. Skill Critical Damage PvP diff +5 -->
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62205" toLevel="1" name="Test - P. Skill Critical Damage PvP per">
+		<!-- P. Skill Critical Damage PvP per +5% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pvpEffects>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</pvpEffects>
+	</skill>
+	<skill id="62206" toLevel="1" name="Test - Received P. Skill Critical Damage PvP diff">
+		<!-- Received P. Skill Critical Damage PvP diff -5% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pvpEffects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</pvpEffects>
+	</skill>
+	<skill id="62207" toLevel="1" name="Test - Received P. Skill Critical Damage PvP per">
+		<!-- Received P. Skill Critical Damage PvP per -5% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pvpEffects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</pvpEffects>
+	</skill>
+	<skill id="62208" toLevel="1" name="Test - M. Skill Critical Damage PvE diff">
+		<!-- M. Skill Critical Damage PvE diff +5 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pveEffects>
+			<effect name="MagicCriticalDamage">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</pveEffects>
+	</skill>
+	<skill id="62209" toLevel="1" name="Test - M. Skill Critical Damage PvE per">
+		<!-- M. Skill Critical Damage PvE per +5% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pveEffects>
+			<effect name="MagicCriticalDamage">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</pveEffects>
+	</skill>
+	<skill id="62210" toLevel="1" name="Test - Received M. Skill Critical Damage PvE diff">
+		<!-- Received M. Skill Critical Damage PvE diff -5 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pveEffects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</pveEffects>
+	</skill>
+	<skill id="62211" toLevel="1" name="Test - Received M. Skill Critical Damage PvE per">
+		<!-- Received M. Skill Critical Damage PvE per -5% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pveEffects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</pveEffects>
+	</skill>
+	<skill id="62212" toLevel="1" name="Test - M. Skill Critical Damage PvP diff">
+		<!-- M. Skill Critical Damage PvP diff +5 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pvpEffects>
+			<effect name="MagicCriticalDamage">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</pvpEffects>
+	</skill>
+	<skill id="62213" toLevel="1" name="Test - M. Skill Critical Damage PvP per">
+		<!-- M. Skill Critical Damage PvP per +5% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pvpEffects>
+			<effect name="MagicCriticalDamage">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</pvpEffects>
+	</skill>
+	<skill id="62214" toLevel="1" name="Test - Received M. Skill Critical Damage PvP diff">
+		<!-- Received M. Skill Critical Damage PvP diff -5 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pvpEffects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</pvpEffects>
+	</skill>
+	<skill id="62215" toLevel="1" name="Test - Received M. Skill Critical Damage PvP per">
+		<!-- Received M. Skill Critical Damage PvP per -5% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<pvpEffects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</pvpEffects>
+	</skill>
+	<skill id="62216" toLevel="1" name="Backstab - Test">
+		<!-- <<font color="FF8000">Gap-closing skill</font>>. Rushes to the target and attacks them. Strikes at a vital point ignoring the target's CP. Power 2490. Critical. -->
+		<icon>icon.skill0030</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1</abnormalTime>
+		<castRange>300</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-400</effectPoint>
+		<effectRange>400</effectRange>
+		<hitTime>1000</hitTime>
+		<mpConsume>35</mpConsume>
+		<nextAction>ATTACK</nextAction>
+		<reuseDelay>5000</reuseDelay>
+		<effects>
+			<effect name="Backstab">
+				<power>2490</power>
+				<!-- Unconfirmed: the handler requires chanceBoost and the client states none, so this takes the value the datapack uses on skill 30 Backstab. -->
+				<chanceBoost>400</chanceBoost>
+				<overHit>true</overHit>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="62217" toLevel="1" name="Test - WP Reduction Debuff 1">
+		<!-- WP Recovery -2300 -->
+		<icon>icon.s_rose_vine</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>-950</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="62218" toLevel="1" name="Test - WP Reduction Debuff 2">
+		<!-- WP Recovery -50% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>1200</abnormalTime>
+		<effectPoint>-950</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="62219" toLevel="1" name="(Test) Vampiric Effect Block">
+		<!-- Blocks the Vampiric Rage effect. -->
+		<icon>icon.skill1447</icon>
+		<operateType>A1</operateType>
+		<isMagic>5</isMagic>
+	</skill>
+	<skill id="62220" toLevel="1" name="Test - Multiattack Skill's Received Damage Decrease 1">
+		<!-- Received damage from P. multiattack skills -73%. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62221" toLevel="1" name="Test - Multiattack Skill's Received Damage Decrease 2">
+		<!-- Received damage from P. multiattack skills -40%. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62222" toLevel="1" name="Test - Multiattack Skill's Received Damage Decrease 3">
+		<!-- Received damage from P. multiattack skills -45%. Received damage from M. multiattack skills -21%. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62223" toLevel="1" name="Test - Received Attack Number Limit 1">
+		<!-- With an 80% chance, decreases the number of hits from P. skills to 1. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62224" toLevel="1" name="Test - Received Attack Number Limit 2">
+		<!-- With an 80% chance, decreases the number of hits from M. skills to 1. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62225" toLevel="1" name="Test - Received Attack Number Limit 3">
+		<!-- With a 100% chance, decreases the number of hits from P./ M. skills to 1. With a 100% chance, decreases the number of hits from basic attacks to 1. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62226" toLevel="1" name="Test - Received Attack Number Limit 4">
+		<!-- With a 100% chance, decreases the number of hits from P./ M. skills to 2. With a 70% chance, decreases the number of hits from basic attacks to 1. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62227" toLevel="1" name="Test - Distance-based Damage Decrease 1">
+		<!-- < 150: Damage -50%. 151-300: Damage -50%. 301-500: Damage -50%. 501-700: Damage -30%. 701-1000: Damage -25% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62228" toLevel="1" name="Test - Distance-based Damage Decrease 2">
+		<!-- < 150: Damage -70%. 151-300: Damage -70%. 301-800: Damage -70%, 801-1500: Damage -70% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62229" toLevel="1" name="Test - Distance-based Skill Evasion 1">
+		<!-- < 150: Evasion 50%. 151-300: Evasion 50%. 301-500: Evasion 50%. 501-700: Evasion 30%. 701-1000: Evasion 25% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62230" toLevel="1" name="Test - Distance-based Skill Evasion 2">
+		<!-- < 150: Evasion 70%. 151-300: Evasion 70%. 301-800: Evasion 70%, 801-1500: Evasion 70% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62231" toLevel="1" name="Test - Transferred Damage Decrease 1">
+		<!-- Transferred damage -30% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62232" toLevel="1" name="Test - Transferred Damage Decrease 2">
+		<!-- Transferred damage -50 diff -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62233" toLevel="1" name="Test - Transfer and Transferred Damage Decrease Skill 1">
+		<!-- Transfers 50% of allies' received damage to the caster. Transferred damage -50%. Transferred damage -500 diff -->
+		<icon>icon.skill0528</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+		<reuseDelay>500</reuseDelay>
+	</skill>
+	<skill id="62234" toLevel="1" name="Test - Damage Transfer Test Skill">
+		<!-- Transfers 90% of allies' received damage to the caster. -->
+		<icon>icon.skill0528</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+		<reuseDelay>500</reuseDelay>
+	</skill>
+	<skill id="62235" toLevel="1" name="Test - Transfer and Transferred Damage Decrease Skill 2">
+		<!-- Transfers 50% of allies' received damage to the caster. Transferred damage -20% -->
+		<icon>icon.skill0528</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+		<reuseDelay>500</reuseDelay>
+	</skill>
+	<skill id="62236" toLevel="1" name="Test - Transfer and Transferred Damage Decrease Skill 3">
+		<!-- Transfers 50% of allies' received damage to the caster. Transferred damage -20% -->
+		<icon>icon.skill0528</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+		<reuseDelay>500</reuseDelay>
+	</skill>
+	<skill id="62237" toLevel="1" name="Test - Debuff/ Anomaly Duration Increase 1">
+		<!-- Debuff/ Anomaly Resistance duration +100% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isDebuff>true</isDebuff>
+	</skill>
+	<skill id="62238" toLevel="1" name="Test - Debuff/ Anomaly Duration Increase 2">
+		<!-- Debuff/ Anomaly Resistance duration +50% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isDebuff>true</isDebuff>
+	</skill>
+	<skill id="62239" toLevel="1" name="Test - Debuff/ Anomaly Duration Increase 3">
+		<!-- Debuff/ Anomaly Resistance duration +20 diff -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isDebuff>true</isDebuff>
+	</skill>
+	<skill id="62240" toLevel="1" name="Test - Debuff/ Anomaly Duration Decrease 1">
+		<!-- Debuff/ Anomaly Resistance duration -75%. Though such an effect already exists, its test copy has been introduced. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62241" toLevel="1" name="Test - Debuff/ Anomaly Duration Decrease 2">
+		<!-- Debuff/ Anomaly Resistance duration -5 diff. Though such an effect already exists, its test copy has been introduced. -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62242" toLevel="1" name="Test - Distance-based Skill Evasion 3">
+		<!-- < 150: Evasion 90%. 151-300: Evasion 90%. 301-800: Evasion 90%, 801-1500: Evasion 90% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62243" toLevel="1" name="Test - Debuff/ Anomaly Duration Increase 4">
+		<!-- Debuff/ Anomaly Resistance duration +5 diff -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62244" toLevel="24" name="Test - i_p_mix_attack;0;1000;0;0;0">
+		<!-- 30 -->
+		<icon>icon.skill0190</icon>
+		<operateType>A1</operateType>
+		<castRange>40</castRange>
+		<effectPoint>-200</effectPoint>
+		<hitTime>1000</hitTime>
+	</skill>
+	<skill id="62245" toLevel="1" name="Test - Jump Rush">
+		<icon>icon.s_assassin_front_dash</icon>
+		<operateType>A1</operateType>
+		<castRange>600</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-500</effectPoint>
+		<hitTime>500</hitTime>
+	</skill>
+	<skill id="62246" toLevel="1" name="Test - Rushing Retreat">
+		<icon>icon.s_assassin_back_dash</icon>
+		<operateType>A1</operateType>
+		<castRange>300</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-500</effectPoint>
+		<hitTime>100</hitTime>
+		<reuseDelay>3000</reuseDelay>
+	</skill>
+	<skill id="62247" toLevel="1" name="Test - Rushing Retreat 2">
+		<icon>icon.skill10015</icon>
+		<operateType>A1</operateType>
+		<castRange>300</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-500</effectPoint>
+		<hitTime>100</hitTime>
+		<isDebuff>true</isDebuff>
+		<mpConsume>89</mpConsume>
+	</skill>
+	<skill id="62248" toLevel="1" name="Test - Collecting">
+		<icon>icon.s_spiral_shot</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-1600</effectPoint>
+		<hitTime>3000</hitTime>
+		<isDebuff>true</isDebuff>
+		<mpConsume>224</mpConsume>
+	</skill>
+	<skill id="62249" toLevel="1" name="Test - Collecting 2">
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-200</effectPoint>
+		<mpConsume>27</mpConsume>
+	</skill>
+	<skill id="62250" toLevel="1" name="Test - Casting Spd. Change Requirement Check 1">
+		<!-- Casting Spd. 2001+, P. Atk. +5000 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>5</isMagic>
+	</skill>
+	<skill id="62251" toLevel="1" name="Test - Casting Spd. Change Requirement Check 2">
+		<!-- Casting Spd. < 2001, P. Def. +5000 -->
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<isMagic>5</isMagic>
+	</skill>
+	<skill id="62252" toLevel="1" name="Ogre's Essence - Test">
+		<!-- <font color="FF0000">Note!</font>. Upon activation, decreases MP Recovery Rate. Received damage -10%. P. Atk. -30% -->
+		<icon>icon.totem_spirit_ogre</icon>
+		<operateType>A1</operateType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="62253" toLevel="1" name="Test - Sound Request Skill">
+		<!-- visual_id: 15071 -->
+		<!-- Level 1 - SubLevel 1001: visual_id: 47932 -->
+		<!-- Level 1 - SubLevel 1002: visual_id: 1011 -->
+		<!-- Level 1 - SubLevel 1003: visual_id: 1018 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="62254" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -3000 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62255" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -2000 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62256" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -1000 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62257" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 0 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62258" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 1000 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62259" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 2000 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62260" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 3000 -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62261" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -100% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62262" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -90% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62263" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -80% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62264" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -70% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62265" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -60% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62266" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -50% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62267" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -40% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62268" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -30% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62269" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -20% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62270" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater -10% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62271" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 0% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62272" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 10% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62273" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 20% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62274" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 30% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62275" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 40% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62276" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 50% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62277" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 60% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62278" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 70% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62279" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 80% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62280" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 90% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62281" toLevel="1" name="Test Skill: Speed Underwater">
+		<!-- Speed underwater 100% -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<isMagic>4</isMagic>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62282" toLevel="1" name="Healing Power -500">
+		<!-- Healing Power -500 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62283" toLevel="1" name="Healing Power -3000">
+		<!-- Healing Power -3000 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62284" toLevel="1" name="Healing Power -7500">
+		<!-- Healing Power -7500 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62285" toLevel="1" name="Healing Power -1,000,000">
+		<!-- Healing Power -1,000,000 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62286" toLevel="1" name="New Unseen Skill">
+		<!-- Attacks the target 10 times. Power 1000% of P. Atk. -->
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<castRange>400</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-100</effectPoint>
+		<hitTime>10000</hitTime>
+		<mpConsume>10000</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="62287" toLevel="1" name="New Unseen Skill">
+		<!-- Attacks the target 10 times. Power 1000% of P. Atk. -->
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<castRange>400</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-100</effectPoint>
+		<hitTime>10000</hitTime>
+		<mpConsume>10000</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="62288" toLevel="1" name="New Unseen Skill">
+		<!-- Attacks the target 10 times. Power 1000% of P. Atk. -->
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<castRange>400</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-100</effectPoint>
+		<hitTime>10000</hitTime>
+		<mpConsume>10000</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="62289" toLevel="1" name="New Unseen Skill">
+		<!-- Attacks the target 10 times. Power 1000% of P. Atk. -->
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<castRange>400</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-100</effectPoint>
+		<hitTime>10000</hitTime>
+		<mpConsume>10000</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="62290" toLevel="1" name="New Unseen Skill">
+		<!-- Attacks the target 10 times. Power 1000% of P. Atk. -->
+		<icon>icon.skill0003</icon>
+		<operateType>A1</operateType>
+		<castRange>400</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-100</effectPoint>
+		<hitTime>10000</hitTime>
+		<mpConsume>10000</mpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="62291" toLevel="1" name="Healing Power -1500">
+		<!-- Healing Power -1500 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62292" toLevel="1" name="Healing Power -4500">
+		<!-- Healing Power -4500 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62293" toLevel="1" name="Healing Power -5500">
+		<!-- Healing Power -5500 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62294" toLevel="1" name="Healing Power -6500">
+		<!-- Healing Power -6500 -->
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>1000</hitTime>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62295" toLevel="1" name="Dark Side - Test replace">
+		<!-- abtype: eclipse -->
+		<icon>icon.s_eclipse</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>2000</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62296" toLevel="1" name="Dark Side: Master - Test replace">
+		<!-- abtype: eclipse_master -->
+		<icon>icon.s_eclipse_master</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hitTime>2000</hitTime>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="62297" toLevel="1" name="Eventide: Master - Test replace">
+		<!-- 62295 → 62296 replcae -->
+		<icon>icon.s_twilight</icon>
+		<operateType>A2</operateType>
+	</skill>
+	<skill id="62298" toLevel="1" name="activate rate -1 Resistance - Debuff - Test 1">
+		<!-- activate rate -1. abnormal_type bm_contents_buff7 -->
+		<icon>icon.s_eclipse</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-22860</effectPoint>
+		<isDebuff>true</isDebuff>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+	<skill id="62299" toLevel="1" name="activate rate -1 Resistance - Debuff - Test 2">
+		<!-- activate rate -1. abnormal_type bm_contents_buff8 -->
+		<icon>icon.totem_spirit_ogre</icon>
+		<operateType>A1</operateType>
+		<effectPoint>-22860</effectPoint>
+		<isDebuff>true</isDebuff>
+		<reuseDelay>1000</reuseDelay>
+	</skill>
+</list>

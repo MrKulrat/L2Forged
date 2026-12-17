@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Special Crystals - Skill -->
+	<item>
+		<ingredient id="105708" count="10" /> <!-- Special Crystal - Skill - Sealed -->
+		<production id="105280" count="1" /> <!-- Superior Spellbook - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105708" count="40" /> <!-- Special Crystal - Skill - Sealed -->
+		<production id="105284" count="1" /> <!-- Rare Spellbook - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105708" count="1500" /> <!-- Special Crystal - Skill - Sealed -->
+		<production id="97178" count="1" /> <!-- Heroic Spellbook Coupon - Sealed -->
+	</item>
+</list>

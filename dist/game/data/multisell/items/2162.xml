@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Heroic Kelbim Dolls -->
+	<item>
+		<ingredient id="105910" count="12" /> <!-- Ticket of Limit: Heroic Doll Summon Coupon - Kelbim (Time-limited) - Sealed -->
+		<production id="100937" count="1" /> <!-- Heroic Doll Summon Coupon - Kelbim - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105910" count="1" /> <!-- Ticket of Limit: Heroic Doll Summon Coupon - Kelbim (Time-limited) - Sealed -->
+		<production id="105673" count="1" /> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) - Sealed -->
+	</item>
+</list>

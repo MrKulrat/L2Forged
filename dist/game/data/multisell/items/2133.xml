@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Golden Tickets -->
+	<item>
+		<ingredient id="105784" count="200" /> <!-- Golden Ticket (Time-limited) -->
+		<production id="98039" count="1" /> <!-- Transcendent Upgrade Stone -->
+	</item>
+	<item>
+		<ingredient id="105784" count="200" /> <!-- Golden Ticket (Time-limited) -->
+		<production id="94386" count="1" /> <!-- Improved Scroll: Enchant Rare Accessories - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105784" count="150" /> <!-- Golden Ticket (Time-limited) -->
+		<production id="94384" count="1" /> <!-- Scroll: Enchant Rare Accessories - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105784" count="40" /> <!-- Golden Ticket (Time-limited) -->
+		<production id="103891" count="1" /> <!-- Enchant Scroll - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105784" count="40" /> <!-- Golden Ticket (Time-limited) -->
+		<production id="97449" count="1" /> <!-- Scroll: Enchant Talisman of Baium - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105784" count="4" /> <!-- Golden Ticket (Time-limited) -->
+		<production id="105693" count="1" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105784" count="1" /> <!-- Golden Ticket (Time-limited) -->
+		<production id="104179" count="1" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+	</item>
+</list>

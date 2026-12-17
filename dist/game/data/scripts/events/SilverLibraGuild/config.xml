@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<event name="Silver Libra Guild" active="01 01 2026-31 12 2037" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/eventConfig.xsd">
+	<messages>
+		<add type="onEnd" text="Silver Libra Guild: Event end!" />
+		<add type="onEnter" text="Silver Libra Guild: Event ongoing!" />
+	</messages>
+</event>

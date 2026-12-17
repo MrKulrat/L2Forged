@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Transcendent Essences -->
+	<item>
+		<ingredient id="106313" count="1" /> <!-- Transcendent Essence (Time-limited) - Sealed -->
+		<production id="98040" count="1" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106313" count="1" /> <!-- Transcendent Essence (Time-limited) - Sealed -->
+		<production id="101531" count="10" /> <!-- Greater Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106313" count="1" /> <!-- Transcendent Essence (Time-limited) - Sealed -->
+		<production id="97860" count="2" /> <!-- Stable Scroll: Enchant Rare Accessories - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106313" count="1" /> <!-- Transcendent Essence (Time-limited) - Sealed -->
+		<production id="97449" count="2" /> <!-- Scroll: Enchant Talisman of Baium - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106313" count="5" /> <!-- Transcendent Essence (Time-limited) - Sealed -->
+		<production id="106352" count="1" /> <!-- Lv. 8 Jewel Upgrade Certificate (33%) (Time-limited) - Sealed -->
+	</item>
+</list>

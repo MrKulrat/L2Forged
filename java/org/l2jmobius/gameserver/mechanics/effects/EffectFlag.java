@@ -1,0 +1,77 @@
+/*
+ * This file is part of the L2J Mobius project.
+ * 
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ * 
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * General Public License for more details.
+ * 
+ * You should have received a copy of the GNU General Public License
+ * along with this program. If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.l2jmobius.gameserver.mechanics.effects;
+
+/**
+ * Defines various flags that modify the behavior of game effects.<br>
+ * These constants are used to toggle specific properties like visibility or stackability.
+ * @author UnAfraid
+ */
+public enum EffectFlag
+{
+	NONE,
+	RESURRECTION_SPECIAL,
+	NOBLESS_BLESSING,
+	SILENT_MOVE,
+	PROTECTION_BLESSING,
+	RELAXING,
+	BLOCK_CONTROL,
+	CONFUSED,
+	MUTED,
+	PSYCHICAL_MUTED,
+	PSYCHICAL_ATTACK_MUTED,
+	PASSIVE,
+	DISARMED,
+	ROOTED,
+	BLOCK_ACTIONS,
+	CONDITIONAL_BLOCK_ACTIONS,
+	BETRAYED,
+	HP_BLOCK,
+	MP_BLOCK,
+	BUFF_BLOCK,
+	DEBUFF_BLOCK,
+	ABNORMAL_SHIELD,
+	BLOCK_RESURRECTION,
+	UNTARGETABLE,
+	CANNOT_ESCAPE,
+	DOUBLE_CAST,
+	ATTACK_BEHIND,
+	TARGETING_DISABLED,
+	FACEOFF,
+	PHYSICAL_SHIELD_ANGLE_ALL,
+	CHEAPSHOT,
+	IGNORE_DEATH,
+	HPCPHEAL_CRITICAL,
+	PROTECT_DEATH_PENALTY,
+	CHAT_BLOCK,
+	FAKE_DEATH,
+	DUELIST_FURY,
+	FEAR,
+	REFLECT_DEBUFF,
+	BLOCK_RUSH;
+	
+	/**
+	 * Retrieves the bitmask for this {@code EffectFlag}.<br>
+	 * Each flag is represented by a unique bit position.<br>
+	 * This value is used to check if an effect is active.
+	 * @return The {@code long} bitmask corresponding to this enum constant.
+	 */
+	public long getMask()
+	{
+		return 1L << ordinal();
+	}
+}

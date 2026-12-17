@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- White Day's Special Equipment -->
+	<item>
+		<ingredient id="106170" count="1" /> <!-- White Day's Special Equipment Pack Coupon (Time-limited) - Sealed -->
+		<production id="106171" count="1" /> <!-- +5 Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106170" count="1" /> <!-- White Day's Special Equipment Pack Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="5000000" /> <!-- Adena -->
+		<production id="106172" count="1" /> <!-- +6 Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106170" count="1" /> <!-- White Day's Special Equipment Pack Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="10000000" /> <!-- Adena -->
+		<production id="106173" count="1" /> <!-- +7 Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106170" count="1" /> <!-- White Day's Special Equipment Pack Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="106174" count="1" /> <!-- +8 Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+</list>

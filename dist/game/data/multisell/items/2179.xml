@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Aden's Exploration Reports/ Berserker's Scrolls -->
+	<item>
+		<ingredient id="105984" count="1" /> <!-- Coupon: Aden's Exploration Report/ Berserker's Scroll (Time-limited) - Sealed -->
+		<production id="101567" count="30" /> <!-- Aden's Exploration Report - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105984" count="1" /> <!-- Coupon: Aden's Exploration Report/ Berserker's Scroll (Time-limited) - Sealed -->
+		<production id="104179" count="200" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+	</item>
+</list>

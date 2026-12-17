@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<for name="setting" size="1" hidden="false">
+			<node name="val1" reader="USHORT" />
+			<node name="val2" reader="USHORT" />
+			<node name="val3" reader="USHORT" />
+			<node name="val4" reader="USHORT" />
+		</for>
+	</file>
+</list>
+

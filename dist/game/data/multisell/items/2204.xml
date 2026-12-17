@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Premium Royal Special Equipment -->
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="101286" count="1" /> <!-- Package: +9 Piercing Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="102650" count="1" /> <!-- Package: +9 Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="103252" count="1" /> <!-- Package: +9 Heavenly Talisman - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="98815" count="1" /> <!-- Package: +9 Circlet of Hero - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="98969" count="1" /> <!-- + 9 Talisman of Authority Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="93731" count="1" /> <!-- +9 Dragon Belt Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="94685" count="1" /> <!-- +9 Talisman of Eva Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="94637" count="1" /> <!-- +9 Talisman of Speed Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106065" count="1" /> <!-- Premium Royal Selection Coupon: Special Equipment (Time-limited) - Sealed -->
+		<production id="94262" count="1" /> <!-- Package: Einhasad's Pendant Lv. 5 - Sealed -->
+	</item>
+</list>

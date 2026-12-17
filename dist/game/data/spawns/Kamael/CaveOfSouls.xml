@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_06" minZ="-2045" maxZ="-1245">
+				<node x="-121640" y="53918" />
+				<node x="-121612" y="55163" />
+				<node x="-123490" y="56374" />
+				<node x="-124469" y="55687" />
+				<node x="-123907" y="54569" />
+			</territory>
+		</territories>
+		<npc id="21981" count="1" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="3" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="1" respawnTime="3sec" /> <!-- Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_07" minZ="-2218" maxZ="-1018">
+				<node x="-119502" y="54647" />
+				<node x="-118809" y="56111" />
+				<node x="-119527" y="59289" />
+				<node x="-120788" y="59903" />
+				<node x="-121785" y="58385" />
+				<node x="-121024" y="56393" />
+			</territory>
+		</territories>
+		<npc id="21981" count="3" respawnTime="3sec" /> <!-- Grey Keltir -->
+		<npc id="21982" count="37" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="22" respawnTime="3sec" /> <!-- Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden66_1619_08" minZ="-2853" maxZ="-1853">
+				<node x="-122262" y="59059" />
+				<node x="-120796" y="60408" />
+				<node x="-123101" y="65222" />
+				<node x="-124346" y="63313" />
+			</territory>
+		</territories>
+		<npc id="21982" count="8" respawnTime="3sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" count="4" respawnTime="3sec" /> <!-- Black Wolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_01" minZ="-1297" maxZ="-597">
+				<node x="-112144" y="45559" />
+				<node x="-110619" y="45287" />
+				<node x="-110148" y="48134" />
+				<node x="-110886" y="48954" />
+				<node x="-112236" y="48412" />
+			</territory>
+		</territories>
+		<npc id="21985" count="1" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="1" respawnTime="3sec" /> <!-- Mountain Fungus -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_04" minZ="-1570" maxZ="-870">
+				<node x="-110021" y="46513" />
+				<node x="-107997" y="45573" />
+				<node x="-105941" y="47098" />
+				<node x="-107258" y="48555" />
+				<node x="-109908" y="48284" />
+			</territory>
+		</territories>
+		<npc id="21985" count="6" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="1" respawnTime="3sec" /> <!-- Mountain Fungus -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_04s" minZ="-1535" maxZ="-1235">
+				<node x="-108426" y="46771" />
+				<node x="-106745" y="47245" />
+				<node x="-107599" y="48423" />
+				<node x="-108605" y="47845" />
+			</territory>
+		</territories>
+		<npc id="21985" count="1" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_05" minZ="-2127" maxZ="-827">
+				<node x="-105758" y="46322" />
+				<node x="-102227" y="45454" />
+				<node x="-100555" y="49033" />
+				<node x="-102239" y="50040" />
+				<node x="-106105" y="49448" />
+			</territory>
+		</territories>
+		<npc id="21985" count="2" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" count="2" respawnTime="3sec" /> <!-- Muertos Fighter -->
+	</spawn>
+	<spawn name="CaveOfSouls">
+		<npc id="34109" x="-124744" y="38176" z="1208" heading="62981" /> <!-- Ragnir - Elder -->
+		<npc id="21982" x="-119722" y="54542" z="-1479" heading="51806" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" x="-119448" y="54344" z="-1507" heading="64692" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21981" x="-119299" y="54577" z="-1527" heading="12127" respawnTime="60sec" /> <!-- Grey Keltir -->
+		<npc id="21982" x="-119275" y="54684" z="-1530" heading="15380" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" x="-119050" y="55160" z="-1540" heading="9981" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21982" x="-119822" y="59476" z="-1983" heading="17836" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" x="-121475" y="58860" z="-2136" heading="40538" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21982" x="-121516" y="58822" z="-2138" heading="40538" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21982" x="-121640" y="58710" z="-2148" heading="40538" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" x="-120352" y="60108" z="-2055" heading="15936" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21982" x="-120365" y="60274" z="-2048" heading="19754" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" x="-120557" y="60491" z="-2078" heading="60882" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21981" x="-120649" y="60542" z="-2112" heading="28451" respawnTime="60sec" /> <!-- Grey Keltir -->
+		<npc id="21982" x="-120749" y="60585" z="-2136" heading="28451" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21981" x="-121935" y="59743" z="-2358" heading="6939" respawnTime="60sec" /> <!-- Grey Keltir -->
+		<npc id="21983" x="-121442" y="59396" z="-2254" heading="43375" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21981" x="-121710" y="58976" z="-2215" heading="42740" respawnTime="60sec" /> <!-- Grey Keltir -->
+		<npc id="21983" x="-120644" y="55941" z="-1643" heading="48355" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21981" x="-120392" y="55452" z="-1560" heading="54829" respawnTime="60sec" /> <!-- Grey Keltir -->
+		<npc id="21982" x="-120248" y="55409" z="-1548" heading="1050" respawnTime="60sec" /> <!-- Elder Grey Keltir -->
+		<npc id="21983" x="-120007" y="55213" z="-1525" heading="19474" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21983" x="-120924" y="56173" z="-1688" heading="25834" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21981" x="-120924" y="56173" z="-1688" heading="53388" respawnTime="60sec" /> <!-- Grey Keltir -->
+		<npc id="21983" x="-122874" y="56198" z="-1867" heading="23251" respawnTime="60sec" /> <!-- Black Wolf -->
+		<npc id="21981" x="-122879" y="56250" z="-1880" heading="58042" respawnTime="60sec" /> <!-- Grey Keltir -->
+		<npc id="21987" x="-107864" y="48360" z="-1434" heading="8640" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-107253" y="48291" z="-1438" heading="64147" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-106861" y="47901" z="-1441" heading="56731" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-106752" y="47526" z="-1464" heading="44574" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-106888" y="47102" z="-1443" heading="42591" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-107443" y="46654" z="-1412" heading="36053" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-108027" y="46081" z="-1423" heading="51500" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-108359" y="45933" z="-1449" heading="19558" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-108507" y="46002" z="-1441" heading="43967" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-108691" y="45814" z="-1481" heading="37427" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-108697" y="46134" z="-1442" heading="13983" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-108889" y="46217" z="-1385" heading="40825" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-109154" y="46160" z="-1337" heading="34620" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-109510" y="46337" z="-1257" heading="20408" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-109817" y="46331" z="-1237" heading="18041" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-110038" y="46741" z="-1207" heading="15481" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-110095" y="47153" z="-1207" heading="37150" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-110359" y="47778" z="-1015" heading="9149" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-110591" y="48119" z="-984" heading="16928" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-110281" y="48405" z="-1027" heading="62642" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21987" x="-109800" y="48097" z="-1154" heading="5008" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21985" x="-109818" y="48371" z="-1160" heading="16383" respawnTime="60sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" x="-109745" y="48498" z="-1178" heading="3916" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21985" x="-109448" y="48424" z="-1185" heading="35697" respawnTime="60sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" x="-109553" y="48455" z="-1178" heading="8511" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21985" x="-109213" y="48764" z="-1191" heading="63556" respawnTime="60sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" x="-109319" y="48611" z="-1182" heading="45729" respawnTime="60sec" /> <!-- Mountain Fungus -->
+		<npc id="21987" x="-109416" y="48568" z="-1184" heading="21561" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21985" x="-109129" y="48906" z="-1216" heading="3272" respawnTime="60sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" x="-108607" y="48947" z="-1352" heading="11859" respawnTime="60sec" /> <!-- Mountain Fungus -->
+		<npc id="21987" x="-107915" y="48899" z="-1413" heading="1710" respawnTime="60sec" /> <!-- Muertos Fighter -->
+		<npc id="21985" x="-107357" y="48858" z="-1420" heading="63341" respawnTime="60sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" x="-106920" y="48664" z="-1412" heading="64300" respawnTime="60sec" /> <!-- Mountain Fungus -->
+		<npc id="21986" x="-105944" y="48184" z="-1584" heading="41255" respawnTime="60sec" /> <!-- Mountain Fungus -->
+	</spawn>
+</list>

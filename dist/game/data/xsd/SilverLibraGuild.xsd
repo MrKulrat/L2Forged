@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema attributeFormDefault="unqualified" elementFormDefault="qualified" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="list">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="settings" maxOccurs="1" minOccurs="0">
+					<xs:complexType>
+						<xs:attribute type="xs:int" name="dailyMissionCount" use="optional" />
+						<xs:attribute type="xs:int" name="dailyMissionRewardGroupId" use="optional" />
+						<xs:attribute type="xs:int" name="maxShopsPerDay" use="optional" />
+						<xs:attribute type="xs:int" name="minimumLevel" use="optional" />
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="group" maxOccurs="unbounded" minOccurs="0">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="item" maxOccurs="unbounded" minOccurs="0">
+								<xs:complexType>
+									<xs:attribute type="xs:int" name="id" use="required" />
+									<xs:attribute type="xs:int" name="minAmount" use="required" />
+									<xs:attribute type="xs:int" name="maxAmount" use="required" />
+									<xs:attribute type="xs:double" name="chance" use="required" />
+									<xs:attribute type="xs:int" name="discount" use="required" />
+									<xs:attribute type="xs:int" name="discountFixed" use="required" />
+									<xs:attribute type="xs:int" name="priceItemId" use="required" />
+									<xs:attribute type="xs:long" name="basePrice" use="required" />
+								</xs:complexType>
+							</xs:element>
+						</xs:sequence>
+						<xs:attribute type="xs:int" name="id" use="required" />
+						<xs:attribute type="xs:int" name="expireTimeInHours" use="required" />
+						<xs:attribute type="xs:int" name="discountAdded" use="optional" />
+					</xs:complexType>
+				</xs:element>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

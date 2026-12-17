@@ -1,0 +1,1428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="89301" toLevel="2" name="Collect Light Souls">
+		<!-- Level 1: <Skill with fixed cooldown>. Momentarily grants <font color="F7F965">Light Soul</font> x70. Cannot be used while <font color="F7F965">Shining Transformation</font> or <font color="F657C4">Shadow Transformation</font> is active. -->
+		<!-- Level 2: <Skill with fixed cooldown>. Momentarily grants <font color="F7F965">Light Soul</font> x100. Cannot be used while <font color="F7F965">Shining Transformation</font> or <font color="F657C4">Shadow Transformation</font> is active. -->
+		<icon>icon.s_shine_transform_hound</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+		</abnormalLevel>
+		<abnormalTime>300</abnormalTime>
+		<abnormalType>KAMAEL_TRANSFORM</abnormalType>
+		<abnormalVisualEffect>
+			<value level="1">KAMAEL_WHITE_TRANSFORM</value>
+			<value level="2">KAMAEL_WHITE_TRANSFORM_2;LONG_RAPIER_WHITE_AVE;WHITE_STANCE_AVE</value>
+		</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<coolTime>500</coolTime>
+		<effectPoint>1</effectPoint>
+		<hitTime>500</hitTime>
+		<hpConsume>50</hpConsume>
+		<irreplaceableBuff>true</irreplaceableBuff>
+		<isMagic>2</isMagic>
+		<itemConsumeCount>70</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<reuseDelay>900000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="BlockAbnormalSlot">
+				<slot>TRANSFORM</slot>
+			</effect>
+			<effect name="Mp" fromLevel="2" toLevel="2">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">280</value>
+					<value level="2">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">130</value>
+					<value level="2">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>
+					<value level="1">40</value>
+					<value level="2">150</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>
+					<value level="1">40</value>
+					<value level="2">150</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+				<heal>true</heal>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">4</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">4</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">7</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">7</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttackRange">
+				<amount>60</amount>
+				<mode>DIFF</mode>
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</effect>
+			<effect name="MpRegen">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>45163</attackSkillId> <!-- Soul Spark -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>47739</attackSkillId> <!-- Ultimate Thunder Soul Spark -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>45161</attackSkillId> <!-- Soul Piercing -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>45162</attackSkillId> <!-- Ultimate Soul Piercing -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89302" toLevel="2" name="Collect Shadow Souls">
+		<!-- Level 1: <Skill with fixed cooldown>. Momentarily grants <font color="F657C4">Shadow Soul</font> x70. Cannot be used while <font color="F7F965">Shining Transformation</font> or <font color="F657C4">Shadow Transformation</font> is active. -->
+		<!-- Level 2: <Skill with fixed cooldown>. Momentarily grants <font color="F657C4">Shadow Soul</font> x100. Cannot be used while <font color="F7F965">Shining Transformation</font> or <font color="F657C4">Shadow Transformation</font> is active. -->
+		<icon>icon.s_shadow_transform_hound</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+		</abnormalLevel>
+		<abnormalTime>300</abnormalTime>
+		<abnormalType>KAMAEL_TRANSFORM</abnormalType>
+		<abnormalVisualEffect>
+			<value level="1">KAMAEL_BLACK_TRANSFORM</value>
+			<value level="2">KAMAEL_BLACK_TRANSFORM_2;LONG_RAPIER_BLACK_AVE;BLACK_STANCE_AVE</value>
+		</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<coolTime>500</coolTime>
+		<effectPoint>1</effectPoint>
+		<hitTime>500</hitTime>
+		<hpConsume>50</hpConsume>
+		<irreplaceableBuff>true</irreplaceableBuff>
+		<isMagic>2</isMagic>
+		<itemConsumeCount>70</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<reuseDelay>900000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="BlockAbnormalSlot">
+				<slot>TRANSFORM</slot>
+			</effect>
+			<effect name="Mp" fromLevel="2" toLevel="2">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">130</value>
+					<value level="2">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">280</value>
+					<value level="2">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>
+					<value level="1">40</value>
+					<value level="2">150</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>
+					<value level="1">40</value>
+					<value level="2">150</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+				<heal>true</heal>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">7</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">7</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttackRange">
+				<amount>60</amount>
+				<mode>DIFF</mode>
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</effect>
+			<effect name="MpRegen">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>45163</attackSkillId> <!-- Soul Spark -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>47739</attackSkillId> <!-- Ultimate Thunder Soul Spark -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>45161</attackSkillId> <!-- Soul Piercing -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+			<effect name="TriggerSkillBySkillDamage">
+				<attackerType>Creature</attackerType>
+				<attackSkillId>45162</attackSkillId> <!-- Ultimate Soul Piercing -->
+				<skillId>89333</skillId> <!-- Transformation Attack -->
+				<skillLevel>1</skillLevel>
+				<chance>15</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89309" toLevel="1" name="Resonance Tempest">
+		<!-- Deals a mighty blow charged with tempest lightnings. Deals M. damage to the target and nearby enemies 2 times. Power 253. Deals P. damage to the target and nearby enemies. Power 170%. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 3 targets. PvE: Attacks up to 3 targets. -->
+		<!-- Level 1 - SubLevel 1001: Deals a mighty blow charged with tempest lightnings. Deals M. damage to the target and nearby enemies 2 times. Power <font color="C270F6">276</font>. Deals P. damage to the target and nearby enemies. Power <font color="C270F6">178%</font>. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to <font color="C270F6">5</font> targets. PvE: Attacks up to <font color="C270F6">5</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
+		<!-- Level 1 - SubLevel 1002: Deals a mighty blow charged with tempest lightnings. Deals M. damage to the target and nearby enemies 2 times. Power <font color="C270F6">299</font>. Deals P. damage to the target and nearby enemies. Power <font color="C270F6">184%</font>. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to <font color="C270F6">6</font> targets. PvE: Attacks up to <font color="C270F6">6</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
+		<!-- Level 1 - SubLevel 1003: Deals a mighty blow charged with tempest lightnings. Deals M. damage to the target and nearby enemies 2 times. Power <font color="C270F6">322</font>. Deals P. damage to the target and nearby enemies. Power <font color="C270F6">189%</font>. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to <font color="C270F6">7</font> targets. PvE: Attacks up to <font color="C270F6">7</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
+		<icon>icon.s_resonance_tempest</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint>-2500</effectPoint>
+		<isMagic>0</isMagic>
+		<effects>
+			<effect name="PhysicalDamage">
+				<pAtkMod>
+					<value level="1">1.7</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">1.78</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">1.84</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">1.89</value>
+				</pAtkMod>
+				<criticalChance>15</criticalChance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89310" toLevel="2" name="Not used - Light Veil: Inquisitor">
+		<!-- Level 1: A light veil full of power. <Light Veil Lv. 1>. P. Atk. +130. Atk. Spd. +30. Casting Spd. +40. P. Def. +5%. M. Def. +5%. Speed +10. When using a rapier, basic attack range +60. -->
+		<!-- Level 2: A light veil full of power. <Light Veil Lv. 2>. P. Atk. +500. Atk. Spd. +200. Casting Spd. +120. P. Def. +10%. M. Def. +10%. Speed +15. Max HP +20%. Momentarily recovers bonus HP. P. Skill Power +10%. Skill Critical Damage +200. Received Skill Critical Rate -3%. Received Skill Critical Damage -3%. When using a rapier, basic attack range 60. Recovers 3% MP. Recovers +5001 HP every +5000 sec. Recovers +5002 MP every +5000 sec. -->
+		<icon>icon.s_shine_transform_hound</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="89311" toLevel="2" name="Not used - Shadow Veil: Inquisitor">
+		<icon>icon.s_shadow_transform_hound</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="89312" toLevel="2" name="Sword Strike">
+		<!-- Level 1: Paralysis Resistance -30% -->
+		<!-- Level 2: Paralysis Resistance -40% -->
+		<icon>icon.s_lightning_spark</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>10</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic><effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>-30</PARALYZE>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89313" toLevel="2" name="Not used - Light Soul's Physical Attack: Inquisitor">
+		<icon>icon.s_shine_soul_p_attack_hound</icon>
+		<operateType>A1</operateType>
+		<coolTime>500</coolTime>
+		<effectPoint>760</effectPoint>
+		<hpConsume>50</hpConsume>
+		<reuseDelay>60000</reuseDelay>
+	</skill>
+	<skill id="89314" toLevel="2" name="Flash">
+		<!-- You cannot move due to the powerful lightning magic. -->
+		<icon>icon.s_lightning</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>ROOT_PHYSICALLY</abnormalType>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<trait>HOLD</trait>
+		<effects>
+			<effect name="Root" />
+		</effects>
+	</skill>
+	<skill id="89315" toLevel="2" name="P./ M. Def. Reduction">
+		<!-- Level 1: P. Def. -10%. M. Def. -10% -->
+		<!-- Level 2: P. Def. -20%. M. Def. -20% -->
+		<icon>icon.skill1564</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>3</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89316" toLevel="2" name="Not used - Light Soul's Physical Attack Area Algorithm">
+		<operateType>A1</operateType>
+		<effectPoint>-9999</effectPoint>
+	</skill>
+	<skill id="89317" toLevel="2" name="P./ M. Def. Reduction">
+		<!-- Level 1: P. Def. -10%. M. Def. -10% -->
+		<!-- Level 2: P. Def. -20%. M. Def. -20% -->
+		<icon>icon.skill1564</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>3</abnormalTime>
+		<effectPoint>-990</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89318" toLevel="2" name="Not used - Light Soul's Physical Attack - Mass Demo">
+		<operateType>A1</operateType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89319" toLevel="2" name="Not used - Shadow Soul's Magical Attack: Inquisitor - Drain Demo">
+		<icon>s_shadow_soul_m_attack_hound</icon>
+		<operateType>A1</operateType>
+		<castRange>700</castRange>
+		<effectPoint>-1000</effectPoint>
+		<reuseDelay>10000</reuseDelay>
+	</skill>
+	<skill id="89320" toLevel="2" name="Not used - Shadow Soul's Physical Attack Area Algorithm">
+		<operateType>A1</operateType>
+		<effectPoint>-9999</effectPoint>
+	</skill>
+	<skill id="89321" toLevel="2" name="Not used - Shadow Soul's Physical Attack: Inquisitor">
+		<icon>s_shadow_soul_m_attack_hound</icon>
+		<operateType>A1</operateType>
+		<castRange>700</castRange>
+		<effectPoint>-9999</effectPoint>
+		<reuseDelay>3000</reuseDelay>
+	</skill>
+	<skill id="89322" toLevel="2" name="Not used - Shadow Soul's Physical Attack - Mass Demo">
+		<operateType>A1</operateType>
+		<effectPoint>-1000</effectPoint>
+	</skill>
+	<skill id="89323" toLevel="1" name="Leopold">
+		<!-- Skill Power +3% -->
+		<icon>icon.s_leopold</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>8</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<effectPoint>900</effectPoint>
+		<effects>
+			<effect name="PhysicalSkillPower">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89333" toLevel="1" name="Transformation Attack">
+		<!-- Deals M. damage to the target. Power 250. -->
+		<icon>icon.skill11361</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
+		<effectPoint>-750</effectPoint>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<effects>
+			<effect name="MagicalDamage">
+				<power>250</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89334" toLevel="2" name="Light Master">
+		<!-- Level 1: Absorbs <font color="F7F965">Light Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when acquiring XP. <font color="F7F965">Light Soul</font>. When 100 <font color="F7F965">Light Souls</font> are absorbed, triggers <font color="F7F965">Shining Transformation</font>. <font color="F7F965">Shining Transformation</font>. Duration: 30 sec. <Base effect>. P. Atk. +300. Atk. Spd. +30. P. Def. +5%. M. Def. +5%. Speed +15. <Special effect>. Enhances Sword Strike and Lightning. -->
+		<!-- Level 2: Absorbs <font color="F7F965">Light Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when acquiring XP. When 100 <font color="F7F965">Light Souls</font> are absorbed, triggers <font color="F7F965">Shining Transformation</font>. <font color="F7F965">Shining Transformation</font>. Duration: 30 sec. <Base effect>. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. P. Def. +10%. M. Def. +10%. Speed +20. Skill Critical Damage +200. Received Skill Critical Rate -3%. Received Skill Critical Damage -3%. Recovers 40 HP every 0.67 sec. Recovers 2 MP every 0.67 sec. <Special effect>. Enhances Sword Strike and Lightning. -->
+		<icon>icon.s_shine_soul_p_attack_hound</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">7</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89335" toLevel="2" name="Shadow Master">
+		<!-- Level 1: Absorbs <font color="F657C4">Shadow Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when hit. - With a certain chance, triggers on evasion. When 100 <font color="F657C4">Shadow Souls</font> are absorbed, triggers <font color="F657C4">Shadow Transformation</font>. <font color="F657C4">Shadow Transformation</font>. Duration: 60 sec. <Base effect>. P. Atk. +300. Atk. Spd. +80. Speed +15. Skill Power +1%. Rapier damage bonus +2%. <Special effect>. Enhances Sword Strike and Lightning. -->
+		<!-- Level 2: Absorbs <font color="F657C4">Shadow Soul</font>. - With a certain chance, triggers on a basic attack. - With a certain chance, triggers when using attack skills. - With a certain chance, triggers when hit. - With a certain chance, triggers on evasion. When 100 <font color="F657C4">Shadow Souls</font> are absorbed, triggers <font color="F657C4">Shadow Transformation</font>. <font color="F657C4">Shadow Transformation</font>. Duration: 60 sec. <Base effect>. Max HP +10%. (Momentarily recovers bonus HP.). P. Atk. +800. Atk. Spd. +200. Speed +20. Skill Critical Damage +200. Skill Power +3%. Rapier damage bonus +5%. <Special effect>. Enhances Sword Strike and Lightning. -->
+		<icon>icon.s_shadow_soul_m_attack_hound</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">3</value>
+					<value level="2">7</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89336" toLevel="1" name="Soul Hound's Training">
+		<!-- P. Atk. +15% -->
+		<!-- Level 1 - SubLevel 1001: P. Atk. <font color="C270F6">+20%</font>. <font color="C270F6">Max HP +1000</font>. <font color="C270F6">Max MP +1000</font>. <font color="C270F6">P. Def. +800</font>. </font>. <Enchant effect>. Increases P. Atk. Adds Max HP. Adds Max MP. Adds P. Def.</font> -->
+		<!-- Level 1 - SubLevel 1002: P. Atk. <font color="C270F6">+25%</font>. Max HP <font color="C270F6">+1500</font>. Max MP <font color="C270F6">+1500</font>. P. Def. <font color="C270F6">+1000</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk. Increases Max HP. Increases Max MP. Increases P. Def.</font> -->
+		<!-- Level 1 - SubLevel 1003: P. Atk. <font color="C270F6">+30%</font>. <font color="C270F6">P. Atk. +1000</font>. Max HP <font color="C270F6">+2000</font>. Max MP <font color="C270F6">+2000</font>. P. Def. <font color="C270F6">+1200</font>. <font color="C270F6"><Enchant effect>. Increases P. Atk. Increases Max HP. Increases Max MP. Increases P. Def.</font> -->
+		<icon>icon.skill30516</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">15</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">25</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">1000</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">1500</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">2000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">1000</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">1500</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">2000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">800</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">1000</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">1200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89337" toLevel="10" name="Soul Chase">
+		<icon>icon.skill0479</icon>
+		<operateType>A1</operateType>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-500</value>
+			<value level="3">-590</value>
+			<value level="4">-670</value>
+			<value level="5">-740</value>
+			<value level="6">-760</value>
+			<value level="7">-800</value>
+			<value level="8">-850</value>
+			<value level="9">-880</value>
+			<value level="10">-900</value>
+		</effectPoint>
+	</skill>
+	<skill id="89338" toLevel="10" name="Soul Chase: Ranged">
+		<!-- Level 1: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 3200. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 2: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 3631. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 3: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 4140. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 4: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 4719. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 5: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 5357. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 6: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 6013. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 7: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 6704. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 8: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 7437. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 9: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 8205. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<!-- Level 10: <<font color="FF8000">Rush skill</font>>. <font color="FFFF00">Lightning Valor effect</font>. Increases rush range. Charges at the target from afar. Attacks the target. Power 9000. Ignores Shield Defense. Ignores 10% of the target's defense. Can only be used if the distance to the target is more than 200. -->
+		<icon>icon.skill0479</icon>
+		<operateType>DA1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<coolTime>200</coolTime>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-500</value>
+			<value level="3">-590</value>
+			<value level="4">-670</value>
+			<value level="5">-740</value>
+			<value level="6">-760</value>
+			<value level="7">-800</value>
+			<value level="8">-850</value>
+			<value level="9">-880</value>
+			<value level="10">-900</value>
+		</effectPoint>
+		<effectRange>900</effectRange>
+		<hitTime>800</hitTime>
+		<isMagic>0</isMagic>
+		<mpConsume>
+			<value level="1">35</value>
+			<value level="2">35</value>
+			<value level="3">38</value>
+			<value level="4">41</value>
+			<value level="5">44</value>
+			<value level="6">46</value>
+			<value level="7">48</value>
+			<value level="8">50</value>
+			<value level="9">52</value>
+			<value level="10">55</value>
+		</mpConsume>
+		<reuseDelay>3000</reuseDelay>
+		<conditions>
+			<condition name="EquipWeapon">
+				<weaponType>
+					<item>RAPIER</item>
+				</weaponType>
+			</condition>
+			<condition name="OpCheckCastRange">
+				<distance>200</distance>
+			</condition>
+		</conditions>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">3200</value>
+					<value level="2">3631</value>
+					<value level="3">4140</value>
+					<value level="4">4719</value>
+					<value level="5">5357</value>
+					<value level="6">6013</value>
+					<value level="7">6704</value>
+					<value level="8">7437</value>
+					<value level="9">8205</value>
+					<value level="10">9000</value>
+				</power>
+				<criticalChance>15</criticalChance>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89339" toLevel="10" name="Soul Chase: Ranged">
+		<icon>icon.skill0479</icon>
+		<operateType>A1</operateType>
+		<effectPoint>
+			<value level="1">-400</value>
+			<value level="2">-500</value>
+			<value level="3">-590</value>
+			<value level="4">-670</value>
+			<value level="5">-740</value>
+			<value level="6">-760</value>
+			<value level="7">-800</value>
+			<value level="8">-850</value>
+			<value level="9">-880</value>
+			<value level="10">-900</value>
+		</effectPoint>
+	</skill>
+	<skill id="89340" toLevel="3" name="Pa'agrio's Glory">
+		<!-- Level 1: M. Atk. +15%. P. Def. +20%. M. Def. +15%. M. Skill Cooldown -15%. M. Skill Critical Damage +200 -->
+		<!-- Level 2: M. Atk. +25%. P. Def. +25%. M. Def. +30%. Skill Power +5%. M. Skill Cooldown -15%. M. Skill Critical Damage +200 -->
+		<!-- Level 3: M. Atk. +100. M. Atk. +34%. P. Def. +100. P. Def. +29%. M. Def. +100. M. Def. +34%. Skill Power +5%. M. Skill Cooldown -15%. M. Skill Critical Damage +200 -->
+		<icon>
+			<value level="1">icon.skill1004</value>
+			<value level="2">icon.skill1004</value>
+			<value level="3">icon.skill1004_new</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic>
+		<itemConsumeCount>
+			<value level="1">18</value>
+			<value level="2">25</value>
+			<value level="3">50</value>
+		</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<mpConsume>
+			<value level="1">85</value>
+			<value level="2">100</value>
+			<value level="3">100</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">25</value>
+					<value level="3">34</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">25</value>
+					<value level="3">29</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">30</value>
+					<value level="3">34</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Reuse">
+				<magicType>1</magicType>
+				<amount>-15</amount>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">200</value>
+					<value level="2">200</value>
+					<value level="3">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89341" toLevel="3" name="Pa'agrio's Immunity">
+		<!-- Level 1: M. Atk. +100. P. Def. +300. M. Skill Critical Rate +1%. Received M. Skill Critical Damage -10%. Debuff/ Anomaly Resistance +20% -->
+		<!-- Level 2: M. Atk. +200. P. Def. +480. M. Skill Critical Rate +2%. Received M. Skill Critical Damage -15%. Debuff/ Anomaly Resistance +25% -->
+		<!-- Level 3: M. Atk. +300. P. Def. +650. M. Skill Critical Rate +3%. Received M. Skill Critical Damage -20%. Debuff/ Anomaly Resistance +30% -->
+		<icon>
+			<value level="1">icon.skill1260</value>
+			<value level="2">icon.skill1260</value>
+			<value level="3">icon.skill1260_new</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic>
+		<itemConsumeCount>
+			<value level="1">20</value>
+			<value level="2">25</value>
+			<value level="3">30</value>
+		</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<mpConsume>
+			<value level="1">40</value>
+			<value level="2">60</value>
+			<value level="3">80</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">200</value>
+					<value level="3">300</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">300</value>
+					<value level="2">480</value>
+					<value level="3">650</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">15</value>
+					<value level="3">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ResistAbnormalByCategory">
+				<amount>
+					<value level="1">-20</value>
+					<value level="2">-25</value>
+					<value level="3">-30</value>
+				</amount>
+				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="DefenceTrait">
+				<ANOMALY>
+					<value level="1">20</value>
+					<value level="2">25</value>
+					<value level="3">30</value>
+				</ANOMALY>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89342" toLevel="2" name="Prophecy of Pa'agrio">
+		<!-- Level 1: Max CP +20%. Speed +12. Casting Spd. +10%. Casting Spd. +50. M. Skill Critical Rate +15%. M. Skill Critical Damage +15%. CP Recovery Rate +20%. PvE damage bonus +23% -->
+		<!-- Level 2: Max CP +30%. (Momentarily recovers bonus CP.). Speed +15. Casting Spd. +15%. Casting Spd. +50. M. Skill Critical Rate +20%. M. Skill Critical Damage +20%. CP Recovery Rate +40%. PvE damage bonus +35% -->
+		<icon>
+			<value level="1">icon.skill1414</value>
+			<value level="2">icon.skill1414_new</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic>
+		<itemConsumeCount>
+			<value level="1">65</value>
+			<value level="2">80</value>
+		</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<mpConsume>
+			<value level="1">172</value>
+			<value level="2">194</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MaxCp" fromLevel="1" toLevel="1">
+				<amount>
+					<value level="1">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxCp" fromLevel="2" toLevel="2">
+				<amount>
+					<value level="1">30</value>
+				</amount>
+				<mode>PER</mode>
+				<heal>true</heal>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">12</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">50</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="CpRegen">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">23</value>
+					<value level="2">35</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">23</value>
+					<value level="2">35</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">23</value>
+					<value level="2">35</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89343" toLevel="3" name="Chant of Glory">
+		<!-- Level 1: M. Atk. +15%. P. Def. +20%. M. Def. +15%. Max MP +300. M. Skill MP Consumption -15% -->
+		<!-- Level 2: M. Atk. +25%. P. Def. +25%. M. Def. +25%. Skill Power +5%. Max MP +300. M. Skill MP Consumption -15% -->
+		<!-- Level 3: M. Atk. +100. M. Atk. +34%. P. Def. +100. P. Def. +29%. M. Def. +100. M. Def. +34%. Skill Power +5%. Max MP +300. M. Skill MP Consumption -15% -->
+		<icon>
+			<value level="1">icon.skill1002</value>
+			<value level="2">icon.skill1002</value>
+			<value level="3">icon.skill1002_new</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic>
+		<itemConsumeCount>
+			<value level="1">18</value>
+			<value level="2">25</value>
+			<value level="3">50</value>
+		</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<mpConsume>
+			<value level="1">85</value>
+			<value level="2">100</value>
+			<value level="3">100</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">25</value>
+					<value level="3">34</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">25</value>
+					<value level="3">29</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">25</value>
+					<value level="3">34</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">100</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>
+					<value level="1">300</value>
+					<value level="2">300</value>
+					<value level="3">300</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicMpCost">
+				<amount>
+					<value level="1">-15</value>
+					<value level="2">-15</value>
+					<value level="3">-15</value>
+				</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89344" toLevel="3" name="Chant of Vampire">
+		<!-- Level 1: Speed +2. Debuff/ Anomaly Resistance +10%. With a 80% chance, absorbs 7% of damage as HP. -->
+		<!-- Level 2: Speed +5. Debuff/ Anomaly Resistance +15%. With a 80% chance, absorbs 9% of damage as HP. -->
+		<!-- Level 3: Speed +5. Buff Cancel Resistance +30%. Debuff/ Anomaly Resistance +20%. With a 15% chance, reflects a magic debuff. With a 80% chance, absorbs 9% of damage as HP. -->
+		<icon>
+			<value level="1">icon.skill1007</value>
+			<value level="2">icon.skill1007</value>
+			<value level="3">icon.skill1007_new</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic>
+		<itemConsumeCount>
+			<value level="1">20</value>
+			<value level="2">25</value>
+			<value level="3">30</value>
+		</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<mpConsume>
+			<value level="1">40</value>
+			<value level="2">60</value>
+			<value level="3">80</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="Speed">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+					<value level="3">5</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ReduceCancel" fromLevel="3" toLevel="3">
+				<amount>-30</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ResistAbnormalByCategory">
+				<amount>
+					<value level="1">-10</value>
+					<value level="2">-15</value>
+					<value level="3">-20</value>
+				</amount>
+				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="DefenceTrait">
+				<ANOMALY>
+					<value level="1">10</value>
+					<value level="2">15</value>
+					<value level="3">20</value>
+				</ANOMALY>
+			</effect>
+			<effect name="VampiricAttack">
+				<amount>
+					<value level="1">7</value>
+					<value level="2">9</value>
+					<value level="3">9</value>
+				</amount>
+				<chance>80</chance>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="89345" toLevel="2" name="Chant of Prophecy">
+		<!-- Level 1: Casting Spd. +10%. Speed +2. M. Skill Critical Rate +15%. M. Skill Critical Damage +15%. Received Basic Critical Damage -30%. Received Basic Critical Rate -30%. HP Recovery Rate +20%. MP Recovery Rate +20%. PvE damage bonus +23%. Reflects 10% of received damage. -->
+		<!-- Level 2: Max HP 10%. (Momentarily recovers bonus HP.). Casting Spd. +15%. Speed +5. M. Skill Critical Damage +20%. M. Skill Critical Rate +20%. Received Basic Critical Damage -30%. Received Basic Critical Rate -30%. HP Recovery Rate +40%. MP Recovery Rate +40%. PvE damage bonus +35%. Reflects 10% of received damage. -->
+		<icon>
+			<value level="1">icon.skill1363</value>
+			<value level="2">icon.skill1363_new</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<hitTime>1000</hitTime>
+		<isMagic>1</isMagic>
+		<itemConsumeCount>
+			<value level="1">65</value>
+			<value level="2">80</value>
+		</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<mpConsume>
+			<value level="1">172</value>
+			<value level="2">194</value>
+		</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="MaxHp" fromLevel="2" toLevel="2">
+				<amount>
+					<value level="1">10</value>
+				</amount>
+				<mode>PER</mode>
+				<heal>true</heal>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>
+					<value level="1">2</value>
+					<value level="2">5</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">15</value>
+					<value level="2">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceCriticalDamage">
+				<amount>
+					<value level="1">-30</value>
+					<value level="2">-30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceCriticalRate">
+				<amount>
+					<value level="1">30</value>
+					<value level="2">30</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="HpRegen">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MpRegen">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">23</value>
+					<value level="2">35</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">23</value>
+					<value level="2">35</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">23</value>
+					<value level="2">35</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DamageShield">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">10</value>
+				</amount>
+			</effect>
+		</effects>
+	</skill>
+</list>

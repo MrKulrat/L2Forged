@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="PreludeOfWar2" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="rankingsystem" size="#data" hidden="false">
+			<node name="type" reader="UINT" enumName="ranking_type" />
+			<node name="grouptype" reader="UINT" enumName="ranking_group_type" />
+			<node name="grade" reader="UINT" />
+			<wrapper name="gradescope">
+				<node name="from" reader="UINT" />
+				<node name="to" reader="UINT" />
+			</wrapper>
+			<node name="rewardskillID" reader="UINT" />
+		</for>
+	</file>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="rankingsystem" size="#data" hidden="false">
+			<node name="type" reader="UBYTE" />
+			<node name="grouptype" reader="UBYTE" />
+			<node name="unk_u1" reader="UINT" />
+			<node name="unk_b1" reader="UBYTE" />
+			<node name="ranks_cnt" reader="CNTR" />
+			<for name="ranks" size="#ranks_cnt">
+				<node name="from" reader="UINT" />
+				<node name="to" reader="UINT" />
+				<node name="rewardskillID" reader="UINT" />
+				<node name="unk1" reader="UINT" />
+				<node name="unk2" reader="UINT" />
+			</for>
+		</for>
+	</file>
+</list>
+

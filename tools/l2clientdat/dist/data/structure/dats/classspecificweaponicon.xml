@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="entry" size="#data" hidden="false">
+			<node name="class_id" reader="UINT" />
+			<node name="items_cnt" reader="CNTR" />
+			<for name="items" size="#items_cnt">
+				<node name="item_id" reader="UINT" />
+			</for>
+			<node name="icon1" reader="MAP_INT" />
+			<node name="icon2" reader="MAP_INT" />
+		</for>
+	</file>
+</list>
+

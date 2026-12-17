@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Frintezza's Cards -->
+	<item>
+		<ingredient id="105972" count="1" /> <!-- Frintezza Card (Time-limited) - Sealed -->
+		<production id="105693" count="1" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105972" count="1" /> <!-- Frintezza Card (Time-limited) - Sealed -->
+		<production id="104471" count="1" /> <!-- Kit: Hidden Power Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105972" count="1" /> <!-- Frintezza Card (Time-limited) - Sealed -->
+		<production id="100725" count="10" /> <!-- Superior Dye Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105972" count="1" /> <!-- Frintezza Card (Time-limited) - Sealed -->
+		<production id="100723" count="50" /> <!-- Enhanced Dye Booster - Sealed -->
+	</item>
+</list>

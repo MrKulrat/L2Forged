@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Growth Items -->
+	<item>
+		<ingredient id="105914" count="20" /> <!-- Growth Selection Ticket - Upgrade (Time-limited) - Sealed -->
+		<production id="94328" count="20" /> <!-- Elixir Powder - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105914" count="30" /> <!-- Growth Selection Ticket - Upgrade (Time-limited) - Sealed -->
+		<production id="100725" count="200" /> <!-- Superior Dye Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105914" count="15" /> <!-- Growth Selection Ticket - Upgrade (Time-limited) - Sealed -->
+		<production id="100723" count="500" /> <!-- Enhanced Dye Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105914" count="6" /> <!-- Growth Selection Ticket - Upgrade (Time-limited) - Sealed -->
+		<production id="97147" count="200" /> <!-- Hidden Power Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105914" count="7" /> <!-- Growth Selection Ticket - Upgrade (Time-limited) - Sealed -->
+		<production id="100971" count="10" /> <!-- Hidden Power Upgrade Reset Ticket (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105914" count="5" /> <!-- Growth Selection Ticket - Upgrade (Time-limited) - Sealed -->
+		<production id="98040" count="1" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105914" count="1" /> <!-- Growth Selection Ticket - Upgrade (Time-limited) - Sealed -->
+		<production id="101531" count="1" /> <!-- Greater Upgrade Stone - Sealed -->
+	</item>
+</list>

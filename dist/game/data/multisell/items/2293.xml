@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Summon Coupons: Doll/ Spirit Ore -->
+	<item>
+		<ingredient id="100245" count="1" /> <!-- Refined Crystal (Time-limited) -->
+		<production id="105572" count="1" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="100245" count="1" /> <!-- Refined Crystal (Time-limited) -->
+		<production id="3031" count="5000" /> <!-- Spirit Ore - Sealed -->
+	</item>
+</list>

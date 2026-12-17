@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Ambers Lv. 8 and re-attempts -->
+	<item>
+		<ingredient id="106646" count="1" /> <!-- Amber Coupon Lv. 8 (Time-limited) - Sealed -->
+		<production id="92042" count="1" /> <!-- Amber Lv. 8 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106646" count="1" /> <!-- Amber Coupon Lv. 8 (Time-limited) - Sealed -->
+		<ingredient id="92314" count="300" /> <!-- Giran Seal -->
+		<production id="106647" count="1" /> <!-- Jewel Coupon Pack Lv. 8 (Time-limited) - Sealed -->
+	</item>
+</list>

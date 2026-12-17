@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Special Equipment -->
+	<item>
+		<ingredient id="106017" count="4" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="106019" count="1" /> <!-- Rare Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="25" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="106020" count="1" /> <!-- Heroic Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="75" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="106021" count="1" /> <!-- Legendary Special Equipment Pack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="1" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="92450" count="1" /> <!-- +8 Talisman of Aden Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="2" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="99926" count="1" /> <!-- Package: +8 Cloak of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="1" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="101523" count="1" /> <!-- +8 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="2" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="98954" count="1" /> <!-- Package: +8 Agathion Dragon Egg - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="7" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="94261" count="1" /> <!-- Package: Einhasad's Pendant Lv. 4 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="15" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="92467" count="1" /> <!-- +8 Talisman of Speed Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="20" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="92458" count="1" /> <!-- +8 Talisman of Eva Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="20" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="93730" count="1" /> <!-- +8 Dragon Belt Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="30" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="97955" count="1" /> <!-- +8 Talisman of Authority Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="50" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="98904" count="1" /> <!-- Package: +8 Circlet of Hero - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="85" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="102100" count="1" /> <!-- Package: +8 Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="85" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="100222" count="1" /> <!-- Package: +8 Piercing Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="10" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="94564" count="1" /> <!-- +9 Talisman of Aden Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="8" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="98816" count="1" /> <!-- Package: +9 Cloak of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="7" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="104738" count="1" /> <!-- +9 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="14" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="99952" count="1" /> <!-- Package: +9 Agathion Dragon Egg - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="90" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="94262" count="1" /> <!-- Package: Einhasad's Pendant Lv. 5 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="75" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="94637" count="1" /> <!-- +9 Talisman of Speed Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="100" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="94685" count="1" /> <!-- +9 Talisman of Eva Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="100" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="93731" count="1" /> <!-- +9 Dragon Belt Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="140" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="98969" count="1" /> <!-- + 9 Talisman of Authority Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="200" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="98815" count="1" /> <!-- Package: +9 Circlet of Hero - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="320" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="102650" count="1" /> <!-- Package: +9 Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106017" count="320" /> <!-- Top-ranked Special Equipment Ticket (Time-limited) - Sealed -->
+		<production id="101286" count="1" /> <!-- Package: +9 Piercing Mask - Sealed -->
+	</item>
+</list>

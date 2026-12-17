@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Accessories -->
+	<item>
+		<ingredient id="102032" count="1" /> <!-- Selection Coupon: Accessory: Main - Sealed -->
+		<production id="94780" count="30" /> <!-- Growth Rune Fragment - Sealed -->
+	</item>
+	<item>
+		<ingredient id="102032" count="1" /> <!-- Selection Coupon: Accessory: Main - Sealed -->
+		<production id="98941" count="20" /> <!-- Package: Hunter's Earring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="102032" count="10" /> <!-- Selection Coupon: Accessory: Main - Sealed -->
+		<ingredient id="57" count="250000000" /> <!-- Adena -->
+		<production id="101529" count="1" /> <!-- Package: Queen Ant's Ring (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="102032" count="10" /> <!-- Selection Coupon: Accessory: Main - Sealed -->
+		<ingredient id="57" count="400000000" /> <!-- Adena -->
+		<production id="101554" count="1" /> <!-- Package: Baium's Ring (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="102032" count="10" /> <!-- Selection Coupon: Accessory: Main - Sealed -->
+		<ingredient id="57" count="500000000" /> <!-- Adena -->
+		<production id="101553" count="1" /> <!-- Package: Frintezza's Necklace (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="102032" count="20" /> <!-- Selection Coupon: Accessory: Main - Sealed -->
+		<ingredient id="57" count="300000000" /> <!-- Adena -->
+		<production id="105290" count="1" /> <!-- Scroll: Enchant Rare Accessories (Time-limited) - Sealed -->
+	</item>
+</list>

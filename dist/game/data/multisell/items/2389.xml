@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Summon Coupons: Doll -->
+	<item>
+		<ingredient id="106916" count="1" /> <!-- Season Selection Coupon: Summon Coupon: Doll (Time-limited) - Sealed -->
+		<production id="106776" count="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106916" count="1" /> <!-- Season Selection Coupon: Summon Coupon: Doll (Time-limited) - Sealed -->
+		<production id="106917" count="1" /> <!-- Season Summon Coupon: Doll (Heroic) - 1-time (Time-limited) - Sealed -->
+	</item>
+</list>

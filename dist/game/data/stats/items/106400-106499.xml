@@ -1,0 +1,1524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+	<item id="106400" name="Major Enhancement - Selection Coupon: Heroic Doll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv5" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106401" name="Enhancement Package - Transcendent Upgrade Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bless_soul_bead" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92314" min="180" max="180" chance="100" /> <!-- Giran Seal -->
+			<item id="100602" min="10" max="10" chance="100" /> <!-- Transcendent Upgrade Stone (Time-limited) - Sealed -->
+			<item id="106396" min="1" max="1" chance="100" /> <!-- Enhancement Ticket - Transcendent Upgrade Stone (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106402" name="Enhancement Package - Valakas (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.agathion_valakas_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="99952" min="1" max="1" chance="100" /> <!-- Package: +9 Agathion Dragon Egg - Sealed -->
+			<item id="106397" min="1" max="1" chance="100" /> <!-- Enhancement Ticket - Valakas (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106403" name="Enhancement Package - Character Growth (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.blue_save_ticket" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92314" min="100" max="100" chance="100" /> <!-- Giran Seal -->
+			<item id="106398" min="1" max="1" chance="100" /> <!-- Enhancement Ticket - Growth Selection (Time-limited) - Sealed -->
+			<item id="106399" min="1" max="1" chance="100" /> <!-- Enhancement Ticket - Growth Bonus (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106404" name="Package: Growth Buff (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bereserker_scroll_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="103751" min="100" max="100" chance="100" /> <!-- XP Growth Scroll (Time-limited) - Sealed -->
+			<item id="103755" min="100" max="100" chance="100" /> <!-- Einhasad's Scroll of Blessing (Time-limited) - Sealed -->
+			<item id="104177" min="100" max="100" chance="100" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106405" name="Package: Elixir of Growth (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.giant_blue_potion" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94314" min="1" max="1" chance="100" /> <!-- Elixir - Sealed -->
+			<item id="105673" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106406" name="Package: Hidden Power Booster (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_powder_orange_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97147" min="400" max="400" chance="100" /> <!-- Hidden Power Booster - Sealed -->
+			<item id="100971" min="20" max="20" chance="100" /> <!-- Hidden Power Upgrade Reset Ticket (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106407" name="+6 Boss Weapon Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.aka_manaf_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="106408" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Zaken's Blood Sword - Sealed -->
+			<item id="106409" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Core's Plasmic Bow - Sealed -->
+			<item id="106410" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Orfen's Venom Sword - Sealed -->
+			<item id="106411" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Baium's Thunder Breaker - Sealed -->
+			<item id="106412" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Queen Ant's Stone Breaker - Sealed -->
+			<item id="106413" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Anakim's Divine Pistols - Sealed -->
+			<item id="106414" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Beleth's Soul Eater - Sealed -->
+			<item id="106415" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Gorde's Flame Spear - Sealed -->
+			<item id="106416" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Galaxia's Ancient Sword - Sealed -->
+			<item id="106417" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Phiriel's Rapier - Sealed -->
+			<item id="106418" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Anais' Fists - Sealed -->
+			<item id="106419" min="1" max="1" chance="8.333333" /> <!-- Package: +6 Juriel's Dual Swords - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106408" name="Package: +6 Zaken's Blood Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Zaken's Blood Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Samurai. Death Knight. Phoenix Knight. Hell Knight. Eva's Templar. Shillien Templar. Divine Templar</font> -->
+		<set name="icon" val="icon.special_weapon_onehandsword" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92404" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Zaken's Blood Sword -->
+		</capsuled_items>
+	</item>
+	<item id="106409" name="Package: +6 Core's Plasmic Bow" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Core's Plasmic Bow <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Sagittarius. Moonlight Sentinel. Ghost Sentinel. Trickster</font> -->
+		<set name="icon" val="icon.weapon_karupis_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92405" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Core's Plasmic Bow -->
+		</capsuled_items>
+	</item>
+	<item id="106410" name="Package: +6 Orfen's Venom Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Orfen's Venom Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Titan</font> -->
+		<set name="icon" val="icon.weapon_the_two_handed_sword_of_hero_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92407" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Orfen's Venom Sword -->
+		</capsuled_items>
+	</item>
+	<item id="106411" name="Package: +6 Baium's Thunder Breaker" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Baium's Thunder Breaker <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Blood Rose. Assassin. Adventurer. Wind Rider. Ghost Hunter</font> -->
+		<set name="icon" val="icon.weapon_terakan_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92408" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Baium's Thunder Breaker -->
+		</capsuled_items>
+	</item>
+	<item id="106412" name="Package: +6 Queen Ant's Stone Breaker" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Queen Ant's Stone Breaker <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Archmage. Mystic Muse. Storm Screamer. Soultaker. Arcana Lord. Spectral Master. Dominator. Doomcryer. Cardinal. Eva's Saint. Shillien Saint</font> -->
+		<set name="icon" val="icon.special_weapon_onehandblunt" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92421" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Queen Ant's Stone Breaker -->
+		</capsuled_items>
+	</item>
+	<item id="106413" name="Package: +6 Anakim's Divine Pistols" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Anakim's Divine Pistols <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Storm Blaster</font> -->
+		<set name="icon" val="icon.shooter_boss_anakim" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94888" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Anakim's Divine Pistols -->
+		</capsuled_items>
+	</item>
+	<item id="106414" name="Package: +6 Beleth's Soul Eater" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Beleth's Soul Eater <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Element Weaver. Apostle. Elemental Master. Archmage. Mystic Muse. Storm Screamer. Soultaker. Arcana Lord. Spectral Master. Dominator. Doomcryer. Cardinal. Eva's Saint. Shillien Saint</font> -->
+		<set name="icon" val="icon.staff_of_bereth" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="96268" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Beleth's Soul Eater -->
+		</capsuled_items>
+	</item>
+	<item id="106415" name="Package: +6 Gorde's Flame Spear" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Gorde's Flame Spear <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Dreadnought. Vanguard Rider</font> -->
+		<set name="icon" val="icon.weapon_r110_spear_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106416" name="Package: +6 Galaxia's Ancient Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Galaxia's Ancient Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Doombringer</font> -->
+		<set name="icon" val="icon.weapon_dynasty_ancient_sword_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106417" name="Package: +6 Phiriel's Rapier" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Phiriel's Rapier <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Soul Hound</font> -->
+		<set name="icon" val="icon.weapon_heavenstair_rapier_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106418" name="Package: +6 Anais' Fists" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Anais' Fists <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Warg. Grand Khavatari</font> -->
+		<set name="icon" val="icon.weapon_vesper_fighter_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106419" name="Package: +6 Juriel's Dual Swords" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +6 Juriel's Dual Swords <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Duelist. Sword Muse. Spectral Dancer</font> -->
+		<set name="icon" val="BranchSys2.icon.br_wp_astarot_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106420" name="+7 Boss Weapon Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.aka_manaf_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106421" name="Package: +7 Zaken's Blood Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Zaken's Blood Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Samurai. Death Knight. Phoenix Knight. Hell Knight. Eva's Templar. Shillien Templar. Divine Templar</font> -->
+		<set name="icon" val="icon.special_weapon_onehandsword" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106422" name="Package: +7 Core's Plasmic Bow" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Core's Plasmic Bow <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Sagittarius. Moonlight Sentinel. Ghost Sentinel. Trickster</font> -->
+		<set name="icon" val="icon.weapon_karupis_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106423" name="Package: +7 Orfen's Venom Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Orfen's Venom Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Titan</font> -->
+		<set name="icon" val="icon.weapon_the_two_handed_sword_of_hero_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106424" name="Package: +7 Baium's Thunder Breaker" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Baium's Thunder Breaker <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Blood Rose. Assassin. Adventurer. Wind Rider. Ghost Hunter</font> -->
+		<set name="icon" val="icon.weapon_terakan_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106425" name="Package: +7 Queen Ant's Stone Breaker" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Queen Ant's Stone Breaker <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Archmage. Mystic Muse. Storm Screamer. Soultaker. Arcana Lord. Spectral Master. Dominator. Doomcryer. Cardinal. Eva's Saint. Shillien Saint</font> -->
+		<set name="icon" val="icon.special_weapon_onehandblunt" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92421" min="1" max="1" minEnchant="7" maxEnchant="7" chance="100" /> <!-- Queen Ant's Stone Breaker -->
+		</capsuled_items>
+	</item>
+	<item id="106426" name="Package: +7 Anakim's Divine Pistols" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Anakim's Divine Pistols <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Storm Blaster</font> -->
+		<set name="icon" val="icon.shooter_boss_anakim" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106427" name="Package: +7 Beleth's Soul Eater" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Beleth's Soul Eater <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Element Weaver. Apostle. Elemental Master. Archmage. Mystic Muse. Storm Screamer. Soultaker. Arcana Lord. Spectral Master. Dominator. Doomcryer. Cardinal. Eva's Saint. Shillien Saint</font> -->
+		<set name="icon" val="icon.staff_of_bereth" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106428" name="Package: +7 Gorde's Flame Spear" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Gorde's Flame Spear <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Dreadnought. Vanguard Rider</font> -->
+		<set name="icon" val="icon.weapon_r110_spear_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97301" min="1" max="1" minEnchant="7" maxEnchant="7" chance="100" /> <!-- Gorde's Flame Spear -->
+		</capsuled_items>
+	</item>
+	<item id="106429" name="Package: +7 Galaxia's Ancient Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Galaxia's Ancient Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Doombringer</font> -->
+		<set name="icon" val="icon.weapon_dynasty_ancient_sword_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106430" name="Package: +7 Phiriel's Rapier" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Phiriel's Rapier <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Soul Hound</font> -->
+		<set name="icon" val="icon.weapon_heavenstair_rapier_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106431" name="Package: +7 Anais' Fists" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Anais' Fists <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Warg. Grand Khavatari</font> -->
+		<set name="icon" val="icon.weapon_vesper_fighter_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97960" min="1" max="1" minEnchant="7" maxEnchant="7" chance="100" /> <!-- Anais' Fists -->
+		</capsuled_items>
+	</item>
+	<item id="106432" name="Package: +7 Juriel's Dual Swords" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +7 Juriel's Dual Swords <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Duelist. Sword Muse. Spectral Dancer</font> -->
+		<set name="icon" val="BranchSys2.icon.br_wp_astarot_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97962" min="1" max="1" minEnchant="7" maxEnchant="7" chance="100" /> <!-- Juriel's Dual Swords -->
+		</capsuled_items>
+	</item>
+	<item id="106433" name="+8 Boss Weapon Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.aka_manaf_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="106434" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Zaken's Blood Sword - Sealed -->
+			<item id="106435" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Core's Plasmic Bow - Sealed -->
+			<item id="106436" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Orfen's Venom Sword - Sealed -->
+			<item id="106437" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Baium's Thunder Breaker - Sealed -->
+			<item id="106438" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Queen Ant's Stone Breaker - Sealed -->
+			<item id="106439" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Anakim's Divine Pistols - Sealed -->
+			<item id="106440" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Beleth's Soul Eater - Sealed -->
+			<item id="106441" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Gorde's Flame Spear - Sealed -->
+			<item id="106442" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Galaxia's Ancient Sword - Sealed -->
+			<item id="106443" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Phiriel's Rapier - Sealed -->
+			<item id="106444" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Anais' Fists - Sealed -->
+			<item id="106445" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Juriel's Dual Swords - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106434" name="Package: +8 Zaken's Blood Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Zaken's Blood Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Samurai. Death Knight. Phoenix Knight. Hell Knight. Eva's Templar. Shillien Templar. Divine Templar</font> -->
+		<set name="icon" val="icon.special_weapon_onehandsword" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106435" name="Package: +8 Core's Plasmic Bow" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Core's Plasmic Bow <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Sagittarius. Moonlight Sentinel. Ghost Sentinel. Trickster</font> -->
+		<set name="icon" val="icon.weapon_karupis_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92405" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Core's Plasmic Bow -->
+		</capsuled_items>
+	</item>
+	<item id="106436" name="Package: +8 Orfen's Venom Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Orfen's Venom Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Titan</font> -->
+		<set name="icon" val="icon.weapon_the_two_handed_sword_of_hero_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92407" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Orfen's Venom Sword -->
+		</capsuled_items>
+	</item>
+	<item id="106437" name="Package: +8 Baium's Thunder Breaker" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Baium's Thunder Breaker <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Blood Rose. Assassin. Adventurer. Wind Rider. Ghost Hunter</font> -->
+		<set name="icon" val="icon.weapon_terakan_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106438" name="Package: +8 Queen Ant's Stone Breaker" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Queen Ant's Stone Breaker <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Archmage. Mystic Muse. Storm Screamer. Soultaker. Arcana Lord. Spectral Master. Dominator. Doomcryer. Cardinal. Eva's Saint. Shillien Saint</font> -->
+		<set name="icon" val="icon.special_weapon_onehandblunt" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92421" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Queen Ant's Stone Breaker -->
+		</capsuled_items>
+	</item>
+	<item id="106439" name="Package: +8 Anakim's Divine Pistols" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Anakim's Divine Pistols <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Storm Blaster</font> -->
+		<set name="icon" val="icon.shooter_boss_anakim" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106440" name="Package: +8 Beleth's Soul Eater" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Beleth's Soul Eater <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Element Weaver. Apostle. Elemental Master. Archmage. Mystic Muse. Storm Screamer. Soultaker. Arcana Lord. Spectral Master. Dominator. Doomcryer. Cardinal. Eva's Saint. Shillien Saint</font> -->
+		<set name="icon" val="icon.staff_of_bereth" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106441" name="Package: +8 Gorde's Flame Spear" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Gorde's Flame Spear <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Dreadnought. Vanguard Rider</font> -->
+		<set name="icon" val="icon.weapon_r110_spear_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97301" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Gorde's Flame Spear -->
+		</capsuled_items>
+	</item>
+	<item id="106442" name="Package: +8 Galaxia's Ancient Sword" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Galaxia's Ancient Sword <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Doombringer</font> -->
+		<set name="icon" val="icon.weapon_dynasty_ancient_sword_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97956" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Galaxia's Ancient Sword -->
+		</capsuled_items>
+	</item>
+	<item id="106443" name="Package: +8 Phiriel's Rapier" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Phiriel's Rapier <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended class>. Soul Hound</font> -->
+		<set name="icon" val="icon.weapon_heavenstair_rapier_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97958" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Phiriel's Rapier -->
+		</capsuled_items>
+	</item>
+	<item id="106444" name="Package: +8 Anais' Fists" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Anais' Fists <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Warg. Grand Khavatari</font> -->
+		<set name="icon" val="icon.weapon_vesper_fighter_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97960" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Anais' Fists -->
+		</capsuled_items>
+	</item>
+	<item id="106445" name="Package: +8 Juriel's Dual Swords" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Juriel's Dual Swords <font color=00FF00>(exchangeable)</font>. <font color=eeaa22><Recommended classes>. Duelist. Sword Muse. Spectral Dancer</font> -->
+		<set name="icon" val="BranchSys2.icon.br_wp_astarot_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106446" name="+6 ~ +8 Boss Weapon Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.aka_manaf_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="106407" min="1" max="1" chance="33.333333" /> <!-- +6 Boss Weapon Pack (Time-limited) - Sealed -->
+			<item id="106420" min="1" max="1" chance="33.333333" /> <!-- +7 Boss Weapon Pack (Time-limited) - Sealed -->
+			<item id="106433" min="1" max="1" chance="33.333333" /> <!-- +8 Boss Weapon Pack (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106447" name="+8 ~ +9 Spirit Agathion Coupon Pack (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.star_agathion_cube" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="106137" min="1" max="1" chance="50" /> <!-- +8 Spirit Agathion Coupon (Time-limited) -->
+			<item id="106138" min="1" max="1" chance="50" /> <!-- +9 Spirit Agathion Coupon (Time-limited) -->
+		</capsuled_items>
+	</item>
+	<item id="106448" name="Heroic Spellbook Coupon (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain 1 heroic spellbook <font color=00FF00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.ev_sb_4_trade_ticket" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106449" name="Summon Coupon: Legendary Ferion Doll (Time-limited)" type="EtcItem">
+		<!-- When used, summons the <font color=eeaa22>legendary Ferion Doll</font> with a 100% chance. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106450" name="Summon Coupon: Legendary Kelbim Doll (Time-limited)" type="EtcItem">
+		<!-- Double-click to summon the <font color=eeaa22>legendary Kelbim Doll</font> with a 100% chance. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106451" name="Summon Coupon: Legendary Andreas van Halter Doll (Time-limited)" type="EtcItem">
+		<!-- When used, summons the <font color=eeaa22>legendary Andreas van Halter Doll</font> with a 100% chance. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106452" name="Selection Coupon: Heaven/ Circlet/ Seal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain one of the following items of your choice. <font color=EEAA22><Items to obtain></font>. Enchant Kit: Heavenly Talisman (Sealed) (500 pcs.). Enchant Kit: Circlet of Hero (Sealed) (500 pcs.). Giran Seal (100 pcs.) -->
+		<set name="icon" val="icon.bm_blessed_scrl_of_ench_hair" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106453" name="Challenge Ticket: +10 Heaven/ Circlet (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Can be used as a material in the special craft to get +10 Heavenly Talisman and Package: Circlet of Hero. -->
+		<set name="icon" val="icon.bm_talisman_ticket" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106454" name="Challenge Box: Heaven/ Circlet (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_elmoaden_gold_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="101809" min="4" max="4" chance="7.142857" /> <!-- Stable Scroll: Enchant Weapon -->
+			<item id="101810" min="4" max="4" chance="7.142857" /> <!-- Stable Scroll: Enchant Armor -->
+			<item id="103940" min="1" max="1" chance="7.142857" /> <!-- Enchant Scroll (Time-limited) - Sealed -->
+			<item id="105749" min="1" max="1" chance="7.142857" /> <!-- Package: +7 Circlet of Hero (Time-limited) -->
+			<item id="105751" min="1" max="1" chance="7.142857" /> <!-- Package: +7 Heavenly Talisman (Time-limited) -->
+			<item id="94715" min="1" max="1" chance="7.142857" /> <!-- Talisman of Hellbound Lv. 10 -->
+			<item id="100053" min="1" max="1" chance="7.142857" /> <!-- Heroic Spellbook Coupon - Sealed -->
+			<item id="102976" min="1" max="1" chance="7.142857" /> <!-- Legendary Spellbook Coupon - Sealed -->
+			<item id="104065" min="1" max="1" chance="7.142857" /> <!-- Venir's Transcendent Talisman -->
+			<item id="104582" min="1" max="1" chance="7.142857" /> <!-- Immortal Ring -->
+			<item id="106449" min="1" max="1" chance="7.142857" /> <!-- Summon Coupon: Legendary Ferion Doll (Time-limited) -->
+			<item id="106450" min="1" max="1" chance="7.142857" /> <!-- Summon Coupon: Legendary Kelbim Doll (Time-limited) -->
+			<item id="106451" min="1" max="1" chance="7.142857" /> <!-- Summon Coupon: Legendary Andreas van Halter Doll (Time-limited) -->
+			<item id="106452" min="1" max="1" chance="7.142857" /> <!-- Selection Coupon: Heaven/ Circlet/ Seal (Time-limited) - Sealed -->
+			<item id="106453" min="1" max="1" chance="100" /> <!-- Challenge Ticket: +10 Heaven/ Circlet (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106455" name="Rune - Family Month (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- <font color=bbaa88><Base effect></font>. HP/ MP +100. Acquired XP/ SP +5%. Boosts stats when in inventory. -->
+		<set name="icon" val="icon.ev_family_badge_calm" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<skills>
+			<skill id="40699" level="1" /> <!-- Rune - Family Month (Time-limited) -->
+		</skills>
+	</item>
+	<item id="106456" name="Rune - Children's Day (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- <font color=bbaa88><Base effect></font>. P./ M. Atk. +100. Speed +3. Boosts stats when in inventory. -->
+		<set name="icon" val="icon.ev_family_badge_love" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<skills>
+			<skill id="40700" level="1" /> <!-- Rune - Children's Day (Time-limited) -->
+		</skills>
+	</item>
+	<item id="106457" name="Rune - Parents' Day (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- <font color=bbaa88><Base effect></font>. P./ M. Def. +100. PvE damage bonus +1%. Boosts stats when in inventory. -->
+		<set name="icon" val="icon.ev_family_badge_thank" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<skills>
+			<skill id="40701" level="1" /> <!-- Rune - Parents' Day (Time-limited) -->
+		</skills>
+	</item>
+	<item id="106458" name="Family Month Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97597" min="500" max="500" chance="100" /> <!-- Selected Jewel Coupon - Sealed -->
+			<item id="105693" min="10" max="10" chance="100" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+			<item id="106455" min="1" max="1" chance="100" /> <!-- Rune - Family Month (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106459" name="Children's Day Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97597" min="500" max="500" chance="100" /> <!-- Selected Jewel Coupon - Sealed -->
+			<item id="105033" min="1" max="1" chance="100" /> <!-- +5 Talisman Pack (Time-limited) - Sealed -->
+			<item id="106456" min="1" max="1" chance="100" /> <!-- Rune - Children's Day (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106460" name="Parents' Day Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97597" min="500" max="500" chance="100" /> <!-- Selected Jewel Coupon - Sealed -->
+			<item id="101871" min="1" max="1" chance="100" /> <!-- Selection Coupon: Upgrade Stone (Time-limited) - Sealed -->
+			<item id="106457" min="1" max="1" chance="100" /> <!-- Rune - Parents' Day (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106461" name="Selection Coupon: Enchant Scroll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain a useful item of your choice. -->
+		<set name="icon" val="icon.etc_level_bustup_ticket_i01" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106462" name="Selection Coupon: Character Enhancement (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain a useful item of your choice. -->
+		<set name="icon" val="icon.bm_challenger_wp_ench_ticket" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106463" name="Lucky Package: Master's Collection Mark (100-1000 pcs.) (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_battle_support_coin_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="103620" min="1000" max="1000" chance="20" /> <!-- Master's Collection Mark -->
+			<item id="103620" min="500" max="500" chance="20" /> <!-- Master's Collection Mark -->
+			<item id="103620" min="300" max="300" chance="20" /> <!-- Master's Collection Mark -->
+			<item id="103620" min="200" max="200" chance="20" /> <!-- Master's Collection Mark -->
+			<item id="103620" min="100" max="100" chance="20" /> <!-- Master's Collection Mark -->
+		</capsuled_items>
+	</item>
+	<item id="106464" name="Summon Coupon: Legendary Behemoth Doll (Time-limited)" type="EtcItem">
+		<!-- Double-click to summon the <font color=eeaa22>legendary Behemoth Doll</font> with a 100% chance. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106465" name="Summon Coupon: Legendary Glakias Doll (Time-limited)" type="EtcItem">
+		<!-- Double-click to summon the <font color=eeaa22>legendary Glakias Doll</font> with a 100% chance. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106466" name="Master's Weapon/ Skill Ticket (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Required for making various items through the special craft. -->
+		<set name="icon" val="icon.etc_royal_membership_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106467" name="Package: Master's Weapon/ Skill Ticket (50 pcs.) (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_royal_membership_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106468" name="Master's Weapon/ Skill Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.kalaks_box_lv2" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106469" name="Maphr's Scroll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Applies a buff when used. <Buff effect>. Spirit Ore consumption -50%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. Can be removed. -->
+		<set name="icon" val="icon.scrl_of_ench_amber" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<skills>
+			<skill id="40702" level="1" /> <!-- Maphr's Scroll (Time-limited) -->
+		</skills>
+	</item>
+	<item id="106470" name="Celestial Gauntlets - Appearance" type="Armor">
+		<!-- Gauntlets' appearance (heavy armor). -->
+		<set name="icon" val="icon.armor_t801_g_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="HEAVY" />
+		<set name="bodypart" val="gloves" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="LEATHER" />
+		<set name="weight" val="540" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">80</stat>
+		</stats>
+		<skills>
+			<skill id="83222" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Gloves -->
+			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83201" level="1" type="ON_BLESSING" type_value="7" /> <!-- Gloves of Protection - 7 Item Effect -->
+			<skill id="83202" level="1" type="ON_BLESSING" type_value="8" /> <!-- Gloves of Protection - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106471" name="Celestial Boots - Appearance" type="Armor">
+		<!-- Boots' appearance (heavy armor). -->
+		<set name="icon" val="icon.armor_t801_b_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="HEAVY" />
+		<set name="bodypart" val="feet" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="LEATHER" />
+		<set name="weight" val="1070" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">75</stat>
+		</stats>
+		<skills>
+			<skill id="83223" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Boots -->
+			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83213" level="1" type="ON_BLESSING" type_value="7" /> <!-- Boots of Protection - 7 Item Effect -->
+			<skill id="83214" level="1" type="ON_BLESSING" type_value="8" /> <!-- Boots of Protection - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106472" name="Celestial Breastplate - Appearance" type="Armor">
+		<!-- A breastplate's appearance (heavy armor). -->
+		<set name="icon" val="icon.armor_t801_u_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="HEAVY" />
+		<set name="bodypart" val="chest" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="CRYSTAL" />
+		<set name="weight" val="7700" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">240</stat>
+		</stats>
+		<skills>
+			<skill id="83216" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Upper Armor -->
+			<skill id="83128" level="1" type="ON_BLESSING" type_value="6" /> <!-- Upper Armor of Protection (Heavy/ Light) - 6 Item Effect -->
+			<skill id="83129" level="1" type="ON_BLESSING" type_value="7" /> <!-- Upper Armor of Protection (Heavy/ Light) - 7 Item Effect -->
+			<skill id="83130" level="1" type="ON_BLESSING" type_value="8" /> <!-- Upper Armor of Protection (Heavy/ Light) - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106473" name="Celestial Gaiters - Appearance" type="Armor">
+		<!-- Gaiters' appearance (heavy armor). -->
+		<set name="icon" val="icon.armor_t801_l_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="HEAVY" />
+		<set name="bodypart" val="legs" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="CRYSTAL" />
+		<set name="weight" val="3320" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">210</stat>
+		</stats>
+		<skills>
+			<skill id="83218" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Lower Armor -->
+			<skill id="83152" level="1" type="ON_BLESSING" type_value="6" /> <!-- Lower Armor of Protection (Heavy/ Light) - 6 Item Effect -->
+			<skill id="83153" level="1" type="ON_BLESSING" type_value="7" /> <!-- Lower Armor of Protection (Heavy/ Light) - 7 Item Effect -->
+			<skill id="83154" level="1" type="ON_BLESSING" type_value="8" /> <!-- Lower Armor of Protection (Heavy/ Light) - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106474" name="Celestial Gloves - Appearance" type="Armor">
+		<!-- Gauntlets' appearance (light armor). -->
+		<set name="icon" val="icon.armor_t802_g_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="LIGHT" />
+		<set name="bodypart" val="gloves" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="LEATHER" />
+		<set name="weight" val="540" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">80</stat>
+		</stats>
+		<skills>
+			<skill id="83222" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Gloves -->
+			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83201" level="1" type="ON_BLESSING" type_value="7" /> <!-- Gloves of Protection - 7 Item Effect -->
+			<skill id="83202" level="1" type="ON_BLESSING" type_value="8" /> <!-- Gloves of Protection - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106475" name="Celestial Shoes - Appearance" type="Armor">
+		<!-- Boots' appearance (light armor). -->
+		<set name="icon" val="icon.armor_t802_b_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="LIGHT" />
+		<set name="bodypart" val="feet" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="LEATHER" />
+		<set name="weight" val="1070" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">75</stat>
+		</stats>
+		<skills>
+			<skill id="83223" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Boots -->
+			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83213" level="1" type="ON_BLESSING" type_value="7" /> <!-- Boots of Protection - 7 Item Effect -->
+			<skill id="83214" level="1" type="ON_BLESSING" type_value="8" /> <!-- Boots of Protection - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106476" name="Celestial Leather Armor - Appearance" type="Armor">
+		<!-- A breastplate's appearance (light armor). -->
+		<set name="icon" val="icon.armor_t802_u_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="LIGHT" />
+		<set name="bodypart" val="chest" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="CRYSTAL" />
+		<set name="weight" val="7700" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">240</stat>
+		</stats>
+		<skills>
+			<skill id="83216" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Upper Armor -->
+			<skill id="83128" level="1" type="ON_BLESSING" type_value="6" /> <!-- Upper Armor of Protection (Heavy/ Light) - 6 Item Effect -->
+			<skill id="83129" level="1" type="ON_BLESSING" type_value="7" /> <!-- Upper Armor of Protection (Heavy/ Light) - 7 Item Effect -->
+			<skill id="83130" level="1" type="ON_BLESSING" type_value="8" /> <!-- Upper Armor of Protection (Heavy/ Light) - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106477" name="Celestial Leather Leggings - Appearance" type="Armor">
+		<!-- Gaiters' appearance (light armor). -->
+		<set name="icon" val="icon.armor_t802_l_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="LIGHT" />
+		<set name="bodypart" val="legs" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="CRYSTAL" />
+		<set name="weight" val="3320" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">210</stat>
+		</stats>
+		<skills>
+			<skill id="83218" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Lower Armor -->
+			<skill id="83152" level="1" type="ON_BLESSING" type_value="6" /> <!-- Lower Armor of Protection (Heavy/ Light) - 6 Item Effect -->
+			<skill id="83153" level="1" type="ON_BLESSING" type_value="7" /> <!-- Lower Armor of Protection (Heavy/ Light) - 7 Item Effect -->
+			<skill id="83154" level="1" type="ON_BLESSING" type_value="8" /> <!-- Lower Armor of Protection (Heavy/ Light) - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106478" name="Celestial Gloves - Appearance" type="Armor">
+		<!-- Gauntlets' appearance (robe). -->
+		<set name="icon" val="icon.armor_t803_g_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="MAGIC" />
+		<set name="bodypart" val="gloves" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="LEATHER" />
+		<set name="weight" val="540" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">80</stat>
+		</stats>
+		<skills>
+			<skill id="83222" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Gloves -->
+			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83201" level="1" type="ON_BLESSING" type_value="7" /> <!-- Gloves of Protection - 7 Item Effect -->
+			<skill id="83202" level="1" type="ON_BLESSING" type_value="8" /> <!-- Gloves of Protection - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106479" name="Celestial Shoes - Appearance" type="Armor">
+		<!-- Boots' appearance (robe). -->
+		<set name="icon" val="icon.armor_t803_b_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="MAGIC" />
+		<set name="bodypart" val="feet" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="LEATHER" />
+		<set name="weight" val="1070" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">75</stat>
+		</stats>
+		<skills>
+			<skill id="83223" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Boots -->
+			<skill id="83200" level="1" type="ON_BLESSING" type_value="6" /> <!-- Gloves of Protection - 6 Item Effect -->
+			<skill id="83213" level="1" type="ON_BLESSING" type_value="7" /> <!-- Boots of Protection - 7 Item Effect -->
+			<skill id="83214" level="1" type="ON_BLESSING" type_value="8" /> <!-- Boots of Protection - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106480" name="Celestial Tunic - Appearance" type="Armor">
+		<!-- A breastplate's appearance (robe). -->
+		<set name="icon" val="icon.armor_t803_u_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="MAGIC" />
+		<set name="bodypart" val="chest" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="CRYSTAL" />
+		<set name="weight" val="7700" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">240</stat>
+		</stats>
+		<skills>
+			<skill id="83216" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Upper Armor -->
+			<skill id="83140" level="1" type="ON_BLESSING" type_value="6" /> <!-- Upper Armor of Protection (Robe) - 6 Item Effect -->
+			<skill id="83141" level="1" type="ON_BLESSING" type_value="7" /> <!-- Upper Armor of Protection (Robe) - 7 Item Effect -->
+			<skill id="83142" level="1" type="ON_BLESSING" type_value="8" /> <!-- Upper Armor of Protection (Robe) - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106481" name="Celestial Stockings - Appearance" type="Armor">
+		<!-- Gaiters' appearance (robe). -->
+		<set name="icon" val="icon.armor_t803_l_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="armor_type" val="MAGIC" />
+		<set name="bodypart" val="legs" />
+		<set name="immediate_effect" val="true" />
+		<set name="crystal_type" val="A" />
+		<set name="material" val="CRYSTAL" />
+		<set name="weight" val="3320" />
+		<set name="ensoulNormalSlots" val="1" />
+		<set name="enchant_enabled" val="true" />
+		<set name="enchant_enabled" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<stats>
+			<stat type="pDef">210</stat>
+		</stats>
+		<skills>
+			<skill id="83218" level="4" type="ON_BLESSING" /> <!-- Blessing Effect: Lower Armor -->
+			<skill id="83164" level="1" type="ON_BLESSING" type_value="6" /> <!-- Lower Armor of Protection (Robe) - 6 Item Effect -->
+			<skill id="83165" level="1" type="ON_BLESSING" type_value="7" /> <!-- Lower Armor of Protection (Robe) - 7 Item Effect -->
+			<skill id="83166" level="1" type="ON_BLESSING" type_value="8" /> <!-- Lower Armor of Protection (Robe) - 8 Item Effect -->
+		</skills>
+	</item>
+	<item id="106482" name="May's Special 5 Kit Bonus (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="106485" min="1" max="1" chance="100" /> <!-- +6 Head Accessory Coupon (Time-limited) - Sealed -->
+			<item id="106587" min="1" max="1" chance="100" /> <!-- Selection Coupon: Item Booster (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106483" name="May's Special 10 Kit Bonus (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106484" name="+8 ~ +9 Head Accessory Pack Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106485" name="+6 Head Accessory Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 head accessory of your choice. <font color=EEAA22><Items for exchange></font>. Package: +6 Phantom Mask. Package: +6 Circlet of Hero. Package: +6 Piercing Mask -->
+		<set name="icon" val="icon.bm_blessed_scrl_of_ench_hair" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106486" name="+7 Head Accessory Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 head accessory of your choice. <font color=EEAA22><Items for exchange></font>. Package: +7 Phantom Mask. Package: +7 Circlet of Hero. Package: +7 Piercing Mask -->
+		<set name="icon" val="icon.bm_blessed_scrl_of_ench_hair" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106487" name="+8 Head Accessory Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 head accessory of your choice. <font color=EEAA22><Items for exchange></font>. Package: +8 Phantom Mask. Package: +8 Circlet of Hero. Package: +8 Piercing Mask -->
+		<set name="icon" val="icon.bm_blessed_scrl_of_ench_hair" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106488" name="Stable Upgrade Stone - Head Accessory (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Can be used for safe enchantment of Circlet of Hero, Phantom Mask, and Piercing Mask (including Blessed ones). <font color=eeaa22><Enchant success rate></font>. 7 → 8: 50%. 8 → 9: 30%. 9 → 10: 20%. <font color=eeaa22>In case of failure, the enchant value remains the same. Can be used for enchanting starting from +7.</font>. <font color=ff6666>Cannot be used for mass enchanting.</font> -->
+		<set name="icon" val="icon.accessary_upgrade_crystal" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<skills>
+			<skill id="40703" level="1" /> <!-- Head Accessory Upgrade Stone -->
+		</skills>
+	</item>
+	<item id="106489" name="Stable Enchanting Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice (requires paying a fee in adena). -->
+		<set name="icon" val="icon.ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106490" name="Celestial Armor Coupon" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain one piece of Celestial armor of your choice. -->
+		<set name="icon" val="icon.icon.rare_armor_ticket_i01" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106491" name="Heavenly Treasure Chest (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_ev_kalie_treasure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106492" name="Celestial Mysterious Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_ev_kalie_treasure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106493" name="Legendary Spellbook Coupon (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain 1 Legendary Spellbook <font color=00FF00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.ev_sb_5_trade_ticket" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106494" name="Heroic Spellbook Coupon (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain 1 heroic spellbook <font color=00FF00>(exchangeable)</font> of your choice. -->
+		<set name="icon" val="icon.ev_sb_4_trade_ticket" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106495" name="Package: Doll Summon Coupon (Legendary) - 1-time (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv6" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106496" name="Ferion's Treasure Chest" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.sayha2017_box_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106497" name="Giran Siege Pack of Victory (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_treasure_box_i08" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106498" name="Giran Siege Supplies (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_treasure_box_i05" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106499" name="Package: +10 Wild Wind Helmet" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +10 Wild Wind Helmet <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.armor_leather_helmet_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+	</item>
+</list>

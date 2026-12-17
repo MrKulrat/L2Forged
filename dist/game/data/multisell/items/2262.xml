@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Phantom Masks/ Giran Seals -->
+	<item>
+		<ingredient id="106365" count="1" /> <!-- Selection Coupon: Phantom Mask/ Giran Seal (Time-limited) - Sealed -->
+		<production id="100589" count="500" /> <!-- Enchant Kit: Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106365" count="1" /> <!-- Selection Coupon: Phantom Mask/ Giran Seal (Time-limited) - Sealed -->
+		<production id="92314" count="100" /> <!-- Giran Seal -->
+	</item>
+</list>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="style" size="#data" hidden="false">
+			<node name="id" reader="UINT" />
+			<node name="name" reader="ASCF" />
+			<node name="icons_cnt" reader="CNTR" />
+			<for name="icons" size="#icons_cnt">
+				<node name="icon" reader="MAP_INT" />
+				<node name="unk" reader="INT" />
+			</for>
+			<node name="u1" reader="UINT" />
+			<node name="u2" reader="UINT" />
+			<node name="item_id" reader="UINT" />
+			<node name="u3" reader="UINT" />
+			<node name="flag" reader="CNTR" />
+			<if name="check_flag_1" param="#flag" val="1">
+				<node name="p1" reader="UINT" />
+				<node name="p2" reader="UINT" />
+				<node name="p3" reader="UBYTE" />
+			</if>
+			<if name="check_flag_0" param="#flag" val="0">
+				<node name="e1" reader="UINT" />
+				<node name="e2" reader="UINT" />
+			</if>
+			<node name="styles_cnt" reader="CNTR" />
+			<for name="styles" size="#styles_cnt">
+				<node name="type" reader="UBYTE" />
+				<node name="gender" reader="UBYTE" />
+				<node name="style_id" reader="UINT" />
+			</for>
+		</for>
+	</file>
+</list>
+

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Summon Coupons: Doll -->
+	<item>
+		<ingredient id="106314" count="1" /> <!-- Summon Coupon: Doll Craft Coupon (Time-limited) -->
+		<production id="105423" count="1" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time - Sealed -->
+	</item>
+</list>

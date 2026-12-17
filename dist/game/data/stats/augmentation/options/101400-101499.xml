@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="101400" name="option_id_101400">
+		<!-- Received Skill Critical Damage -150 -->
+	</option>
+	<option id="101401" name="option_id_101401">
+		<!-- Received Skill Critical Damage -200 -->
+	</option>
+	<option id="101402" name="option_id_101402">
+		<!-- Received Skill Critical Damage -300 -->
+	</option>
+	<option id="101403" name="option_id_101403">
+		<!-- P. Def. +60 -->
+	</option>
+	<option id="101404" name="option_id_101404">
+		<!-- P. Def. +64 -->
+	</option>
+	<option id="101405" name="option_id_101405">
+		<!-- P. Def. +68 -->
+	</option>
+	<option id="101406" name="option_id_101406">
+		<!-- P. Def. +72 -->
+	</option>
+	<option id="101407" name="option_id_101407">
+		<!-- P. Def. +76 -->
+	</option>
+	<option id="101408" name="option_id_101408">
+		<!-- P. Def. +80 -->
+	</option>
+	<option id="101409" name="option_id_101409">
+		<!-- P. Def. +85 -->
+	</option>
+	<option id="101410" name="option_id_101410">
+		<!-- P. Def. +90 -->
+	</option>
+	<option id="101411" name="option_id_101411">
+		<!-- P. Def. +95 -->
+	</option>
+	<option id="101412" name="option_id_101412">
+		<!-- P. Def. +100 -->
+	</option>
+	<option id="101413" name="option_id_101413">
+		<!-- P. Def. +106 -->
+	</option>
+	<option id="101414" name="option_id_101414">
+		<!-- P. Def. +112 -->
+	</option>
+	<option id="101415" name="option_id_101415">
+		<!-- P. Def. +118 -->
+	</option>
+	<option id="101416" name="option_id_101416">
+		<!-- P. Def. +120 -->
+	</option>
+	<option id="101417" name="option_id_101417">
+		<!-- P. Def. +130 -->
+	</option>
+	<option id="101418" name="option_id_101418">
+		<!-- P. Def. +141 -->
+	</option>
+	<option id="101419" name="option_id_101419">
+		<!-- P. Def. +153 -->
+	</option>
+	<option id="101420" name="option_id_101420">
+		<!-- P. Def. +166 -->
+	</option>
+	<option id="101421" name="option_id_101421">
+		<!-- P. Def. +180 -->
+	</option>
+	<option id="101422" name="option_id_101422">
+		<!-- P. Def. +200 -->
+	</option>
+	<option id="101423" name="option_id_101423">
+		<!-- M. Def. +60 -->
+	</option>
+	<option id="101424" name="option_id_101424">
+		<!-- M. Def. +64 -->
+	</option>
+	<option id="101425" name="option_id_101425">
+		<!-- M. Def. +68 -->
+	</option>
+	<option id="101426" name="option_id_101426">
+		<!-- M. Def. +72 -->
+	</option>
+	<option id="101427" name="option_id_101427">
+		<!-- M. Def. +76 -->
+	</option>
+	<option id="101428" name="option_id_101428">
+		<!-- M. Def. +80 -->
+	</option>
+	<option id="101429" name="option_id_101429">
+		<!-- M. Def. +85 -->
+	</option>
+	<option id="101430" name="option_id_101430">
+		<!-- M. Def. +90 -->
+	</option>
+	<option id="101431" name="option_id_101431">
+		<!-- M. Def. +95 -->
+	</option>
+	<option id="101432" name="option_id_101432">
+		<!-- M. Def. +100 -->
+	</option>
+	<option id="101433" name="option_id_101433">
+		<!-- M. Def. +106 -->
+	</option>
+	<option id="101434" name="option_id_101434">
+		<!-- M. Def. +112 -->
+	</option>
+	<option id="101435" name="option_id_101435">
+		<!-- M. Def. +118 -->
+	</option>
+	<option id="101436" name="option_id_101436">
+		<!-- M. Def. +120 -->
+	</option>
+	<option id="101437" name="option_id_101437">
+		<!-- M. Def. +130 -->
+	</option>
+	<option id="101438" name="option_id_101438">
+		<!-- M. Def. +141 -->
+	</option>
+	<option id="101439" name="option_id_101439">
+		<!-- M. Def. +153 -->
+	</option>
+	<option id="101440" name="option_id_101440">
+		<!-- M. Def. +166 -->
+	</option>
+	<option id="101441" name="option_id_101441">
+		<!-- M. Def. +180 -->
+	</option>
+	<option id="101442" name="option_id_101442">
+		<!-- M. Def. +200 -->
+	</option>
+	<option id="101443" name="option_id_101443">
+		<!-- P. Accuracy +2 -->
+	</option>
+	<option id="101444" name="option_id_101444">
+		<!-- P. Accuracy +2.1 -->
+	</option>
+	<option id="101445" name="option_id_101445">
+		<!-- P. Accuracy +2.2 -->
+	</option>
+	<option id="101446" name="option_id_101446">
+		<!-- P. Accuracy +2.3 -->
+	</option>
+	<option id="101447" name="option_id_101447">
+		<!-- P. Accuracy +2.4 -->
+	</option>
+	<option id="101448" name="option_id_101448">
+		<!-- P. Accuracy +2.5 -->
+	</option>
+	<option id="101449" name="option_id_101449">
+		<!-- P. Accuracy +2.6 -->
+	</option>
+	<option id="101450" name="option_id_101450">
+		<!-- P. Accuracy +2.7 -->
+	</option>
+	<option id="101451" name="option_id_101451">
+		<!-- P. Accuracy +2.8 -->
+	</option>
+	<option id="101452" name="option_id_101452">
+		<!-- P. Accuracy +2.9 -->
+	</option>
+	<option id="101453" name="option_id_101453">
+		<!-- P. Accuracy +3 -->
+	</option>
+	<option id="101454" name="option_id_101454">
+		<!-- P. Accuracy +3.1 -->
+	</option>
+	<option id="101455" name="option_id_101455">
+		<!-- P. Accuracy +3.2 -->
+	</option>
+	<option id="101456" name="option_id_101456">
+		<!-- P. Accuracy +3.3 -->
+	</option>
+	<option id="101457" name="option_id_101457">
+		<!-- P. Accuracy +3.5 -->
+	</option>
+	<option id="101458" name="option_id_101458">
+		<!-- P. Accuracy +3.7 -->
+	</option>
+	<option id="101459" name="option_id_101459">
+		<!-- P. Accuracy +3.9 -->
+	</option>
+	<option id="101460" name="option_id_101460">
+		<!-- P. Accuracy +4.1 -->
+	</option>
+	<option id="101461" name="option_id_101461">
+		<!-- P. Accuracy +4.3 -->
+	</option>
+	<option id="101462" name="option_id_101462">
+		<!-- P. Accuracy +5 -->
+	</option>
+	<option id="101463" name="option_id_101463">
+		<!-- M. Accuracy +2 -->
+	</option>
+	<option id="101464" name="option_id_101464">
+		<!-- M. Accuracy +2.1 -->
+	</option>
+	<option id="101465" name="option_id_101465">
+		<!-- M. Accuracy +2.2 -->
+	</option>
+	<option id="101466" name="option_id_101466">
+		<!-- M. Accuracy +2.3 -->
+	</option>
+	<option id="101467" name="option_id_101467">
+		<!-- M. Accuracy +2.4 -->
+	</option>
+	<option id="101468" name="option_id_101468">
+		<!-- M. Accuracy +2.5 -->
+	</option>
+	<option id="101469" name="option_id_101469">
+		<!-- M. Accuracy +2.6 -->
+	</option>
+	<option id="101470" name="option_id_101470">
+		<!-- M. Accuracy +2.7 -->
+	</option>
+	<option id="101471" name="option_id_101471">
+		<!-- M. Accuracy +2.8 -->
+	</option>
+	<option id="101472" name="option_id_101472">
+		<!-- M. Accuracy +2.9 -->
+	</option>
+	<option id="101473" name="option_id_101473">
+		<!-- M. Accuracy +3 -->
+	</option>
+	<option id="101474" name="option_id_101474">
+		<!-- M. Accuracy +3.1 -->
+	</option>
+	<option id="101475" name="option_id_101475">
+		<!-- M. Accuracy +3.2 -->
+	</option>
+	<option id="101476" name="option_id_101476">
+		<!-- M. Accuracy +3.3 -->
+	</option>
+	<option id="101477" name="option_id_101477">
+		<!-- M. Accuracy +3.5 -->
+	</option>
+	<option id="101478" name="option_id_101478">
+		<!-- M. Accuracy +3.7 -->
+	</option>
+	<option id="101479" name="option_id_101479">
+		<!-- M. Accuracy +3.9 -->
+	</option>
+	<option id="101480" name="option_id_101480">
+		<!-- M. Accuracy +4.1 -->
+	</option>
+	<option id="101481" name="option_id_101481">
+		<!-- M. Accuracy +4.3 -->
+	</option>
+	<option id="101482" name="option_id_101482">
+		<!-- M. Accuracy +5 -->
+	</option>
+	<option id="101483" name="option_id_101483">
+		<!-- M. Damage Resistance +3% -->
+	</option>
+	<option id="101484" name="option_id_101484">
+		<!-- M. Damage Resistance +3% -->
+	</option>
+	<option id="101485" name="option_id_101485">
+		<!-- M. Damage Resistance +3% -->
+	</option>
+	<option id="101486" name="option_id_101486">
+		<!-- M. Damage Resistance +3% -->
+	</option>
+	<option id="101487" name="option_id_101487">
+		<!-- M. Damage Resistance +3% -->
+	</option>
+	<option id="101488" name="option_id_101488">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101489" name="option_id_101489">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101490" name="option_id_101490">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101491" name="option_id_101491">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101492" name="option_id_101492">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101493" name="option_id_101493">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101494" name="option_id_101494">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101495" name="option_id_101495">
+		<!-- M. Damage Resistance +4% -->
+	</option>
+	<option id="101496" name="option_id_101496">
+		<!-- M. Damage Resistance +5% -->
+	</option>
+	<option id="101497" name="option_id_101497">
+		<!-- M. Damage Resistance +5% -->
+	</option>
+	<option id="101498" name="option_id_101498">
+		<!-- M. Damage Resistance +6% -->
+	</option>
+	<option id="101499" name="option_id_101499">
+		<!-- M. Damage Resistance +7% -->
+	</option>
+</list>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Character Growth Items -->
+	<item>
+		<ingredient id="106655" count="1" /> <!-- Growth Item Coupon (Time-limited) - Sealed -->
+		<production id="94314" count="1" /> <!-- Elixir - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106655" count="1" /> <!-- Growth Item Coupon (Time-limited) - Sealed -->
+		<production id="101567" count="20" /> <!-- Aden's Exploration Report - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106655" count="1" /> <!-- Growth Item Coupon (Time-limited) - Sealed -->
+		<production id="106658" count="1" /> <!-- Package: +8 Sealed Collection Book - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106655" count="1" /> <!-- Growth Item Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="20000000" /> <!-- Adena -->
+		<production id="106659" count="1" /> <!-- Package: +9 Sealed Collection Book - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106655" count="1" /> <!-- Growth Item Coupon (Time-limited) - Sealed -->
+		<ingredient id="57" count="100000000" /> <!-- Adena -->
+		<production id="106660" count="1" /> <!-- Package: +10 Sealed Collection Book - Sealed -->
+	</item>
+</list>

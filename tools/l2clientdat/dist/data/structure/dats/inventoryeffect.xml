@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="Superion" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="inventory_effect" size="#data" hidden="false">
+			<node name="item_id" reader="UINT" />
+			<node name="min_enchant" reader="UBYTE" />
+			<node name="max_enchant" reader="UBYTE" />
+			<node name="effect" reader="UBYTE" />
+		</for>
+	</file>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="inventory_effect" size="#data" hidden="false">
+			<node name="item_id" reader="UINT" />
+			<node name="min_enchant" reader="UBYTE" />
+			<node name="max_enchant" reader="UBYTE" />
+			<node name="effect" reader="UBYTE" />
+		</for>
+		<for name="inventory_effect_trailer" size="1" hidden="false">
+			<node name="unk_end1" reader="UINT" />
+			<node name="unk_end2" reader="UBYTE" />
+		</for>
+	</file>
+</list>
+

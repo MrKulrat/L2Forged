@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Change Coupons -->
+	<item>
+		<ingredient id="106627" count="25" /> <!-- Change Coupon (Time-limited) - Sealed -->
+		<production id="104223" count="1" /> <!-- Frost Lord's Weapon Change Coupon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106627" count="25" /> <!-- Change Coupon (Time-limited) - Sealed -->
+		<production id="104224" count="1" /> <!-- High-grade Armor Change Coupon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106627" count="5" /> <!-- Change Coupon (Time-limited) - Sealed -->
+		<production id="104225" count="1" /> <!-- Boss Weapon Change Coupon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106627" count="3" /> <!-- Change Coupon (Time-limited) - Sealed -->
+		<production id="104226" count="1" /> <!-- Special Armor Change Coupon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106627" count="1" /> <!-- Change Coupon (Time-limited) - Sealed -->
+		<production id="104229" count="1" /> <!-- Hunter's Armor Change Coupon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106627" count="10" /> <!-- Change Coupon (Time-limited) - Sealed -->
+		<production id="106227" count="1" /> <!-- Dye Change Coupon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106627" count="40" /> <!-- Change Coupon (Time-limited) - Sealed -->
+		<production id="104228" count="1" /> <!-- Heroic Spellbook Change Coupon (Time-limited) - Sealed -->
+	</item>
+</list>

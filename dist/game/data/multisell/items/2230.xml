@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Einhasad's Authority -->
+	<item>
+		<ingredient id="106183" count="1" /> <!-- Einhasad's Authority (Time-limited) - Sealed -->
+		<production id="94258" count="1" /> <!-- Package: Einhasad's Pendant Lv. 1 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106183" count="1000" /> <!-- Einhasad's Authority (Time-limited) - Sealed -->
+		<production id="98040" count="1" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+</list>

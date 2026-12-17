@@ -1,0 +1,425 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+	<item id="106700" name="Dark Stronghold's Treasure Chest" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="BranchIcon.Icon.etc_vip_present_i05" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="94383" min="1" max="1" chance="7.692308" /> <!-- Scroll: Enchant Rare Accessories -->
+			<item id="94385" min="1" max="1" chance="7.692308" /> <!-- Improved Scroll: Enchant Rare Accessories -->
+			<item id="96354" min="1" max="1" chance="7.692308" /> <!-- Scroll: Enchant Legion Cloak -->
+			<item id="97439" min="1" max="1" chance="7.692308" /> <!-- Blessed Augmenting Stone: Weapon -->
+			<item id="97440" min="1" max="1" chance="7.692308" /> <!-- Blessed Augmenting Stone: Armor -->
+			<item id="97442" min="1" max="1" chance="7.692308" /> <!-- Blessed Augmenting Stone: Accessory -->
+			<item id="97789" min="1" max="1" chance="7.692308" /> <!-- Blessed Augmenting Stone: Special Equipment -->
+			<item id="98039" min="1" max="1" chance="7.692308" /> <!-- Transcendent Upgrade Stone -->
+			<item id="101588" min="1" max="1" chance="7.692308" /> <!-- Aden's Exploration Report -->
+			<item id="96089" min="1" max="1" chance="7.692308" /> <!-- Legion Cloak - Sealed -->
+			<item id="102976" min="1" max="1" chance="7.692308" /> <!-- Legendary Spellbook Coupon - Sealed -->
+			<item id="106239" min="1" max="1" chance="7.692308" /> <!-- Summon Coupon: Legate of Darkness Kain Doll (Superior - Rare) - 1-time - Sealed -->
+			<item id="106695" min="1" max="1" chance="7.692308" /> <!-- Dark Stronghold's Summon Coupon: Doll (Common - Heroic) - 11-time - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106702" name="Doll Summon Coupon (Enhanced) - 1-time" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=77FF99>enhanced</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv3" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106703" name="Doll Summon Coupon (Superior) - 1-time" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=FF9955>superior doll</font>. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv3_2" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106704" name="Doll Summon Coupon (Rare) - 1 time" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=5599FF>rare</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv4" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106705" name="Doll Summon Coupon (Heroic) - 1 time" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=FF6666>heroic</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv5" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106706" name="Doll Summon Coupon (Legendary) - 1-time" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=F00FFF>legendary</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106707" name="Doll Summon Coupon (Mythic) - 1-time" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=FFFF00>mythic</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv7" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106719" name="Selection Coupon: Item Booster (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="BranchSys3.icon1.g_luckygame_card_trade_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106720" name="Tobald's Prophesy Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_week_package" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="98141" min="1" max="1" chance="20" /> <!-- Tobald's Prophesy - 1st Page -->
+			<item id="98142" min="1" max="1" chance="20" /> <!-- Tobald's Prophesy - 2nd Page -->
+			<item id="98143" min="1" max="1" chance="20" /> <!-- Tobald's Prophesy - 3rd Page -->
+			<item id="98144" min="1" max="1" chance="20" /> <!-- Tobald's Prophesy - 4th Page -->
+			<item id="98145" min="1" max="1" chance="20" /> <!-- Tobald's Prophesy - 5th Page -->
+		</capsuled_items>
+	</item>
+	<item id="106748" name="Doll Summon Coupon (Enhanced) - 1-time (Time-limited)" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=77FF99>enhanced</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv3" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106749" name="Doll Summon Coupon (Superior) - 1-time (Time-limited)" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=FF9955>superior doll</font>. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv3_2" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106750" name="Doll Summon Coupon (Rare) - 1-time (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=5599FF>rare</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv4" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106751" name="Doll Summon Coupon (Heroic) - 1-time (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=FF6666>heroic</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv5" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106752" name="Doll Summon Coupon (Legendary) - 1-time (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=F00FFF>legendary</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv6" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106753" name="Doll Summon Coupon (Mythic) - 1-time (Time-limited)" type="EtcItem">
+		<!-- Double-click to obtain 1 <font color=FFFF00>mythic</font> doll. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv7" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106763" name="Patterned Summer Slushie (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- When used, applies the following buff. <Buff effect>. P./ M. Atk. +200. P./ M. Def. +300. Skill Power +3%. MP Recovery Rate +5. Acquired XP/ SP +30%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. You can cancel the effect by yourself. -->
+		<set name="icon" val="BranchSys3.icon1.g_ev_sweet_icewater" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<skills>
+			<skill id="40705" level="1" /> <!-- Patterned Summer Slushie (Time-limited) -->
+		</skills>
+	</item>
+	<item id="106764" name="July's Special 5 Kit Bonus (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="49674" min="200" max="200" chance="100" /> <!-- XP Growth Scroll - Sealed -->
+			<item id="94269" min="200" max="200" chance="100" /> <!-- Scroll: Boost Attack - Sealed -->
+			<item id="94271" min="200" max="200" chance="100" /> <!-- Scroll: Boost Defense - Sealed -->
+			<item id="101531" min="10" max="10" chance="100" /> <!-- Greater Upgrade Stone - Sealed -->
+			<item id="105607" min="100" max="100" chance="100" /> <!-- Agathion Coupon - Sealed -->
+			<item id="106768" min="1" max="1" chance="100" /> <!-- Selection Coupon: Enchant Scroll (Time-limited) - Sealed -->
+			<item id="106769" min="1" max="1" chance="100" /> <!-- +8 ~ +9 Agathion Pack (Time-limited) - Sealed -->
+			<item id="106350" min="1" max="1" chance="100" /> <!-- Seasonal Spirit Ore Coupon - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106765" name="July's Special 10 Kit Bonus (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="92991" min="200" max="200" chance="100" /> <!-- Einhasad's Scroll of Blessing - Sealed -->
+			<item id="104174" min="200" max="200" chance="100" /> <!-- Berserker's Scroll - Sealed -->
+			<item id="105607" min="100" max="100" chance="100" /> <!-- Agathion Coupon - Sealed -->
+			<item id="106770" min="1" max="1" chance="100" /> <!-- Class Distribution Ticket (Time-limited) - Sealed -->
+			<item id="106771" min="1" max="1" chance="100" /> <!-- Patterned Summer Slushie Coupon (Time-limited) - Sealed -->
+			<item id="106772" min="1" max="1" chance="100" /> <!-- +10 Agathion Coupon (Time-limited) - Sealed -->
+			<item id="106774" min="1" max="1" chance="100" /> <!-- Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited) - Sealed -->
+			<item id="106350" min="1" max="1" chance="100" /> <!-- Seasonal Spirit Ore Coupon - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106766" name="Scroll: Enchant Talisman of Baium (Time-limited)" type="EtcItem">
+		<!-- A scroll for enchanting Talisman of Baium. Max enchant value: +10. In case of failure, the item disappears. -->
+		<set name="icon" val="icon.baium_talisman_new_scroll" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="etcitem_type" val="ENCHT_AM" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="EnchantScrolls" />
+		<skills>
+			<skill id="50166" level="1" /> <!-- Scroll: Enchant Talisman of Baium -->
+		</skills>
+	</item>
+	<item id="106767" name="Stable Scroll: Enchant Rare Accessories (Time-limited)" type="EtcItem">
+		<!-- A scroll for safe enchantment of rare accessories starting from +4. <font color=eeaa22><Enchant success rate></font>. 4 → 5: 0.1%. 5 → 6: 0.1%. <font color=eeaa22>In case of failure, the item's enchant value remains the same. <Only for rare accessories enchanted to +4 and higher.></font>. <font color=ff6666>Cannot be used for mass enchanting. Additional enhancement effects cannot be used.</font> -->
+		<set name="icon" val="icon.etc_stable_scrl_of_ench_fallen_angel_i01" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="EnchantScrolls" />
+		<skills>
+			<skill id="40448" level="1" /> <!-- Stable Scroll: Enchant Rare Accessories -->
+		</skills>
+	</item>
+	<item id="106768" name="Selection Coupon: Enchant Scroll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="BranchSys3.icon1.g_luckygame_card_trade_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106769" name="+8 ~ +9 Agathion Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.star_agathion_cube" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="98017" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Agathion Ignis - Sealed -->
+			<item id="98018" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Agathion Nebula - Sealed -->
+			<item id="98019" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Agathion Procella - Sealed -->
+			<item id="98020" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Agathion Petram - Sealed -->
+			<item id="98021" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Agathion Joy - Sealed -->
+			<item id="98744" min="1" max="1" chance="8.333333" /> <!-- Package: +9 Agathion Ignis - Sealed -->
+			<item id="98745" min="1" max="1" chance="8.333333" /> <!-- Package: +9 Agathion Nebula - Sealed -->
+			<item id="98746" min="1" max="1" chance="8.333333" /> <!-- Package: +9 Agathion Procella - Sealed -->
+			<item id="98747" min="1" max="1" chance="8.333333" /> <!-- Package: +9 Agathion Petram - Sealed -->
+			<item id="98748" min="1" max="1" chance="8.333333" /> <!-- Package: +9 Agathion Joy - Sealed -->
+			<item id="98954" min="1" max="1" chance="8.333333" /> <!-- Package: +8 Agathion Dragon Egg - Sealed -->
+			<item id="99952" min="1" max="1" chance="8.333333" /> <!-- Package: +9 Agathion Dragon Egg - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106770" name="Class Distribution Ticket (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="icon.etc_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106771" name="Patterned Summer Slushie Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="icon.etc_exchange_ticket_i01" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106772" name="+10 Agathion Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="icon.bm_agathion_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106773" name="+10 Agathion Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.star_agathion_cube" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="98749" min="1" max="1" chance="16.666667" /> <!-- Package: +10 Agathion Ignis - Sealed -->
+			<item id="98750" min="1" max="1" chance="16.666667" /> <!-- Package: +10 Agathion Nebula - Sealed -->
+			<item id="98751" min="1" max="1" chance="16.666667" /> <!-- Package: +10 Agathion Procella - Sealed -->
+			<item id="98752" min="1" max="1" chance="16.666667" /> <!-- Package: +10 Agathion Petram - Sealed -->
+			<item id="98753" min="1" max="1" chance="16.666667" /> <!-- Package: +10 Agathion Joy - Sealed -->
+			<item id="100441" min="1" max="1" chance="16.666667" /> <!-- Package: +10 Agathion Dragon Egg - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="106774" name="Selection Coupon: Summon Coupon: Prestigious Doll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain 1 useful item of your choice. -->
+		<set name="icon" val="icon.bm_boss_doll_ticket_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106775" name="Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 11 dolls from <font color=DDDDDD>common</font> to <font color=FF6666>heroic</font> grade. -->
+		<set name="icon" val="icon.doll_summon_11_ticket_lv1" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106776" name="Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 11 dolls from <font color=DDDDDD>common</font> to <font color=FF6666>heroic</font> grade. -->
+		<set name="icon" val="icon.doll_summon_11_ticket_lv1" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106777" name="Season Summon Coupon: Doll (Heroic) - 1-time (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to summon 1 <font color=FF6666>heroic doll</font>. -->
+		<set name="icon" val="icon.doll_summon_1_ticket_lv5" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106778" name="Prestigious Pack: Summon Coupon: Rare - Heroic Doll (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.unknown_figure_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="100925" min="1" max="1" chance="16.666667" /> <!-- Rare Doll Summon Coupon - Andreas van Halter - Sealed -->
+			<item id="100926" min="1" max="1" chance="16.666667" /> <!-- Rare Doll Summon Coupon - Kelbim - Sealed -->
+			<item id="100936" min="1" max="1" chance="16.666667" /> <!-- Heroic Doll Summon Coupon - Andreas van Halter - Sealed -->
+			<item id="100937" min="1" max="1" chance="16.666667" /> <!-- Heroic Doll Summon Coupon - Kelbim - Sealed -->
+			<item id="101392" min="1" max="1" chance="16.666667" /> <!-- Rare Doll Summon Coupon - Ferion - Sealed -->
+			<item id="101393" min="1" max="1" chance="16.666667" /> <!-- Heroic Doll Summon Coupon - Ferion - Sealed -->
+		</capsuled_items>
+	</item>
+</list>

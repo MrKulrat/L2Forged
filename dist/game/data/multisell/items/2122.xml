@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Guardian Books -->
+	<item>
+		<ingredient id="105732" count="1" /> <!-- Selection Coupon: Guardian Book (Time-limited) - Sealed -->
+		<production id="104491" count="1" /> <!-- Guardian Book - Pet's Protection -->
+	</item>
+	<item>
+		<ingredient id="105732" count="1" /> <!-- Selection Coupon: Guardian Book (Time-limited) - Sealed -->
+		<production id="102027" count="1" /> <!-- Rare Guardian Book -->
+	</item>
+	<item>
+		<ingredient id="105732" count="1" /> <!-- Selection Coupon: Guardian Book (Time-limited) - Sealed -->
+		<ingredient id="57" count="400000000" /> <!-- Adena -->
+		<production id="103937" count="1" /> <!-- Manual - Guardian's Gratitude: Auto-loot -->
+	</item>
+</list>

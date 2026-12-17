@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Samurai's Soul -->
+	<item>
+		<ingredient id="105711" count="50" /> <!-- Samurai's Soul (Time-limited) -->
+		<ingredient id="57" count="1000000" /> <!-- Adena -->
+		<production id="105038" count="1" /> <!-- Kill Effect - Autumn Chestnuts - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105711" count="50" /> <!-- Samurai's Soul (Time-limited) -->
+		<ingredient id="57" count="1000000" /> <!-- Adena -->
+		<production id="102643" count="1" /> <!-- Kill Effect - Fallen Maple Leaf - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105711" count="50" /> <!-- Samurai's Soul (Time-limited) -->
+		<ingredient id="57" count="1000000" /> <!-- Adena -->
+		<production id="103889" count="1" /> <!-- Kill Effect - Candies - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105711" count="50" /> <!-- Samurai's Soul (Time-limited) -->
+		<ingredient id="57" count="1000000" /> <!-- Adena -->
+		<production id="101441" count="1" /> <!-- Kill Effect - Shining Snowball - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105711" count="50" /> <!-- Samurai's Soul (Time-limited) -->
+		<ingredient id="57" count="1000000" /> <!-- Adena -->
+		<production id="102518" count="1" /> <!-- Kill Effect - Summer Memory - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105711" count="1" /> <!-- Samurai's Soul (Time-limited) -->
+		<production id="3031" count="1000" /> <!-- Spirit Ore - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105711" count="1" /> <!-- Samurai's Soul (Time-limited) -->
+		<production id="90907" count="50" /> <!-- Soulshot Ticket - Sealed -->
+	</item>
+</list>

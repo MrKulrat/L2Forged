@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Enchant Scrolls and Supplies -->
+	<item>
+		<ingredient id="106613" count="190" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="8000000" /> <!-- Adena -->
+		<production id="101382" count="1" /> <!-- Improved Scroll: Enchant Weapon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="80" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="3000000" /> <!-- Adena -->
+		<production id="101383" count="1" /> <!-- Improved Scroll: Enchant Armor (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="210" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="9000000" /> <!-- Adena -->
+		<production id="101384" count="1" /> <!-- Cursed Scroll: Enchant Weapon (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="30" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="1000000" /> <!-- Adena -->
+		<production id="101385" count="1" /> <!-- Cursed Scroll: Enchant Armor (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="3790" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="271000000" /> <!-- Adena -->
+		<production id="103940" count="1" /> <!-- Enchant Scroll (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="4550" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="325000000" /> <!-- Adena -->
+		<production id="101289" count="1" /> <!-- Scroll: Enchant Rare Accessories (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="16860" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="1204000000" /> <!-- Adena -->
+		<production id="102458" count="1" /> <!-- Improved Scroll: Enchant Rare Accessories (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="1" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="72000" /> <!-- Adena -->
+		<production id="98471" count="10" /> <!-- Soulshot Ticket (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106613" count="1" /> <!-- Garden of Genesis Energy (Time-limited) - Sealed -->
+		<ingredient id="57" count="72000" /> <!-- Adena -->
+		<production id="3031" count="150" /> <!-- Spirit Ore - Sealed -->
+	</item>
+</list>

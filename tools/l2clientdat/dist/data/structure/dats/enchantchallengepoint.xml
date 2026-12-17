@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list>
+	<file pattern="MasterClass2" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="dyepotential_fee" size="#data" hidden="false">
+			<node name="maxpoint" reader="USHORT" />
+			<node name="aMaxTicketCharg" reader="USHORT" />
+			<node name="aProbInc1Fee" reader="UBYTE" />
+			<node name="aProbInc2Fee" reader="USHORT" />
+			<node name="aOverUpProbFee" reader="USHORT" />
+			<node name="aNumResetProbFe" reader="USHORT" />
+			<node name="aNumDownProbFee" reader="USHORT" />
+			<node name="aNumProtectProb" reader="USHORT" />
+		</for>
+	</file>
+	<file pattern="Replica" isSafePackage="true">
+		<node name="data" reader="UINT" />
+		<for name="dyepotential_fee" size="#data" hidden="false">
+			<node name="id" reader="UINT" />
+			<node name="maxpoint" reader="USHORT" />
+			<node name="unk_u1" reader="UINT" />
+			<node name="unk_b1" reader="UBYTE" />
+			<node name="unk_s1" reader="SHORT" />
+			<node name="prob_inc_cnt" reader="CNTR" />
+			<for name="prob_inc" size="#prob_inc_cnt">
+				<node name="prob_type" reader="UBYTE" />
+				<node name="prob_val" reader="FLOAT" />
+			</for>
+			<node name="unk_b2" reader="UBYTE" />
+			<node name="unk_u2" reader="UINT" />
+			<node name="unk_b3" reader="UBYTE" />
+			<node name="unk_s2" reader="SHORT" />
+			<node name="unk_u3" reader="UINT" />
+			<node name="unk_s3" reader="SHORT" />
+			<node name="unk_f1" reader="FLOAT" />
+			<node name="unk_b4" reader="UBYTE" />
+			<node name="unk_b5" reader="UBYTE" />
+		</for>
+	</file>
+</list>
+

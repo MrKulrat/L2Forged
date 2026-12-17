@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="dion01_qm2023_03" minZ="-2829" maxZ="-1929">
+				<node x="56743" y="141465" />
+				<node x="57926" y="142725" />
+				<node x="57423" y="143831" />
+				<node x="56481" y="142459" />
+			</territory>
+		</territories>
+		<npc id="27099" count="8" respawnTime="3min" /> <!-- Nameless Revenant - Quest Monster -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_01" minZ="-3158" maxZ="-2158">
+				<node x="41675" y="140225" />
+				<node x="42404" y="140390" />
+				<node x="42843" y="140828" />
+				<node x="43027" y="141660" />
+				<node x="41624" y="142085" />
+				<node x="41499" y="141562" />
+				<node x="41065" y="141298" />
+				<node x="41121" y="140631" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_02" minZ="-3205" maxZ="-2205">
+				<node x="43539" y="140145" />
+				<node x="44030" y="139992" />
+				<node x="44498" y="140210" />
+				<node x="44671" y="140621" />
+				<node x="44540" y="141225" />
+				<node x="43973" y="141411" />
+				<node x="43323" y="141142" />
+				<node x="43216" y="140505" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_03" minZ="-3250" maxZ="-2250">
+				<node x="45329" y="139811" />
+				<node x="45820" y="139657" />
+				<node x="46288" y="139875" />
+				<node x="46461" y="140287" />
+				<node x="46331" y="140890" />
+				<node x="45763" y="141076" />
+				<node x="45114" y="140808" />
+				<node x="45006" y="140171" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_04" minZ="-3167" maxZ="-2167">
+				<node x="41928" y="142569" />
+				<node x="42419" y="142415" />
+				<node x="42887" y="142633" />
+				<node x="43060" y="143045" />
+				<node x="42930" y="143648" />
+				<node x="42362" y="143834" />
+				<node x="41713" y="143566" />
+				<node x="41605" y="142929" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_05" minZ="-3135" maxZ="-2135">
+				<node x="43786" y="142174" />
+				<node x="44278" y="142020" />
+				<node x="44745" y="142238" />
+				<node x="44919" y="142650" />
+				<node x="44788" y="143253" />
+				<node x="44220" y="143439" />
+				<node x="43571" y="143171" />
+				<node x="43463" y="142534" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_06" minZ="-3214" maxZ="-2214">
+				<node x="45310" y="141337" />
+				<node x="45802" y="141184" />
+				<node x="46270" y="141401" />
+				<node x="46443" y="141813" />
+				<node x="46312" y="142416" />
+				<node x="45745" y="142602" />
+				<node x="45095" y="142334" />
+				<node x="44987" y="141697" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_07" minZ="-3227" maxZ="-2227">
+				<node x="47285" y="140788" />
+				<node x="47776" y="140635" />
+				<node x="48244" y="140853" />
+				<node x="48417" y="141264" />
+				<node x="48286" y="141867" />
+				<node x="47719" y="142054" />
+				<node x="47069" y="141785" />
+				<node x="46962" y="141148" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_08" minZ="-2899" maxZ="-1899">
+				<node x="52660" y="140966" />
+				<node x="54007" y="140678" />
+				<node x="54345" y="140710" />
+				<node x="54209" y="141614" />
+				<node x="53859" y="142251" />
+				<node x="53428" y="142450" />
+				<node x="52600" y="142405" />
+				<node x="52000" y="142001" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_09" minZ="-2934" maxZ="-1934">
+				<node x="55039" y="140550" />
+				<node x="55337" y="140445" />
+				<node x="55901" y="140842" />
+				<node x="56265" y="141036" />
+				<node x="56155" y="141348" />
+				<node x="56152" y="141895" />
+				<node x="55841" y="142168" />
+				<node x="55235" y="141493" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_10" minZ="-3122" maxZ="-2122">
+				<node x="54467" y="142291" />
+				<node x="54958" y="142138" />
+				<node x="55426" y="142356" />
+				<node x="55599" y="142767" />
+				<node x="55468" y="143370" />
+				<node x="54901" y="143557" />
+				<node x="54251" y="143288" />
+				<node x="54144" y="142651" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_11" minZ="-3090" maxZ="-2090">
+				<node x="51857" y="142795" />
+				<node x="52542" y="142749" />
+				<node x="53283" y="142910" />
+				<node x="53512" y="143646" />
+				<node x="53208" y="144376" />
+				<node x="52435" y="144603" />
+				<node x="51742" y="144327" />
+				<node x="51488" y="143542" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_12" minZ="-3135" maxZ="-2135">
+				<node x="52878" y="144902" />
+				<node x="53370" y="144748" />
+				<node x="53838" y="144966" />
+				<node x="54011" y="145378" />
+				<node x="53880" y="145981" />
+				<node x="53312" y="146167" />
+				<node x="52663" y="145899" />
+				<node x="52555" y="145262" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_13" minZ="-3162" maxZ="-2162">
+				<node x="54794" y="144079" />
+				<node x="55286" y="143925" />
+				<node x="55753" y="144143" />
+				<node x="55927" y="144555" />
+				<node x="55796" y="145158" />
+				<node x="55228" y="145344" />
+				<node x="54579" y="145076" />
+				<node x="54471" y="144439" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_14" minZ="-3130" maxZ="-2130">
+				<node x="55231" y="146135" />
+				<node x="55722" y="145982" />
+				<node x="56190" y="146200" />
+				<node x="56363" y="146611" />
+				<node x="56233" y="147214" />
+				<node x="55665" y="147401" />
+				<node x="55016" y="147132" />
+				<node x="54908" y="146495" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_15" minZ="-3098" maxZ="-2098">
+				<node x="53382" y="146493" />
+				<node x="53873" y="146339" />
+				<node x="54341" y="146557" />
+				<node x="54514" y="146969" />
+				<node x="54384" y="147572" />
+				<node x="53816" y="147758" />
+				<node x="53166" y="147490" />
+				<node x="53059" y="146853" />
+			</territory>
+		</territories>
+		<npc id="22186" count="19" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="18" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_16" minZ="-2693" maxZ="-1693">
+				<node x="52150" y="148277" />
+				<node x="52641" y="148123" />
+				<node x="53109" y="148341" />
+				<node x="53282" y="148753" />
+				<node x="53152" y="149356" />
+				<node x="52584" y="149542" />
+				<node x="51935" y="149274" />
+				<node x="51827" y="148637" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_18" minZ="-2629" maxZ="-1629">
+				<node x="51524" y="150052" />
+				<node x="52015" y="149899" />
+				<node x="52483" y="150117" />
+				<node x="52656" y="150528" />
+				<node x="52526" y="151132" />
+				<node x="51958" y="151318" />
+				<node x="51309" y="151049" />
+				<node x="51201" y="150412" />
+			</territory>
+		</territories>
+		<npc id="22186" count="20" respawnTime="3sec" /> <!-- Skeleton Scout -->
+		<npc id="22187" count="20" respawnTime="3sec" /> <!-- Skeleton Hunter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_51" minZ="-3802" maxZ="-2802">
+				<node x="42735" y="146345" />
+				<node x="43226" y="146191" />
+				<node x="43694" y="146409" />
+				<node x="43867" y="146821" />
+				<node x="43738" y="147424" />
+				<node x="43169" y="147610" />
+				<node x="42520" y="147342" />
+				<node x="42412" y="146705" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_52" minZ="-3924" maxZ="-2924">
+				<node x="42999" y="148582" />
+				<node x="43491" y="148429" />
+				<node x="43959" y="148646" />
+				<node x="44132" y="149058" />
+				<node x="44002" y="149661" />
+				<node x="43433" y="149847" />
+				<node x="42784" y="149579" />
+				<node x="42676" y="148942" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_53" minZ="-3858" maxZ="-2858">
+				<node x="44661" y="149603" />
+				<node x="45153" y="149450" />
+				<node x="45621" y="149667" />
+				<node x="45794" y="150079" />
+				<node x="45664" y="150682" />
+				<node x="45096" y="150868" />
+				<node x="44446" y="150600" />
+				<node x="44338" y="149963" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_54" minZ="-3801" maxZ="-2801">
+				<node x="44809" y="146561" />
+				<node x="45300" y="146408" />
+				<node x="45768" y="146626" />
+				<node x="45941" y="147037" />
+				<node x="45811" y="147640" />
+				<node x="45243" y="147827" />
+				<node x="44593" y="147558" />
+				<node x="44486" y="146921" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_55" minZ="-3829" maxZ="-2829">
+				<node x="45128" y="144844" />
+				<node x="45619" y="144690" />
+				<node x="46087" y="144908" />
+				<node x="46260" y="145320" />
+				<node x="46131" y="145923" />
+				<node x="45562" y="146109" />
+				<node x="44913" y="145841" />
+				<node x="44805" y="145204" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_56" minZ="-3807" maxZ="-2807">
+				<node x="46566" y="145748" />
+				<node x="47057" y="145594" />
+				<node x="47525" y="145812" />
+				<node x="47698" y="146224" />
+				<node x="47569" y="146827" />
+				<node x="47000" y="147013" />
+				<node x="46350" y="146745" />
+				<node x="46243" y="146108" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_57" minZ="-3762" maxZ="-2762">
+				<node x="46311" y="147803" />
+				<node x="46803" y="147649" />
+				<node x="47270" y="147867" />
+				<node x="47444" y="148279" />
+				<node x="47314" y="148882" />
+				<node x="46745" y="149068" />
+				<node x="46096" y="148800" />
+				<node x="45988" y="148163" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_58" minZ="-3736" maxZ="-2736">
+				<node x="48705" y="147996" />
+				<node x="49023" y="148119" />
+				<node x="49483" y="147849" />
+				<node x="49774" y="148434" />
+				<node x="49644" y="149037" />
+				<node x="49075" y="149223" />
+				<node x="48426" y="148955" />
+				<node x="48318" y="148318" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_59" minZ="-3840" maxZ="-2840">
+				<node x="49864" y="146728" />
+				<node x="50356" y="146575" />
+				<node x="50824" y="146792" />
+				<node x="50997" y="147204" />
+				<node x="50867" y="147807" />
+				<node x="50298" y="147993" />
+				<node x="49649" y="147725" />
+				<node x="49541" y="147088" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_60" minZ="-3673" maxZ="-2673">
+				<node x="48441" y="145705" />
+				<node x="48932" y="145551" />
+				<node x="49400" y="145769" />
+				<node x="49573" y="146181" />
+				<node x="49443" y="146784" />
+				<node x="48875" y="146970" />
+				<node x="48225" y="146702" />
+				<node x="48118" y="146065" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_61" minZ="-3833" maxZ="-2833">
+				<node x="46868" y="144266" />
+				<node x="47360" y="144112" />
+				<node x="47827" y="144330" />
+				<node x="48001" y="144742" />
+				<node x="47871" y="145345" />
+				<node x="47302" y="145531" />
+				<node x="46653" y="145263" />
+				<node x="46545" y="144626" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_62" minZ="-3836" maxZ="-2836">
+				<node x="48651" y="144069" />
+				<node x="49143" y="143916" />
+				<node x="49610" y="144133" />
+				<node x="49784" y="144545" />
+				<node x="49654" y="145148" />
+				<node x="49085" y="145334" />
+				<node x="48436" y="145066" />
+				<node x="48328" y="144429" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_63" minZ="-3989" maxZ="-2989">
+				<node x="38991" y="145437" />
+				<node x="39918" y="145085" />
+				<node x="40778" y="145658" />
+				<node x="41250" y="146500" />
+				<node x="41029" y="147265" />
+				<node x="39774" y="147337" />
+				<node x="38373" y="147123" />
+				<node x="38325" y="146368" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="dion27_2122_64" minZ="-3955" maxZ="-2955">
+				<node x="39415" y="148594" />
+				<node x="40402" y="148721" />
+				<node x="41259" y="149069" />
+				<node x="41467" y="149900" />
+				<node x="40439" y="150507" />
+				<node x="38872" y="150471" />
+				<node x="38047" y="149880" />
+				<node x="38086" y="148996" />
+			</territory>
+		</territories>
+		<npc id="22184" count="20" respawnTime="3sec" /> <!-- Skeleton Archer -->
+		<npc id="22185" count="20" respawnTime="3sec" /> <!-- Skeleton Warrior -->
+	</spawn>
+	<spawn name="ExecutionGrounds">
+		<group>
+			<npc id="22183" x="46448" y="153592" z="-2736" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46448" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46448" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46448" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46568" y="153592" z="-2736" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46568" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46568" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46568" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46688" y="153592" z="-2736" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46688" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46688" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46688" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46808" y="153592" z="-2744" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46808" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46808" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46808" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46928" y="153592" z="-2736" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46928" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46928" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="46928" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47048" y="153592" z="-2736" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47048" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47048" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47048" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47168" y="153592" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47168" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47168" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47168" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47547" y="150699" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47667" y="150699" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47667" y="150819" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47768" y="153592" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47768" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47768" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47768" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47787" y="150699" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47787" y="150819" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47787" y="150939" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47888" y="153592" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47888" y="153712" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47888" y="153832" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47888" y="153952" z="-2728" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47907" y="150819" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47907" y="150939" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="47907" y="151059" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48008" y="153592" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48008" y="153712" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48008" y="153832" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48008" y="153952" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48027" y="150939" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48027" y="151059" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48027" y="151179" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48128" y="153592" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48128" y="153712" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48128" y="153832" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48128" y="153952" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48147" y="151059" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48147" y="151179" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48147" y="151299" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48248" y="153592" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48248" y="153712" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48248" y="153832" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48248" y="153952" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48267" y="151179" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48267" y="151299" z="-2744" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48267" y="151419" z="-2744" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48368" y="153592" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48368" y="153712" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48368" y="153832" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48368" y="153952" z="-2720" heading="46113" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48387" y="151299" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48387" y="151419" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48387" y="151539" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48507" y="151419" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48507" y="151539" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48507" y="151659" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48627" y="151539" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48627" y="151659" z="-2744" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48627" y="151779" z="-2744" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48747" y="151659" z="-2744" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48747" y="151779" z="-2744" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="22183" x="48747" y="151899" z="-2752" heading="29554" respawnTime="10sec" /> <!-- Training Dummy -->
+			<npc id="32478" x="49089" y="152604" z="-2744" heading="28257" respawnTime="60sec" /> <!-- Game Assistant - Special -->
+			<npc id="34138" x="47500" y="153749" z="-2720" heading="48656" respawnTime="60sec" /> <!-- Kilremange - Head Trainer -->
+			<npc id="34139" x="45984" y="152695" z="-2752" heading="58088" respawnTime="60sec" /> <!-- Mathorn - Quartermaster -->
+			<npc id="34140" x="46099" y="152952" z="-2728" heading="58278" respawnTime="60sec" /> <!-- Marillia - Gatekeeper -->
+			<npc id="34141" x="48943" y="152336" z="-2752" heading="27309" respawnTime="60sec" /> <!-- Ryuchia - Warehouse Keeper -->
+			<npc id="34149" x="46227" y="150970" z="-2760" heading="7718" respawnTime="60sec" /> <!-- Erest - Guard -->
+			<npc id="34150" x="46772" y="150667" z="-2760" heading="4136" respawnTime="60sec" /> <!-- Altaid - Guard -->
+		</group>
+	</spawn>
+</list>

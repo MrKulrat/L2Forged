@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="51500" toLevel="1" name="Cleanse of Destiny">
+		<!-- Debuff/ Anomaly Resistance +80%. Skill Evasion +70%. Received Healing +30% -->
+		<icon>icon.s_fate_purge</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>5</abnormalTime>
+		<isMagic>5</isMagic>
+		<reuseDelay>30000</reuseDelay>
+		<effects>
+			<effect name="ResistAbnormalByCategory">
+				<amount>80</amount>
+				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="SkillEvasion">
+				<amount>70</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="HealEffect">
+				<amount>30</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51501" toLevel="1" name="Ruby - Presentation">
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="51502" toLevel="1" name="Sapphire - Presentation">
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="51503" toLevel="1" name="Emerald - Presentation">
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="51504" toLevel="1" name="Aquamarine - Presentation">
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="51505" toLevel="1" name="Opal - Presentation">
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="51506" toLevel="1" name="Amber - Presentation">
+		<icon>icon.skill0792</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="51507" toLevel="9" name="Tempest Doll - Enhanced">
+		<!-- Level 1: P./ M. Atk. +500. Atk. Spd./ Casting Spd. +50. Skill Critical Damage +40. AoE Skill Damage +1% -->
+		<!-- Level 2: P./ M. Atk. +1000. Atk. Spd./ Casting Spd. +100. Skill Critical Damage +80. AoE Skill Damage +2%. P./ M. Skill Cooldown -1% -->
+		<!-- Level 3: P./ M. Atk. +1500. Atk. Spd./ Casting Spd. +150. Skill Critical Damage +120. AoE Skill Damage +3%. P./ M. Skill Cooldown -2%. Acquired XP/ SP +1% -->
+		<!-- Level 4: P./ M. Atk. +2000. Atk. Spd./ Casting Spd. +200. Skill Critical Damage +160. AoE Skill Damage +5%. P./ M. Skill Cooldown -3%. Acquired XP/ SP +3%. Knockback/ Knockdown Resistance +5%. Atk. Spd. breakthrough power 10%. Casting Spd. breakthrough power 10% -->
+		<!-- Level 5: P./ M. Atk. +2500. Atk. Spd./ Casting Spd. +250. Skill Critical Damage +220. AoE Skill Damage +7%. P./ M. Skill Cooldown -4%. Acquired XP/ SP +5%. Knockback/ Knockdown Resistance +10%. Atk. Spd. breakthrough power 20%. Casting Spd. breakthrough power 20%. With a certain chance, summons Tempest Doll on attack. -->
+		<!-- Level 6: P./ M. Atk. +3000. Atk. Spd./ Casting Spd. +300. Skill Critical Damage +300. AoE Skill Damage +10%. P./ M. Skill Cooldown -5%. Acquired XP/ SP +7%. Knockback/ Knockdown Resistance +15%. Atk. Spd. breakthrough power 30%. Casting Spd. breakthrough power 30%. With a certain chance, summons Tempest Doll on attack. -->
+		<!-- Level 7: P./ M. Atk. +3500. Atk. Spd./ Casting Spd. +330. Skill Critical Damage +330. AoE Skill Damage +11%. P./ M. Skill Cooldown -6%. Acquired XP/ SP +10%. Knockback/ Knockdown Resistance +16%. Atk. Spd. breakthrough power 35%. Casting Spd. breakthrough power 35%. With a certain chance, summons Tempest Doll on attack. -->
+		<!-- Level 8: P./ M. Atk. +4000. Atk. Spd./ Casting Spd. +360. Skill Critical Damage +360. AoE Skill Damage +13%. P./ M. Skill Cooldown -7%. Acquired XP/ SP +15%. Knockback/ Knockdown Resistance +17%. Atk. Spd. breakthrough power 40%. Casting Spd. breakthrough power 40%. With a certain chance, summons Tempest Doll on attack. -->
+		<!-- Level 9: P./ M. Atk. +5000. Atk. Spd./ Casting Spd. +400. Skill Critical Damage +400. AoE Skill Damage +15%. P./ M. Skill Cooldown -8%. Acquired XP/ SP +20%. Knockback/ Knockdown Resistance +18%. Atk. Spd. breakthrough power 50%. Casting Spd. breakthrough power 50%. With a certain chance, summons Tempest Doll on attack. -->
+		<icon>icon.harpy_queen_doll_00</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">500</value>
+					<value level="2">1000</value>
+					<value level="3">1500</value>
+					<value level="4">2000</value>
+					<value level="5">2500</value>
+					<value level="6">3000</value>
+					<value level="7">3500</value>
+					<value level="8">4000</value>
+					<value level="9">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>
+					<value level="1">500</value>
+					<value level="2">1000</value>
+					<value level="3">1500</value>
+					<value level="4">2000</value>
+					<value level="5">2500</value>
+					<value level="6">3000</value>
+					<value level="7">3500</value>
+					<value level="8">4000</value>
+					<value level="9">5000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">100</value>
+					<value level="3">150</value>
+					<value level="4">200</value>
+					<value level="5">250</value>
+					<value level="6">300</value>
+					<value level="7">330</value>
+					<value level="8">360</value>
+					<value level="9">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>
+					<value level="1">50</value>
+					<value level="2">100</value>
+					<value level="3">150</value>
+					<value level="4">200</value>
+					<value level="5">250</value>
+					<value level="6">300</value>
+					<value level="7">330</value>
+					<value level="8">360</value>
+					<value level="9">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>
+					<value level="1">40</value>
+					<value level="2">80</value>
+					<value level="3">120</value>
+					<value level="4">160</value>
+					<value level="5">220</value>
+					<value level="6">300</value>
+					<value level="7">330</value>
+					<value level="8">360</value>
+					<value level="9">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>
+					<value level="1">40</value>
+					<value level="2">80</value>
+					<value level="3">120</value>
+					<value level="4">160</value>
+					<value level="5">220</value>
+					<value level="6">300</value>
+					<value level="7">330</value>
+					<value level="8">360</value>
+					<value level="9">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">5</value>
+					<value level="5">7</value>
+					<value level="6">10</value>
+					<value level="7">11</value>
+					<value level="8">13</value>
+					<value level="9">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="Reuse">
+				<magicType>0</magicType>
+				<amount>
+					<value level="1">0</value>
+					<value level="2">-1</value>
+					<value level="3">-2</value>
+					<value level="4">-3</value>
+					<value level="5">-4</value>
+					<value level="6">-5</value>
+					<value level="7">-6</value>
+					<value level="8">-7</value>
+					<value level="9">-8</value>
+				</amount>
+			</effect>
+			<effect name="Reuse">
+				<magicType>1</magicType>
+				<amount>
+					<value level="1">0</value>
+					<value level="2">-1</value>
+					<value level="3">-2</value>
+					<value level="4">-3</value>
+					<value level="5">-4</value>
+					<value level="6">-5</value>
+					<value level="7">-6</value>
+					<value level="8">-7</value>
+					<value level="9">-8</value>
+				</amount>
+			</effect>
+			<effect name="ExpModify">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">1</value>
+					<value level="4">3</value>
+					<value level="5">5</value>
+					<value level="6">7</value>
+					<value level="7">10</value>
+					<value level="8">15</value>
+					<value level="9">20</value>
+				</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">1</value>
+					<value level="4">3</value>
+					<value level="5">5</value>
+					<value level="6">7</value>
+					<value level="7">10</value>
+					<value level="8">15</value>
+					<value level="9">20</value>
+				</amount>
+			</effect>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">5</value>
+					<value level="5">10</value>
+					<value level="6">15</value>
+					<value level="7">16</value>
+					<value level="8">17</value>
+					<value level="9">18</value>
+				</KNOCKBACK>
+				<KNOCKDOWN>
+					<value level="1">0</value>
+					<value level="2">0</value>
+					<value level="3">0</value>
+					<value level="4">5</value>
+					<value level="5">10</value>
+					<value level="6">15</value>
+					<value level="7">16</value>
+					<value level="8">17</value>
+					<value level="9">18</value>
+				</KNOCKDOWN>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="51508" toLevel="1" name="Tempest Doll Presentation">
+		<icon>icon.harpy_queen_doll_00</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+</list>

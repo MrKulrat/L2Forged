@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Magic/ Skills Support Ticket - Enhanced -->
+	<item>
+		<ingredient id="106617" count="1" /> <!-- Magic/ Skills Support Ticket - Enhanced (Time-limited) - Sealed -->
+		<production id="3031" count="3000" /> <!-- Spirit Ore - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106617" count="1" /> <!-- Magic/ Skills Support Ticket - Enhanced (Time-limited) - Sealed -->
+		<ingredient id="92314" count="30" /> <!-- Giran Seal -->
+		<production id="105278" count="1" /> <!-- Enhanced Spellbook (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106617" count="1" /> <!-- Magic/ Skills Support Ticket - Enhanced (Time-limited) - Sealed -->
+		<ingredient id="92314" count="90" /> <!-- Giran Seal -->
+		<production id="100252" count="1" /> <!-- Charging Stone: Enhanced Skill Enchant (Time-limited) - Sealed -->
+	</item>
+</list>

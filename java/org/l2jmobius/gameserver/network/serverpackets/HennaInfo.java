@@ -1,0 +1,94 @@
+/*
+ * Copyright (c) 2013 L2jMobius
+ * 
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ * 
+ * The above copyright notice and this permission notice shall be
+ * included in all copies or substantial portions of the Software.
+ * 
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ * WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+ * IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ */
+package org.l2jmobius.gameserver.network.serverpackets;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.l2jmobius.commons.network.buffer.WriteBuffer;
+import org.l2jmobius.gameserver.entity.actor.Player;
+import org.l2jmobius.gameserver.entity.actor.holders.player.HennaList;
+import org.l2jmobius.gameserver.entity.item.henna.Henna;
+import org.l2jmobius.gameserver.entity.item.henna.HennaPoten;
+import org.l2jmobius.gameserver.mechanics.stats.BaseStat;
+import org.l2jmobius.gameserver.network.GameClient;
+import org.l2jmobius.gameserver.network.ServerPackets;
+
+/**
+ * This packet sends the {@code Henna} information to the client.<br>
+ * It provides details about the current henna applied to a {@code Player}.
+ * @author Mobius
+ */
+public class HennaInfo extends ServerPacket
+{
+	private final Player _player;
+	private final List<Henna> _hennas = new ArrayList<>();
+	
+	/**
+	 * Creates a new {@code HennaInfo} packet for a specific player.<br>
+	 * This constructor collects all active {@code Henna} items from the player.<br>
+	 * It ignores the first henna slot and checks slots 1 through 3.
+	 * @param player The {@code Player} object to retrieve henna data from.
+	 */
+	public HennaInfo(Player player)
+	{
+		_player = player;
+		for (HennaPoten hennaPoten : _player.getHennaList().getPotenList())
+		{
+			if (hennaPoten == null)
+			{
+				continue;
+			}
+			
+			final Henna henna = hennaPoten.getHenna();
+			if (henna != null)
+			{
+				_hennas.add(henna);
+			}
+		}
+	}
+	
+	@Override
+	public void writeImpl(GameClient client, WriteBuffer buffer)
+	{
+		ServerPackets.HENNA_INFO.writeId(this, buffer);
+		final HennaList hennas = _player.getHennaList();
+		buffer.writeShort(hennas.getValue(BaseStat.INT)); // equip INT
+		buffer.writeShort(hennas.getValue(BaseStat.STR)); // equip STR
+		buffer.writeShort(hennas.getValue(BaseStat.CON)); // equip CON
+		buffer.writeShort(hennas.getValue(BaseStat.MEN)); // equip MEN
+		buffer.writeShort(hennas.getValue(BaseStat.DEX)); // equip DEX
+		buffer.writeShort(hennas.getValue(BaseStat.WIT)); // equip WIT
+		buffer.writeShort(0); // equip LUC
+		buffer.writeShort(0); // equip CHA
+		buffer.writeInt(3 - hennas.getEmptySlots()); // Slots
+		buffer.writeInt(_hennas.size()); // Size
+		for (Henna henna : _hennas)
+		{
+			buffer.writeInt(henna.getDyeId());
+			buffer.writeInt(henna.isAllowedClass(_player));
+		}
+		
+		buffer.writeInt(0); // Premium Slot Dye ID
+		buffer.writeInt(0); // Premium Slot Dye Time Left
+		buffer.writeInt(0); // Premium Slot Dye ID isValid
+	}
+}

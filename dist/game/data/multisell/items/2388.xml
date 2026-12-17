@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Transcendent Upgrade Stones -->
+	<item>
+		<ingredient id="106915" count="1" /> <!-- Season Selection Coupon: Transcendent Upgrade Stone (Time-limited) - Sealed -->
+		<production id="98040" count="10" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106915" count="1" /> <!-- Season Selection Coupon: Transcendent Upgrade Stone (Time-limited) - Sealed -->
+		<ingredient id="57" count="200000000" /> <!-- Adena -->
+		<production id="98040" count="20" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106915" count="1" /> <!-- Season Selection Coupon: Transcendent Upgrade Stone (Time-limited) - Sealed -->
+		<ingredient id="57" count="600000000" /> <!-- Adena -->
+		<production id="98040" count="50" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106915" count="1" /> <!-- Season Selection Coupon: Transcendent Upgrade Stone (Time-limited) - Sealed -->
+		<ingredient id="57" count="1000000000" /> <!-- Adena -->
+		<production id="98040" count="100" /> <!-- Transcendent Upgrade Stone - Sealed -->
+	</item>
+</list>

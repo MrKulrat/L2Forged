@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Class Support -->
+	<item>
+		<ingredient id="106770" count="1" /> <!-- Class Distribution Ticket (Time-limited) - Sealed -->
+		<production id="94314" count="1" /> <!-- Elixir - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106770" count="1" /> <!-- Class Distribution Ticket (Time-limited) - Sealed -->
+		<ingredient id="57" count="500000000" /> <!-- Adena -->
+		<production id="103060" count="1" /> <!-- Aden's Blessing - Sealed -->
+	</item>
+</list>

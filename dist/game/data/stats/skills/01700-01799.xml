@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1721" toLevel="15" name="Activation - Through Strike">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1722" toLevel="15" name="Activation - Through Strike (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1723" toLevel="15" name="Activation - Flash Dash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1724" toLevel="15" name="Activation - Flash Dash (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1725" toLevel="15" name="Activation - Crescent Swing">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1726" toLevel="15" name="Activation - Crescent Swing (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1727" toLevel="10" name="Activation - Chain Lightning">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1728" toLevel="10" name="Activation - Chain Lightning (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1729" toLevel="10" name="Activation - Rapier Slash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1731" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1732" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1733" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1734" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1735" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1736" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1737" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1738" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1739" toLevel="10" name="Rapier Slash">
+		<icon>icon.s_rapier_slash</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1741" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1742" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1743" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1744" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1745" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1746" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1747" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1748" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1749" toLevel="10" name="Rapier Slash">
+		<icon>icon.s_rapier_slash</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1751" toLevel="15" name="Activation - Through Strike">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1752" toLevel="15" name="Activation - Through Strike (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1753" toLevel="15" name="Activation - Flash Dash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1754" toLevel="15" name="Activation - Flash Dash (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1755" toLevel="15" name="Activation - Crescent Swing">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1756" toLevel="15" name="Activation - Crescent Swing (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1757" toLevel="10" name="Activation - Chain Lightning">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1758" toLevel="10" name="Activation - Chain Lightning (Upgrade)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1759" toLevel="10" name="Activation - Rapier Slash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1761" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1762" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1763" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1764" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1765" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1766" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1767" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1768" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1769" toLevel="10" name="Rapier Slash">
+		<icon>icon.s_rapier_slash</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1771" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1772" toLevel="15" name="Through Strike">
+		<icon>icon.s_thrust</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1773" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1774" toLevel="15" name="Flash Dash">
+		<icon>icon.s_fleche</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1775" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1776" toLevel="15" name="Crescent Swing">
+		<icon>icon.s_cresent_arc</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1777" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1778" toLevel="10" name="Chain Lightning">
+		<icon>icon.s_chain_lightning_hound</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+	<skill id="1779" toLevel="10" name="Rapier Slash">
+		<icon>icon.s_rapier_slash</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic> <!-- Magic Skill -->
+	</skill>
+</list>

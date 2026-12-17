@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Boss Weapons (Sealed) -->
+	<item>
+		<ingredient id="106620" count="1" /> <!-- +0 ~ +7 Boss Weapon Coupon (Time-limited) - Sealed -->
+		<ingredient id="92314" count="50" /> <!-- Giran Seal -->
+		<production id="98813" count="1" /> <!-- Boss Weapon Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106620" count="1" /> <!-- +0 ~ +7 Boss Weapon Coupon (Time-limited) - Sealed -->
+		<ingredient id="92314" count="100" /> <!-- Giran Seal -->
+		<production id="102745" count="1" /> <!-- +5 Boss Weapon Coupon (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106620" count="1" /> <!-- +0 ~ +7 Boss Weapon Coupon (Time-limited) - Sealed -->
+		<ingredient id="92314" count="200" /> <!-- Giran Seal -->
+		<production id="101771" count="1" /> <!-- +6 Boss Weapon Coupon (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106620" count="1" /> <!-- +0 ~ +7 Boss Weapon Coupon (Time-limited) - Sealed -->
+		<ingredient id="92314" count="500" /> <!-- Giran Seal -->
+		<production id="105296" count="1" /> <!-- +7 Boss Weapon Coupon (Sealed) - Sealed -->
+	</item>
+</list>

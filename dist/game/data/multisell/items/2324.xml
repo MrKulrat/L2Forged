@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Charging Stones: Skill Enchant -->
+	<item>
+		<ingredient id="106626" count="1" /> <!-- Charging Stone: Skill Enchant Coupon (Time-limited) - Sealed -->
+		<production id="100252" count="1" /> <!-- Charging Stone: Enhanced Skill Enchant (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106626" count="2" /> <!-- Charging Stone: Skill Enchant Coupon (Time-limited) - Sealed -->
+		<production id="100253" count="1" /> <!-- Charging Stone: Superior Skill Enchant (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106626" count="3" /> <!-- Charging Stone: Skill Enchant Coupon (Time-limited) - Sealed -->
+		<production id="100254" count="1" /> <!-- Charging Stone: Rare Skill Enchant (Time-limited) - Sealed -->
+	</item>
+</list>

@@ -1,0 +1,1276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/npcs.xsd">
+	<npc id="23300" level="88" type="Monster" name="Troop Shooter" title="2nd Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="23562" sp="234" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="389530.37974683545" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="36.75" />
+		</collision>
+	</npc>
+	<npc id="23301" level="88" type="Monster" name="Troop Shooter" title="3rd Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="23562" sp="234" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="389530.37974683545" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="36.75" />
+		</collision>
+	</npc>
+	<npc id="23302" level="88" type="Monster" name="Troop Shooter" title="4th Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="23562" sp="234" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="389530.37974683545" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="36.75" />
+		</collision>
+	</npc>
+	<npc id="23303" level="88" type="Monster" name="Troop Warrior" title="1st Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="23562" sp="234" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="321926.02250655" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="23304" level="88" type="Monster" name="Troop Warrior" title="2nd Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="23562" sp="234" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="321926.02250655" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="23305" level="88" type="Monster" name="Troop Warrior" title="3rd Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="23562" sp="234" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="321926.02250655" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="23306" level="88" type="Monster" name="Troop Warrior" title="4th Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<acquire exp="23562" sp="234" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="321926.02250655" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3057" magical="2087" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="1829" magical="919" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="15" />
+			<height normal="39" />
+		</collision>
+	</npc>
+	<npc id="23307" level="80" type="Folk" name="Troop Mage" title="1st Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="31305.444444444445" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="10.5" />
+			<height normal="36.75" />
+		</collision>
+	</npc>
+	<npc id="23308" level="80" type="Folk" name="Troop Mage" title="2nd Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="31305.444444444445" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="10.5" />
+			<height normal="36.75" />
+		</collision>
+	</npc>
+	<npc id="23309" level="80" type="Folk" name="Troop Mage" title="3rd Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="31305.444444444445" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="10.5" />
+			<height normal="36.75" />
+		</collision>
+	</npc>
+	<npc id="23310" level="80" type="Folk" name="Troop Mage" title="4th Legion">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<sex>FEMALE</sex>
+		<stats str="60" int="76" dex="73" wit="70" con="57" men="80">
+			<vitals hp="31305.444444444445" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="3105.728" magical="1590.608" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="819.3" magical="517.0998" />
+			<speed>
+				<walk ground="36" />
+				<run ground="160" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- Humans -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="10.5" />
+			<height normal="36.75" />
+		</collision>
+	</npc>
+	<npc id="23311" level="93" type="Monster" name="Elite Sel Mahum Elder" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="104760" sp="1047" attributeExp="1860" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76290.9485954" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4442" magical="3032" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3214" magical="1234" />
+			<speed>
+				<walk ground="49" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="20" />
+			<height normal="33.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1210" max="1338" chance="100" /> <!-- Adena -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="103138" min="1" max="1" minLevel="85" maxLevel="99" dailyLimit="24" chance="0.028" /> <!-- Summon Coupon: Doll - 1-time - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23312" level="93" type="Monster" name="Elite Sel Mahum Knight" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="34920" sp="348" attributeExp="1860" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76290.9485954" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4442" magical="3032" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3214" magical="1234" />
+			<speed>
+				<walk ground="60" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="20" />
+			<height normal="37" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1210" max="1338" chance="100" /> <!-- Adena -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="103138" min="1" max="1" minLevel="85" maxLevel="99" dailyLimit="24" chance="0.028" /> <!-- Summon Coupon: Doll - 1-time - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23313" level="93" type="Monster" name="Elite Sel Mahum Shooter" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="36666" sp="366" attributeExp="1860" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76290.9485954" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4442" magical="3032" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3214" magical="1234" />
+			<speed>
+				<walk ground="60" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="20" />
+			<height normal="31" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1210" max="1338" chance="100" /> <!-- Adena -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="103138" min="1" max="1" minLevel="85" maxLevel="99" dailyLimit="24" chance="0.028" /> <!-- Summon Coupon: Doll - 1-time - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23314" level="93" type="Monster" name="Elite Sel Mahum Fighter" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DIVINE</race>
+		<sex>FEMALE</sex>
+		<acquire exp="34920" sp="348" attributeExp="1860" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76290.9485954" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4442" magical="3032" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3214" magical="1234" />
+			<speed>
+				<walk ground="50" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- Angels -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+		</skillList>
+		<collision>
+			<radius normal="13" grown="17" />
+			<height normal="32" grown="39" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1210" max="1338" chance="100" /> <!-- Adena -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="103138" min="1" max="1" minLevel="85" maxLevel="99" dailyLimit="24" chance="0.028" /> <!-- Summon Coupon: Doll - 1-time - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23315" level="94" type="Monster" name="Troop Knight" title="Sel Mahum High Commander" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="71919" sp="717" attributeExp="1880" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76290.9485954" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="60" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="37.7" />
+			<height normal="49" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1210" max="1338" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0358">
+					<item id="95934" min="1" max="1" chance="0.05" /> <!-- Boots of Protection -->
+					<item id="96901" min="1" max="1" chance="66.567" /> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
+					<item id="95663" min="1" max="1" chance="0.05" /> <!-- Sigil of Protection -->
+					<item id="95665" min="1" max="1" chance="0.05" /> <!-- Shield of Protection -->
+					<item id="95783" min="1" max="1" chance="33.283" /> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="103138" min="1" max="1" minLevel="85" maxLevel="99" dailyLimit="24" chance="0.028" /> <!-- Summon Coupon: Doll - 1-time - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23316" level="94" type="Monster" name="Troop Bowman" title="Sel Mahum High Commander" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="83067" sp="828" attributeExp="1880" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76290.9485954" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="60" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="35.1" />
+			<height normal="41.2" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1210" max="1338" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0026">
+					<item id="9437" min="1" max="1" chance="20.51" /> <!-- Hunter's Stockings -->
+					<item id="9432" min="1" max="1" chance="12.824" /> <!-- Hunter's Tunic -->
+					<item id="9421" min="1" max="1" chance="20.51" /> <!-- Hunter's Gaiters -->
+					<item id="9425" min="1" max="1" chance="12.824" /> <!-- Hunter's Leather Armor -->
+					<item id="9416" min="1" max="1" chance="12.824" /> <!-- Hunter's Breastplate -->
+					<item id="9428" min="1" max="1" chance="20.51" /> <!-- Hunter's Leather Leggings -->
+				</group>
+				<group chance="14.2826">
+					<item id="92476" min="1" max="1" chance="100" /> <!-- metal ingot -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="103138" min="1" max="1" minLevel="85" maxLevel="99" dailyLimit="24" chance="0.028" /> <!-- Summon Coupon: Doll - 1-time - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23317" level="93" type="Monster" name="Evolved Lesser Giant Commander" title="Curator" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>GIANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="138282" sp="1380" attributeExp="2139" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="336964.562020707" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4442" magical="3032" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3214" magical="1234" />
+			<speed>
+				<walk ground="55" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- Giants -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="48" />
+			<height normal="77.25" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1556" max="1724" chance="100" /> <!-- Adena -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="23318" level="93" type="Monster" name="Baron's Overlord Templar" title="Advisor" element="EARTH">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>GIANT</race>
+		<sex>FEMALE</sex>
+		<acquire exp="116157" sp="1161" attributeExp="2139" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="235875.464242687" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4442" magical="3032" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3214" magical="1234" />
+			<speed>
+				<walk ground="55" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- Giants -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="12" /> <!-- HP Increase (4x) -->
+		</skillList>
+		<collision>
+			<radius normal="36" />
+			<height normal="69.75" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="1556" max="1724" chance="100" /> <!-- Adena -->
+				</group>
+			</drop>
+		</dropLists>
+	</npc>
+	<npc id="23319" level="90" type="Monster" name="Elite Sel Mahum Thief" element="FIRE">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DIVINE</race>
+		<sex>FEMALE</sex>
+		<acquire exp="66900" sp="666" attributeExp="1800" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="47175.1764" hpRegen="10.2" mp="11928" mpRegen="3.6" />
+			<attack physical="3611" magical="2465" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2383" magical="1045" />
+			<speed>
+				<walk ground="50" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- Angels -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+			<skill id="48587" level="3" /> <!-- Bow/ Firearms Resistance -->
+			<skill id="4408" level="20" /> <!-- HP Increase (12x) -->
+		</skillList>
+		<collision>
+			<radius normal="15.6" />
+			<height normal="31.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="473" max="524" chance="100" /> <!-- Adena -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="103138" min="1" max="1" minLevel="85" maxLevel="99" dailyLimit="24" chance="0.028" /> <!-- Summon Coupon: Doll - 1-time - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23320" level="91" type="Monster" name="Old Aristocrat's Soldier">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="98218" /> <!-- Monster Only (Zombie Gate Guard Spear) -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="33" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="13" />
+			<height normal="30.5" />
+		</collision>
+	</npc>
+	<npc id="23321" level="91" type="Monster" name="Royal Archon">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="38" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="22.3" />
+		</collision>
+	</npc>
+	<npc id="23322" level="91" type="Monster" name="Forgotten Sacrifice">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="98230" /> <!-- Monster Only (Zombie Laborer Sword) -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="36" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="10" />
+			<height normal="24.6" />
+		</collision>
+	</npc>
+	<npc id="23323" level="91" type="Monster" name="Ritual Sacrifice">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="30" />
+				<run ground="240" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="40.2" />
+		</collision>
+	</npc>
+	<npc id="23324" level="91" type="Monster" name="Solemn Servitor">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="98230" /> <!-- Monster Only (Zombie Laborer Sword) -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="36" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="30.12" />
+		</collision>
+	</npc>
+	<npc id="23325" level="91" type="Monster" name="Ritual Offering">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>UNDEAD</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="38" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- Undead -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="22.3" />
+		</collision>
+	</npc>
+	<npc id="23326" level="91" type="Monster" name="Triol's Fanatic">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="99" /> <!-- Apprentice's Spellbook -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="46" />
+				<run ground="165" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="6.6" grown="7.8" />
+			<height normal="34.2" grown="42" />
+		</collision>
+	</npc>
+	<npc id="23327" level="91" type="Monster" name="Triol's Fanatic">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="15" />
+				<run ground="185" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="9" />
+			<height normal="31.56" />
+		</collision>
+	</npc>
+	<npc id="23328" level="91" type="Monster" name="Triol's Fanatic">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="6723" /> <!-- Monster Only (Vampire Warrior) -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="43" />
+				<run ground="165" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="9" grown="10" />
+			<height normal="31.5" grown="38" />
+		</collision>
+	</npc>
+	<npc id="23329" level="91" type="Monster" name="Suffering Fanatic">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="946" /> <!-- Skeleton Dagger -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="92" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="21.6" />
+			<height normal="38.2" />
+		</collision>
+	</npc>
+	<npc id="23330" level="91" type="Monster" name="Triol's High Priest">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="80" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="10.4" />
+			<height normal="25.73" />
+		</collision>
+	</npc>
+	<npc id="23331" level="91" type="Monster" name="Priest's Guard Warrior">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="8207" lhand="8207" /> <!-- Monster Only (Heretic Private Axe) / Monster Only (Heretic Private Axe) -->
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="48163.4776477578" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="3888" magical="2654" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2660" magical="1108" />
+			<speed>
+				<walk ground="58" />
+				<run ground="150" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48589" level="7" /> <!-- AoE Attack Resistance -->
+			<skill id="4408" level="10" /> <!-- HP Increase (2x) -->
+		</skillList>
+		<collision>
+			<radius normal="8.47" />
+			<height normal="31.54" />
+		</collision>
+	</npc>
+	<npc id="23332" level="94" type="Monster" name="Storm Knight" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<acquire exp="104808" sp="1047" attributeExp="1880" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="221772.78481012658" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="170" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="38.85" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2897" max="3204" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0428">
+					<item id="106686" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Common - Heroic) - 1-time - Sealed -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23333" level="94" type="Monster" name="Storm Warrior" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="94887" sp="948" attributeExp="1880" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="151899.000828103" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="28.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2897" max="3204" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0428">
+					<item id="106686" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Common - Heroic) - 1-time - Sealed -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23334" level="94" type="Monster" name="Storm Archer" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>GIANT</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="47163" /> <!-- Monsters only_Bayou Fortress Bow -->
+		<acquire exp="103515" sp="1035" attributeExp="1880" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="167088.6075949367" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="75" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- Giants -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="14.4" />
+			<height normal="35.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2897" max="3204" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0428">
+					<item id="106686" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Common - Heroic) - 1-time - Sealed -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23335" level="94" type="Monster" name="Storm Sentinel" title="Area Watcher" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>BEAST</race>
+		<sex>FEMALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1880" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="151899.000828103" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="39" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="3" /> <!-- Beasts -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+		</skillList>
+		<collision>
+			<radius normal="11.2" />
+			<height normal="45" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3115" max="3445" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0001">
+					<item id="94840" min="1" max="1" chance="16.667" /> <!-- Breastplate of Protection -->
+					<item id="94844" min="1" max="1" chance="16.667" /> <!-- Leather Armor of Protection -->
+					<item id="94849" min="1" max="1" chance="16.667" /> <!-- Stockings of Protection -->
+					<item id="94848" min="1" max="1" chance="16.667" /> <!-- Tunic of Protection -->
+					<item id="94841" min="1" max="1" chance="16.667" /> <!-- Gaiters of Protection -->
+					<item id="94845" min="1" max="1" chance="16.667" /> <!-- Leather Leggings of Protection -->
+				</group>
+				<group chance="0.0091">
+					<item id="101587" min="1" max="1" chance="20.29" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50.725" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="14.493" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="14.493" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23336" level="95" type="Monster" name="Royal Storm Knight" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>DEMONIC</race>
+		<sex>FEMALE</sex>
+		<acquire exp="200865" sp="2007" attributeExp="1900" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="864595.5696202532" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4996" magical="3410" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3768" magical="1360" />
+			<speed>
+				<walk ground="170" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="9" /> <!-- Demons -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="38.85" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3758" max="4159" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0555">
+					<item id="106686" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Common - Heroic) - 1-time - Sealed -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23337" level="95" type="Monster" name="Royal Storm Warrior" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>HUMANOID</race>
+		<sex>FEMALE</sex>
+		<acquire exp="124719" sp="1245" attributeExp="1900" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="537016.178731447" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4996" magical="3410" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3768" magical="1360" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- Humanoids -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="12" />
+			<height normal="28.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3758" max="4159" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0555">
+					<item id="106686" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Common - Heroic) - 1-time - Sealed -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23338" level="95" type="Monster" name="Royal Storm Archer" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>GIANT</race>
+		<sex>FEMALE</sex>
+		<equipment rhand="47163" /> <!-- Monsters only_Bayou Fortress Bow -->
+		<acquire exp="137193" sp="1371" attributeExp="1900" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="590717.7215189873" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4996" magical="3410" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3768" magical="1360" />
+			<speed>
+				<walk ground="75" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- Giants -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="14.4" />
+			<height normal="35.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3758" max="4159" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0555">
+					<item id="106686" min="1" max="1" chance="100" /> <!-- Doll Summon Coupon (Common - Heroic) - 1-time - Sealed -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23339" level="95" type="Monster" name="Royal Storm Sentinel" title="Area Watcher" element="WIND">
+		<!-- AUTO GENERATED NPC TODO: FIX IT -->
+		<race>BEAST</race>
+		<sex>FEMALE</sex>
+		<acquire exp="374163" sp="3741" attributeExp="1900" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="537016.178731447" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4996" magical="3410" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3768" magical="1360" />
+			<speed>
+				<walk ground="39" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="3" /> <!-- Beasts -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+			<skill id="4408" level="11" /> <!-- HP Increase (3x) -->
+		</skillList>
+		<collision>
+			<radius normal="19.2" />
+			<height normal="70.6" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3888" max="4302" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.0001">
+					<item id="103255" min="1" max="1" chance="33.333" /> <!-- Sea Boots -->
+					<item id="100214" min="1" max="1" chance="33.333" /> <!-- Wild Wind Helmet -->
+					<item id="100780" min="1" max="1" chance="33.333" /> <!-- Red Flame Gauntlets -->
+				</group>
+				<group chance="0.0113">
+					<item id="101587" min="1" max="1" chance="20.29" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50.725" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="14.493" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="14.493" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+</list>

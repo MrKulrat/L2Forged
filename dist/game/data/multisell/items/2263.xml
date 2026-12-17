@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Guardians and Supplies -->
+	<item>
+		<ingredient id="106368" count="1" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="103751" count="2" /> <!-- XP Growth Scroll (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="1" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="104177" count="1" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="1" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="103755" count="1" /> <!-- Einhasad's Scroll of Blessing (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="2" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="97147" count="1" /> <!-- Hidden Power Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="2" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="101572" count="1" /> <!-- Aden's Exploration Report (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="200" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="98992" count="1" /> <!-- Guardian Ring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="200" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="98991" count="1" /> <!-- Guardian Earring - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="500" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="104490" count="1" /> <!-- Guardian's Locket - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106368" count="500" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="101937" count="1" /> <!-- Sealed Contract: Raven -->
+	</item>
+	<item>
+		<ingredient id="106368" count="2500" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="101938" count="1" /> <!-- Sealed Contract: Vulcan -->
+	</item>
+	<item>
+		<ingredient id="106368" count="3500" /> <!-- Guardian's Coupon/ Supply Order (Time-limited) - Sealed -->
+		<production id="103578" count="1" /> <!-- Sealed Contract: Glassia -->
+	</item>
+</list>

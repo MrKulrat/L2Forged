@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="103400" name="option_id_103400">
+		<!-- Received P. Skill Critical Damage -82 -->
+	</option>
+	<option id="103401" name="option_id_103401">
+		<!-- Received P. Skill Critical Damage -84 -->
+	</option>
+	<option id="103402" name="option_id_103402">
+		<!-- Received P. Skill Critical Damage -86 -->
+	</option>
+	<option id="103403" name="option_id_103403">
+		<!-- Received P. Skill Critical Damage -88 -->
+	</option>
+	<option id="103404" name="option_id_103404">
+		<!-- Received P. Skill Critical Damage -90 -->
+	</option>
+	<option id="103405" name="option_id_103405">
+		<!-- Received P. Skill Critical Damage -100 -->
+	</option>
+	<option id="103406" name="option_id_103406">
+		<!-- Received P. Skill Critical Damage -150 -->
+	</option>
+	<option id="103407" name="option_id_103407">
+		<!-- Received P. Skill Critical Damage -200 -->
+	</option>
+	<option id="103408" name="option_id_103408">
+		<!-- Received P. Skill Critical Damage -250 -->
+	</option>
+	<option id="103409" name="option_id_103409">
+		<!-- Received M. Skill Critical Damage -10 -->
+	</option>
+	<option id="103410" name="option_id_103410">
+		<!-- Received M. Skill Critical Damage -14 -->
+	</option>
+	<option id="103411" name="option_id_103411">
+		<!-- Received M. Skill Critical Damage -18 -->
+	</option>
+	<option id="103412" name="option_id_103412">
+		<!-- Received M. Skill Critical Damage -22 -->
+	</option>
+	<option id="103413" name="option_id_103413">
+		<!-- Received M. Skill Critical Damage -26 -->
+	</option>
+	<option id="103414" name="option_id_103414">
+		<!-- Received M. Skill Critical Damage -30 -->
+	</option>
+	<option id="103415" name="option_id_103415">
+		<!-- Received M. Skill Critical Damage -34 -->
+	</option>
+	<option id="103416" name="option_id_103416">
+		<!-- Received M. Skill Critical Damage -38 -->
+	</option>
+	<option id="103417" name="option_id_103417">
+		<!-- Received M. Skill Critical Damage -42 -->
+	</option>
+	<option id="103418" name="option_id_103418">
+		<!-- Received M. Skill Critical Damage -46 -->
+	</option>
+	<option id="103419" name="option_id_103419">
+		<!-- Received M. Skill Critical Damage -50 -->
+	</option>
+	<option id="103420" name="option_id_103420">
+		<!-- Received M. Skill Critical Damage -54 -->
+	</option>
+	<option id="103421" name="option_id_103421">
+		<!-- Received M. Skill Critical Damage -58 -->
+	</option>
+	<option id="103422" name="option_id_103422">
+		<!-- Received M. Skill Critical Damage -62 -->
+	</option>
+	<option id="103423" name="option_id_103423">
+		<!-- Received M. Skill Critical Damage -66 -->
+	</option>
+	<option id="103424" name="option_id_103424">
+		<!-- Received M. Skill Critical Damage -70 -->
+	</option>
+	<option id="103425" name="option_id_103425">
+		<!-- Received M. Skill Critical Damage -74 -->
+	</option>
+	<option id="103426" name="option_id_103426">
+		<!-- Received M. Skill Critical Damage -78 -->
+	</option>
+	<option id="103427" name="option_id_103427">
+		<!-- Received M. Skill Critical Damage -82 -->
+	</option>
+	<option id="103428" name="option_id_103428">
+		<!-- Received M. Skill Critical Damage -86 -->
+	</option>
+	<option id="103429" name="option_id_103429">
+		<!-- Received M. Skill Critical Damage -90 -->
+	</option>
+	<option id="103430" name="option_id_103430">
+		<!-- Received M. Skill Critical Damage -100 -->
+	</option>
+	<option id="103431" name="option_id_103431">
+		<!-- Received M. Skill Critical Damage -120 -->
+	</option>
+	<option id="103432" name="option_id_103432">
+		<!-- Received M. Skill Critical Damage -150 -->
+	</option>
+	<option id="103433" name="option_id_103433">
+		<!-- Received M. Skill Critical Damage -250 -->
+	</option>
+	<option id="103434" name="option_id_103434">
+		<!-- Received M. Skill Critical Damage -50 -->
+	</option>
+	<option id="103435" name="option_id_103435">
+		<!-- Received M. Skill Critical Damage -52 -->
+	</option>
+	<option id="103436" name="option_id_103436">
+		<!-- Received M. Skill Critical Damage -54 -->
+	</option>
+	<option id="103437" name="option_id_103437">
+		<!-- Received M. Skill Critical Damage -56 -->
+	</option>
+	<option id="103438" name="option_id_103438">
+		<!-- Received M. Skill Critical Damage -58 -->
+	</option>
+	<option id="103439" name="option_id_103439">
+		<!-- Received M. Skill Critical Damage -60 -->
+	</option>
+	<option id="103440" name="option_id_103440">
+		<!-- Received M. Skill Critical Damage -62 -->
+	</option>
+	<option id="103441" name="option_id_103441">
+		<!-- Received M. Skill Critical Damage -64 -->
+	</option>
+	<option id="103442" name="option_id_103442">
+		<!-- Received M. Skill Critical Damage -66 -->
+	</option>
+	<option id="103443" name="option_id_103443">
+		<!-- Received M. Skill Critical Damage -68 -->
+	</option>
+	<option id="103444" name="option_id_103444">
+		<!-- Received M. Skill Critical Damage -70 -->
+	</option>
+	<option id="103445" name="option_id_103445">
+		<!-- Received M. Skill Critical Damage -72 -->
+	</option>
+	<option id="103446" name="option_id_103446">
+		<!-- Received M. Skill Critical Damage -74 -->
+	</option>
+	<option id="103447" name="option_id_103447">
+		<!-- Received M. Skill Critical Damage -76 -->
+	</option>
+	<option id="103448" name="option_id_103448">
+		<!-- Received M. Skill Critical Damage -78 -->
+	</option>
+	<option id="103449" name="option_id_103449">
+		<!-- Received M. Skill Critical Damage -80 -->
+	</option>
+	<option id="103450" name="option_id_103450">
+		<!-- Received M. Skill Critical Damage -82 -->
+	</option>
+	<option id="103451" name="option_id_103451">
+		<!-- Received M. Skill Critical Damage -84 -->
+	</option>
+	<option id="103452" name="option_id_103452">
+		<!-- Received M. Skill Critical Damage -86 -->
+	</option>
+	<option id="103453" name="option_id_103453">
+		<!-- Received M. Skill Critical Damage -88 -->
+	</option>
+	<option id="103454" name="option_id_103454">
+		<!-- Received M. Skill Critical Damage -90 -->
+	</option>
+	<option id="103455" name="option_id_103455">
+		<!-- Received M. Skill Critical Damage -100 -->
+	</option>
+	<option id="103456" name="option_id_103456">
+		<!-- Received M. Skill Critical Damage -150 -->
+	</option>
+	<option id="103457" name="option_id_103457">
+		<!-- Received M. Skill Critical Damage -200 -->
+	</option>
+	<option id="103458" name="option_id_103458">
+		<!-- Received M. Skill Critical Damage -250 -->
+	</option>
+	<option id="103459" name="option_id_103459">
+		<!-- Received P. Skill Critical Damage -10 -->
+	</option>
+	<option id="103460" name="option_id_103460">
+		<!-- Received P. Skill Critical Damage -14 -->
+	</option>
+	<option id="103461" name="option_id_103461">
+		<!-- Received P. Skill Critical Damage -18 -->
+	</option>
+	<option id="103462" name="option_id_103462">
+		<!-- Received P. Skill Critical Damage -22 -->
+	</option>
+	<option id="103463" name="option_id_103463">
+		<!-- Received P. Skill Critical Damage -26 -->
+	</option>
+	<option id="103464" name="option_id_103464">
+		<!-- Received P. Skill Critical Damage -30 -->
+	</option>
+	<option id="103465" name="option_id_103465">
+		<!-- Received P. Skill Critical Damage -34 -->
+	</option>
+	<option id="103466" name="option_id_103466">
+		<!-- Received P. Skill Critical Damage -38 -->
+	</option>
+	<option id="103467" name="option_id_103467">
+		<!-- Received P. Skill Critical Damage -42 -->
+	</option>
+	<option id="103468" name="option_id_103468">
+		<!-- Received P. Skill Critical Damage -46 -->
+	</option>
+	<option id="103469" name="option_id_103469">
+		<!-- Received P. Skill Critical Damage -50 -->
+	</option>
+	<option id="103470" name="option_id_103470">
+		<!-- Received P. Skill Critical Damage -54 -->
+	</option>
+	<option id="103471" name="option_id_103471">
+		<!-- Received P. Skill Critical Damage -58 -->
+	</option>
+	<option id="103472" name="option_id_103472">
+		<!-- Received P. Skill Critical Damage -62 -->
+	</option>
+	<option id="103473" name="option_id_103473">
+		<!-- Received P. Skill Critical Damage -66 -->
+	</option>
+	<option id="103474" name="option_id_103474">
+		<!-- Received P. Skill Critical Damage -70 -->
+	</option>
+	<option id="103475" name="option_id_103475">
+		<!-- Received P. Skill Critical Damage -74 -->
+	</option>
+	<option id="103476" name="option_id_103476">
+		<!-- Received P. Skill Critical Damage -78 -->
+	</option>
+	<option id="103477" name="option_id_103477">
+		<!-- Received P. Skill Critical Damage -82 -->
+	</option>
+	<option id="103478" name="option_id_103478">
+		<!-- Received P. Skill Critical Damage -86 -->
+	</option>
+	<option id="103479" name="option_id_103479">
+		<!-- Received P. Skill Critical Damage -90 -->
+	</option>
+	<option id="103480" name="option_id_103480">
+		<!-- Received P. Skill Critical Damage -100 -->
+	</option>
+	<option id="103481" name="option_id_103481">
+		<!-- Received P. Skill Critical Damage -120 -->
+	</option>
+	<option id="103482" name="option_id_103482">
+		<!-- Received P. Skill Critical Damage -150 -->
+	</option>
+	<option id="103483" name="option_id_103483">
+		<!-- Received P. Skill Critical Damage -250 -->
+	</option>
+	<option id="103484" name="option_id_103484">
+		<!-- Received P. Skill Critical Damage -50 -->
+	</option>
+	<option id="103485" name="option_id_103485">
+		<!-- Received P. Skill Critical Damage -52 -->
+	</option>
+	<option id="103486" name="option_id_103486">
+		<!-- Received P. Skill Critical Damage -54 -->
+	</option>
+	<option id="103487" name="option_id_103487">
+		<!-- Received P. Skill Critical Damage -56 -->
+	</option>
+	<option id="103488" name="option_id_103488">
+		<!-- Received P. Skill Critical Damage -58 -->
+	</option>
+	<option id="103489" name="option_id_103489">
+		<!-- Received P. Skill Critical Damage -60 -->
+	</option>
+	<option id="103490" name="option_id_103490">
+		<!-- Received P. Skill Critical Damage -62 -->
+	</option>
+	<option id="103491" name="option_id_103491">
+		<!-- Received P. Skill Critical Damage -64 -->
+	</option>
+	<option id="103492" name="option_id_103492">
+		<!-- Received P. Skill Critical Damage -66 -->
+	</option>
+	<option id="103493" name="option_id_103493">
+		<!-- Received P. Skill Critical Damage -68 -->
+	</option>
+	<option id="103494" name="option_id_103494">
+		<!-- Received P. Skill Critical Damage -70 -->
+	</option>
+	<option id="103495" name="option_id_103495">
+		<!-- Received P. Skill Critical Damage -72 -->
+	</option>
+	<option id="103496" name="option_id_103496">
+		<!-- Received P. Skill Critical Damage -74 -->
+	</option>
+	<option id="103497" name="option_id_103497">
+		<!-- Received P. Skill Critical Damage -76 -->
+	</option>
+	<option id="103498" name="option_id_103498">
+		<!-- Received P. Skill Critical Damage -78 -->
+	</option>
+	<option id="103499" name="option_id_103499">
+		<!-- Received P. Skill Critical Damage -80 -->
+	</option>
+</list>

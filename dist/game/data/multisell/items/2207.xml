@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Special Equipment -->
+	<item>
+		<ingredient id="106096" count="1" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<ingredient id="91663" count="50" /> <!-- L-Coin -->
+		<production id="106102" count="1" /> <!-- New Year Lucky Pouch (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="150" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="101860" count="1" /> <!-- +2 Rare Accessory Pack (Sealed) (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="190" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="98679" count="1" /> <!-- +7 Boss Weapon Coupon (Sealed) (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="125" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="98767" count="1" /> <!-- +7 Special Armor Coupon (Sealed) (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="250" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="100316" count="1" /> <!-- +6 Frost Lord's Weapon Coupon (Sealed) (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="190" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="101968" count="1" /> <!-- +6 Armor of Protection Coupon (Sealed) (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="1" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="92449" count="1" /> <!-- +7 Talisman of Aden Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="7" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="99926" count="1" /> <!-- Package: +8 Cloak of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="4" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="101523" count="1" /> <!-- +8 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="9" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="98954" count="1" /> <!-- Package: +8 Agathion Dragon Egg - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="22" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="92466" count="1" /> <!-- +7 Talisman of Speed Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="33" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="92457" count="1" /> <!-- +7 Talisman of Eva Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="33" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="93729" count="1" /> <!-- +7 Dragon Belt Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="35" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="93299" count="1" /> <!-- Einhasad's Pendant Lv. 4 - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="50" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="94094" count="1" /> <!-- +7 Talisman of Authority Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="82" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="94617" count="1" /> <!-- Package: +7 Circlet of Hero - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="110" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="100562" count="1" /> <!-- Package: +7 Heavenly Talisman - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="110" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="102099" count="1" /> <!-- Package: +7 Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106096" count="110" /> <!-- New Year Coupon: Equipment (Time-limited) - Sealed -->
+		<production id="98302" count="1" /> <!-- Package: +7 Piercing Mask - Sealed -->
+	</item>
+</list>

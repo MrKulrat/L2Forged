@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="102800" name="option_id_102800">
+		<!-- P. Skill Cooldown -2.6% -->
+	</option>
+	<option id="102801" name="option_id_102801">
+		<!-- P. Skill Cooldown -2.8% -->
+	</option>
+	<option id="102802" name="option_id_102802">
+		<!-- P. Skill Cooldown -3% -->
+	</option>
+	<option id="102803" name="option_id_102803">
+		<!-- P. Skill Cooldown -3.2% -->
+	</option>
+	<option id="102804" name="option_id_102804">
+		<!-- P. Skill Cooldown -3.4% -->
+	</option>
+	<option id="102805" name="option_id_102805">
+		<!-- P. Skill Cooldown -3.6% -->
+	</option>
+	<option id="102806" name="option_id_102806">
+		<!-- P. Skill Cooldown -3.8% -->
+	</option>
+	<option id="102807" name="option_id_102807">
+		<!-- P. Skill Cooldown -4% -->
+	</option>
+	<option id="102808" name="option_id_102808">
+		<!-- P. Skill Cooldown -5% -->
+	</option>
+	<option id="102809" name="option_id_102809">
+		<!-- P. Skill Cooldown -0.5% -->
+	</option>
+	<option id="102810" name="option_id_102810">
+		<!-- P. Skill Cooldown -0.6% -->
+	</option>
+	<option id="102811" name="option_id_102811">
+		<!-- P. Skill Cooldown -0.7% -->
+	</option>
+	<option id="102812" name="option_id_102812">
+		<!-- P. Skill Cooldown -0.8% -->
+	</option>
+	<option id="102813" name="option_id_102813">
+		<!-- P. Skill Cooldown -0.9% -->
+	</option>
+	<option id="102814" name="option_id_102814">
+		<!-- P. Skill Cooldown -1% -->
+	</option>
+	<option id="102815" name="option_id_102815">
+		<!-- P. Skill Cooldown -1.1% -->
+	</option>
+	<option id="102816" name="option_id_102816">
+		<!-- P. Skill Cooldown -1.2% -->
+	</option>
+	<option id="102817" name="option_id_102817">
+		<!-- P. Skill Cooldown -1.3% -->
+	</option>
+	<option id="102818" name="option_id_102818">
+		<!-- P. Skill Cooldown -1.4% -->
+	</option>
+	<option id="102819" name="option_id_102819">
+		<!-- P. Skill Cooldown -1.5% -->
+	</option>
+	<option id="102820" name="option_id_102820">
+		<!-- P. Skill Cooldown -1.8% -->
+	</option>
+	<option id="102821" name="option_id_102821">
+		<!-- P. Skill Cooldown -2% -->
+	</option>
+	<option id="102822" name="option_id_102822">
+		<!-- P. Skill Cooldown -2.2% -->
+	</option>
+	<option id="102823" name="option_id_102823">
+		<!-- P. Skill Cooldown -2.4% -->
+	</option>
+	<option id="102824" name="option_id_102824">
+		<!-- P. Skill Cooldown -2.6% -->
+	</option>
+	<option id="102825" name="option_id_102825">
+		<!-- P. Skill Cooldown -2.8% -->
+	</option>
+	<option id="102826" name="option_id_102826">
+		<!-- P. Skill Cooldown -3% -->
+	</option>
+	<option id="102827" name="option_id_102827">
+		<!-- P. Skill Cooldown -3.2% -->
+	</option>
+	<option id="102828" name="option_id_102828">
+		<!-- P. Skill Cooldown -3.4% -->
+	</option>
+	<option id="102829" name="option_id_102829">
+		<!-- P. Skill Cooldown -3.6% -->
+	</option>
+	<option id="102830" name="option_id_102830">
+		<!-- P. Skill Cooldown -3.8% -->
+	</option>
+	<option id="102831" name="option_id_102831">
+		<!-- P. Skill Cooldown -4% -->
+	</option>
+	<option id="102832" name="option_id_102832">
+		<!-- P. Skill Cooldown -4.5% -->
+	</option>
+	<option id="102833" name="option_id_102833">
+		<!-- P. Skill Cooldown -5% -->
+	</option>
+	<option id="102834" name="option_id_102834">
+		<!-- P. Skill Cooldown -0.5% -->
+	</option>
+	<option id="102835" name="option_id_102835">
+		<!-- P. Skill Cooldown -0.6% -->
+	</option>
+	<option id="102836" name="option_id_102836">
+		<!-- P. Skill Cooldown -0.7% -->
+	</option>
+	<option id="102837" name="option_id_102837">
+		<!-- P. Skill Cooldown -0.8% -->
+	</option>
+	<option id="102838" name="option_id_102838">
+		<!-- P. Skill Cooldown -0.9% -->
+	</option>
+	<option id="102839" name="option_id_102839">
+		<!-- P. Skill Cooldown -1% -->
+	</option>
+	<option id="102840" name="option_id_102840">
+		<!-- P. Skill Cooldown -1.1% -->
+	</option>
+	<option id="102841" name="option_id_102841">
+		<!-- P. Skill Cooldown -1.2% -->
+	</option>
+	<option id="102842" name="option_id_102842">
+		<!-- P. Skill Cooldown -1.3% -->
+	</option>
+	<option id="102843" name="option_id_102843">
+		<!-- P. Skill Cooldown -1.4% -->
+	</option>
+	<option id="102844" name="option_id_102844">
+		<!-- P. Skill Cooldown -1.5% -->
+	</option>
+	<option id="102845" name="option_id_102845">
+		<!-- P. Skill Cooldown -1.8% -->
+	</option>
+	<option id="102846" name="option_id_102846">
+		<!-- P. Skill Cooldown -2% -->
+	</option>
+	<option id="102847" name="option_id_102847">
+		<!-- P. Skill Cooldown -2.2% -->
+	</option>
+	<option id="102848" name="option_id_102848">
+		<!-- P. Skill Cooldown -2.4% -->
+	</option>
+	<option id="102849" name="option_id_102849">
+		<!-- P. Skill Cooldown -2.6% -->
+	</option>
+	<option id="102850" name="option_id_102850">
+		<!-- P. Skill Cooldown -2.8% -->
+	</option>
+	<option id="102851" name="option_id_102851">
+		<!-- P. Skill Cooldown -3% -->
+	</option>
+	<option id="102852" name="option_id_102852">
+		<!-- P. Skill Cooldown -3.2% -->
+	</option>
+	<option id="102853" name="option_id_102853">
+		<!-- P. Skill Cooldown -3.4% -->
+	</option>
+	<option id="102854" name="option_id_102854">
+		<!-- P. Skill Cooldown -3.6% -->
+	</option>
+	<option id="102855" name="option_id_102855">
+		<!-- P. Skill Cooldown -3.8% -->
+	</option>
+	<option id="102856" name="option_id_102856">
+		<!-- P. Skill Cooldown -4% -->
+	</option>
+	<option id="102857" name="option_id_102857">
+		<!-- P. Skill Cooldown -4.5% -->
+	</option>
+	<option id="102858" name="option_id_102858">
+		<!-- P. Skill Cooldown -5% -->
+	</option>
+	<option id="102859" name="option_id_102859">
+		<!-- M. Skill Cooldown -0.2% -->
+	</option>
+	<option id="102860" name="option_id_102860">
+		<!-- M. Skill Cooldown -0.3% -->
+	</option>
+	<option id="102861" name="option_id_102861">
+		<!-- M. Skill Cooldown -0.4% -->
+	</option>
+	<option id="102862" name="option_id_102862">
+		<!-- M. Skill Cooldown -0.5% -->
+	</option>
+	<option id="102863" name="option_id_102863">
+		<!-- M. Skill Cooldown -0.6% -->
+	</option>
+	<option id="102864" name="option_id_102864">
+		<!-- M. Skill Cooldown -0.7% -->
+	</option>
+	<option id="102865" name="option_id_102865">
+		<!-- M. Skill Cooldown -0.8% -->
+	</option>
+	<option id="102866" name="option_id_102866">
+		<!-- M. Skill Cooldown -0.9% -->
+	</option>
+	<option id="102867" name="option_id_102867">
+		<!-- M. Skill Cooldown -1% -->
+	</option>
+	<option id="102868" name="option_id_102868">
+		<!-- M. Skill Cooldown -1.2% -->
+	</option>
+	<option id="102869" name="option_id_102869">
+		<!-- M. Skill Cooldown -1.4% -->
+	</option>
+	<option id="102870" name="option_id_102870">
+		<!-- M. Skill Cooldown -1.6% -->
+	</option>
+	<option id="102871" name="option_id_102871">
+		<!-- M. Skill Cooldown -1.8% -->
+	</option>
+	<option id="102872" name="option_id_102872">
+		<!-- M. Skill Cooldown -2% -->
+	</option>
+	<option id="102873" name="option_id_102873">
+		<!-- M. Skill Cooldown -2.2% -->
+	</option>
+	<option id="102874" name="option_id_102874">
+		<!-- M. Skill Cooldown -2.4% -->
+	</option>
+	<option id="102875" name="option_id_102875">
+		<!-- M. Skill Cooldown -2.6% -->
+	</option>
+	<option id="102876" name="option_id_102876">
+		<!-- M. Skill Cooldown -2.8% -->
+	</option>
+	<option id="102877" name="option_id_102877">
+		<!-- M. Skill Cooldown -3% -->
+	</option>
+	<option id="102878" name="option_id_102878">
+		<!-- M. Skill Cooldown -3.2% -->
+	</option>
+	<option id="102879" name="option_id_102879">
+		<!-- M. Skill Cooldown -3.4% -->
+	</option>
+	<option id="102880" name="option_id_102880">
+		<!-- M. Skill Cooldown -3.6% -->
+	</option>
+	<option id="102881" name="option_id_102881">
+		<!-- M. Skill Cooldown -3.8% -->
+	</option>
+	<option id="102882" name="option_id_102882">
+		<!-- M. Skill Cooldown -4% -->
+	</option>
+	<option id="102883" name="option_id_102883">
+		<!-- M. Skill Cooldown -5% -->
+	</option>
+	<option id="102884" name="option_id_102884">
+		<!-- M. Skill Cooldown -0.2% -->
+	</option>
+	<option id="102885" name="option_id_102885">
+		<!-- M. Skill Cooldown -0.3% -->
+	</option>
+	<option id="102886" name="option_id_102886">
+		<!-- M. Skill Cooldown -0.4% -->
+	</option>
+	<option id="102887" name="option_id_102887">
+		<!-- M. Skill Cooldown -0.5% -->
+	</option>
+	<option id="102888" name="option_id_102888">
+		<!-- M. Skill Cooldown -0.6% -->
+	</option>
+	<option id="102889" name="option_id_102889">
+		<!-- M. Skill Cooldown -0.7% -->
+	</option>
+	<option id="102890" name="option_id_102890">
+		<!-- M. Skill Cooldown -0.8% -->
+	</option>
+	<option id="102891" name="option_id_102891">
+		<!-- M. Skill Cooldown -0.9% -->
+	</option>
+	<option id="102892" name="option_id_102892">
+		<!-- M. Skill Cooldown -1% -->
+	</option>
+	<option id="102893" name="option_id_102893">
+		<!-- M. Skill Cooldown -1.2% -->
+	</option>
+	<option id="102894" name="option_id_102894">
+		<!-- M. Skill Cooldown -1.4% -->
+	</option>
+	<option id="102895" name="option_id_102895">
+		<!-- M. Skill Cooldown -1.6% -->
+	</option>
+	<option id="102896" name="option_id_102896">
+		<!-- M. Skill Cooldown -1.8% -->
+	</option>
+	<option id="102897" name="option_id_102897">
+		<!-- M. Skill Cooldown -2% -->
+	</option>
+	<option id="102898" name="option_id_102898">
+		<!-- M. Skill Cooldown -2.2% -->
+	</option>
+	<option id="102899" name="option_id_102899">
+		<!-- M. Skill Cooldown -2.4% -->
+	</option>
+</list>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_01" minZ="-1297" maxZ="-597">
+				<node x="-112144" y="45559" />
+				<node x="-110619" y="45287" />
+				<node x="-110148" y="48134" />
+				<node x="-110886" y="48954" />
+				<node x="-112236" y="48412" />
+			</territory>
+		</territories>
+		<npc id="21985" count="8" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="5" respawnTime="3sec" /> <!-- Mountain Fungus -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_01s" minZ="-1128" maxZ="-828">
+				<node x="-112001" y="45999" />
+				<node x="-111054" y="46015" />
+				<node x="-110710" y="47598" />
+				<node x="-111986" y="47267" />
+			</territory>
+		</territories>
+		<npc id="21985" count="9" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="12" respawnTime="3sec" /> <!-- Mountain Fungus -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_02" minZ="-1449" maxZ="-749">
+				<node x="-110362" y="50249" />
+				<node x="-108767" y="49680" />
+				<node x="-107101" y="51165" />
+				<node x="-108180" y="52533" />
+				<node x="-111026" y="51428" />
+			</territory>
+		</territories>
+		<npc id="21985" count="12" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="10" respawnTime="3sec" /> <!-- Mountain Fungus -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_02s" minZ="-1082" maxZ="-782">
+				<node x="-109855" y="50633" />
+				<node x="-108006" y="51569" />
+				<node x="-108478" y="52278" />
+				<node x="-109732" y="51723" />
+			</territory>
+		</territories>
+		<npc id="21985" count="5" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="7" respawnTime="3sec" /> <!-- Mountain Fungus -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_03" minZ="-2048" maxZ="-1348">
+				<node x="-106150" y="50450" />
+				<node x="-102817" y="50868" />
+				<node x="-103444" y="51763" />
+				<node x="-104916" y="52959" />
+				<node x="-106244" y="51918" />
+			</territory>
+		</territories>
+		<npc id="21985" count="8" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="8" respawnTime="3sec" /> <!-- Mountain Fungus -->
+		<npc id="21987" count="8" respawnTime="3sec" /> <!-- Muertos Fighter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_03s" minZ="-1681" maxZ="-1381">
+				<node x="-105456" y="51330" />
+				<node x="-104253" y="51837" />
+				<node x="-105018" y="52565" />
+				<node x="-105859" y="52091" />
+			</territory>
+		</territories>
+		<npc id="21985" count="5" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="5" respawnTime="3sec" /> <!-- Mountain Fungus -->
+		<npc id="21987" count="5" respawnTime="3sec" /> <!-- Muertos Fighter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_04" minZ="-1570" maxZ="-870">
+				<node x="-110021" y="46513" />
+				<node x="-107997" y="45573" />
+				<node x="-105941" y="47098" />
+				<node x="-107258" y="48555" />
+				<node x="-109908" y="48284" />
+			</territory>
+		</territories>
+		<npc id="21985" count="15" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="15" respawnTime="3sec" /> <!-- Mountain Fungus -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_04s" minZ="-1535" maxZ="-1235">
+				<node x="-108426" y="46771" />
+				<node x="-106745" y="47245" />
+				<node x="-107599" y="48423" />
+				<node x="-108605" y="47845" />
+			</territory>
+		</territories>
+		<npc id="21985" count="2" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21986" count="2" respawnTime="3sec" /> <!-- Mountain Fungus -->
+		<npc id="21987" count="2" respawnTime="3sec" /> <!-- Muertos Fighter -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_05" minZ="-2127" maxZ="-827">
+				<node x="-105758" y="46322" />
+				<node x="-102227" y="45454" />
+				<node x="-100555" y="49033" />
+				<node x="-102239" y="50040" />
+				<node x="-106105" y="49448" />
+			</territory>
+		</territories>
+		<npc id="21985" count="15" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" count="15" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="14" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_05s" minZ="-1244" maxZ="-944">
+				<node x="-103116" y="45909" />
+				<node x="-102220" y="46586" />
+				<node x="-102887" y="47304" />
+				<node x="-103804" y="46567" />
+			</territory>
+		</territories>
+		<npc id="21985" count="5" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" count="5" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="6" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_06" minZ="-1900" maxZ="-1200">
+				<node x="-105690" y="43286" />
+				<node x="-102501" y="43674" />
+				<node x="-102371" y="44834" />
+				<node x="-106170" y="46507" />
+				<node x="-107424" y="45405" />
+			</territory>
+		</territories>
+		<npc id="21985" count="5" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" count="10" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="5" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_061s" minZ="-1602" maxZ="-1302">
+				<node x="-105752" y="44789" />
+				<node x="-105662" y="45766" />
+				<node x="-105901" y="45969" />
+				<node x="-106571" y="45134" />
+			</territory>
+		</territories>
+		<npc id="21985" count="8" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" count="5" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="6" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_062s" minZ="-1523" maxZ="-1223">
+				<node x="-103988" y="43626" />
+				<node x="-102692" y="43981" />
+				<node x="-102972" y="44830" />
+				<node x="-104301" y="44247" />
+			</territory>
+		</territories>
+		<npc id="21985" count="7" respawnTime="3sec" /> <!-- Mountain Werewolf -->
+		<npc id="21987" count="7" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="9" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_07" minZ="-1961" maxZ="-1261">
+				<node x="-106338" y="40810" />
+				<node x="-105679" y="41840" />
+				<node x="-106451" y="43395" />
+				<node x="-108153" y="44775" />
+				<node x="-108709" y="42970" />
+			</territory>
+		</territories>
+		<npc id="21987" count="9" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="8" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_07s" minZ="-1538" maxZ="-1238">
+				<node x="-108005" y="42391" />
+				<node x="-107225" y="42907" />
+				<node x="-108035" y="43870" />
+				<node x="-108465" y="42951" />
+			</territory>
+		</territories>
+		<npc id="21987" count="6" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="7" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_08" minZ="-2376" maxZ="-1576">
+				<node x="-105118" y="39615" />
+				<node x="-103096" y="39433" />
+				<node x="-101545" y="39995" />
+				<node x="-105553" y="41725" />
+				<node x="-106109" y="40847" />
+			</territory>
+		</territories>
+		<npc id="21987" count="5" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="9" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+	<spawn>
+		<territories>
+			<territory name="aden67_1619_08s" minZ="-1895" maxZ="-1645">
+				<node x="-103932" y="39593" />
+				<node x="-103353" y="39958" />
+				<node x="-105006" y="40700" />
+				<node x="-105377" y="40035" />
+			</territory>
+		</territories>
+		<npc id="21987" count="8" respawnTime="3sec" /> <!-- Muertos Fighter -->
+		<npc id="21988" count="6" respawnTime="3sec" /> <!-- Muertos Captain -->
+	</spawn>
+</list>

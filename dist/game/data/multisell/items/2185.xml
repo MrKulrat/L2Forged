@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Character's Growth -->
+	<item>
+		<ingredient id="106005" count="1" /> <!-- Character Growth Ticket (Time-limited) - Sealed -->
+		<production id="97147" count="5" /> <!-- Hidden Power Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106005" count="1" /> <!-- Character Growth Ticket (Time-limited) - Sealed -->
+		<production id="100723" count="5" /> <!-- Enhanced Dye Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106005" count="1" /> <!-- Character Growth Ticket (Time-limited) - Sealed -->
+		<production id="100725" count="1" /> <!-- Superior Dye Booster - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106005" count="1" /> <!-- Character Growth Ticket (Time-limited) - Sealed -->
+		<production id="101567" count="1" /> <!-- Aden's Exploration Report - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106005" count="1" /> <!-- Character Growth Ticket (Time-limited) - Sealed -->
+		<production id="94328" count="1" /> <!-- Elixir Powder - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106005" count="1" /> <!-- Character Growth Ticket (Time-limited) - Sealed -->
+		<production id="101534" count="1" /> <!-- Greater Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106005" count="5" /> <!-- Character Growth Ticket (Time-limited) - Sealed -->
+		<production id="100602" count="1" /> <!-- Transcendent Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+</list>

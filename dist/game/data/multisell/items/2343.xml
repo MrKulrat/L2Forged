@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Cloaks of Protection -->
+	<item>
+		<ingredient id="106667" count="1" /> <!-- Cloak of Protection Ticket (Time-limited) - Sealed -->
+		<production id="93303" count="2" /> <!-- Package: Cloak of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106667" count="10" /> <!-- Cloak of Protection Ticket (Time-limited) - Sealed -->
+		<production id="97229" count="1" /> <!-- Package: +6 Cloak of Protection - Sealed -->
+	</item>
+</list>

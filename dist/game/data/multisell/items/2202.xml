@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Sealed Dyes / Boosters -->
+	<item>
+		<ingredient id="106059" count="1" /> <!-- Selection Coupon: Sealed Dye Lv. 22/ Dye Booster (Time-limited) -->
+		<production id="96623" count="5000" /> <!-- Dye Booster -->
+	</item>
+	<item>
+		<ingredient id="106059" count="1" /> <!-- Selection Coupon: Sealed Dye Lv. 22/ Dye Booster (Time-limited) -->
+		<production id="96630" count="2000" /> <!-- Enhanced Dye Booster -->
+	</item>
+	<item>
+		<ingredient id="106059" count="1" /> <!-- Selection Coupon: Sealed Dye Lv. 22/ Dye Booster (Time-limited) -->
+		<production id="100724" count="400" /> <!-- Superior Dye Booster -->
+	</item>
+	<item>
+		<ingredient id="106059" count="1" /> <!-- Selection Coupon: Sealed Dye Lv. 22/ Dye Booster (Time-limited) -->
+		<production id="106058" count="1" /> <!-- Sealed Dye Coupon Lv. 22 (Time-limited) -->
+	</item>
+</list>

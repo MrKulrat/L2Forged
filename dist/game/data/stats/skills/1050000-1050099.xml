@@ -1,0 +1,1404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1050000" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-14</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-14</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050001" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-15</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-15</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050002" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-16</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-16</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050003" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-17</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-17</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050004" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-18</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-18</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050005" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-19</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-19</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050006" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-20</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-20</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050007" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-21</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-21</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050008" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-22</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-22</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050009" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-23</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-23</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050010" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-24</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-24</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050011" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-25</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-25</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050012" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-26</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-26</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050013" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-27</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-27</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050014" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-28</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-28</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050015" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-29</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-29</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050016" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-30</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-30</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050017" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-31</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-31</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050018" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-32</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-32</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050019" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-33</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-33</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050020" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-34</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-34</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050021" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-35</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-35</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050022" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-36</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-36</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050023" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-37</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-37</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050024" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-38</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-38</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050025" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-39</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-39</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050026" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-40</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-40</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050027" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-41</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-41</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050028" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-42</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-42</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050029" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-43</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-43</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050030" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-44</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-44</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050031" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-45</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-45</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050032" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-46</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-46</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050033" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-47</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-47</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050034" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-48</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-48</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050035" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-49</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-49</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050036" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-50</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-50</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050037" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-51</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-51</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050038" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-52</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-52</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050039" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-53</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-53</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050040" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-54</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-54</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050041" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-55</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-55</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050042" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-56</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-56</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050043" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-57</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-57</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050044" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-58</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-58</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050045" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-59</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-59</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050046" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-60</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-60</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050047" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-61</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-61</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050048" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-62</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-62</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050049" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-63</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-63</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050050" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-64</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-64</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050051" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-65</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-65</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050052" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-66</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-66</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050053" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-67</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-67</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050054" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-68</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-68</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050055" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-69</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-69</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050056" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-70</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-70</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050057" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-71</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-71</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050058" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-72</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-72</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050059" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-73</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-73</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050060" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-74</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-74</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050061" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-75</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-75</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050062" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-76</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-76</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050063" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-77</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-77</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050064" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-78</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-78</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050065" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-79</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-79</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050066" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-80</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-80</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050067" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-81</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-81</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050068" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-82</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-82</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050069" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-83</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-83</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050070" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-84</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-84</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050071" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-85</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-85</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050072" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-86</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-86</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050073" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-87</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-87</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050074" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-88</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-88</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050075" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-89</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-89</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050076" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-90</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-90</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050077" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-91</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-91</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050078" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-92</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-92</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050079" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-93</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-93</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050080" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-94</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-94</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050081" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-95</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-95</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050082" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-96</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-96</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050083" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-97</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-97</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050084" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-98</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-98</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050085" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-99</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-99</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050086" toLevel="1" name="Total Damage Reduction">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<isDebuff>true</isDebuff>
+		<effects>
+			<effect name="DamageByAttack">
+				<amount>-100</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack">
+				<amount>-100</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="1050087" toLevel="1" name="Seal Restriction">
+		<!-- You cannot seal the Giran Holy Artifact held by your own team. -->
+		<icon>icon.skill0100</icon>
+		<operateType>A2</operateType>
+		<targetType>TARGET</targetType>
+		<abnormalTime>5</abnormalTime>
+		<effectPoint>-1000</effectPoint>
+		<isDebuff>true</isDebuff>
+	</skill>
+</list>

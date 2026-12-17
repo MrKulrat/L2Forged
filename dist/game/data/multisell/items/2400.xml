@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +10 Hunter's Armor (Sealed) -->
+	<item>
+		<ingredient id="106969" count="1" /> <!-- +10 Hunter's Armor Coupon (Sealed) - Sealed -->
+		<production id="106958" count="1" /> <!-- Package: +10 Hunter's Breastplate (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106969" count="1" /> <!-- +10 Hunter's Armor Coupon (Sealed) - Sealed -->
+		<production id="106959" count="1" /> <!-- Package: +10 Hunter's Gaiters (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106969" count="1" /> <!-- +10 Hunter's Armor Coupon (Sealed) - Sealed -->
+		<production id="106960" count="1" /> <!-- Package: +10 Hunter's Leather Armor (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106969" count="1" /> <!-- +10 Hunter's Armor Coupon (Sealed) - Sealed -->
+		<production id="106961" count="1" /> <!-- Package: +10 Hunter's Leather Leggings (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106969" count="1" /> <!-- +10 Hunter's Armor Coupon (Sealed) - Sealed -->
+		<production id="106962" count="1" /> <!-- Package: +10 Hunter's Tunic (Sealed) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106969" count="1" /> <!-- +10 Hunter's Armor Coupon (Sealed) - Sealed -->
+		<production id="106963" count="1" /> <!-- Package: +10 Hunter's Stockings (Sealed) - Sealed -->
+	</item>
+</list>

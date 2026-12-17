@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- L2 Holiday Tickets -->
+	<item>
+		<ingredient id="105809" count="10" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="92449" count="1" /> <!-- +7 Talisman of Aden Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="70" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="99926" count="1" /> <!-- Package: +8 Cloak of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="80" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="101523" count="1" /> <!-- +8 Spirit Agathion Coupon - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="200" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="92466" count="1" /> <!-- +7 Talisman of Speed Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="300" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="92457" count="1" /> <!-- +7 Talisman of Eva Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="300" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="94348" count="1" /> <!-- +7 Dragon Belt Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="450" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="94094" count="1" /> <!-- +7 Talisman of Authority Pack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="750" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="100562" count="1" /> <!-- Package: +7 Heavenly Talisman - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="750" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="94617" count="1" /> <!-- Package: +7 Circlet of Hero - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1200" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="102099" count="1" /> <!-- Package: +7 Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1200" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="98302" count="1" /> <!-- Package: +7 Piercing Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="94780" count="10" /> <!-- Growth Rune Fragment - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="104177" count="1" /> <!-- Berserker's Scroll (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="103755" count="1" /> <!-- Einhasad's Scroll of Blessing (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="103751" count="2" /> <!-- XP Growth Scroll (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="103747" count="4" /> <!-- Scroll: Boost Attack (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="105809" count="1" /> <!-- L2 Holiday Tickets (Time-limited) - Sealed -->
+		<production id="103749" count="4" /> <!-- Scroll: Boost Defense (Time-limited) - Sealed -->
+	</item>
+</list>
