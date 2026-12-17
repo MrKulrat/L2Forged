@@ -1367,6 +1367,15 @@
 		<option id="1225" />
 		<option id="1275" />
 		<option id="1425" />
+		<option id="1525" />
+		<option id="1575" />
+		<option id="1675" />
+		<option id="1725" />
+		<option id="1775" />
+		<option id="1125" />
+		<option id="1225" />
+		<option id="1275" />
+		<option id="1425" />
 		<option id="1524" />
 		<option id="1575" />
 		<option id="1675" />
@@ -1491,8 +1500,18 @@
 		<option id="2213" />
 		<option id="2218" />
 	</stone>
-	<stone id="100208" slotType="2">
+<stone id="100208" slotType="2">
 		<option id="2214" />
 		<option id="2219" />
+		<option id="1125" />
+		<option id="1225" />
+		<option id="1275" />
+		<option id="1425" />
+		<option id="1525" />
+		<option id="1575" />
+		<option id="1675" />
+		<option id="1725" />
+		<option id="1775" />
 	</stone>
+
 </list>
