@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1145201" toLevel="1" name="New Power Strike">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145202" toLevel="1" name="New Fatal Strike">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145203" toLevel="1" name="New Charged Soul">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145204" toLevel="1" name="New Blinding Thunder Storm">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145205" toLevel="1" name="Spear's Base Animation Change">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145206" toLevel="1" name="New Dash Assault">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145207" toLevel="1" name="Spear Destruction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145208" toLevel="1" name="Demonstration - Spear Attack">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145209" toLevel="1" name="Blossom Tornado">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145210" toLevel="1" name="Double Spear Swing">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145211" toLevel="1" name="Full Spear Sweep">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145212" toLevel="1" name="Rushing Spear Thrust">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145213" toLevel="1" name="Triple Spear Attack">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145214" toLevel="1" name="Awakened Thunder Storm">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145215" toLevel="1" name="Spear Dash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145216" toLevel="1" name="Spear Retreat">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145217" toLevel="1" name="Double Spear Swing">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145218" toLevel="1" name="Spear Sting">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145219" toLevel="1" name="Powerful Spear Swing (Vortex Awakening)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145220" toLevel="1" name="Spear Vortex">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145221" toLevel="1" name="Piercing Spear Vortex">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145222" toLevel="1" name="Storm's Eye - draw">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145223" toLevel="1" name="Storm's Eye - gathering">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145224" toLevel="1" name="Storm's Eye - pull">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145225" toLevel="1" name="New Charged Soul - Sting">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145226" toLevel="1" name="Powerful Spear Throw's Buff">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145227" toLevel="1" name="Spear Fall range">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145228" toLevel="1" name="Spear Fall range">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145229" toLevel="1" name="Throwing Spear">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145230" toLevel="1" name="Spear Cage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145231" toLevel="1" name="Spear Cage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1145232" toLevel="1" name="Spear Cage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+</list>

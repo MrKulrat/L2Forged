@@ -3759,7 +3759,7 @@
 		<abnormalType>DEFENSE_PIERCING</abnormalType>
 		<isMagic>4</isMagic>
 	</skill>
-	<skill id="88469" toLevel="0" name="skill name">
+<skill id="88469" toLevel="1" name="skill name">
 		<!-- skill desc -->
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>

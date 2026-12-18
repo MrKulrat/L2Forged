@@ -2027,11 +2027,11 @@
 		</effects>
 	</skill>
 	<skill id="87151" toLevel="1" name="Stigma Explosion">
-		<icon>icon.skill0000</icon>
+<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<effectPoint>-500</effectPoint>
 	</skill>
-	<skill id="87152" toLevel="13" name="Dark Panther's Attack">
+	<skill id="87152" toLevel="15" name="Dark Panther's Attack">
 		<icon>icon.skill0283</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -2054,6 +2054,8 @@
 					<value level="11">5663</value>
 					<value level="12">5857</value>
 					<value level="13">6049</value>
+					<value level="14">6241</value>
+					<value level="15">6433</value>
 				</power>
 			</effect>
 		</effects>
@@ -2067,7 +2069,7 @@
 		<!-- Level 2: <font color="FFFF00">Absolute skill</font>. P. Def. +3600. M. Def. +3240. Buff Cancel Resistance +80%. The target is unable to move. -->
 		<!-- Level 3: <font color="FFFF00">Absolute skill</font>. When used, recovers 6000 HP. For 3 sec., only 1 skill attack can be received. P. Def. +4500. M. Def. +4500. Buff Cancel Resistance +90%. Max HP +6000. Enhanced Body 45%. Defense Ignore Resistance 45%. All received Critical Rate -5% -->
 		<icon>
-			<value level="1">icon.skill0110</value>
+			<value level="1">icon.skill0110</value> /think
 			<value level="2">icon.skill0110</value>
 			<value level="3">icon.s_ultimate_defence3_eva</value>
 		</icon>

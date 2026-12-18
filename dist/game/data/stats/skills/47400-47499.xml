@@ -6339,12 +6339,111 @@
 		<mpConsume>70</mpConsume>
 		<reuseDelay>60000</reuseDelay>
 		<selfEffects>
-			<effect name="DuelistFury" />
+<effect name="DuelistFury" />
 		</selfEffects>
 		<effects>
 			<effect name="CallSkill">
 				<skillId>48828</skillId> <!-- Frost Grip -->
 				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill>
+		<name>Panther's Charge</name>
+		<toLevel>1</toLevel>
+		<selfEffects>
+			<effect name="DuelistFury" />
+		</selfEffects>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>47426</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill>
+		<name>Panther's Charge - Effect Presentation</name>
+		<toLevel>1</toLevel>
+		<selfEffects>
+			<effect name="DuelistFury" />
+		</selfEffects>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>47443</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill>
+		<name>Panther's Storm</name>
+		<toLevel>1</toLevel>
+		<selfEffects>
+			<effect name="DuelistFury" />
+		</selfEffects>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>47446</skillId>
+				<skillLevel>1</skillLevel>
+				<power>7000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill>
+		<name>Panther's Shadow</name>
+		<toLevel>1</toLevel>
+		<selfEffects>
+			<effect name="DuelistFury" />
+		</selfEffects>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>47449</skillId>
+				<skillLevel>1</skillLevel>
+				<power>5000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill>
+		<name>Hell Panther's Aura</name>
+		<toLevel>1</toLevel>
+		<selfEffects>
+			<effect name="DuelistFury" />
+</selfEffects>
+		<effects>
+			<effect name="CallSkill">
+				<skillId>47452</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="Response to Call">
+				<skillId>47459</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="Hell Panther">
+				<skillId>47460</skillId>
+				<skillLevel>1</skillLevel>
+				<summon>1</summon>
+			</effect>
+			<effect name="Panther's Attack">
+				<skillId>47467</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="Dark Panther - Recall">
+				<skillId>47468</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="Shock Resistance Reduction">
+				<skillId>47469</skillId>
+<skillLevel>1</skillLevel>
+				<shockResistance>-30%</shockResistance>
+			</effect>
+			<effect name="Panther's Stun">
+				<skillId>47498</skillId>
+				<skillLevel>1</skillLevel>
+				<stun>1</stun>
+			</effect>
+			<effect name="Panther's Storm">
+				<skillId>47499</skillId>
+				<skillLevel>1</skillLevel>
+				<power>7000</power>
 			</effect>
 		</effects>
 	</skill>

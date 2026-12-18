@@ -547,9 +547,9 @@
 					<value level="12">12</value>
 				</skillLevel>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47217" toLevel="12" name="Crushing Leap">
+	<skill id="47217" toLevel="15" name="Crushing Leap">
 		<icon>icon.little_big_attack</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -638,9 +638,9 @@
 					<value level="12">12</value>
 				</skillLevel>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47218" toLevel="12" name="Crushing Leap">
+	<skill id="47218" toLevel="15" name="Crushing Leap">
 		<icon>icon.little_big_attack</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -792,9 +792,9 @@
 			<effect name="BlockActions">
 				<allowedSkills>35016;35045;18103</allowedSkills>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47221" toLevel="1" name="Prime Master">
+	<skill id="47221" toLevel="2" name="Prime Master">
 		<!-- It is time to discover the power of Prime Master. <Base effect>. Max HP +45,000. P. Atk. +10%. P. Skill Critical Rate +10%. P. Skill Critical Damage +10%. Shock Atk. Rate +10%. Debuff/ Anomaly Resistance +10%. Object damage in the World Siege +25%. <Skill upgrade>. Armor Crush → Mass Armor Crush. Increases number of targets. -->
 		<icon>icon.s_maestro_hero</icon>
 		<operateType>A2</operateType>
@@ -998,9 +998,9 @@
 				<power>333</power>
 				<ticks>1</ticks>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47227" toLevel="7" name="Blacksmith' Attack">
+	<skill id="47227" toLevel="12" name="Blacksmith' Attack">
 		<!-- Level 1: <<font color="FF8000">Rush/ Shock skill</font>>. Rushes forward. Attacks the target. Power 4588. With a certain chance, stuns for 3 sec. Can be used if the distance to the target is more than 80. -->
 		<!-- Level 2: <<font color="FF8000">Rush/ Shock skill</font>>. Rushes forward. Attacks the target. Power 4715. With a certain chance, stuns for 3 sec. Can be used if the distance to the target is more than 80. -->
 		<!-- Level 3: <<font color="FF8000">Rush/ Shock skill</font>>. Rushes forward. Attacks the target. Power 4843. With a certain chance, stuns for 3 sec. Can be used if the distance to the target is more than 80. -->
@@ -1242,9 +1242,9 @@
 				<amount>-5</amount>
 				<mode>PER</mode>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47233" toLevel="7" name="Blacksmith's Attack">
+	<skill id="47233" toLevel="12" name="Blacksmith's Attack">
 		<!-- You are stunned and immobilized. -->
 		<icon>icon.forge_attack</icon>
 		<operateType>A2</operateType>
@@ -1311,9 +1311,9 @@
 			<effect name="BlockActions">
 				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47235" toLevel="15" name="Dwarven Weapon Mastery">
+	<skill id="47235" toLevel="20" name="Dwarven Weapon Mastery">
 		<!-- Level 1: P. Atk. +10 -->
 		<!-- Level 2: P. Atk. +85. <font color="00FF00">When using swords/ blunt weapons:</font>. With a certain chance, applies <font color="FFFFFF">Blessing of Stun</font> on attack. <font color="FFFFFF">Blessing of Stun</font>. Shock Atk. Rate +30%. P. Skill MP Consumption -60%. <font color="00FF00">When using spears:</font>. Increases the number of targets hit on a basic attack. -->
 		<!-- Level 3: P. Atk. +180. <font color="00FF00">When using swords/ blunt weapons:</font>. With a certain chance, applies <font color="FFFFFF">Blessing of Stun</font> on attack. <font color="FFFFFF">Blessing of Stun</font>. Shock Atk. Rate +30%. P. Skill MP Consumption -60%. <font color="00FF00">When using spears:</font>. Increases the number of targets hit on a basic attack. -->
@@ -1402,9 +1402,9 @@
 					<item>POLE</item>
 				</weaponType>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47236" toLevel="15" name="Dwarven Armor Mastery">
+	<skill id="47236" toLevel="20" name="Dwarven Armor Mastery">
 		<!-- Level 1: <font color="00FF00">When using heavy/ light armor:</font>. P. Def. +10 -->
 		<!-- Level 2: <font color="00FF00">When using heavy/ light armor:</font>. P. Def. +30. P. Evasion +6. All received Critical Rate -2% -->
 		<!-- Level 3: <font color="00FF00">When using heavy/ light armor:</font>. P. Def. +45. P. Evasion +6. All received Critical Rate -3% -->
@@ -1560,9 +1560,9 @@
 					<item>LIGHT</item>
 				</armorType>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47237" toLevel="10" name="Dwarven Recovery Mastery">
+	<skill id="47237" toLevel="15" name="Dwarven Recovery Mastery">
 		<!-- Level 1: HP Recovery Rate +5. MP Recovery Rate +2 -->
 		<!-- Level 2: HP Recovery Rate +8. MP Recovery Rate +2 -->
 		<!-- Level 3: HP Recovery Rate +9. MP Recovery Rate +3 -->
@@ -4429,9 +4429,9 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47282" toLevel="10" name="Shield Stun">
+	<skill id="47282" toLevel="15" name="Shield Stun">
 		<!-- Level 1: <Shock skill>. Strikes with a shield. Attacks the target. Power 203. Stuns for 3 sec. No critical. -->
 		<!-- Level 2: <Shock skill>. Strikes with a shield. Attacks the target. Power 1651. Stuns for 3 sec. No critical. -->
 		<!-- Level 3: <Shock skill>. Strikes with a shield. Attacks the target. Power 2872. Stuns for 3 sec. No critical. -->
@@ -4523,9 +4523,9 @@
 					<value level="10">10</value>
 				</skillLevel>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47283" toLevel="10" name="Shield Stun">
+	<skill id="47283" toLevel="15" name="Shield Stun">
 		<!-- You are stunned and immobilized. -->
 		<icon>icon.skill0092</icon>
 		<operateType>A2</operateType>
@@ -5336,9 +5336,9 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47297" toLevel="12" name="Knight's Armor Mastery">
+	<skill id="47297" toLevel="17" name="Knight's Armor Mastery">
 		<!-- Level 1: <font color="00FF00">When using heavy armor:</font>. P. Def. +60. Received Basic Critical Damage -25%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
 		<!-- Level 2: <font color="00FF00">When using heavy armor:</font>. P. Def. +90. Received Basic Critical Damage -25%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
 		<!-- Level 3: <font color="00FF00">When using heavy armor:</font>. P. Def. +120. Received Basic Critical Damage -35%. With a certain chance, triggers <font color="FFFF00">Power Stance</font> when hit. <font color="FFFF00">Power Stance</font>. Buff: Increases P. Atk./ Atk. Spd. Duration: 20 sec. Trigger cooldown: 10 sec. -->
@@ -5471,9 +5471,9 @@
 					<value level="12">4</value>
 				</skillLevel>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47298" toLevel="12" name="Knight's Weapon Mastery">
+	<skill id="47298" toLevel="17" name="Knight's Weapon Mastery">
 		<!-- Level 1: <font color="00FF00">When using swords/ blunt weapons:</font>. P. Atk. +60 -->
 		<!-- Level 2: <font color="00FF00">When using swords/ blunt weapons:</font>. P. Atk. +110 -->
 		<!-- Level 3: <font color="00FF00">When using swords/ blunt weapons:</font>. P. Atk. +170 -->
@@ -5517,7 +5517,7 @@
 					<value level="10">380</value>
 					<value level="11">410</value>
 					<value level="12">460</value>
-				</amount>
+</amount>
 				<mode>DIFF</mode>
 				<weaponType>
 					<item>SWORD</item>
@@ -5525,5 +5525,16 @@
 				</weaponType>
 			</effect>
 		</effects>
+	</skill>
+	<skill>
+		<id>47299</id>
+		<name>Last Patience</name>
+		<toLevel>11</toLevel>
+		<effect>
+			<mode>PASSIVE</mode>
+			<amount>+30/+50/+70/+100/+100/+100/+200/+200/+200/+300/+300</amount>
+			<amount>+100/+200/+500/+600/+700/+800/+900/+1000/+1300/+1900/+2200</amount>
+			<amount>+0/+0/+120/+130/+140/+160/+180/+200/+250/+300/+350</amount>
+		</effect>
 	</skill>
 </list>

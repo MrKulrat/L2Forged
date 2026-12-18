@@ -4278,9 +4278,12 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="45477" toLevel="2" name="Flying Dagger">
+<skill id="45477" toLevel="5" name="Flying Dagger">
 		<!-- Level 1: <Infection skill>. Attacks the target. Power 7200. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -146. -->
 		<!-- Level 2: <Infection skill>. Attacks the target. Power 8100. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -193. -->
+		<!-- Level 3: <Infection skill>. Attacks the target. Power 9500. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -239. -->
+		<!-- Level 4: <Infection skill>. Attacks the target. Power 10000. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -286. -->
+		<!-- Level 5: <Infection skill>. Attacks the target. Power 10500. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -333. -->
 		<icon>icon.flying_dagger</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -4291,6 +4294,9 @@
 		<effectPoint>
 			<value level="1">-420</value>
 			<value level="2">-445</value>
+			<value level="3">-470</value>
+			<value level="4">-495</value>
+			<value level="5">-520</value>
 		</effectPoint>
 		<effectRange>800</effectRange>
 		<hitTime>1000</hitTime>
@@ -4298,14 +4304,23 @@
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">85</value>
+			<value level="3">94</value>
+			<value level="4">103</value>
+			<value level="5">112</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">50</value>
 			<value level="2">53</value>
+			<value level="3">56</value>
+			<value level="4">59</value>
+			<value level="5">62</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">12</value>
 			<value level="2">13</value>
+			<value level="3">14</value>
+			<value level="4">15</value>
+			<value level="5">16</value>
 		</mpInitialConsume>
 		<reuseDelay>5000</reuseDelay>
 		<reuseDelayGroup>45477</reuseDelayGroup>
@@ -4322,13 +4337,19 @@
 				<power>
 					<value level="1">3227</value>
 					<value level="2">3471</value>
+					<value level="3">9500</value>
+					<value level="4">10000</value>
+					<value level="5">10500</value>
 				</power>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>45522</skillId> <!-- Flying Dagger -->
 				<skillLevel>
 					<value level="1">1</value>
-					<value level="2">2</value>
+					<value level="2">1</value>
+					<value level="3">1</value>
+					<value level="4">1</value>
+					<value level="5">1</value>
 				</skillLevel>
 			</effect>
 		</pveEffects>

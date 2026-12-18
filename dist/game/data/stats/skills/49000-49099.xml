@@ -3893,9 +3893,9 @@
 				<skillLevel>1</skillLevel>
 				<chance>80</chance>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="49069" toLevel="2" name="Pet's Protection - Master Blessing">
+	<skill id="49069" toLevel="3" name="Pet's Protection - Master Blessing">
 		<!-- Level 1: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +0.5%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
 		<!-- Level 2: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +1%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->
 		<!-- Level 3: <Pet's Protection>. Increases the owner's stats. <font color="FFFF00">Buff</font>. Damage +1.5%. Note!. Does not stack with other Pet's Protection effects. While one Pet's Protection is active, you cannot get another. -->

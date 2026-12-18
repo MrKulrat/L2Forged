@@ -664,9 +664,9 @@
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
-	</skill>
-	<skill id="87421" toLevel="3" name="Clone Dance">
-		<icon>
+</skill>
+	<skill id="87421" toLevel="4" name="Clone Dance">
+		<icon> /think
 			<value level="1">icon.s_assassin_combo_attack</value>
 			<value level="2">icon.s_assassin_combo_attack_enhance</value>
 			<value level="3">icon.s_assassin_combo_attack_enhance</value>
@@ -710,8 +710,8 @@
 					<value fromLevel="2" toLevel="2" toSubLevel="1001" fromSubLevel="1001">6400</value>
 					<value fromLevel="2" toLevel="2" toSubLevel="1002" fromSubLevel="1003">7200</value>
 					<value level="3">6200</value>
-					<value fromLevel="3" toLevel="3" toSubLevel="1001" fromSubLevel="1001">6900</value>
-					<value fromLevel="3" toLevel="3" toSubLevel="1002" fromSubLevel="1003">7800</value>
+<value fromLevel="3" toLevel="4" toSubLevel="1001" fromSubLevel="1001">6900</value>
+					<value fromLevel="3" toLevel="4" toSubLevel="1002" fromSubLevel="1003">7800</value>
 				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1170000" toLevel="25" name="Lucky Shot">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170001" toLevel="1" name="Cherished Dream">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170002" toLevel="7" name="Dream Bubble">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170003" toLevel="1" name="Dream Bubble Dispel">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170004" toLevel="1" name="Dream Bubble Shot">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170006" toLevel="25" name="Lucky Throw">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170007" toLevel="25" name="Lucky Throw">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170009" toLevel="12" name="Lucky Smash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170010" toLevel="12" name="Lucky Smash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170011" toLevel="12" name="Lucky Smash">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170012" toLevel="2" name="Secret to Luck">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170013" toLevel="2" name="Tough Heart">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170014" toLevel="1" name="Perfect Body">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170022" toLevel="2" name="Wave of Luck">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170023" toLevel="2" name="Weak Luck - Paralysis">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170024" toLevel="2" name="Weak Luck - Imprisonment">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170025" toLevel="2" name="Weak Luck - Shock">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170026" toLevel="2" name="Weak Luck - Hold">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170027" toLevel="2" name="Rolling Dice - Lottery">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170028" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170029" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170030" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170031" toLevel="2" name="Lucky Physical Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170032" toLevel="1" name="Fortune Seeker's Blessing Lv. 3">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170033" toLevel="2" name="Lucky Reinforcement">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170034" toLevel="2" name="Rolling Dice - Hot!">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170040" toLevel="15" name="Lucky Wheel - Debuff">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170041" toLevel="1" name="Random Weapon">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170042" toLevel="1" name="Random Weapon - Stun">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170043" toLevel="1" name="Random Weapon - Stun">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170044" toLevel="1" name="Random Weapon - Stun">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170045" toLevel="1" name="Random Weapon - Knockdown">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170046" toLevel="1" name="Random Weapon - Knockdown">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170047" toLevel="1" name="Random Weapon - Knockdown">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170048" toLevel="1" name="Random Weapon - Fear">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170049" toLevel="1" name="Random Weapon - Fear">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170050" toLevel="1" name="Random Weapon - Fear">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170051" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170053" toLevel="1" name="Trophy Thief - Test">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170054" toLevel="2" name="Body Reconstruction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170056" toLevel="25" name="Transcendent Lucky Hit">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170057" toLevel="3" name="Rolling Dice - Jackpot - Not Used">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170058" toLevel="1" name="Random Weapon - Stun Summon">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170059" toLevel="1" name="Random Weapon - Knockdown Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170060" toLevel="1" name="Random Weapon - Fear Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170061" toLevel="1" name="Random Weapon - Stun Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170062" toLevel="1" name="Random Weapon - Knockdown Summon">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170063" toLevel="1" name="Random Weapon - Fear Summon">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170064" toLevel="1" name="Random Weapon - Mass Demonstration">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170065" toLevel="11" name="Spoil Mastery">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170071" toLevel="1" name="Fortune Seeker's Mark">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170079" toLevel="1" name="Fortune Seeker's Mark">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170080" toLevel="4" name="Blessed Fortune Time">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170081" toLevel="4" name="Blessed Fortune Time">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170082" toLevel="4" name="Blessed Fortune Time">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170083" toLevel="2" name="Rolling Dice - Lucky!">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170084" toLevel="2" name="Rolling Dice - Very Lucky!!">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170085" toLevel="2" name="Rolling Dice - Super Lucky!!!">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170086" toLevel="10" name="Spoil Mastery - Test 10%">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170090" toLevel="12" name="Lucky Smash: Reinforcement">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170091" toLevel="12" name="Lucky Smash: Reinforcement">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1170092" toLevel="12" name="Lucky Smash: Reinforcement">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+</list>

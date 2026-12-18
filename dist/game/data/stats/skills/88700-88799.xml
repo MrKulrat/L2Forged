@@ -663,4 +663,321 @@
 			</effect>
 		</effects>
 	</skill>
+	<skill id="88725" toLevel="1" name="Mana Repletion">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88726" toLevel="1" name="Iron Armor">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88727" toLevel="3" name="Piercing Strike">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="88728" toLevel="3" name="Maestro's Rare Recipes">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88729" toLevel="2" name="Maestro Craft Access">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88730" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88731" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88732" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88733" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88734" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88735" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88736" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88737" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88738" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88739" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88740" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88741" toLevel="1" name="Life Gain">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88742" toLevel="1" name="Prime Armor">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88743" toLevel="1" name="Smithcraft">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88744" toLevel="1" name="Cancel Smithcraft">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88745" toLevel="2" name="Forged Hammer Might">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88746" toLevel="4" name="Reinforced Steel">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88747" toLevel="1" name="Earth Resonance">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88748" toLevel="2" name="Armor Fracture - Activation">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88749" toLevel="1" name="Maphr's Hammer: Master">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88750" toLevel="1" name="Maphr's Hammer: Master">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88751" toLevel="10" name="Flying Hammer">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88752" toLevel="10" name="Flying Hammer">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88753" toLevel="3" name="Armor Fracture Lv. 3">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88754" toLevel="10" name="Iron Hammer Throw">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88755" toLevel="1" name="Iron Hammer Throw">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88756" toLevel="12" name="Iron Rush">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88757" toLevel="12" name="Iron Rush">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88758" toLevel="12" name="Iron Rush">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88759" toLevel="11" name="Hammer Rumble">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88760" toLevel="10" name="Hammer Smash">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88761" toLevel="10" name="Hammer Smash">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88762" toLevel="10" name="Transcendent Hammer Smash">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88763" toLevel="31" name="Heavy Strike">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88764" toLevel="31" name="Iron Break">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88765" toLevel="31" name="Transcendent Iron Break">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88766" toLevel="1" name="Test - Armor Stat Reduction per 1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88767" toLevel="1" name="Test - Armor Stat Reduction per 1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88768" toLevel="1" name="Test - Accessory Stat Reduction per 1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88769" toLevel="1" name="Test - Accessory Stat Reduction per 2">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88770" toLevel="1" name="Maphr's Hammer">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88771" toLevel="1" name="Test - Critical Craft Rate Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88772" toLevel="1" name="Test - Base Craft Rate Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88773" toLevel="1" name="Test - Armor Effect's Trigger Rate Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88776" toLevel="1" name="Phoenix Recovery">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88777" toLevel="1" name="Cancel Phoenix Recovery">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88778" toLevel="1" name="Phoenix Shield: Master">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88779" toLevel="1" name="Phoenix Shield: Master">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88780" toLevel="1" name="Phoenix Might: Master">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88781" toLevel="1" name="Phoenix Support - Recovery">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88782" toLevel="5" name="Relic Blessing">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88783" toLevel="13" name="Knight's Assault">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88784" toLevel="13" name="Knight's Assault: Enhancement">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88785" toLevel="13" name="Knight's Assault: Enhancement">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88786" toLevel="1" name="Scheme Skill: Knight's Assault">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88787" toLevel="1" name="Test - Shield Defense Transfer 1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88788" toLevel="1" name="Test - Shield Defense Transfer 2">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88789" toLevel="1" name="Test - Shield Defense Transfer 3">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88790" toLevel="1" name="Test - Recovery Based on Caster's HP 1">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88791" toLevel="1" name="Test - Recovery Based on Caster's HP 2">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88792" toLevel="1" name="Test - Recovery Based on Caster's HP 3">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88793" toLevel="1" name="Test - Recovery Based on Caster's HP 4">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88794" toLevel="1" name="Abyssal Celebrant">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88795" toLevel="1" name="Phoenix Support">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88796" toLevel="1" name="Phoenix Support">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88797" toLevel="1" name="Phoenix Support - Barrier">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88798" toLevel="1" name="Test - HP Recovery Rate Status Info">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="88799" toLevel="1" name="Test - MP Recovery Rate Status Info">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
 </list>

@@ -27,4 +27,396 @@
 			<value level="10">-215</value>
 		</effectPoint>
 	</skill>
+	<skill id="2000002" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000003" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000004" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000005" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000006" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000007" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000008" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000009" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000010" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000011" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000012" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000013" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000014" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000015" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000016" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000017" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000018" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000019" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000020" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000021" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000022" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000023" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000024" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000025" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000026" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000027" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000028" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000029" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000030" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000031" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000032" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000033" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000034" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000035" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000036" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000037" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000038" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000039" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000040" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000041" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000042" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000043" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000044" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000045" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000046" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000047" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000048" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000049" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000050" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000051" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000052" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000053" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000054" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000055" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000056" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000057" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000058" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000059" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000060" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000061" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000062" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000063" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000064" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000065" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000066" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000067" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000068" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000069" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000070" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000071" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000072" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000073" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000074" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000075" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000076" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000077" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000078" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000079" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000080" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000081" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000082" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000083" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000084" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000085" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000086" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000087" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000088" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000089" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000090" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000091" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000092" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000093" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000094" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000095" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000096" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000097" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000098" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2000099" toLevel="1" name="NPC's Inflicted Damage Bonus">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
 </list>

@@ -669,7 +669,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="45205" toLevel="55" name="Transcendent Double Shot">
+<skill id="45205" toLevel="60" name="Transcendent Double Shot">
 		<!-- Level 1: Shoots 2 arrows one by one. Attacks the target twice. Power 840. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 2: Shoots 2 arrows one by one. Attacks the target twice. Power 905. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 3: Shoots 2 arrows one by one. Attacks the target twice. Power 970. The skill can only be used in transcendent instance zones. -->
@@ -725,39 +725,18 @@
 		<!-- Level 53: Shoots 2 arrows one by one. Attacks the target twice. Power 4380. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 54: Shoots 2 arrows one by one. Attacks the target twice. Power 4442. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 55: Shoots 2 arrows one by one. Attacks the target twice. Power 4506. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 56: Shoots 2 arrows one by one. Attacks the target twice. Power 4570. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 57: Shoots 2 arrows one by one. Attacks the target twice. Power 4634. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 58: Shoots 2 arrows one by one. Attacks the target twice. Power 4698. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 59: Shoots 2 arrows one by one. Attacks the target twice. Power 4764. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 60: Shoots 2 arrows one by one. Attacks the target twice. Power 4831. The skill can only be used in transcendent instance zones. -->
 		<icon>icon.skill0019</icon>
 		<operateType>A1</operateType>
 		<basicProperty>PHYSICAL</basicProperty>
 		<isMagic>0</isMagic>
 		<castRange>700</castRange>
 		<effectRange>1200</effectRange>
-		<hitTime>2500</hitTime>
-		<reuseDelay>1500</reuseDelay>
 		<effectPoint>
-			<value level="1">-210</value>
-			<value level="2">-215</value>
-			<value level="3">-220</value>
-			<value level="4">-225</value>
-			<value level="5">-230</value>
-			<value level="6">-235</value>
-			<value level="7">-240</value>
-			<value level="8">-245</value>
-			<value level="9">-250</value>
-			<value level="10">-255</value>
-			<value level="11">-260</value>
-			<value level="12">-265</value>
-			<value level="13">-270</value>
-			<value level="14">-275</value>
-			<value level="15">-280</value>
-			<value level="16">-285</value>
-			<value level="17">-290</value>
-			<value level="18">-295</value>
-			<value level="19">-300</value>
-			<value level="20">-305</value>
-			<value level="21">-310</value>
-			<value level="22">-315</value>
-			<value level="23">-320</value>
-			<value level="24">-325</value>
 			<value level="25">-330</value>
 			<value level="26">-335</value>
 			<value level="27">-340</value>
@@ -5191,7 +5170,7 @@
 		<effectRange>400</effectRange>
 		<hitTime>1500</hitTime>
 		<coolTime>500</coolTime>
-		<reuseDelay>1000</reuseDelay>
+<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-220</value>
 			<value level="2">-270</value>
@@ -5235,7 +5214,7 @@
 			<value level="12">95</value>
 		</magicLevel>
 		<affectRange>300</affectRange>
-		<affectLimit>5-12</affectLimit>
+		<affectLimit>5-20</affectLimit>
 		<targetType>ENEMY</targetType>
 		<affectScope>RANGE</affectScope>
 		<affectObject>NOT_FRIEND</affectObject>
@@ -5262,10 +5241,18 @@
 					<value level="10">7063</value>
 					<value level="11">7274</value>
 					<value level="12">7492</value>
+					<value level="13">8717</value>
+					<value level="14">9038</value>
+					<value level="15">9288</value>
+					<value level="16">9459</value>
+					<value level="17">9635</value>
+					<value level="18">9813</value>
+					<value level="19">9996</value>
+					<value level="20">10181</value>
 				</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.9</pDefMod>
+				<pDefMod>0.15</pDefMod>
 			</effect>
 		</effects>
 	</skill>

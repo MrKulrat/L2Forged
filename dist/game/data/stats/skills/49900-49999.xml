@@ -1081,12 +1081,17 @@
 		<!-- Level 42: Received damage +420% -->
 		<!-- Level 43: Received damage +430% -->
 		<!-- Level 44: Received damage +440% -->
-		<!-- Level 45: Received damage +450% -->
+<!-- Level 45: Received damage +450% -->
 		<!-- Level 46: Received damage +460% -->
 		<!-- Level 47: Received damage +470% -->
 		<!-- Level 48: Received damage +480% -->
 		<!-- Level 49: Received damage +490% -->
 		<!-- Level 50: Received damage +500% -->
 		<operateType>A2</operateType>
+	</skill>
+	<skill>
+		<name>MP Drain Resistance</name>
+		<toLevel>20</toLevel>
+<passive>true</passive>
 	</skill>
 </list>

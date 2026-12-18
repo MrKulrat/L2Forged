@@ -903,7 +903,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="88121" toLevel="5" name="Transcendent Burning Assault">
+<skill id="88121" toLevel="10" name="Transcendent Burning Assault">
 		<!-- Level 1: Attacks the target and nearby enemies. Power 6243. For 5 sec., the target's P. Def. -23%. Knockback/ Knockdown Resistance -10%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 2: Attacks the target and nearby enemies. Power 6359. For 5 sec., the target's P. Def. -23%. Knockback/ Knockdown Resistance -10%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 3: Attacks the target and nearby enemies. Power 6531. For 5 sec., the target's P. Def. -23%. Knockback/ Knockdown Resistance -10%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->

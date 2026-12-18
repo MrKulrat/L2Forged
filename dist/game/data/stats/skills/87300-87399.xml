@@ -798,9 +798,9 @@
 				<skillId>88086</skillId> <!-- Assassination -->
 				<skillLevel>1</skillLevel>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="87309" toLevel="3" name="Clone Dance">
+	<skill id="87309" toLevel="4" name="Clone Dance">
 		<!-- Level 1: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemy 2 times. Power 5500. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 7 targets. PvE: Attacks up to 7 targets. -->
 		<!-- Level 2: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemy 2 times. Power 5800. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 7 targets. PvE: Attacks up to 7 targets. -->
 		<!-- Level 3: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemy 2 times. Power 6200. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 7 targets. PvE: Attacks up to 7 targets. -->
@@ -1899,9 +1899,9 @@
 				<pDefMod>0.9</pDefMod>
 				<repeatCount>2</repeatCount>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="87319" toLevel="8" name="Relentless Attack">
+	<skill id="87319" toLevel="11" name="Relentless Attack">
 		<!-- Level 1: Strikes at the target several times in a row. Attacks the enemy thrice. Power 4800. Ignores Shield Defense. Ignores 15% of the target's defense. -->
 		<!-- Level 2: Strikes at the target several times in a row. Attacks the enemy thrice. Power 5031. Ignores Shield Defense. Ignores 15% of the target's defense. -->
 		<!-- Level 3: Strikes at the target several times in a row. Attacks the enemy thrice. Power 5265. Ignores Shield Defense. Ignores 15% of the target's defense. -->
@@ -3420,5 +3420,10 @@
 				<targetType>SELF</targetType>
 			</effect>
 		</effects>
+	</skill>
+<skill id="87383" toLevel="1" name="Limit_Demonstration">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
 	</skill>
 </list>

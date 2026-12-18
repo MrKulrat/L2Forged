@@ -1853,7 +1853,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="87850" toLevel="3" name="Divine Guardian">
+<skill id="87850" toLevel="4" name="Divine Guardian">
 		<!-- Level 1: Summons Divine Guardian. Divine Guardian uses skills that match Divine Templar's skills. <List of twin skills>. <font color="FED7A0">Sacral Strike</font> → <font color="FED7A0">Sacral Strike</font>. <font color="FED7A0">Purify</font> → <font color="FED7A0">Purify</font>. To learn more about the twin skill, check the Divine Templar buff icon. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
 		<!-- Level 2: Summons Divine Guardian. Divine Guardian uses skills that match Divine Templar's skills. <List of twin skills>. <font color="FED7A0">Sacral Strike</font> → <font color="FED7A0">Sacral Strike</font>. <font color="FED7A0">Purify</font> → <font color="FED7A0">Purify</font>. <font color="FED7A0">Judgment</font> → <font color="FED7A0">Judgment</font>. <font color="FED7A0">Light Discharge</font> → <font color="FED7A0">Light Discharge</font>. To learn more about the twin skill, check the Divine Templar buff icon. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
 		<!-- Level 3: Summons Divine Guardian. Divine Guardian uses skills that match Divine Templar's skills. <List of twin skills>. <font color="FED7A0">Sacral Strike</font> → <font color="FED7A0">Sacral Strike</font>. <font color="FED7A0">Purify</font> → <font color="FED7A0">Purify</font>. <font color="FED7A0">Judgment</font> → <font color="FED7A0">Judgment</font>. <font color="FED7A0">Light Discharge</font> → <font color="FED7A0">Light Discharge</font>. <font color="FED7A0">Holy Circle</font> → <font color="FED7A0">Vow</font>. To learn more about the twin skill, check the Divine Templar buff icon. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
@@ -2351,7 +2351,7 @@
 		<castRange>700</castRange>
 		<hitTime>1000</hitTime>
 	</skill>
-	<skill id="87869" toLevel="3" name="Divine Guardian">
+<skill id="87869" toLevel="4" name="Divine Guardian">
 		<!-- Level 1: Summons Divine Guardian. <font color="FED7A0">Sacral Strike</font>. <font color="FF0000">For enemies:</font>. - Attacks the enemy. Power 7550. <font color="00FFFF">For allies:</font>. - Recovers the target's HP. Power 1140. <font color="FED7A0">Purify</font>. <font color="FF0000">For enemies:</font>. - Attacks a single target. Power 8045. <font color="00FFFF">For allies:</font>. - Removes Imprisonment from the target. Effects are equal to those of Divine Templar. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
 		<!-- Level 2: Summons Divine Guardian. <font color="FED7A0">Sacral Strike</font>. <font color="FF0000">For enemies:</font>. - Attacks the enemy. Power 8060. <font color="FED7A0">For allies:</font>. - Recovers the target's HP. Power 1275. <font color="00FFFF">Purify</font>. <font color="FF0000">For enemies:</font>. - Attacks a single target. Power 9156. <font color="00FFFF">For allies:</font>. - Removes Imprisonment from the target. <font color="FED7A0">Judgment</font>. - Attacks enemies at the front. Power 8306. <font color="FED7A0">Light Discharge</font>. <font color="FF0000">For enemies:</font>. - Attacks nearby enemies. Power 6523. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="00FFFF">For allies:</font>. Recovers nearby allies' HP once. Power 2150. Recovers HP over time. Divine Guardian teleports to Divine Templar if they are too far from each other. -->
 		<!-- Level 3: Summons Divine Guardian. <font color="FED7A0">Sacral Strike</font>. <font color="FF0000">For enemies:</font>. - Attacks the enemy. Power 8460. <font color="FED7A0">For allies:</font>. - Recovers the target's HP based on your M. Atk. Power 1425. <font color="00FFFF">Purify</font>. <font color="FF0000">For enemies:</font>. - Attacks a single target. Power 10,066. <font color="00FFFF">For allies:</font>. - Removes Imprisonment from the target. <font color="FED7A0">Judgment</font>. - Attacks enemies at the front. Power 8817. <font color="FED7A0">Light Discharge</font>. <font color="FF0000">For enemies:</font>. - Attacks nearby enemies. Power 6948. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="00FFFF">For allies:</font>. Recovers nearby allies' HP once based on your M. Atk. Power 2250. Recovers HP over time. <font color="FED7A0">Vow</font>. <font color="FF0000">For enemies:</font>. - Attacks nearby enemies. Power 15,000. Duration: 5 sec. Debuff: P./ M. Def. -30%. <font color="00FFFF">For allies:</font>. Duration: 10 sec. Buff: Max HP +10%, Max HP +2500, Atk. Spd. +20%, Speed +10. Divine Guardian teleports to Divine Templar if they are too far from each other. -->
@@ -3377,5 +3377,20 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
+	</skill>
+<skill id="87819" toLevel="2" name="Light Punishment">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="87820" toLevel="2" name="Light Punishment">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+	</skill>
+	<skill id="87891" toLevel="7" name="Noblesse Shield Mastery">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
 	</skill>
 </list>

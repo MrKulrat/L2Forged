@@ -10,7 +10,7 @@
 		</effectPoint>
 		<mpConsume>35</mpConsume>
 	</skill>
-	<skill id="88502" toLevel="7" name="Blacksmith's Attack">
+<skill id="88502" toLevel="12" name="Blacksmith's Attack">
 		<icon>icon.forge_attack</icon>
 		<operateType>A1</operateType>
 		<effectPoint>
@@ -5234,5 +5234,10 @@
 			</effect>
 			<!-- To-do: A special appearance is applied. -->
 		</effects>
+	</skill>
+<skill id="88500" toLevel="1" name="Wolf's Assault">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
 	</skill>
 </list>

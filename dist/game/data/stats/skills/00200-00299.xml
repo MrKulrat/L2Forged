@@ -8140,7 +8140,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="283" toLevel="13" name="Dark Panther's Help">
+<skill id="283" toLevel="15" name="Dark Panther's Help">
 		<!-- Level 1: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 5%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 1180. -->
 		<!-- Level 2: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 5%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 1783. -->
 		<!-- Level 3: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 5%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 2400. -->
@@ -8154,6 +8154,8 @@
 		<!-- Level 11: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 5%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 5663. -->
 		<!-- Level 12: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 10%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 5857. -->
 		<!-- Level 13: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 15%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 6049. -->
+		<!-- Level 14: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 20%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 7984. -->
+		<!-- Level 15: Dark Panther comes to your aid. Dark Panther attacks the same target as you. Dark Panther's additional hit rate: 30%. Dark Panther: Attacks a single target; damage is based on your P. Atk. Power 8584. -->
 		<icon>icon.skill0283</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -8177,6 +8179,8 @@
 			<value level="11">84</value>
 			<value level="12">87</value>
 			<value level="13">90</value>
+			<value level="14">95</value>
+			<value level="15">100</value>
 		</magicLevel>
 		<mpConsume>50</mpConsume>
 		<reuseDelay>10000</reuseDelay>
@@ -8198,6 +8202,8 @@
 					<value level="11">11</value>
 					<value level="12">12</value>
 					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
 				</skillLevel>
 				<chance>
 					<value level="1">5</value>
@@ -8213,6 +8219,8 @@
 					<value level="11">5</value>
 					<value level="12">10</value>
 					<value level="13">15</value>
+					<value level="14">20</value>
+					<value level="15">30</value>
 				</chance>
 				<isCritical>false</isCritical>
 				<targetType>ENEMY</targetType>

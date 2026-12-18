@@ -3577,7 +3577,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="88087" toLevel="8" name="Transcendent Relentless Attack">
+<skill id="88087" toLevel="11" name="Transcendent Relentless Attack">
 		<!-- Level 1: Strikes at the enemy several times in a row. Attacks the target thrice. Power 4800. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 2: Strikes at the enemy several times in a row. Attacks the target thrice. Power 5031. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 3: Strikes at the enemy several times in a row. Attacks the target thrice. Power 5265. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
@@ -3771,7 +3771,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="88091" toLevel="15" name="Transcendent Soul Smash">
+<skill id="88091" toLevel="23" name="Transcendent Soul Smash">
 		<!-- Level 1: Attacks the target and nearby enemies. Power 310. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 2: Attacks the target and nearby enemies. Power 430. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 3: Attacks the target and nearby enemies. Power 981. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->

@@ -6201,11 +6201,31 @@
 					<value level="20">0.75</value>
 					<value level="21">0.75</value>
 					<value level="22">0.75</value>
-					<value level="23">0.75</value>
+<value level="23">0.75</value>
 					<value level="24">0.75</value>
 					<value level="25">0.75</value>
 				</pDefMod>
 				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47502" name="Panther's Claw" toLevel="1">
+		<effects>
+			<effect>
+				<pDefMod>
+					<value level="1">-0.1</value>
+				</pDefMod>
+				<repeatCount>1</repeatCount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47503" name="Hellish Pain" toLevel="1">
+		<effects>
+			<effect>
+				<healMod>
+					<value level="1">-0.5</value>
+				</healMod>
+				<repeatCount>1</repeatCount>
 			</effect>
 		</effects>
 	</skill>

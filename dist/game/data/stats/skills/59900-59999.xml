@@ -897,12 +897,68 @@
 		<isDebuff>true</isDebuff>
 		<trait>KNOCKBACK</trait>
 		<effects>
-			<effect name="KnockBack">
+<effect name="KnockBack">
 				<distance>0</distance>
 				<speed>400</speed>
 				<knockDown>true</knockDown>
 			</effect>
 			<effect name="BlockActions" />
+		</effects>
+	</skill>
+	<skill id="59920" toLevel="1" operateType="A2" targetType="SELF" affectScope="SINGLE" isMagic="4">
+		<name>Spirit Power Blade</name>
+		<effects>
+			<effect name="VisualBuff" />
+		</effects>
+	</skill>
+	<skill id="59921" toLevel="1" operateType="A2" targetType="SELF" affectScope="SINGLE" isMagic="4">
+		<name>Groll's Gift</name>
+		<effects>
+			<effect name="StatUp" value="15" stat="PhysicalAttack" />
+			<effect name="StatUp" value="15" stat="MagicalAttack" />
+		</effects>
+	</skill>
+	<skill id="59922" toLevel="1" operateType="A2" targetType="SELF" affectScope="SINGLE" isMagic="4">
+		<name>Karshow's Gift</name>
+		<effects>
+			<effect name="StatUp" value="15" stat="PhysicalDefence" />
+			<effect name="StatUp" value="15" stat="MagicalDefence" />
+		</effects>
+	</skill>
+	<skill id="59923" toLevel="1" operateType="A2" targetType="SELF" affectScope="SINGLE" isMagic="4">
+		<name>Yseult's Gift</name>
+		<effects>
+			<effect name="StatUp" value="15" stat="PhysicalAttack" />
+			<effect name="StatUp" value="15" stat="MagicalAttack" />
+		</effects>
+	</skill>
+	<skill id="59924" toLevel="1" operateType="A2" targetType="SELF" affectScope="SINGLE" isMagic="4">
+		<name>Elsa's Gift</name>
+		<effects>
+			<effect name="StatUp" value="50" stat="ExpModify" />
+			<effect name="StatUp" value="50" stat="SpModify" />
+		</effects>
+	</skill>
+	<skill id="59925" toLevel="1" operateType="A2" targetType="SELF" affectScope="SINGLE" isMagic="4">
+		<name>Elmore's Codex Grace (Time-limited)</name>
+		<effects>
+			<effect name="AbnormalStatus" abnormalTime="1200" reuseDelay="60000" stayAfterDeath="true" />
+			<effect name="StatUp" value="1" stat="STR" />
+			<effect name="StatUp" value="1" stat="INT" />
+			<effect name="StatUp" value="1" stat="DEX" />
+			<effect name="StatUp" value="1" stat="WIT" />
+			<effect name="StatUp" value="1" stat="CON" />
+			<effect name="StatUp" value="1" stat="MEN" />
+			<effect name="StatUp" value="100" stat="PhysicalAttack" />
+			<effect name="StatUp" value="100" stat="MagicalAttack" />
+			<effect name="StatUp" value="100" stat="PhysicalDefence" />
+			<effect name="StatUp" value="100" stat="MagicalDefence" />
+			<effect name="StatUp" value="10" stat="ExpModify" />
+			<effect name="StatUp" value="10" stat="SpModify" />
+			<effect name="StatUp" value="2" stat="PvePhysicalAttackDamageBonus" />
+			<effect name="StatUp" value="2" stat="PveMagicalAttackDamageBonus" />
+			<effect name="StatUp" value="-2" stat="PvpPhysicalAttackDamageBonus" />
+			<effect name="StatUp" value="2" stat="PvpMagicalSkillDefenceBonus" />
 		</effects>
 	</skill>
 </list>

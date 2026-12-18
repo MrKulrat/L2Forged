@@ -254,8 +254,8 @@
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
-	</skill>
-	<skill id="47308" toLevel="1" name="Hell">
+</skill>
+	<skill id="47308" toLevel="2" name="Hell">
 		<!-- <Unequip skill>. Makes staggering blows on nearby enemies. <PvE effect>. Attacks nearby enemies twice. Power 14,600. <PvP effect>. With a certain chance, removes up to 5 buffs. Inflicts a curse: Momentarily the enemy's Max HP/ MP -30%. When the curse expires, applies <font color="FFFF00">Hell Resistance</font> on the enemy for 10 sec. (protects from HP/ MP-decreasing effects). With a certain chance, disarms (duration: 5 sec.). Attacks nearby enemies twice. Power 11,638. Ignores Shield Defense. Ignores 25% of the target's defense. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. -->
 		<icon>icon.hell</icon>
 		<operateType>A1</operateType>
@@ -1005,14 +1005,14 @@
 		<!-- Received damage limit: 4000. -->
 		<icon>icon.skill1299</icon>
 		<operateType>A1</operateType>
-	</skill>
-	<skill id="47325" toLevel="3" name="Fortune Seeker's Mark ave Summon">
+</skill>
+	<skill id="47325" toLevel="4" name="Fortune Seeker's Mark ave Summon">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<effectPoint>-175</effectPoint>
 		<isDebuff>true</isDebuff>
 	</skill>
-	<skill id="47326" toLevel="2" name="Fortune Seeker's Mark Rate Bonus 2">
+	<skill id="47326" toLevel="3" name="Fortune Seeker's Mark Rate Bonus 2">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<effectPoint>50</effectPoint>
@@ -1203,9 +1203,9 @@
 				<existingSkillId>994</existingSkillId> <!-- Rush -->
 				<replacementSkillId>47329</replacementSkillId> <!-- Blessed Rush -->
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47331" toLevel="12" name="Rogue's Weapon Mastery">
+	<skill id="47331" toLevel="15" name="Rogue's Weapon Mastery">
 		<!-- Level 1: <font color="00FF00">When using daggers:</font>. P. Atk. +45 -->
 		<!-- Level 2: <font color="00FF00">When using daggers:</font>. P. Atk. +70 -->
 		<!-- Level 3: <font color="00FF00">When using daggers:</font>. P. Atk. +100 -->
@@ -1256,9 +1256,9 @@
 					<item>DUALDAGGER</item>
 				</weaponType>
 			</effect>
-		</effects>
+</effects>
 	</skill>
-	<skill id="47332" toLevel="18" name="Rogue's Armor Mastery">
+	<skill id="47332" toLevel="20" name="Rogue's Armor Mastery">
 		<!-- Level 1: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +150. P. Evasion +9. All received Critical Rate -10%. Skill Power +1% -->
 		<!-- Level 2: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +200. P. Evasion +10. All received Critical Rate -10%. Skill Power +1% -->
 		<!-- Level 3: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +250. P. Evasion +11. All received Critical Rate -10%. Skill Power +2% -->
@@ -5391,7 +5391,7 @@
 		<isTriggeredSkill>true</isTriggeredSkill>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
-			<effect name="DefenceTrait">
+<effect name="DefenceTrait">
 				<BOW>
 					<value level="1">-30</value>
 					<value level="2">-33</value>
@@ -5400,4 +5400,8 @@
 			</effect>
 		</effects>
 	</skill>
+	<skill id="47364" name="Shadow Step: Assault" toLevel="12"/>
+	<skill id="47378" name="Hell: Master - Effect Presentation" toLevel="1"/>
+	<skill id="47379" name="Shadow of Hell" toLevel="1"/>
+	<skill id="47393" name="Panther's Charge" toLevel="1" power="5000"/>
 </list>

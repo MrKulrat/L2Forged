@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="2001300" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001301" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001302" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001303" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001304" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001305" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001306" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001307" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001308" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001309" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001310" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001311" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001312" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001313" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001314" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001315" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001316" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001317" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001318" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001319" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001320" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001321" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001322" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001323" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001324" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001325" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001326" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001327" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001328" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001329" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001330" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001331" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001332" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001333" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001334" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001335" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001336" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001337" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001338" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001339" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001340" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001341" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001342" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001343" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001344" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001345" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001346" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001347" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001348" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001349" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001350" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001351" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001352" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001353" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001354" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001355" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001356" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001357" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001358" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001359" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001360" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001361" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001362" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001363" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001364" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001365" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001366" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001367" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001368" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001369" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001370" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001371" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001372" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001373" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001374" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001375" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001376" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001377" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001378" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001379" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001380" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001381" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001382" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001383" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001384" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001385" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001386" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001387" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001388" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001389" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001390" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001391" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001392" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001393" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001394" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001395" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001396" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001397" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001398" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+	<skill id="2001399" toLevel="1" name="NPC's Inflicted Damage Reduction">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
+</list>

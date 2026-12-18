@@ -572,7 +572,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="712" toLevel="1" name="Phoenix Power">
+<skill id="712" toLevel="2" name="Phoenix Power">
 		<!-- The Phoenix power enhances your combat abilities. PvE damage bonus +15%. Stun Atk. Rate +15%. <Special property>. <font color="FFBB00">Shield Stun</font> → <font color="FFBB00">Phoenix Flame</font>. - Increases number of targets. - Increases number of attacks. - Removes Stun. - Triggers a basic attack. - Increases defense ignore. -->
 		<icon>icon.skill0438</icon>
 		<operateType>A2</operateType>
@@ -624,9 +624,13 @@
 				<existingSkillId>47282</existingSkillId> <!-- Shield Stun -->
 				<replacementSkillId>716</replacementSkillId> <!-- Phoenix Flame -->
 			</effect>
-		</effects>
-	</skill>
-	<skill id="713" toLevel="1" name="Dark Might">
+			<effect name="PhysicalSkillCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>10</amount>
+<mode>PER</mode>
+	</effect>
+</effects>
+</skill>
+	<skill id="713" toLevel="2" name="Dark Might">
 		<!-- The power of darkness enhances your combat abilities. PvE damage bonus +15%. Stun Atk. Rate +15%. <Special property>. <font color="FFBB00">Shield Stun</font> → <font color="FFBB00">Dark Blade Hail</font>. - Increases number of targets. - Increases number of attacks. - Removes Stun. - Triggers a basic attack. - Increases defense ignore. -->
 		<icon>icon.skill31386</icon>
 		<operateType>A2</operateType>
@@ -674,11 +678,13 @@
 				<existingSkillId>47282</existingSkillId> <!-- Shield Stun -->
 				<replacementSkillId>717</replacementSkillId> <!-- Dark Blade Hail -->
 			</effect>
+			<effect name="PhysicalSkillCriticalDamage" fromLevel="2" toLevel="2">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="714" toLevel="1" name="Powerful Charge">
-		<!-- <font color="FFFF00">Battle Will effect</font>. - Increases attack power. - Increases number of targets. - Increases range. - Applies the class effects. <<font color="FF8000">Rush skill</font>>. Charges at the target striking at them with the Phoenix power. Attacks the target and nearby enemies. Power 5000. Can only be used if the distance to the target is more than 200. Ignores 10% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<icon>icon.skill19303</icon>
 		<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectLimit>6-0</affectLimit>
@@ -739,7 +745,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="716" toLevel="10" name="Phoenix Flame">
+<skill id="716" toLevel="15" name="Phoenix Flame">
 		<!-- Level 1: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 315. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 2: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 2560. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 3: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 4452. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
@@ -750,6 +756,11 @@
 		<!-- Level 8: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 5069. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 9: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 5193. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 10: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 5315. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 11: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 6539. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 12: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 6943. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 13: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 7377. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 14: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 7841. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+		<!-- Level 15: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense of the target's defense. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 8336. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<icon>icon.skill19552</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -771,6 +782,11 @@
 			<value level="8">-3440</value>
 			<value level="9">-3520</value>
 			<value level="10">-3600</value>
+			<value level="11">-3680</value>
+			<value level="12">-3760</value>
+			<value level="13">-3840</value>
+			<value level="14">-3920</value>
+			<value level="15">-4000</value>
 		</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>1200</hitTime>
@@ -786,6 +802,11 @@
 			<value level="8">86</value>
 			<value level="9">88</value>
 			<value level="10">90</value>
+			<value level="11">92</value>
+			<value level="12">94</value>
+			<value level="13">96</value>
+			<value level="14">98</value>
+			<value level="15">100</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">18</value>
@@ -798,38 +819,17 @@
 			<value level="8">68</value>
 			<value level="9">70</value>
 			<value level="10">72</value>
-		</mpConsume>
-		<reuseDelay>20000</reuseDelay>
-		<conditions>
-			<condition name="EquipShield" />
-		</conditions>
-		<effects>
-			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">315</value>
-					<value level="2">2560</value>
-					<value level="3">4452</value>
-					<value level="4">4576</value>
-					<value level="5">4699</value>
-					<value level="6">4821</value>
-					<value level="7">4945</value>
-					<value level="8">5069</value>
-					<value level="9">5193</value>
-					<value level="10">5315</value>
-				</power>
-				<criticalChance>15</criticalChance>
-				<pDefMod>0.9</pDefMod>
-				<repeatCount>2</repeatCount>
-			</effect>
-		</effects>
-	</skill>
+			<value level="11">74</value>
+			<value level="12">76</value>
+			<value level="13">78</value>
+			<value level="14">
 	<skill id="717" toLevel="10" name="Dark Blade Hail">
 		<!-- Level 1: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 315. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 2: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 2560. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 3: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4452. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 4: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4576. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 5: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4699. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 6: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4821. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+<!-- Level 6: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4821. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 7: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4945. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 8: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 5069. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<!-- Level 9: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 5193. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
@@ -888,7 +888,7 @@
 			<condition name="EquipShield" />
 		</conditions>
 		<effects>
-			<effect name="PhysicalDamage">
+			<effect name="PhysicalAttack">
 				<power>
 					<value level="1">315</value>
 					<value level="2">2560</value>
@@ -900,6 +900,11 @@
 					<value level="8">5069</value>
 					<value level="9">5193</value>
 					<value level="10">5315</value>
+					<value level="11">6539</value>
+					<value level="12">6943</value>
+					<value level="13">7377</value>
+					<value level="14">7841</value>
+					<value level="15">8336</value>
 				</power>
 				<criticalChance>15</criticalChance>
 				<pDefMod>0.9</pDefMod>
@@ -908,11 +913,6 @@
 		</effects>
 	</skill>
 	<skill id="718" toLevel="4" name="Zaken Dancing Sword">
-		<!-- Uses dancing swords to attack all at once. Power $s1 Over-hit. -->
-		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>100</affectRange>
 		<affectScope>POINT_BLANK</affectScope>
 		<coolTime>1500</coolTime>
 		<effectPoint>

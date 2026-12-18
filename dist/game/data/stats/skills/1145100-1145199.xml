@@ -1,0 +1,67 @@
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+  <skill id="1145100" toLevel="1" name="Carpet Bombing - Fire Supremacy" operateType="P">
+    <reuse>
+      <value>-2</value>
+    </reuse>
+    <damage>
+      <value type="PvePhysicalSkillDamage">10</value>
+      <value type="PvpPhysicalSkillDamage">10</value>
+    </damage>
+  </skill>
+  <skill id="1145101" toLevel="2" name="Battle Edge" operateType="P">
+    <value level="1">
+      <PAtk>100</PAtk>
+      <MAtk>100</MAtk>
+      <MaxHp>1000</MaxHp>
+      <PhysicalSkillCriticalRate>5</PhysicalSkillCriticalRate>
+      <MagicSkillCriticalRate>5</MagicSkillCriticalRate>
+      <PhysicalSkillCriticalDamage>5</PhysicalSkillCriticalDamage>
+      <MagicSkillCriticalDamage>5</MagicSkillCriticalDamage>
+      <ExpModify>0</ExpModify>
+      <SpModify>0</SpModify>
+    </value>
+    <value level="2">
+      <PAtk>200</PAtk>
+      <MAtk>200</MAtk>
+      <MaxHp>1500</MaxHp>
+      <PhysicalSkillCriticalRate>7</PhysicalSkillCriticalRate>
+      <MagicSkillCriticalRate>7</MagicSkillCriticalRate>
+      <PhysicalSkillCriticalDamage>7</PhysicalSkillCriticalDamage>
+      <MagicSkillCriticalDamage>7</MagicSkillCriticalDamage>
+      <ExpModify>3</ExpModify>
+      <SpModify>3</SpModify>
+    </value>
+    <triggerSkillByAttack>
+      <skillId>1145102</skillId>
+      <skillLevel>1</skillLevel>
+      <chance>1</chance>
+      <skillLevel>2</skillLevel>
+      <chance>2</chance>
+      <reuseDelay>15000</reuseDelay>
+    </triggerSkillByAttack>
+  </skill>
+  <skill id="1145102" toLevel="7" name="Adrenaline Rush" operateType="A2">
+    <abnormalTime>5</abnormalTime>
+    <isMagic>0</isMagic>
+    <targetType>SELF</targetType>
+    <affectScope>SINGLE</affectScope>
+    <physicalSkillPower>
+      <value level="1">1</value>
+      <value level="2">2</value>
+      <value level="3">1</value>
+      <value level="4">2</value>
+      <value level="5">2</value>
+      <value level="6">2</value>
+      <value level="7">2</value>
+    </physicalSkillPower>
+    <magicalSkillPower>
+      <value level="1">1</value>
+      <value level="2">2</value>
+      <value level="3">1</value>
+      <value level="4">2</value>
+      <value level="5">2</value>
+      <value level="6">2</value>
+      <value level="7">2</value>
+    </magicalSkillPower>
+  </skill>
+</list>

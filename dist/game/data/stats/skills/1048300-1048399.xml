@@ -395,4 +395,84 @@
 		<abnormalTime>10800</abnormalTime>
 		<effectPoint>100</effectPoint>
 	</skill>
+	<skill id="1048324" toLevel="1" name="Hot Springs' Enhanced Effect">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="1048325" toLevel="1" name="Hot Springs' Enhanced Effect">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="1048326" toLevel="1" name="Thick Water Dust">
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="1048327" toLevel="1" name="Water Dust">
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="1048328" toLevel="1" name="Blazing Heat">
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="1048329" toLevel="1" name="Invincibility - Vallian">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<isMagic>1</isMagic>
+	</skill>
+	<skill id="1048330" toLevel="2000" name="(Passive) NPC's Inflicted Damage Bonus">
+		<operateType>P</operateType>
+	</skill>
+	<skill id="1048331" toLevel="1" name="XP Blessing Lv. 1">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048332" toLevel="1" name="XP Blessing Lv. 2">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048333" toLevel="1" name="XP Blessing Lv. 3">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048334" toLevel="1" name="XP Blessing Lv. 4">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048335" toLevel="1" name="XP Blessing Lv. 5">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048336" toLevel="4" name="Golem's Fury Lv. 4">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048340" toLevel="1" name="Cancel Golem's Fury">
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048341" toLevel="1" name="Golem's Thrust">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1048342" toLevel="1" name="Golem's Attack">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1048343" toLevel="1" name="Master Toma's Support">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048344" toLevel="1" name="Master Toma's Gratitude">
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="1048345" toLevel="40" name="Damage of Limit Activation">
+		<operateType>P</operateType>
+	</skill>
 </list>

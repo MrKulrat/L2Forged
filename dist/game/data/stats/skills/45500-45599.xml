@@ -1871,7 +1871,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="45539" toLevel="1" name="Rolling Dice">
+<skill id="45539" toLevel="2" name="Rolling Dice">
 		<!-- <Skill with fixed cast time>. P. Atk. +60%. Basic Critical Rate +15. Basic Critical Damage +15%. P. Skill Critical Rate +15%. P. Skill Critical Damage +15%. Additionally, applies one of the following effects:. - Atk. Spd. +55%. - Speed +30. - Max HP +55% -->
 		<icon>icon.rolling_dice</icon>
 		<operateType>A2</operateType>
@@ -1894,8 +1894,8 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="45540" toLevel="1" name="Rolling Dice - Haste">
-		<!-- P. Atk. +60%. Basic Critical Rate +15. Basic Critical Damage +15%. P. Skill Critical Rate +15%. P. Skill Critical Damage +15%. Atk. Spd. +55% -->
+<skill id="45540" toLevel="2" name="Rolling Dice - Haste">
+		<!-- P. Atk. +77%. Basic Critical Rate +15. Basic Critical Damage +15%. P. Skill Critical Rate +15%. P. Skill Critical Damage +15%. Atk. Spd. +55% -->
 		<icon>icon.rolling_dice_buff1</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -1909,34 +1909,37 @@
 		<magicLevel>76</magicLevel>
 		<effects>
 			<effect name="PhysicalAttack">
-				<amount>60</amount>
+				<amount>77</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="CriticalRate">
-				<amount>15</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="CriticalDamage">
-				<amount>15</amount>
+			<effect name="PhysicalAttackSpeed">
+				<amount>77</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalSkillCriticalRate">
-				<amount>15</amount>
+				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalSkillCriticalDamage">
-				<amount>15</amount>
+				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
-			<!-- Skill Effect Rolling Dice - Haste -->
-			<effect name="PhysicalAttackSpeed">
-				<amount>55</amount>
+			<effect name="PhysicalSkillDamageBonus">
+				<amount>27</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalDefense">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ShockFearKnockbackAtkRate">
+				<amount>7</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
-	</skill>
-	<skill id="45541" toLevel="1" name="Rolling Dice - Wind Walk">
-		<!-- P. Atk. +60%. Basic Critical Rate +15. Basic Critical Damage +15%. P. Skill Critical Rate +15%. P. Skill Critical Damage +15%. Speed +30 -->
+</skill>
+	<skill id="45541" toLevel="2" name="Rolling Dice - Wind Walk">
+		<!-- P. Atk. +77% and +777. P. Skill Critical Rate +17%. P. Skill Critical Damage +17%. P. Skill damage bonus +27%. P.Def +7%. Shock/Fear/Knockback Atk Rate +7%. Max HP +77777 -->
 		<icon>icon.rolling_dice_buff2</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -1951,34 +1954,50 @@
 		<effects>
 			<!-- Main Effects -->
 			<effect name="PhysicalAttack">
-				<amount>60</amount>
+				<amount>77</amount>
 				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>777</amount>
+				<mode>ABS</mode>
 			</effect>
 			<effect name="CriticalRate">
-				<amount>15</amount>
-				<mode>DIFF</mode>
+				<amount>17</amount>
+				<mode>PER</mode>
 			</effect>
 			<effect name="CriticalDamage">
-				<amount>15</amount>
+				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalSkillCriticalRate">
-				<amount>15</amount>
+			<effect name="PhysicalSkillDamageBonus">
+				<amount>27</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalSkillCriticalDamage">
-				<amount>15</amount>
+			<effect name="PhysicalDefense">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ShockAtkRate">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="FearAtkRate">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="KnockbackAtkRate">
+				<amount>7</amount>
 				<mode>PER</mode>
 			</effect>
 			<!-- Skill Effect Rolling Dice - Wind Walk -->
 			<effect name="Speed">
-				<amount>30</amount>
+				<amount>77</amount>
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="45542" toLevel="1" name="Rolling Dice - Resilience">
-		<!-- P. Atk. +60%. Basic Critical Rate +15. Basic Critical Damage +15%. P. Skill Critical Rate +15%. P. Skill Critical Damage +15%. Max HP +55% -->
+	<skill id="45542" toLevel="2" name="Rolling Dice - Resilience">
+		<!-- P. Atk. +77% and +777. P. Skill Critical Rate +17%. P. Skill Critical Damage +17%. P. Skill damage bonus +27%. P.Def +7%. Shock/Fear/Knockback Atk Rate +7%. Max HP +77777 -->
 		<icon>icon.rolling_dice_buff3</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -1993,29 +2012,52 @@
 		<effects>
 			<!-- Main Effects -->
 			<effect name="PhysicalAttack">
-				<amount>60</amount>
+				<amount>77</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PhysicalAttack">
+				<amount>777</amount>
+				<mode>ABS</mode>
+			</effect>
 			<effect name="CriticalRate">
-				<amount>15</amount>
+				<amount>17</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="CriticalDamage">
-				<amount>15</amount>
+				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalSkillCriticalRate">
-				<amount>15</amount>
+				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalSkillCriticalDamage">
-				<amount>15</amount>
+				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
-			<!-- Skill Effect Rolling Dice - Resilience -->
-			<effect name="MaxHp">
-				<amount>55</amount>
+			<effect name="PhysicalSkillDamageBonus">
+				<amount>27</amount>
 				<mode>PER</mode>
+			</effect>
+			<effect name="PDef">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ShockAtkRate">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="FearAtkRate">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="KnockbackAtkRate">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>77777</amount>
+				<mode>ABS</mode>
 			</effect>
 		</effects>
 	</skill>

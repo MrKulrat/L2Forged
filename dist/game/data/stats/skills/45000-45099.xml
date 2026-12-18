@@ -2804,7 +2804,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="45053" toLevel="1" name="Phoenix Damage Limit">
+<skill id="45053" toLevel="2" name="Phoenix Damage Limit">
 		<!-- Received damage limit: 5000. -->
 		<icon>icon.pheonix_shield</icon>
 		<operateType>A2</operateType>

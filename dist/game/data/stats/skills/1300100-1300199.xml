@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
+	<skill id="1300101" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300102" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300103" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300104" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300105" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300106" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300107" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300108" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300109" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300110" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300111" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300112" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300113" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300114" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300115" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300116" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300117" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300118" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300119" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300120" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300121" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300122" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300123" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300124" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300125" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300126" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300127" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300128" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300129" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300130" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300131" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300132" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300133" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300134" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300135" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300136" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300137" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300138" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300139" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300140" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300141" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300142" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300143" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300144" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300145" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300146" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300147" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300148" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300149" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300150" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300151" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300152" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300153" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300154" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300155" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300156" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300157" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300158" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300159" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300160" toLevel="1" name="Damage Reduction">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300161" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300162" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300163" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300164" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300165" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300166" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300167" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300168" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300169" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300170" toLevel="1" name="Damage reduction for multiattack skills (2+ hits)">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300171" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300172" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300173" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300174" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300175" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300176" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300177" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300178" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300179" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300180" toLevel="1" name="Damage Reflection Resistance">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300181" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300182" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300183" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300184" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300185" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300186" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300187" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300188" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300189" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300190" toLevel="1" name="Damage Reflection">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300191" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300192" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300193" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300194" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300195" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300196" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300197" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300198" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+	<skill id="1300199" toLevel="1" name="AoE Skill Damage">
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+	</skill>
+</list>

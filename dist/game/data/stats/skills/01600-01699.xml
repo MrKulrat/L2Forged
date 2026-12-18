@@ -1759,7 +1759,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="1631" toLevel="2" name="Clear Movements">
+<skill id="1631" toLevel="5" name="Clear Movements">
 		<!-- Hide/ Seclusion/ Shadow Step. Resets cooldowns. -->
 		<icon>icon.skill10518</icon>
 		<operateType>A1</operateType>
@@ -1769,6 +1769,9 @@
 		<effectPoint>
 			<value level="1">669</value>
 			<value level="2">675</value>
+			<value level="3">681</value>
+			<value level="4">687</value>
+			<value level="5">693</value>
 		</effectPoint>
 		<hitTime>1000</hitTime>
 		<isMagic>0</isMagic>
@@ -1776,14 +1779,23 @@
 		<magicLevel>
 			<value level="1">77</value>
 			<value level="2">81</value>
+			<value level="3">83</value>
+			<value level="4">85</value>
+			<value level="5">88</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">80</value>
 			<value level="2">104</value>
+			<value level="3">128</value>
+			<value level="4">152</value>
+			<value level="5">176</value>
 		</mpConsume>
 		<reuseDelay>
 			<value level="1">600000</value>
 			<value level="2">420000</value>
+			<value level="3">300000</value>
+			<value level="4">300000</value>
+			<value level="5">300000</value>
 		</reuseDelay>
 		<conditions>
 			<condition name="EquipWeapon">
@@ -1807,7 +1819,7 @@
 	</skill>
 	<skill id="1632" toLevel="15" name="Deadly Rhythm">
 		<!-- Level 1: Attacks the target. Power 4615. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 2: Attacks the target. Power 4680. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
+		<!-- Level 2: Attacks the target. Power 4680. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. --> /think
 		<!-- Level 3: Attacks the target. Power 4743. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
 		<!-- Level 4: Attacks the target. Power 4805. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
 		<!-- Level 5: Attacks the target. Power 4870. For 10 sec., P. Def. -23%. Ignores Shield Defense. Ignores 10% of the target's defense. -->
