@@ -718,8 +718,8 @@
 				<criticalChance>10</criticalChance>
 			</effect>
 		</effects>
-	</skill>
-	<skill id="87422" toLevel="3" name="Clone Dance">
+</skill>
+	<skill id="87422" toLevel="4" name="Clone Dance">
 		<icon>
 			<value level="1">icon.s_assassin_combo_attack</value>
 			<value level="2">icon.s_assassin_combo_attack_enhance</value>

@@ -262,24 +262,7 @@
 		<countHitsRemoveOnDamage>5</countHitsRemoveOnDamage>
 		<effect>
 			<DispelByCategory slot="DEBUFF" rate="100" max="10" />
-		</effect>
-		<effect>
-			<AbsorbDamage damage="lv1=110000, lv2=120000, lv3=140000, lv4=160000, lv5=180000, lv6=200000" hits="5" />
-		</effect>
-	</skill>
-	<skill id="51511" toLevel="6" name="Fafurion's Power">
-		<icon>icon.default</icon>
-<skill id="51509" toLevel="20" name="Soccer Ball">
-			<operateType>P</operateType>
-			<effect>
-				<MaxHpMaxMp DIFF amount="lv1=20, lv2=30, lv3=40, lv4=50, lv5=60, lv6=70, lv7=80, lv8=90, lv9=100, lv10=110, lv11=120, lv12=130, lv13=140, lv14=150, lv15=160, lv16=170, lv17=180, lv18=190, lv19=200, lv20=250" />
-			</effect>
-			<effect>
-				<MpRegen DIFF amount="lv1=1, lv2=2, lv3=3, lv4=4, lv5=5, lv6=6, lv7=7, lv8=8, lv9=9, lv10=10, lv11=11, lv12=12, lv13=13, lv14=14, lv15=15, lv16=16, lv17=17, lv18=18, lv19=19, lv20=20" />
-			</effect>
-			<effect>
-				<ExpModify SpModify fromLevel="7" toLevel="20" amount="lv7=1, lv8=2, lv9=3, lv10=4, lv11=5, lv12=6, lv13=7, lv14=8, lv15=9, lv16=10, lv17=15, lv18=20, lv19=25, lv20=50" />
-			</effect>
+</effect>
 			<effect>
 				<PhysicalDefence MagicalDefence DIFF fromLevel="10" toLevel="20" amount="lv10=20, lv11=30, lv12=40, lv13=60, lv14=80, lv15=100, lv16=150, lv17=200, lv18=300, lv19=400, lv20=500" />
 			</effect>

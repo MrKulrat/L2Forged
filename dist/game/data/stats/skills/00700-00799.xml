@@ -4547,18 +4547,6 @@
 				<armorType>
 					<item>MAGIC</item>
 				</armorType>
-			</effect>
-			<effect name="PhysicalDefence">
-				<amount>
-					<value level="1">44.625</value>
-					<value level="2">89.25</value>
-					<value level="3">133.875</value>
-				</amount>
-				<mode>DIFF</mode>
-				<armorType>
-					<item>LIGHT</item>
-				</armorType>
-			</effect>
-		</effects>
+</effects>
 	</skill>
 </list>

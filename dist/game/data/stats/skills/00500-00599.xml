@@ -178,6 +178,10 @@
 		</mpConsume>
 		<nextAction>ATTACK</nextAction>
 		<reuseDelay>4000</reuseDelay>
+		<effects>
+			<effect name="TargetMe" />
+			<effect name="GetAgro" />
+		</effects>
 	</skill>
 	<skill id="504" toLevel="37" name="Triple Thrust">
 		<!-- Rapidly jabs the enemy three times with $s1 Power added to P. Atk. Increases Power upon the consumption of up to $s2 souls. Requires a short sword to be equipped. Over-hit. -->

@@ -5148,8 +5148,8 @@
 				<replacementSkillId>45260</replacementSkillId> <!-- Force Aggression -->
 			</effect>
 		</effects>
-	</skill>
-	<skill id="45227" toLevel="12" name="Transcendent Soul Impulse">
+</skill>
+	<skill id="45227" toLevel="20" name="Transcendent Soul Impulse">
 		<!-- Level 1: <Ultimate skill>. Hits the ground striking at the target and nearby enemies at a distance. Attacks the target and nearby enemies. Power 1545. Ignores Shield Defense. Ignores 25% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 2: <Ultimate skill>. Hits the ground striking at the target and nearby enemies at a distance. Attacks the target and nearby enemies. Power 2708. Ignores Shield Defense. Ignores 25% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 3: <Ultimate skill>. Hits the ground striking at the target and nearby enemies at a distance. Attacks the target and nearby enemies. Power 3912. Ignores Shield Defense. Ignores 25% of the target's defense. The skill can only be used in transcendent instance zones. -->

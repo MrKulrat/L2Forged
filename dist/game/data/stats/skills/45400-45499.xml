@@ -4368,8 +4368,8 @@
 				</skillLevel>
 			</effect>
 		</pvpEffects>
-	</skill>
-	<skill id="45478" toLevel="8" name="Not used - Maximum Sonic Focus">
+</skill>
+	<skill id="45478" toLevel="5" name="Not used - Maximum Sonic Focus">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>

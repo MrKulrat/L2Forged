@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="88001" toLevel="8" name="Battle Shield">
 		<!-- Level 1: This shield not only protects you in battle, but also helps you deal more damage. <Base effect>. P. Atk. +50. P. Def. +50. <Special effect>. <font color="FFBB00">Templar's Rush</font> → <font color="FFBB00">Dark Rush</font>. - Increases power. - Increases defense ignore. - Increases attack skill range. - Adds Paralysis. - Turns into an AoE skill. -->
@@ -3363,6 +3363,12 @@
 		<!-- Basic attack range +60 / magictype = alter -->
 		<icon>icon.skill0000</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalAttackRange">
+				<amount>60</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88081" toLevel="1" name="Mortal Piercing">
 		<icon>icon.skill0321</icon>

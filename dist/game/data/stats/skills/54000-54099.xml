@@ -3754,8 +3754,7 @@
 	<skill id="54081" toLevel="1" name="Dragon Belt">
 		<!-- Weight Limit +1000, DEX +1, WIT +1. -->
 		<operateType>P</operateType>
-	</skill>
-	<skill id="54082" toLevel="11" name="Dragon Belt">
+<skill id="54082" toLevel="22" name="Dragon Belt">
 		<!-- Level 1: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. DEX +1. WIT +1. Weight limit +1000 -->
 		<!-- Level 2: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. DEX +1. WIT +1. CON +1. MEN +1. Weight limit +2000 -->
 		<!-- Level 3: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +1. INT +1. DEX +1. WIT +1. CON +1. MEN +1. Weight limit +3000 -->

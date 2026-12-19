@@ -288,17 +288,86 @@
 	<skill id="88710" toLevel="1" name="Veil of Darkness: Master">
 		<!-- Max HP +5000. Skill Power +10%. Fear Resistance +30%. <Skill upgrade>. <font color="FFBB00">Backstab</font>. Increases vital point attack power. Increases the skill's range. <font color="FFBB00">Exciting Adventure</font>. Increases P./M. Def. Increases Debuff/ Anomaly Resistance. Increases Max Speed and skill range. Increases P. Atk. (at Lv. 2 and higher). <font color="FFBB00">Critical Assault</font>. Increases vital point attack power. Enhances Critical Blade's debuff. -->
 		<icon>icon.skill31328_1</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="MaxHp">
+				<amount>5000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PAtk">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<FEAR>30</FEAR>
+				<KNOCKBACK>20</KNOCKBACK>
+				<KNOCKDOWN>20</KNOCKDOWN>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88711" toLevel="1" name="Veil of Wind: Master">
 		<!-- Max HP +5000. Skill Power +10%. Fear Resistance +30%. <Skill upgrade>. <font color="FFBB00">Backstab</font>. Increases vital point attack power. Increases the skill's range. <font color="FFBB00">Wind Riding</font>. Increases P./M. Def. Increases Debuff/ Anomaly Resistance. Increases Max Speed and skill range. Increases P. Atk. (at Lv. 2 and higher). <font color="FFBB00">Fury Blade</font>. Increases vital point attack power. -->
 		<icon>icon.skill30928</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="MaxHp">
+				<amount>5000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PAtk">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<FEAR>30</FEAR>
+				<KNOCKBACK>20</KNOCKBACK>
+				<KNOCKDOWN>20</KNOCKDOWN>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88712" toLevel="1" name="Veil of Phantom: Master">
 		<!-- Max HP +5000. Skill Power +10%. Fear Resistance +30%. <Skill upgrade>. <font color="FFBB00">Backstab</font>. Increases vital point attack power. Increases the skill's range. <font color="FFBB00">Ghost Walking</font>. Increases P./ M. Def. Increases Debuff/ Anomaly Resistance. Increases Max Speed and skill range. Increases P. Atk. (at Lv. 2+). <font color="FFBB00">Mortal Piercing</font>. Increases vital point attack power. Increases the chance of removing barriers and cancelling effects that limit received damage. -->
 		<icon>icon.skill11029</icon>
-		<operateType>A2</operateType>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="MaxHp">
+				<amount>5000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PAtk">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait">
+				<FEAR>30</FEAR>
+				<KNOCKBACK>20</KNOCKBACK>
+				<KNOCKDOWN>20</KNOCKDOWN>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="88713" toLevel="12" name="Backstab">
 		<!-- Level 1: <font color="FFFF00">Veil of Darkness: Master effect</font>. Increases distance. Increases vital point attack power. <<font color="FF8000">Gap-closing skill</font>>. Rushes to the target and attacks them. Strikes at a vital point ignoring the target's CP. Power 3360. -->

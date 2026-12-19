@@ -1676,8 +1676,7 @@
 				<overHit>true</overHit>
 			</effect>
 		</effects>
-	</skill>
-	<skill id="47335" toLevel="12" name="Backstab: Blood">
+<skill id="47335" toLevel="1" name="Backstab: Blood">
 		<!-- Level 1: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 2988 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
 		<!-- Level 2: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 4080 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
 		<!-- Level 3: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 6600 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
@@ -2827,11 +2826,11 @@
 				<targetType>ENEMY</targetType>
 			</effect>
 		</effects>
-	</skill>
-	<skill id="47352" toLevel="2" name="Not used - Bloody Nightmare">
+</skill>
+	<skill id="47352" toLevel="1" name="Not used - Bloody Nightmare">
 		<!-- Level 1: The target is covered in cursed blood. Max HP -10%. P. Def. -5%. M. Def. -5%. When the effect expires, the Bloody Stigma debuff is applied on enemies around the target. <Bloody Stigma>. Max HP -30%. P. Def. -25%. M. Def. -25% -->
 		<!-- Level 2: The target is covered in cursed blood. Max HP -30%. P. Def. -25%. M. Def. -25% -->
-		<icon>
+		<icon> /think
 			<value level="1">icon.skill11866</value>
 			<value level="2">icon.skill0509</value>
 		</icon>

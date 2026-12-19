@@ -228,8 +228,8 @@
 		<icon>icon.fish_huge_i15</icon>
 		<operateType>A1</operateType>
 		<reuseDelay>2000</reuseDelay>
-	</skill>
-	<skill id="39118" toLevel="2" name="SP Scroll: 20">
+</skill>
+	<skill id="39118" toLevel="1" name="SP Scroll: 20">
 		<icon>icon.etc_sp_scroll1_i00</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
