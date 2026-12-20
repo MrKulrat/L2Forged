@@ -42,12 +42,6 @@
 		<skill skillName="Magic Barrier" skillId="45108" skillLevel="3" getLevel="76" levelUpSp="7200">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
-		<skill skillName="Focus" skillId="45109" skillLevel="4" getLevel="76" levelUpSp="7200">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="4" getLevel="76" levelUpSp="7200">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Haste" skillId="45111" skillLevel="3" getLevel="76" levelUpSp="7200">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
@@ -109,6 +103,9 @@
 		<skill skillName="Power Crash" skillId="260" skillLevel="39" getLevel="77" levelUpSp="7200" />
 		<skill skillName="Shocking Burst" skillId="361" skillLevel="1" getLevel="77" levelUpSp="7200">
 			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="7200">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Spike Thrust" skillId="921" skillLevel="2" getLevel="77" levelUpSp="7200" />
 		<skill skillName="Buff Thief" skillId="45390" skillLevel="1" getLevel="77" levelUpSp="7200">
@@ -382,6 +379,9 @@
 		
 		<skill skillName="Spike Thrust" skillId="921" skillLevel="16" getLevel="91" levelUpSp="1500000">
 			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->

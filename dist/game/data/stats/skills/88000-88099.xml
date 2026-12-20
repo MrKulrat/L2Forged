@@ -858,7 +858,7 @@
 		<reuseDelay>1000</reuseDelay>
 	</skill>
 	<skill id="88026" toLevel="1" name="Cantabile">
-		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage +15%. <font color="FFFFFF"><Skill upgrade></font>. Amadeus â†’ <font color="FFC000">Amadeus: Cantabile</font>. Song of Earth â†’ <font color="FFC000">Song of Earth: Cantabile</font>. <font color="FFD966">Amadeus: Cantabile</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Additional Strain skills. <font color="FFD966">Song of Earth: Cantabile</font>. Increases nearby allies' P. Def., M. Def., Skill Critical Rate, Speed. Additionally, increases Elves' STR/ INT/ DEX/ WIT. -->
+		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage bonus +15%. <font color="FFFFFF"><Skill upgrade></font>. Amadeus → <font color="FFC000">Amadeus: Cantabile</font>. Song of Earth → <font color="FFC000">Song of Earth: Cantabile</font>. <font color="FFD966">Amadeus: Cantabile</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Additional Strain skills. <font color="FFD966">Song of Earth: Cantabile</font>. Increases nearby allies' P. Def., M. Def., Skill Critical Rate, Speed. Additionally, increases Elves' STR/ INT/ DEX/ WIT. -->
 		<icon>icon.s_vivace_muse</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -886,11 +886,15 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
+			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
@@ -898,13 +902,13 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>87101</existingSkillId> <!-- Amadeus -->
 				<replacementSkillId>45583</replacementSkillId> <!-- Amadeus: Cantabile -->
-			</effect>
-			<effect name="ReplaceSkillBySkill">
-				<existingSkillId>89018</existingSkillId> <!-- Song of Earth (Active) -->
-				<replacementSkillId>89037</replacementSkillId> <!-- Song of Earth: Cantabile -->
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>89023</existingSkillId> <!-- Song of Earth -->
@@ -918,7 +922,7 @@
 		<operateType>A1</operateType>
 	</skill>
 	<skill id="88028" toLevel="1" name="Vivace">
-		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage +15%. <font color="FFFFFF"><Skill upgrade></font>. Flamenco â†’ <font color="C0504D">Flamenco: Vivace</font>. Dance of Warrior â†’ <font color="C0504D">Dance of Warrior: Vivace</font>. <font color="DA9694">Flamenco: Vivace</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Break skills. <font color="DA9694">Dance of Warrior: Vivace</font>. Increases nearby allies' P. Atk., M. Atk., Skill Critical Damage, Atk. Spd., Casting Spd.. Additionally, increases Dark Elves' STR/ INT/ CON/ MEN. -->
+		<!-- Max HP/ MP +1000. P. Atk. +25%. P./ M. Def. +1000. PvE damage bonus +15%. <font color="FFFFFF"><Skill upgrade></font>. Flamenco → <font color="C0504D">Flamenco: Vivace</font>. Dance of Warrior → <font color="C0504D">Dance of Warrior: Vivace</font>. <font color="DA9694">Flamenco: Vivace</font>. Increases Max HP, momentarily recovers bonus HP. Increases P. Atk., P. Def., M. Def., P. Skill Power, P. Skill Critical Rate/ Damage, Speed. Decreases received Skill Critical Damage and received AoE Skill Damage. Enhances the Ultimate Defense and Break skills. <font color="DA9694">Dance of Warrior: Vivace</font>. Increases nearby allies' P. Atk., M. Atk., Skill Critical Damage, Atk. Spd., Casting Spd. Additionally, increases Dark Elves' STR/ INT/ CON/ MEN. -->
 		<icon>icon.s_vivace_dancer</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -946,11 +950,15 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveRaidPhysicalAttackDamageBonus">
+			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvePhysicalSkillDamageBonus">
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
@@ -958,13 +966,13 @@
 				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>15</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>87103</existingSkillId> <!-- Flamenco -->
 				<replacementSkillId>45586</replacementSkillId> <!-- Flamenco: Vivace -->
-			</effect>
-			<effect name="ReplaceSkillBySkill">
-				<existingSkillId>89020</existingSkillId> <!-- Dance of Warrior (Active) -->
-				<replacementSkillId>89039</replacementSkillId> <!-- Dance of Warrior: Vivace -->
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>89024</existingSkillId> <!-- Dance of Warrior -->
@@ -1031,7 +1039,7 @@
 		</effects>
 	</skill>
 	<skill id="88031" toLevel="1" name="Thunder Master">
-		<!-- Lets you control powerful lightning storms. P. Atk. +3%. P. Skill Critical Damage +5%. PvE damage +10%. Paralysis Atk. Rate +15%. <Special property>. <font color="FFBB00">Mass Lightning Strike</font> â†’ <font color="FFBB00">Shillien's Tempest</font>. - Increases the number of attacks: 1 â†’ 2. - Increases the number of Paralysis effects: 1 â†’ 2. - Applies a debuff that decreases Paralysis Resistance. - Increases attack angle. -->
+		<!-- Lets you control powerful lightning storms. <Base effect>. P. Atk. +3%. P. Skill Critical Damage +5%. PvE damage bonus +10%. Paralysis Atk. Rate +15%. <Special effect>. <font color="FFBB00">Mass Lightning Strike</font> → <font color="FFBB00">Shillien's Tempest</font>. - Increases the number of attacks: 1 → 2. - Increases number of targets. - Increases the number of Paralysis effects: 1 → 2. - Applies a debuff that decreases Paralysis Resistance. - Increases attack angle. <font color="FFBB00">Templar's Assault</font>. - Adds an additional strike triggered on attack with a 50% chance. -->
 		<icon>icon.s_owner_of_thunder</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2172,7 +2180,7 @@
 	</skill>
 	<skill id="88053" toLevel="2" name="Armor Care">
 		<!-- Level 1: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +1%. P. Skill Critical Damage +3%. Shield Defense Ignore Removal 3%. All received Critical Damage -2% -->
-		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage +10% -->
+		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage bonus +10% -->
 		<icon>icon.s_perfect_shield_eva</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2343,7 +2351,7 @@
 	</skill>
 	<skill id="88055" toLevel="2" name="Armor Care">
 		<!-- Level 1: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +1%. P. Skill Critical Damage +3%. Shield Defense Ignore Removal 3%. All received Critical Damage -2% -->
-		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage +10% -->
+		<!-- Level 2: Taking care of your armor increases its defensive capabilities. P. Skill Critical Rate +3%. P. Skill Critical Damage +8%. Shield Defense Ignore Removal 8%. All received Critical Damage -4%. PvE damage bonus +10% -->
 		<icon>icon.s_perfect_shield_shilen</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2593,7 +2601,7 @@
 		</effects>
 	</skill>
 	<skill id="88060" toLevel="1" name="Lightning Boost">
-		<!-- Enhances the caster with a powerful lightning charge. P. Skill Critical Rate +10%. P. Skill Critical Damage +10%. PvE damage +5%. Speed +10%0. Decreases damage and increases Skill Evasion when hit by a skill (the effect is determined by the distance to the target). <font color="FFBB00">Melee</font>. Effect range up to 400. Received damage -5%. Skill Evasion +10%. <font color="FFBB00">Mid-range</font>. Effect range up to 700. Received damage -10%. Skill Evasion +20%. <font color="FFBB00">Long-range</font>. Received damage -25%. Skill Evasion +40% -->
+		<!-- Empowers the caster with a powerful lightning charge. P. Skill Critical Rate +10%. P. Skill Critical Damage +10%. Received Skill Critical Rate -25%. Received Skill Critical Damage -15%. Skill Evasion +20%. PvE damage bonus +5%. Speed +10 -->
 		<icon>icon.s_lightning_break_wave2</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -3266,7 +3274,7 @@
 		</effects>
 	</skill>
 	<skill id="88071" toLevel="1" name="Water Master">
-		<!-- Lets you command the water element. PvE damage +12%. Pull Atk. Rate +15%. <Special property>. <font color="FFBB00">Shield Charge</font> â†’ <font color="FFBB00">Eva's Tempest</font>. - Increases the skill's power. - Increases the skill's range. - Increases the skill's attack area. - Applies the <font color="FF6666">Flowing Tears</font> debuff on the enemy. <font color="FFBB00">Mass Chain Strike</font> â†’ <font color="FFBB00">Aqua Wave</font>. - Increases the skill's attack angle. - Enhances the Pull effect. -->
+		<!-- Lets you command the water element. <Base effect>. PvE damage bonus +12%. Pull Atk. Rate +15%. <Special effect>. <font color="FFBB00">Shield Charge</font> → <font color="FFBB00">Eva's Tempest</font>. - Increases the skill's power. - Increases the skill's range. - Increases the skill's attack area. - Applies the <font color="FF6666">Flowing Tears</font> debuff on the enemy. <font color="FFBB00">Mass Chain Strike</font> → <font color="FFBB00">Aqua Wave</font>. - Increases the skill's attack angle. - Enhances the Pull effect. -->
 		<icon>icon.s_owner_of_water</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -3363,12 +3371,6 @@
 		<!-- Basic attack range +60 / magictype = alter -->
 		<icon>icon.skill0000</icon>
 		<operateType>P</operateType>
-		<effects>
-			<effect name="PhysicalAttackRange">
-				<amount>60</amount>
-				<mode>DIFF</mode>
-			</effect>
-		</effects>
 	</skill>
 	<skill id="88081" toLevel="1" name="Mortal Piercing">
 		<icon>icon.skill0321</icon>
@@ -3389,89 +3391,89 @@
 		</effects>
 	</skill>
 	<skill id="88082" toLevel="1" name="Detect Vulnerability">
-		<!-- Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage +5% -->
-		<!-- Level 1 - SubLevel 1001: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage <font color="C270F6">+8%. P. Skill Critical Rate +3%. <Enchant effect>. Increases PvE damage. Adds P. Skill Critical Rate.</font> -->
-		<!-- Level 1 - SubLevel 1002: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage <font color="C270F6">+13%</font>. P. Skill Critical Rate <font color="C270F6">+6%. <Enchant effect>. Increases PvE damage. Increases P. Skill Critical Rate.</font> -->
-		<!-- Level 1 - SubLevel 1003: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage <font color="C270F6">+20%</font>. P. Skill Critical Rate <font color="C270F6">+10%. <Enchant effect>. Increases PvE damage. Increases P. Skill Critical Rate.</font> -->
+		<!-- The Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus +5% -->
+		<!-- Level 1 - SubLevel 1001: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus <font color="C270F6">+8%. P. Skill Critical Rate +3%. <Enchant effect>. Increases PvE damage bonus. Adds P. Skill Critical Rate.</font> -->
+		<!-- Level 1 - SubLevel 1002: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus <font color="C270F6">+13%</font>. P. Skill Critical Rate <font color="C270F6">+6%. <Enchant effect>. Increases PvE damage bonus. Increases P. Skill Critical Rate.</font> -->
+		<!-- Level 1 - SubLevel 1003: Assassin's unrivaled senses easily detect the enemy's weak spots. P. Skill Critical Damage +5%. PvE damage bonus <font color="C270F6">+20%</font>. P. Skill Critical Rate <font color="C270F6">+10%. <Enchant effect>. Increases PvE damage bonus. Increases P. Skill Critical Rate.</font> -->
 		<icon>icon.s_find_weakness</icon>
 		<operateType>P</operateType>
 		<effects>
 			<effect name="PhysicalSkillCriticalDamage">
 				<amount>
-				<value level="1">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">5</value>
+					<value level="1">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalSkillCriticalRate">
 				<amount>
-				<value level="1">0</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">3</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">6</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">10</value>
+					<value level="1">0</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">3</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">6</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">10</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PvePhysicalSkillDamageBonus">
 				<amount>
-				<value level="1">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+					<value level="1">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveMagicalSkillDamageBonus">
 				<amount>
-				<value level="1">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+					<value level="1">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PvePhysicalAttackDamageBonus">
 				<amount>
-				<value level="1">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+					<value level="1">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>
-				<value level="1">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+					<value level="1">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidPhysicalAttackDamageBonus">
 				<amount>
-				<value level="1">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+					<value level="1">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PveRaidPhysicalSkillDamageBonus">
 				<amount>
-				<value level="1">5</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
-				<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
+					<value level="1">5</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1001" fromSubLevel="1001">8</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1002" fromSubLevel="1002">13</value>
+					<value toLevel="1" fromLevel="1" toSubLevel="1003" fromSubLevel="1003">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="88083" toLevel="1" name="Cramp">
-		<!-- Dagger Resistance -5%. Received P. Skill Critical Rate +5%. P. Skill Power when hit +1% -->
+		<!-- Dagger Resistance -10%. Received P. Skill Critical Rate +10%. Received P. Skill Damage Power +3% -->
 		<icon>icon.s_assassin_combo_attack_debuff</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -3485,25 +3487,31 @@
 		<effects>
 			<effect name="DefencePhysicalSkillCriticalRate">
 				<amount>
-					<value level="1">5</value>
+					<value level="1">-10</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="DefencePhysicalSkillCriticalDamage">
+			<effect name="PvePhysicalSkillDefenceBonus">
 				<amount>
-					<value level="1">-5</value>
+					<value level="1">-3</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalSkillPower">
+			<effect name="PveRaidPhysicalSkillDefenceBonus">
 				<amount>
-					<value level="1">1</value>
+					<value level="1">-3</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDefenceBonus">
+				<amount>
+					<value level="1">-3</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="DefenceTrait">
-				<DAGGER>-5</DAGGER>
-				<DUALDAGGER>-5</DUALDAGGER>
+				<DAGGER>-10</DAGGER>
+				<DUALDAGGER>-10</DUALDAGGER>
 			</effect>
 		</effects>
 	</skill>
@@ -3583,7 +3591,7 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="88087" toLevel="11" name="Transcendent Relentless Attack">
+	<skill id="88087" toLevel="11" name="Transcendent Relentless Attack">
 		<!-- Level 1: Strikes at the enemy several times in a row. Attacks the target thrice. Power 4800. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 2: Strikes at the enemy several times in a row. Attacks the target thrice. Power 5031. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 3: Strikes at the enemy several times in a row. Attacks the target thrice. Power 5265. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
@@ -3592,6 +3600,9 @@
 		<!-- Level 6: Strikes at the enemy several times in a row. Attacks the target thrice. Power 5739. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 7: Strikes at the enemy several times in a row. Attacks the target thrice. Power 5898. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<!-- Level 8: Strikes at the enemy several times in a row. Attacks the target thrice. Power 6257. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 9: Strikes at the enemy several times in a row. Attacks the target thrice. Power 7016. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 10: Strikes at the enemy several times in a row. Attacks the target thrice. Power 8075. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
+		<!-- Level 11: Strikes at the enemy several times in a row. Attacks the target thrice. Power 9414. Ignores Shield Defense. Ignores 15% of the target's defense. The skill can only be used in transcendent instance zones. -->
 		<icon>icon.s_assassin_triple_attack</icon>
 		<operateType>A1</operateType>
 		<basicProperty>PHYSICAL</basicProperty>
@@ -3600,7 +3611,7 @@
 		<effectRange>1200</effectRange>
 		<hitTime>2000</hitTime>
 		<coolTime>200</coolTime>
-		<reuseDelay>5000</reuseDelay>
+		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
 			<value level="1">-390</value>
 			<value level="2">-405</value>
@@ -3610,6 +3621,9 @@
 			<value level="6">-450</value>
 			<value level="7">-460</value>
 			<value level="8">-470</value>
+			<value level="9">-480</value>
+			<value level="10">-490</value>
+			<value level="11">-500</value>
 		</effectPoint>
 		<mpConsume>
 			<value level="1">77</value>
@@ -3620,7 +3634,23 @@
 			<value level="6">97</value>
 			<value level="7">99</value>
 			<value level="8">101</value>
+			<value level="9">103</value>
+			<value level="10">105</value>
+			<value level="11">107</value>
 		</mpConsume>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">79</value>
+			<value level="3">82</value>
+			<value level="4">84</value>
+			<value level="5">86</value>
+			<value level="6">88</value>
+			<value level="7">90</value>
+			<value level="8">92</value>
+			<value level="9">93</value>
+			<value level="10">94</value>
+			<value level="11">95</value>
+		</magicLevel>
 		<affectRange>300</affectRange>
 		<affectLimit>5-12</affectLimit>
 		<targetType>ENEMY</targetType>
@@ -3630,6 +3660,7 @@
 			<condition name="EquipWeapon">
 				<weaponType>
 					<item>DAGGER</item>
+					<item>DUALDAGGER</item>
 				</weaponType>
 			</condition>
 		</conditions>
@@ -3644,6 +3675,9 @@
 					<value level="6">5739</value>
 					<value level="7">5898</value>
 					<value level="8">6257</value>
+					<value level="9">7016</value>
+					<value level="10">8075</value>
+					<value level="11">9414</value>
 				</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
@@ -3777,29 +3811,16 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="88091" toLevel="23" name="Transcendent Soul Smash">
-		<!-- Level 1: Attacks the target and nearby enemies. Power 310. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 2: Attacks the target and nearby enemies. Power 430. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 3: Attacks the target and nearby enemies. Power 981. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 4: Attacks the target and nearby enemies. Power 1720. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 5: Attacks the target and nearby enemies. Power 2484. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 6: Attacks the target and nearby enemies. Power 3271. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 7: Attacks the target and nearby enemies. Power 3671. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 8: Attacks the target and nearby enemies. Power 4715. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 9: Attacks the target and nearby enemies. Power 5035. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 10: Attacks the target and nearby enemies. Power 5356. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 11: Attacks the target and nearby enemies. Power 5516. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 12: Attacks the target and nearby enemies. Power 5681. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 13: Attacks the target and nearby enemies. Power 5851. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 14: Attacks the target and nearby enemies. Power 6026. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
-		<!-- Level 15: Attacks the target and nearby enemies. Power 6206. If the target is stunned, power +30%. Ignores Shield Defense. Ignores 10% of the target's defense. The skill can only be used in transcendent instance zones. -->
+	<skill id="88091" toLevel="23" name="Transcendent Soul Smash">
+		<!-- Level 1..15: Attacks the target and nearby enemies (power 310..6206, ignores Shield Defense and 10% defense; +30% power vs stunned at Lv.7..15). -->
+		<!-- Level 16..23: Crushes enemies with the soul power. Attacks the target twice (power 6394..8478, ignores Shield Defense and 15% defense). The skill can only be used in transcendent instance zones. -->
 		<icon>icon.skill0496</icon>
 		<operateType>A1</operateType>
 		<basicProperty>PHYSICAL</basicProperty>
 		<isMagic>0</isMagic>
-		<castRange>60</castRange>
-		<effectRange>400</effectRange>
-		<hitTime>1300</hitTime>
+		<castRange>250</castRange>
+		<effectRange>600</effectRange>
+		<hitTime>1500</hitTime>
 		<coolTime>500</coolTime>
 		<reuseDelay>1000</reuseDelay>
 		<effectPoint>
@@ -3818,23 +3839,39 @@
 			<value level="13">-485</value>
 			<value level="14">-490</value>
 			<value level="15">-495</value>
+			<value level="16">-500</value>
+			<value level="17">-505</value>
+			<value level="18">-510</value>
+			<value level="19">-515</value>
+			<value level="20">-520</value>
+			<value level="21">-525</value>
+			<value level="22">-530</value>
+			<value level="23">-535</value>
 		</effectPoint>
 		<mpConsume>
 			<value level="1">18</value>
-			<value level="2">25</value>
-			<value level="3">33</value>
-			<value level="4">40</value>
-			<value level="5">48</value>
-			<value level="6">55</value>
-			<value level="7">59</value>
-			<value level="8">63</value>
-			<value level="9">66</value>
-			<value level="10">70</value>
-			<value level="11">72</value>
-			<value level="12">73</value>
-			<value level="13">74</value>
-			<value level="14">75</value>
-			<value level="15">76</value>
+			<value level="2">21</value>
+			<value level="3">24</value>
+			<value level="4">27</value>
+			<value level="5">30</value>
+			<value level="6">33</value>
+			<value level="7">36</value>
+			<value level="8">38</value>
+			<value level="9">40</value>
+			<value level="10">42</value>
+			<value level="11">44</value>
+			<value level="12">46</value>
+			<value level="13">48</value>
+			<value level="14">50</value>
+			<value level="15">52</value>
+			<value level="16">55</value>
+			<value level="17">58</value>
+			<value level="18">61</value>
+			<value level="19">64</value>
+			<value level="20">67</value>
+			<value level="21">70</value>
+			<value level="22">73</value>
+			<value level="23">76</value>
 		</mpConsume>
 		<magicLevel>
 			<value level="1">20</value>
@@ -3852,6 +3889,14 @@
 			<value level="13">93</value>
 			<value level="14">94</value>
 			<value level="15">95</value>
+			<value level="16">96</value>
+			<value level="17">97</value>
+			<value level="18">98</value>
+			<value level="19">99</value>
+			<value level="20">100</value>
+			<value level="21">101</value>
+			<value level="22">102</value>
+			<value level="23">103</value>
 		</magicLevel>
 		<affectRange>300</affectRange>
 		<affectLimit>5-12</affectLimit>
@@ -3869,25 +3914,40 @@
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">310</value>
-					<value level="2">430</value>
-					<value level="3">981</value>
-					<value level="4">1720</value>
-					<value level="5">2484</value>
-					<value level="6">3271</value>
-					<value level="7">3671</value>
-					<value level="8">4715</value>
-					<value level="9">5035</value>
-					<value level="10">5356</value>
-					<value level="11">5516</value>
-					<value level="12">5681</value>
-					<value level="13">5851</value>
-					<value level="14">6026</value>
-					<value level="15">6206</value>
+					<value level="1">1010</value>
+					<value level="2">1130</value>
+					<value level="3">1250</value>
+					<value level="4">1507</value>
+					<value level="5">1654</value>
+					<value level="6">1967</value>
+					<value level="7">2283</value>
+					<value level="8">2491</value>
+					<value level="9">2706</value>
+					<value level="10">3056</value>
+					<value level="11">3647</value>
+					<value level="12">4170</value>
+					<value level="13">4546</value>
+					<value level="14">4813</value>
+					<value level="15">5388</value>
+					<value level="16">6394</value>
+					<value level="17">7109</value>
+					<value level="18">7745</value>
+					<value level="19">7886</value>
+					<value level="20">8029</value>
+					<value level="21">8176</value>
+					<value level="22">8325</value>
+					<value level="23">8478</value>
 				</power>
+				<repeatCount>
+					<value fromLevel="1" toLevel="15">1</value>
+					<value fromLevel="16" toLevel="23">2</value>
+				</repeatCount>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.9</pDefMod>
+				<pDefMod>
+					<value fromLevel="1" toLevel="15">0.9</value>
+					<value fromLevel="16" toLevel="23">0.85</value>
+				</pDefMod>
 				<abnormalType>STUN</abnormalType>
 				<powerModifier>1.3</powerModifier>
 			</effect>

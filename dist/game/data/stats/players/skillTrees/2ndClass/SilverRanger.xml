@@ -22,8 +22,6 @@
 		<skill skillName="Empower" skillId="45105" skillLevel="3" getLevel="40" levelUpSp="85" />
 		<skill skillName="Wild Magic" skillId="45106" skillLevel="2" getLevel="40" levelUpSp="85" />
 		<skill skillName="Magic Barrier" skillId="45108" skillLevel="2" getLevel="40" levelUpSp="85" />
-		<skill skillName="Focus" skillId="45109" skillLevel="3" getLevel="40" levelUpSp="85" />
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="3" getLevel="40" levelUpSp="85" />
 		<skill skillName="Haste" skillId="45111" skillLevel="2" getLevel="40" levelUpSp="85" />
 		<skill skillName="Berserker Spirit" skillId="45112" skillLevel="2" getLevel="40" levelUpSp="85" />
 		<skill skillName="Clarity" skillId="45113" skillLevel="3" getLevel="40" levelUpSp="85" />

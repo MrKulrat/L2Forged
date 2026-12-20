@@ -107,6 +107,9 @@
 		<skill skillName="Seal of Disease" skillId="1367" skillLevel="1" getLevel="77" levelUpSp="4500">
 			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="4500">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		<skill skillName="Mana Gain" skillId="1460" skillLevel="2" getLevel="77" levelUpSp="4500" />
 		<skill skillName="Life Rescue" skillId="1610" skillLevel="22" getLevel="77" levelUpSp="4500" />
 		<skill skillName="Seal of Infection" skillId="45468" skillLevel="1" getLevel="77" levelUpSp="4500">
@@ -295,6 +298,9 @@
 		
 		<skill skillName="Bloody Strike" skillId="45288" skillLevel="8" getLevel="91" levelUpSp="1500000">
 			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->

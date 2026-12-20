@@ -106,6 +106,9 @@
 			<removeSkill id="47011" onlyReplaceByLearn="true" /> <!-- Freezing Wound -->
 			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="8000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		
 		<skill skillName="Dual Blow" skillId="47002" skillLevel="22" getLevel="77" levelUpSp="10000" />
 		<skill skillName="Quick Reload" skillId="47083" skillLevel="4" getLevel="77" levelUpSp="10000" />
@@ -256,6 +259,9 @@
 		
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Dual Blow" skillId="47002" skillLevel="36" getLevel="91" levelUpSp="1500000">
 			<item id="57" count="10000000" /> <!-- Adena -->

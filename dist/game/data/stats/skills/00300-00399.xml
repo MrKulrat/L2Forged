@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="301" toLevel="5" name="Summon Big Boom">
 		<!-- Summons a self-destructing Big Boom. Requires $s1 D-grade Crystals. Takes away $s2 of acquired XP. -->
@@ -2843,38 +2843,9 @@
 		</effects>
 	</skill>
 	<skill id="358" toLevel="12" name="Bluff">
-		<!-- <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
+		<!-- P. Atk. +100..+500. Common monsters: Applies Bluff to the target (80% chance to turn their back and stun for 1 sec., trigger cooldown 6 sec.). Players: Applies Knife Edge to the target (Dagger Resistance -5%, duration 5 sec., trigger cooldown 6 sec.). -->
 		<icon>icon.skill0358</icon>
-		<operateType>A2</operateType>
-		<targetType>ENEMY_ONLY</targetType>
-		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>3</abnormalTime>
-		<abnormalType>STUN</abnormalType>
-		<abnormalVisualEffect>STUN</abnormalVisualEffect>
-		<activateRate>80</activateRate>
-		<affectScope>SINGLE</affectScope>
-		<basicProperty>NONE</basicProperty>
-		<castRange>40</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>
-			<value level="1">-760</value>
-			<value level="2">-770</value>
-			<value level="3">-780</value>
-			<value level="4">-790</value>
-			<value level="5">-800</value>
-			<value level="6">-810</value>
-			<value level="7">-820</value>
-			<value level="8">-830</value>
-			<value level="9">-840</value>
-			<value level="10">-850</value>
-			<value level="11">-860</value>
-			<value level="12">-870</value>
-		</effectPoint>
-		<effectRange>400</effectRange>
-		<hitTime>1000</hitTime>
-		<isDebuff>true</isDebuff>
-		<lvlBonusRate>20</lvlBonusRate>
-		<magicCriticalRate>5</magicCriticalRate>
+		<operateType>P</operateType>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">77</value>
@@ -2889,42 +2860,123 @@
 			<value level="11">88</value>
 			<value level="12">90</value>
 		</magicLevel>
-		<mpConsume>
-			<value level="1">35</value>
-			<value level="2">35</value>
-			<value level="3">35</value>
-			<value level="4">35</value>
-			<value level="5">40</value>
-			<value level="6">40</value>
-			<value level="7">40</value>
-			<value level="8">40</value>
-			<value level="9">40</value>
-			<value level="10">45</value>
-			<value level="11">45</value>
-			<value level="12">45</value>
-		</mpConsume>
-		<reuseDelay>8000</reuseDelay>
-		<trait>ANOMALY</trait>
-		<conditions>
-			<condition name="EquipWeapon">
-				<weaponType>
-					<item>DAGGER</item>
-					<item>DUALDAGGER</item>
-				</weaponType>
-			</condition>
-		</conditions>
 		<effects>
-			<effect name="Bluff">
-				<chance>80</chance>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">120</value>
+					<value level="3">140</value>
+					<value level="4">160</value>
+					<value level="5">180</value>
+					<value level="6">200</value>
+					<value level="7">230</value>
+					<value level="8">260</value>
+					<value level="9">300</value>
+					<value level="10">360</value>
+					<value level="11">430</value>
+					<value level="12">500</value>
+				</amount>
+				<mode>DIFF</mode>
 			</effect>
-			<effect name="TargetCancel">
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
 				<chance>80</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>47338</skillId> <!-- Bluff -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+				</skillLevel>
 			</effect>
-			<effect name="DeleteHateOfMe">
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
 				<chance>80</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>true</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>47338</skillId> <!-- Bluff -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+				</skillLevel>
 			</effect>
-			<effect name="BlockActions">
-				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>1147007</skillId> <!-- Knife Edge -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+				</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>true</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>1147007</skillId> <!-- Knife Edge -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+				</skillLevel>
 			</effect>
 		</effects>
 	</skill>

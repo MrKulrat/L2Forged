@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47901" toLevel="1" name="Summon Cat Emperor">
 		<!-- <Summon skill>. Summons Cat Emperor. <Servitor skills>. - Emperor's Blessing: Increases the summoner's M. Atk./ M. Skill Power/ M. Skill Critical Rate/ M. Skill Critical Damage, decreases M. Skill Cooldown. - Outcry: Attacks the target and nearby enemies with the emperor's powers. PvP: Attacks up to 15 targets. PvE: Attacks up to 15 targets. - Master Recharge: Recovers the summoner's MP. - Base Effect: With a certain chance, inflicts Hold on the target for 5 sec. on a basic attack. (Trigger cooldown: 15 sec.) -->
@@ -6087,7 +6087,52 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PveDamageBonus">
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">30</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">40</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>
 					<value level="1">10</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">20</value>

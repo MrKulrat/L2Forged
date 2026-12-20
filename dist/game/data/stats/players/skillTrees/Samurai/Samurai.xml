@@ -63,6 +63,9 @@
 		<skill skillName="Katana Master" skillId="89187" skillLevel="12" getLevel="76" levelUpSp="5900">
 			<item id="90045,98423" count="5" /> <!-- Magic Tablet -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="5900">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		
 		<skill skillName="Atsumori" skillId="89136" skillLevel="2" getLevel="77" levelUpSp="5900">
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
@@ -220,6 +223,9 @@
 		<skill skillName="Maneuver" skillId="89125" skillLevel="7" getLevel="90" levelUpSp="840000" />
 		<skill skillName="Sword Seizure" skillId="89179" skillLevel="4" getLevel="90" levelUpSp="840000">
 			<item id="105275,105276,105277,105278" count="1" /> <!-- Enhanced Spellbook -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">

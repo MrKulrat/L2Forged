@@ -113,6 +113,9 @@
 		<skill skillName="Kamael Symbol" skillId="89924" skillLevel="1" getLevel="76" levelUpSp="8000">
 			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="8000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		
 		<skill skillName="Disarm" skillId="485" skillLevel="2" getLevel="78" levelUpSp="12000" />
 		<skill skillName="Magic Break" skillId="501" skillLevel="2" getLevel="78" levelUpSp="12000" />
@@ -272,6 +275,9 @@
 		
 		<skill skillName="Heavy Armor Mastery" skillId="399" skillLevel="11" getLevel="91" levelUpSp="840000">
 			<item id="90045,98423" count="3" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Ancient Sword Mastery" skillId="472" skillLevel="11" getLevel="91" levelUpSp="840000">
 			<item id="90045,98423" count="3" /> <!-- Magic Tablet -->

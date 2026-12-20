@@ -11,7 +11,6 @@
 		<skill skillName="Shield" skillId="1040" skillLevel="3" getLevel="40" levelUpSp="90" />
 		<skill skillName="Empower" skillId="1059" skillLevel="3" getLevel="40" levelUpSp="90" />
 		<skill skillName="Might" skillId="1068" skillLevel="3" getLevel="40" levelUpSp="90" />
-		<skill skillName="Focus" skillId="1077" skillLevel="3" getLevel="40" levelUpSp="90" />
 		<skill skillName="Wind Shackles" skillId="1206" skillLevel="6" getLevel="40" levelUpSp="90" />
 		<skill skillName="Greater Heal" skillId="1217" skillLevel="1" getLevel="40" levelUpSp="90" />
 		<skill skillName="Greater Heal" skillId="1217" skillLevel="2" getLevel="40" levelUpSp="90" />
@@ -23,7 +22,6 @@
 		<skill skillName="Greater Group Heal" skillId="1219" skillLevel="2" getLevel="40" levelUpSp="90" />
 		<skill skillName="Greater Group Heal" skillId="1219" skillLevel="3" getLevel="40" levelUpSp="90" />
 		<skill skillName="Physical Hit" skillId="1240" skillLevel="1" getLevel="40" levelUpSp="90" />
-		<skill skillName="Death Whisper" skillId="1242" skillLevel="3" getLevel="40" levelUpSp="90" />
 		<skill skillName="Wild Magic" skillId="1303" skillLevel="2" getLevel="40" levelUpSp="90" />
 		<skill skillName="Shillien's Stigma" skillId="1539" skillLevel="1" getLevel="40" levelUpSp="90" />
 		<skill skillName="Spell Master" skillId="1831" skillLevel="1" getLevel="40" autoGet="true" />

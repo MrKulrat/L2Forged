@@ -1392,8 +1392,8 @@
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
-</skill>
-	<skill id="4040" toLevel="14" name="Power Shot">
+	</skill>
+	<skill id="4040" toLevel="13" name="Power Shot">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>

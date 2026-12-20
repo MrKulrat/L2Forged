@@ -14,8 +14,6 @@
 		<skill skillName="Acumen" skillId="45104" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Empower" skillId="45105" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Wind Walk" skillId="45107" skillLevel="1" getLevel="20" levelUpSp="1" />
-		<skill skillName="Focus" skillId="45109" skillLevel="1" getLevel="20" levelUpSp="1" />
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Haste" skillId="45111" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Clarity" skillId="45113" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="HP Recovery" skillId="45176" skillLevel="1" getLevel="20" levelUpSp="1" />
@@ -56,8 +54,6 @@
 		<skill skillName="Wild Magic" skillId="45106" skillLevel="1" getLevel="30" levelUpSp="10" />
 		<skill skillName="Wind Walk" skillId="45107" skillLevel="2" getLevel="30" levelUpSp="10" />
 		<skill skillName="Magic Barrier" skillId="45108" skillLevel="1" getLevel="30" levelUpSp="10" />
-		<skill skillName="Focus" skillId="45109" skillLevel="2" getLevel="30" levelUpSp="10" />
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="2" getLevel="30" levelUpSp="10" />
 		<skill skillName="Berserker Spirit" skillId="45112" skillLevel="1" getLevel="30" levelUpSp="10" />
 		<skill skillName="Clarity" skillId="45113" skillLevel="2" getLevel="30" levelUpSp="10" />
 		<skill skillName="Roar of Death" skillId="45328" skillLevel="1" getLevel="30" levelUpSp="10" />

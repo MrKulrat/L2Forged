@@ -117,6 +117,7 @@ public class EffectMasterHandler
 		EffectHandler.getInstance().registerHandler("CallSkillOnEnemyDeath", CallSkillOnEnemyDeath::new);
 		EffectHandler.getInstance().registerHandler("CallSkillOnExit", CallSkillOnExit::new);
 		EffectHandler.getInstance().registerHandler("CallTargetParty", CallTargetParty::new);
+		EffectHandler.getInstance().registerHandler("CasterStatTransfer", CasterStatTransfer::new);
 		EffectHandler.getInstance().registerHandler("ChameleonRest", ChameleonRest::new);
 		EffectHandler.getInstance().registerHandler("ChangeBody", ChangeBody::new);
 		EffectHandler.getInstance().registerHandler("ChangeFace", ChangeFace::new);

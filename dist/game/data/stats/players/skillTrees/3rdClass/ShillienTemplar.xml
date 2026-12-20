@@ -48,12 +48,6 @@
 		<skill skillName="Magic Barrier" skillId="45108" skillLevel="3" getLevel="76" levelUpSp="4900">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
-		<skill skillName="Focus" skillId="45109" skillLevel="4" getLevel="76" levelUpSp="4900">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="4" getLevel="76" levelUpSp="4900">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Haste" skillId="45111" skillLevel="3" getLevel="76" levelUpSp="4900">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
@@ -186,6 +180,9 @@
 		<skill skillName="Emergency Rescue" skillId="70" skillLevel="50" getLevel="80" levelUpSp="11400" />
 		<skill skillName="Power Break" skillId="115" skillLevel="20" getLevel="80" levelUpSp="11400">
 			<item id="57" count="500000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="4900">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Hex" skillId="122" skillLevel="20" getLevel="80" levelUpSp="11400">
 			<item id="57" count="500000" /> <!-- Adena -->
@@ -463,6 +460,9 @@
 		<skill skillName="Templar's Armor Mastery" skillId="88050" skillLevel="8" getLevel="90" levelUpSp="840000" />
 		<skill skillName="Life Magic Harmony - Attack" skillId="88069" skillLevel="10" getLevel="90" levelUpSp="840000">
 			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Mass Lightning Strike" skillId="10094" skillLevel="5" getLevel="91" levelUpSp="1500000" />

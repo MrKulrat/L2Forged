@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../xsd/skillTrees.xsd">
 	<skillTree type="classSkillTree" classId="118" parentClassId="57">
 		<skill skillName="Vortex" skillId="36" skillLevel="41" getLevel="76" levelUpSp="7900" />
@@ -7,75 +7,127 @@
 		<skill skillName="Master of Combat" skillId="430" skillLevel="1" getLevel="76" levelUpSp="7900" />
 		<skill skillName="Rush" skillId="994" skillLevel="3" getLevel="76" levelUpSp="7900" />
 		<skill skillName="Divine Inspiration" skillId="1405" skillLevel="3" getLevel="76" levelUpSp="7900">
-			<item id="8620,96093" count="1" />
+			<item id="96093,8620" count="1" />
 		</skill>
 		<skill skillName="Divine Inspiration" skillId="1405" skillLevel="4" getLevel="76" levelUpSp="7900">
-			<item id="8621,96094" count="1" />
+			<item id="96094,8621" count="1" />
 		</skill>
 		<skill skillName="Mount Kukuru" skillId="1836" skillLevel="1" getLevel="76" levelUpSp="7900" />
 		<skill skillName="Maphr's Haste" skillId="45116" skillLevel="3" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Maphr's Wind Walk" skillId="45117" skillLevel="3" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Maphr's Magic Barrier" skillId="45118" skillLevel="3" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Might" skillId="45119" skillLevel="4" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Shield" skillId="45120" skillLevel="4" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
-		<skill skillName="Maphr's Acumen" skillId="45130" skillLevel="4" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+		<skill skillName="Maphr’s Acumen" skillId="45130" skillLevel="4" getLevel="76" levelUpSp="7900">
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Empower" skillId="45131" skillLevel="4" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Maphr's Wild Magic" skillId="45132" skillLevel="3" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Maphr's Berserker Spirit" skillId="45133" skillLevel="3" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Clarity" skillId="45134" skillLevel="4" getLevel="76" levelUpSp="7900">
-			<item id="105271,105272,105273,105274" count="1" />
+			<item id="105274,105273,105272,105271" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Evolution Defense" skillId="45188" skillLevel="1" getLevel="76">
-			<item id="57" count="5000000" />
+			<item id="57" count="5000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Detection" skillId="45190" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="57" count="5000000" />
+			<item id="57" count="5000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Expanded Potential of Dyes" skillId="45269" skillLevel="1" getLevel="76">
-			<item id="96613,96614" count="1" />
+			<item id="96614,96613" count="1" />
 		</skill>
 		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105283,105284,105285,105286" count="1" />
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
 		</skill>
 		<skill skillName="Blessed by Sayha" skillId="45408" skillLevel="1" getLevel="76">
-			<item id="57" count="10000000" />
+			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Life Gain" skillId="47210" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105279,105280,105281,105282" count="1" />
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
 		</skill>
 		<skill skillName="Prime Master" skillId="47221" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="95861,95869" count="1" />
+			<item id="95869,95861" count="1" />
 		</skill>
-		<skill skillName="Blacksmith' Attack" skillId="47227" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<removeSkill id="994" onlyReplaceByLearn="true" />
-			<removeSkill id="260" onlyReplaceByLearn="true" />
-			<item id="105283,105284,105285,105286" count="1" />
+		<skill skillName="Prime Master: Master" skillId="47221" skillLevel="2" getLevel="76" levelUpSp="7900">
+			<item id="106833,106832" count="1" /> <!-- 4-Star Spellbook -->
 		</skill>
-		<skill skillName="Mechanical Masterpiece" skillId="47228" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<removeSkill id="45245" onlyReplaceByLearn="true" />
-			<removeSkill id="1613" onlyReplaceByLearn="true" />
-			<item id="105283,105284,105285,105286" count="1" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="994" onlyReplaceByLearn="true" /> <!-- Rush -->
+			<removeSkill id="260" onlyReplaceByLearn="true" /> <!-- Power Crash -->
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
+		</skill>
+		<skill skillName="Unleashed Iron Power" skillId="47228" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="1617" onlyReplaceByLearn="true" /> <!-- Tenacity -->
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
 		</skill>
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="8" getLevel="76" levelUpSp="7900" />
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="8" getLevel="76" levelUpSp="7900" />
+		<skill skillName="Mana Repletion" skillId="88725" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="141" onlyReplaceByLearn="true" /> <!-- Weapon Mastery -->
+			<removeSkill id="142" onlyReplaceByLearn="true" /> <!-- Armor Mastery -->
+			<item id="105278,105277,105276,105275" count="1" /> <!-- 1-Star Spellbook -->
+		</skill>
+		<skill skillName="Iron Armor" skillId="88726" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="211" onlyReplaceByLearn="true" /> <!-- Boost HP -->
+			<removeSkill id="828" onlyReplaceByLearn="true" /> <!-- Encase Armor -->
+			<item id="105278,105277,105276,105275" count="1" /> <!-- 1-Star Spellbook -->
+		</skill>
+		<skill skillName="Piercing Strike" skillId="88727" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="826" onlyReplaceByLearn="true" /> <!-- Spike -->
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
+		</skill>
+		<skill skillName="Maestro Craft Access" skillId="88729" skillLevel="2" getLevel="76" autoGet="true" />
+		<skill skillName="Prime Armor" skillId="88742" skillLevel="1" getLevel="76" autoGet="true" />
+		<skill skillName="Smithcraft" skillId="88743" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="440" onlyReplaceByLearn="true" /> <!-- Braveheart -->
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
+		</skill>
+		<skill skillName="Forged Hammer Might" skillId="88745" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="1615" onlyReplaceByLearn="true" /> <!-- Weapon Reinforcement -->
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
+		</skill>
+		<skill skillName="Earth Resonance" skillId="88747" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="34" onlyReplaceByLearn="true" /> <!-- Bandage -->
+			<removeSkill id="287" onlyReplaceByLearn="true" /> <!-- Lionheart -->
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
+		</skill>
+		<skill skillName="Flying Hammer" skillId="88751" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="36" onlyReplaceByLearn="true" /> <!-- Vortex -->
+			<removeSkill id="245" onlyReplaceByLearn="true" /> <!-- Wild Sweep -->
+			<removeSkill id="1613" onlyReplaceByLearn="true" /> <!-- Body Crush -->
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
+		</skill>
+		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<removeSkill id="286" onlyReplaceByLearn="true" /> <!-- Provoke -->
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
+		</skill>
+		<skill skillName="Hammer Smash" skillId="88760" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<item id="105278,105277,105276,105275" count="1" /> <!-- 1-Star Spellbook -->
+		</skill>
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="19" getLevel="76" levelUpSp="7900" />
+		<skill skillName="Maphr's Hammer" skillId="88770" skillLevel="1" getLevel="76" autoGet="true" />
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="7900">
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
+		</skill>
 		<skill skillName="Vortex" skillId="36" skillLevel="42" getLevel="77" levelUpSp="7900" />
 		<skill skillName="Power Crash" skillId="260" skillLevel="39" getLevel="77" levelUpSp="7900" />
 		<skill skillName="Weapon Reinforcement" skillId="1615" skillLevel="4" getLevel="77" levelUpSp="7900" />
@@ -86,31 +138,39 @@
 		<skill skillName="Braveheart" skillId="440" skillLevel="1" getLevel="78" levelUpSp="18400" />
 		<skill skillName="Body Crush" skillId="1613" skillLevel="10" getLevel="78" levelUpSp="18400" />
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="9" getLevel="78" levelUpSp="18400" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="20" getLevel="78" levelUpSp="18400" />
 		<skill skillName="Vortex" skillId="36" skillLevel="44" getLevel="79" levelUpSp="18400" />
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="9" getLevel="79" levelUpSp="18400" />
 		<skill skillName="Vortex" skillId="36" skillLevel="45" getLevel="80" levelUpSp="18400" />
 		<skill skillName="Power Crash" skillId="260" skillLevel="41" getLevel="80" levelUpSp="18400" />
 		<skill skillName="Provoke" skillId="286" skillLevel="9" getLevel="80" levelUpSp="18400" />
 		<skill skillName="Master of Combat" skillId="430" skillLevel="2" getLevel="80" levelUpSp="18400">
-			<item id="57" count="500000" />
+			<item id="57" count="500000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Tenacity" skillId="1617" skillLevel="4" getLevel="80" levelUpSp="18400" />
 		<skill skillName="HP Recovery" skillId="45176" skillLevel="4" getLevel="80" levelUpSp="18400">
-			<item id="103802,103804" count="1" />
+			<item id="103804,103802" count="1" />
 		</skill>
 		<skill skillName="MP Recovery" skillId="45177" skillLevel="4" getLevel="80" levelUpSp="18400">
-			<item id="103803,103805" count="1" />
+			<item id="103805,103803" count="1" />
 		</skill>
 		<skill skillName="Evolution Power" skillId="45189" skillLevel="1" getLevel="80">
-			<item id="57" count="10000000" />
+			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Blessed by Sayha" skillId="45408" skillLevel="2" getLevel="80">
-			<item id="57" count="40000000" />
+			<item id="57" count="40000000" /> <!-- Adena -->
 		</skill>
-		<skill skillName="Blacksmith' Attack" skillId="47227" skillLevel="2" getLevel="80" levelUpSp="18400" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="2" getLevel="80" levelUpSp="18400" />
 		<skill skillName="White Guardian Transformation" skillId="54102" skillLevel="1" getLevel="80">
-			<item id="92401,95502" count="1" />
+			<item id="95502,92401" count="1" />
 		</skill>
+		<skill skillName="Forged Hammer Might" skillId="88745" skillLevel="2" getLevel="80" levelUpSp="18400">
+			<item id="105278,105277,105276,105275" count="1" /> <!-- 1-Star Spellbook -->
+		</skill>
+		<skill skillName="Flying Hammer" skillId="88751" skillLevel="2" getLevel="80" levelUpSp="18400" />
+		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="2" getLevel="80" levelUpSp="18400" />
+		<skill skillName="Hammer Smash" skillId="88760" skillLevel="2" getLevel="80" levelUpSp="18400" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="21" getLevel="80" levelUpSp="18400" />
 		<skill skillName="Power Crash" skillId="260" skillLevel="42" getLevel="81" levelUpSp="160000" />
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="10" getLevel="81" levelUpSp="160000" />
 		<skill skillName="Power Crash" skillId="260" skillLevel="43" getLevel="82" levelUpSp="170000" />
@@ -118,56 +178,69 @@
 		<skill skillName="Body Crush" skillId="1613" skillLevel="11" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Weapon Reinforcement" skillId="1615" skillLevel="5" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="2" getLevel="82" levelUpSp="170000" />
-		<skill skillName="Blacksmith' Attack" skillId="47227" skillLevel="3" getLevel="82" levelUpSp="170000" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="3" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="10" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="6" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Dragon Slayer Appearance" skillId="54231" skillLevel="1" getLevel="82">
-			<item id="96300,96780" count="1" />
+			<item id="96780,96300" count="1" />
 		</skill>
+		<skill skillName="Piercing Strike" skillId="88727" skillLevel="2" getLevel="82" levelUpSp="170000" />
+		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="2" getLevel="82" levelUpSp="170000" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="22" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Power Crash" skillId="260" skillLevel="44" getLevel="83" levelUpSp="240000" />
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="11" getLevel="83" levelUpSp="240000" />
 		<skill skillName="Power Crash" skillId="260" skillLevel="45" getLevel="84" levelUpSp="240000" />
 		<skill skillName="Provoke" skillId="286" skillLevel="11" getLevel="84" levelUpSp="240000" />
 		<skill skillName="Body Crush" skillId="1613" skillLevel="12" getLevel="84" levelUpSp="240000" />
 		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="3" getLevel="84" levelUpSp="240000" />
-		<skill skillName="Blacksmith' Attack" skillId="47227" skillLevel="4" getLevel="84" levelUpSp="240000" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="4" getLevel="84" levelUpSp="240000" />
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="11" getLevel="84" levelUpSp="240000" />
 		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="7" getLevel="84" levelUpSp="240000" />
+		<skill skillName="Flying Hammer" skillId="88751" skillLevel="3" getLevel="84" levelUpSp="240000" />
+		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="3" getLevel="84" levelUpSp="240000" />
+		<skill skillName="Hammer Smash" skillId="88760" skillLevel="3" getLevel="84" levelUpSp="240000" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="23" getLevel="84" levelUpSp="240000" />
 		<skill skillName="Detection" skillId="45190" skillLevel="2" getLevel="85" levelUpSp="840000">
-			<item id="57" count="10000000" />
+			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Extended Life" skillId="45271" skillLevel="1" getLevel="85">
-			<item id="105279,105280,105281,105282" count="1" />
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
 		</skill>
 		<skill skillName="Extended Life" skillId="45271" skillLevel="2" getLevel="85">
-			<item id="105279,105280,105281,105282" count="1" />
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
 		</skill>
 		<skill skillName="Extended Life" skillId="45271" skillLevel="3" getLevel="85">
-			<item id="105279,105280,105281,105282" count="1" />
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
 		</skill>
 		<skill skillName="Extended Life" skillId="45271" skillLevel="4" getLevel="85">
-			<item id="105279,105280,105281,105282" count="1" />
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
+		</skill>
+		<skill skillName="Extended Life" skillId="45271" skillLevel="5" getLevel="85">
+			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
 		</skill>
 		<skill skillName="Blessed by Sayha" skillId="45408" skillLevel="3" getLevel="85">
-			<item id="57" count="100000000" />
+			<item id="57" count="100000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="12" getLevel="85" levelUpSp="840000" />
+		<skill skillName="Piercing Strike" skillId="88727" skillLevel="3" getLevel="85" levelUpSp="840000" />
 		<skill skillName="Glorious Warrior: Increased Weight Limit" skillId="45235" skillLevel="1" getLevel="86">
 			<item id="93064" count="1" />
 		</skill>
 		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="4" getLevel="86" levelUpSp="840000" />
-		<skill skillName="Blacksmith' Attack" skillId="47227" skillLevel="5" getLevel="86" levelUpSp="840000" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="5" getLevel="86" levelUpSp="840000" />
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="12" getLevel="86" levelUpSp="840000" />
 		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="8" getLevel="86" levelUpSp="840000" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="24" getLevel="86" levelUpSp="840000" />
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="13" getLevel="87" levelUpSp="840000" />
 		<skill skillName="Mount Glorious Steed" skillId="54200" skillLevel="1" getLevel="87">
 			<item id="93059" count="1" />
 		</skill>
+		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="3" getLevel="87" levelUpSp="840000" />
 		<skill skillName="Master of Combat" skillId="430" skillLevel="3" getLevel="88" levelUpSp="840000">
-			<item id="105283,105284,105285,105286" count="1" />
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
 		</skill>
 		<skill skillName="Detection" skillId="45190" skillLevel="3" getLevel="88" levelUpSp="840000">
-			<item id="57" count="30000000" />
+			<item id="57" count="30000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Glorious Warrior: Inventory Bonus" skillId="45234" skillLevel="1" getLevel="88">
 			<item id="93063" count="1" />
@@ -176,11 +249,15 @@
 		<skill skillName="Glorious Warrior: Special Teleport" skillId="45472" skillLevel="1" getLevel="88">
 			<item id="98838" count="1" />
 		</skill>
-		<skill skillName="Blacksmith' Attack" skillId="47227" skillLevel="6" getLevel="88" levelUpSp="840000">
-			<item id="57" count="10000000" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="6" getLevel="88" levelUpSp="840000">
+			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="13" getLevel="88" levelUpSp="840000" />
 		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="9" getLevel="88" levelUpSp="840000" />
+		<skill skillName="Flying Hammer" skillId="88751" skillLevel="4" getLevel="88" levelUpSp="840000" />
+		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="4" getLevel="88" levelUpSp="840000" />
+		<skill skillName="Hammer Smash" skillId="88760" skillLevel="4" getLevel="88" levelUpSp="840000" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="25" getLevel="88" levelUpSp="840000" />
 		<skill skillName="Glorious Warrior: My Teleport Extension" skillId="45473" skillLevel="1" getLevel="89">
 			<item id="98839" count="1" />
 		</skill>
@@ -194,32 +271,67 @@
 			<item id="94046" count="1" />
 		</skill>
 		<skill skillName="Blessed by Sayha" skillId="45408" skillLevel="4" getLevel="90">
-			<item id="57" count="200000000" />
+			<item id="57" count="200000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Glorious Warrior's Title: Sky-blue" skillId="45474" skillLevel="1" getLevel="90" autoGet="true" />
-		<skill skillName="Blacksmith' Attack" skillId="47227" skillLevel="7" getLevel="90" levelUpSp="840000">
-			<item id="57" count="10000000" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="7" getLevel="90" levelUpSp="840000">
+			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="15" getLevel="90" levelUpSp="840000" />
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="15" getLevel="90" levelUpSp="840000" />
 		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="10" getLevel="90" levelUpSp="840000" />
+		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="4" getLevel="90" levelUpSp="840000" />
+		<skill skillName="Flying Hammer" skillId="88751" skillLevel="5" getLevel="90" levelUpSp="840000" />
+		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="5" getLevel="90" levelUpSp="840000" />
+		<skill skillName="Hammer Smash" skillId="88760" skillLevel="5" getLevel="90" levelUpSp="840000" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="26" getLevel="90" levelUpSp="840000" />
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
+		</skill>
 		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="7" getLevel="91" levelUpSp="1500000">
-			<item id="57" count="10000000" />
+			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" />
 		</skill>
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="8" getLevel="91" levelUpSp="1500000">
+			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="16" getLevel="91" levelUpSp="840000" />
+		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="16" getLevel="91" levelUpSp="840000" />
+		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="11" getLevel="91" levelUpSp="840000" />
 		<skill skillName="Glorious Warrior: XP Recovery" skillId="47240" skillLevel="1" getLevel="91">
 			<item id="98841" count="1" />
 		</skill>
+		<skill skillName="Flying Hammer" skillId="88751" skillLevel="6" getLevel="91" levelUpSp="1500000" />
+		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="6" getLevel="91" levelUpSp="1500000" />
+		<skill skillName="Hammer Smash" skillId="88760" skillLevel="6" getLevel="91" levelUpSp="1500000" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="27" getLevel="91" levelUpSp="1500000">
+			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
 		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="8" getLevel="92" levelUpSp="1700000">
-			<item id="57" count="15000000" />
+			<item id="57" count="15000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="3" getLevel="92">
 			<item id="95891" count="1" />
 		</skill>
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="9" getLevel="92" levelUpSp="1700000">
+			<item id="57" count="15000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="17" getLevel="92" levelUpSp="840000" />
+		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="17" getLevel="92" levelUpSp="840000" />
+		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="12" getLevel="92" levelUpSp="840000" />
+		<skill skillName="Maestro's Rare Recipes" skillId="88728" skillLevel="1" getLevel="92" levelUpSp="1700000">
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
+		</skill>
+		<skill skillName="Flying Hammer" skillId="88751" skillLevel="7" getLevel="92" levelUpSp="1700000" />
+		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="7" getLevel="92" levelUpSp="1700000" />
+		<skill skillName="Hammer Smash" skillId="88760" skillLevel="7" getLevel="92" levelUpSp="1700000" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="28" getLevel="92" levelUpSp="1700000">
+			<item id="57" count="15000000" /> <!-- Adena -->
+		</skill>
 		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="9" getLevel="93" levelUpSp="2000000">
-			<item id="57" count="20000000" />
+			<item id="57" count="20000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="4" getLevel="93">
 			<item id="98834" count="1" />
@@ -227,113 +339,71 @@
 		<skill skillName="Glorious Warrior: Quick Escape" skillId="45429" skillLevel="1" getLevel="93">
 			<item id="98837" count="1" />
 		</skill>
-		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="10" getLevel="94" levelUpSp="2400000">
-			<item id="57" count="50000000" />
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="10" getLevel="93" levelUpSp="2000000">
+			<item id="57" count="20000000" /> <!-- Adena -->
 		</skill>
-		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="5" getLevel="94">
-			<item id="98835" count="1" />
+		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="18" getLevel="93" levelUpSp="840000">
+			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
 		</skill>
-		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="11" getLevel="95" levelUpSp="2900000">
-			<item id="57" count="100000000" />
+		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="18" getLevel="93" levelUpSp="840000">
+			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
 		</skill>
-		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="6" getLevel="95">
-			<item id="98836" count="1" />
-		</skill>
-		<skill skillName="Mana Repletion" skillId="88725" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105278,105277,105276,105275" count="1" />
-		</skill>
-		<skill skillName="Iron Armor" skillId="88726" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105278,105277,105276,105275" count="1" />
-		</skill>
-		<skill skillName="Piercing Strike" skillId="88727" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105282,105281,105280,105279" count="1" />
-		</skill>
-		<skill skillName="Maestro Craft Access" skillId="88729" skillLevel="2" getLevel="76" levelUpSp="0" />
-		<skill skillName="Prime Armor" skillId="88742" skillLevel="1" getLevel="76" levelUpSp="0" />
-		<skill skillName="Smithcraft" skillId="88743" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105282,105281,105280,105279" count="1" />
-		</skill>
-		<skill skillName="Forged Hammer Might" skillId="88745" skillLevel="1" getLevel="76" levelUpSp="0">
-			<item id="98423,90045" count="31" />
-		</skill>
-		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105286,105285,105284,105283" count="1" />
-		</skill>
-		<skill skillName="Earth Resonance" skillId="88747" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105286,105285,105284,105283" count="1" />
-		</skill>
-		<skill skillName="Flying Hammer" skillId="88751" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105282,105281,105280,105279" count="1" />
-		</skill>
-		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105282,105281,105280,105279" count="1" />
-		</skill>
-		<skill skillName="Hammer Smash" skillId="88760" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105278,105277,105276,105275" count="1" />
-		</skill>
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="19" getLevel="76" levelUpSp="0" />
-		<skill skillName="Maphr's Hammer" skillId="88770" skillLevel="1" getLevel="76" levelUpSp="0" />
-		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="7900">
-			<item id="105286,105285,105284,105283" count="1" />
-		</skill>
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="20" getLevel="78" levelUpSp="0" />
-		<skill skillName="Forged Hammer Might" skillId="88745" skillLevel="2" getLevel="80" levelUpSp="0">
-			<item id="105278,105277,105276,105275" count="1" />
-		</skill>
-		<skill skillName="Flying Hammer" skillId="88751" skillLevel="2" getLevel="80" levelUpSp="18400" />
-		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="2" getLevel="80" levelUpSp="18400" />
-		<skill skillName="Hammer Smash" skillId="88760" skillLevel="2" getLevel="80" levelUpSp="18400" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="21" getLevel="80" levelUpSp="0" />
-		<skill skillName="Piercing Strike" skillId="88727" skillLevel="2" getLevel="82" levelUpSp="170000" />
-		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="2" getLevel="82" levelUpSp="170000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="22" getLevel="82" levelUpSp="0" />
-		<skill skillName="Flying Hammer" skillId="88751" skillLevel="3" getLevel="84" levelUpSp="240000" />
-		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="3" getLevel="84" levelUpSp="240000" />
-		<skill skillName="Hammer Smash" skillId="88760" skillLevel="3" getLevel="84" levelUpSp="240000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="23" getLevel="84" levelUpSp="0" />
-		<skill skillName="Piercing Strike" skillId="88727" skillLevel="3" getLevel="85" levelUpSp="840000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="24" getLevel="86" levelUpSp="0" />
-		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="3" getLevel="87" levelUpSp="840000" />
-		<skill skillName="Flying Hammer" skillId="88751" skillLevel="4" getLevel="88" levelUpSp="840000" />
-		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="4" getLevel="88" levelUpSp="840000" />
-		<skill skillName="Hammer Smash" skillId="88760" skillLevel="4" getLevel="88" levelUpSp="840000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="25" getLevel="88" levelUpSp="0" />
-		<skill skillName="Reinforced Steel" skillId="88746" skillLevel="4" getLevel="90" levelUpSp="840000" />
-		<skill skillName="Flying Hammer" skillId="88751" skillLevel="5" getLevel="90" levelUpSp="840000" />
-		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="5" getLevel="90" levelUpSp="840000" />
-		<skill skillName="Hammer Smash" skillId="88760" skillLevel="5" getLevel="90" levelUpSp="840000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="26" getLevel="90" levelUpSp="0" />
-		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
-			<item id="105286,105285,105284,105283" count="1" />
-		</skill>
-		<skill skillName="Flying Hammer" skillId="88751" skillLevel="6" getLevel="91" levelUpSp="1500000" />
-		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="6" getLevel="91" levelUpSp="1500000" />
-		<skill skillName="Hammer Smash" skillId="88760" skillLevel="6" getLevel="91" levelUpSp="1500000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="27" getLevel="91" levelUpSp="0" />
-		<skill skillName="Maestro's Rare Recipes" skillId="88728" skillLevel="1" getLevel="92" levelUpSp="1700000">
-			<item id="105286,105285,105284,105283" count="1" />
-		</skill>
-		<skill skillName="Flying Hammer" skillId="88751" skillLevel="7" getLevel="92" levelUpSp="1700000" />
-		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="7" getLevel="92" levelUpSp="1700000" />
-		<skill skillName="Hammer Smash" skillId="88760" skillLevel="7" getLevel="92" levelUpSp="1700000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="28" getLevel="92" levelUpSp="0" />
+		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="13" getLevel="93" levelUpSp="840000" />
 		<skill skillName="Maestro's Rare Recipes" skillId="88728" skillLevel="2" getLevel="93" levelUpSp="2000000">
-			<item id="105286,105285,105284,105283" count="1" />
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
 		</skill>
 		<skill skillName="Flying Hammer" skillId="88751" skillLevel="8" getLevel="93" levelUpSp="2000000" />
 		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="8" getLevel="93" levelUpSp="2000000" />
 		<skill skillName="Hammer Smash" skillId="88760" skillLevel="8" getLevel="93" levelUpSp="2000000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="29" getLevel="93" levelUpSp="0" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="29" getLevel="93" levelUpSp="2000000">
+			<item id="57" count="20000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="10" getLevel="94" levelUpSp="2400000">
+			<item id="57" count="50000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="5" getLevel="94">
+			<item id="98835" count="1" />
+		</skill>
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="11" getLevel="94" levelUpSp="2400000">
+			<item id="57" count="25000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="19" getLevel="94" levelUpSp="840000">
+			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="19" getLevel="94" levelUpSp="840000">
+			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="14" getLevel="94" levelUpSp="840000" />
 		<skill skillName="Maestro's Rare Recipes" skillId="88728" skillLevel="3" getLevel="94" levelUpSp="2400000">
-			<item id="105286,105285,105284,105283" count="1" />
+			<item id="105286,105285,105284,105283" count="1" /> <!-- 3-Star Spellbook -->
 		</skill>
 		<skill skillName="Flying Hammer" skillId="88751" skillLevel="9" getLevel="94" levelUpSp="2400000" />
 		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="9" getLevel="94" levelUpSp="2400000" />
 		<skill skillName="Hammer Smash" skillId="88760" skillLevel="9" getLevel="94" levelUpSp="2400000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="30" getLevel="94" levelUpSp="0" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="30" getLevel="94" levelUpSp="2400000">
+			<item id="57" count="50000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Hammer Rumble" skillId="45282" skillLevel="11" getLevel="95" levelUpSp="2900000">
+			<item id="57" count="100000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="6" getLevel="95">
+			<item id="98836" count="1" />
+		</skill>
+		<skill skillName="Blacksmith's Attack" skillId="47227" skillLevel="12" getLevel="95" levelUpSp="2900000">
+			<item id="57" count="30000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="20" getLevel="95" levelUpSp="840000">
+			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="20" getLevel="95" levelUpSp="840000">
+			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Dwarven Recovery Mastery" skillId="47237" skillLevel="15" getLevel="95" levelUpSp="840000" />
 		<skill skillName="Flying Hammer" skillId="88751" skillLevel="10" getLevel="95" levelUpSp="2900000" />
 		<skill skillName="Iron Hammer Throw" skillId="88754" skillLevel="10" getLevel="95" levelUpSp="2900000" />
 		<skill skillName="Hammer Smash" skillId="88760" skillLevel="10" getLevel="95" levelUpSp="2900000" />
-		<skill skillName="Heavy Strike" skillId="88763" skillLevel="31" getLevel="95" levelUpSp="0" />
+		<skill skillName="Heavy Strike" skillId="88763" skillLevel="31" getLevel="95" levelUpSp="2900000">
+			<item id="57" count="100000000" /> <!-- Adena -->
+		</skill>
 	</skillTree>
 </list>

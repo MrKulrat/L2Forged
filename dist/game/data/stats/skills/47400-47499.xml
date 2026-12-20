@@ -6339,7 +6339,7 @@
 		<mpConsume>70</mpConsume>
 		<reuseDelay>60000</reuseDelay>
 		<selfEffects>
-<effect name="DuelistFury" />
+			<effect name="DuelistFury" />
 		</selfEffects>
 		<effects>
 			<effect name="CallSkill">
@@ -6352,12 +6352,18 @@
 		<icon>icon.hell</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<affectLimit>10-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>200</castRange>
 		<effectPoint>-8100</effectPoint>
+		<isMagic>0</isMagic>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>5000</power>
+				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -6368,16 +6374,23 @@
 		<affectScope>SINGLE</affectScope>
 	</skill>
 	<skill id="47446" toLevel="1" name="Panther's Storm">
+		<!-- Attacks nearby enemies twice. Power 7000. -->
 		<icon>icon.hell</icon>
 		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>POINT_BLANK</affectScope>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-0</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>100</castRange>
 		<effectPoint>-8100</effectPoint>
+		<isMagic>0</isMagic>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>7000</power>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
 			</effect>
 		</effects>
 	</skill>
@@ -6386,28 +6399,121 @@
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
 		<effectPoint>-760</effectPoint>
+		<isMagic>0</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<conditions>
+			<condition name="OpCheckAbnormal">
+				<type>HELLFIRE_DEBUFF</type>
+				<level>1</level>
+				<hasAbnormal>true</hasAbnormal>
+			</condition>
+		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>5000</power>
+				<criticalChance>15</criticalChance>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>47498</skillId> <!-- Panther's Stun -->
+				<skillLevel>1</skillLevel>
+				<chance>50</chance>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="47452" toLevel="1" name="Hell Panther's Aura">
 		<icon>icon.hell</icon>
 		<operateType>A2</operateType>
-		<isMagic>5</isMagic>
 		<targetType>SELF</targetType>
+		<abnormalTime>20</abnormalTime>
 		<affectScope>SINGLE</affectScope>
-		<abnormalTime>10</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<isMagic>5</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+	</skill>
+	<skill id="47459" toLevel="1" name="Response to Call">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="47460" toLevel="1" name="Hell Panther">
+		<!-- Summons Hell Panther. -->
 		<icon>icon.hell</icon>
 		<operateType>A2</operateType>
-		<isMagic>5</isMagic>
 		<targetType>SELF</targetType>
+		<abnormalTime>20</abnormalTime>
 		<affectScope>SINGLE</affectScope>
-		<abnormalTime>10</abnormalTime>
+		<basicProperty>NONE</basicProperty>
+		<isMagic>5</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="ServitorShare">
+				<PHYSICAL_ATTACK>100</PHYSICAL_ATTACK>
+				<MAGIC_ATTACK>100</MAGIC_ATTACK>
+				<PHYSICAL_DEFENCE>100</PHYSICAL_DEFENCE>
+				<MAGICAL_DEFENCE>100</MAGICAL_DEFENCE>
+				<MAX_HP>100</MAX_HP>
+				<MAX_MP>100</MAX_MP>
+				<PHYSICAL_ATTACK_SPEED>100</PHYSICAL_ATTACK_SPEED>
+				<MAGIC_ATTACK_SPEED>100</MAGIC_ATTACK_SPEED>
+				<ACCURACY_COMBAT>100</ACCURACY_COMBAT>
+				<CRITICAL_RATE>100</CRITICAL_RATE>
+				<CRITICAL_RATE_SKILL>100</CRITICAL_RATE_SKILL>
+				<CRITICAL_DAMAGE>100</CRITICAL_DAMAGE>
+				<PHYSICAL_SKILL_CRITICAL_DAMAGE>100</PHYSICAL_SKILL_CRITICAL_DAMAGE>
+				<PHYSICAL_SKILL_POWER>100</PHYSICAL_SKILL_POWER>
+			</effect>
+			<effect name="AssistOwnerAttack">
+				<summonId>17100</summonId> <!-- Hell Panther -->
+			</effect>
+			<effect name="AssistOwnerCast">
+				<summonId>17100</summonId> <!-- Hell Panther -->
+				<castSkillId>47279</castSkillId> <!-- Knight's Assault -->
+				<skillId>47467</skillId> <!-- Panther's Attack -->
+				<skillLevel>1</skillLevel>
+				<onFinishCast>false</onFinishCast>
+			</effect>
+			<effect name="AssistOwnerCast">
+				<summonId>17100</summonId> <!-- Hell Panther -->
+				<castSkillId>88785</castSkillId> <!-- Knight's Assault: Enhancement -->
+				<skillId>47467</skillId> <!-- Panther's Attack -->
+				<skillLevel>1</skillLevel>
+				<onFinishCast>false</onFinishCast>
+			</effect>
+			<effect name="AssistOwnerCast">
+				<summonId>17100</summonId> <!-- Hell Panther -->
+				<castSkillId>47282</castSkillId> <!-- Shield Stun -->
+				<skillId>47467</skillId> <!-- Panther's Attack -->
+				<skillLevel>1</skillLevel>
+				<onFinishCast>false</onFinishCast>
+			</effect>
+			<effect name="AssistOwnerCast">
+				<summonId>17100</summonId> <!-- Hell Panther -->
+				<castSkillId>717</castSkillId> <!-- Dark Blade Hail -->
+				<skillId>47467</skillId> <!-- Panther's Attack -->
+				<skillLevel>1</skillLevel>
+				<onFinishCast>false</onFinishCast>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<skillId>47449</skillId> <!-- Panther's Shadow -->
+				<skillLevel>1</skillLevel>
+				<chance>100</chance>
+				<isCritical>false</isCritical>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>true</allowSkillAttack>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<skillId>47449</skillId> <!-- Panther's Shadow -->
+				<skillLevel>1</skillLevel>
+				<chance>100</chance>
+				<isCritical>true</isCritical>
+				<targetType>ENEMY</targetType>
+				<allowSkillAttack>true</allowSkillAttack>
+			</effect>
+			<effect name="UnsummonGuardiansOnExit" />
+		</effects>
 	</skill>
 	<skill id="47467" toLevel="1" name="Panther's Attack">
 		<icon>icon.hell</icon>
@@ -6416,8 +6522,21 @@
 		<affectScope>SINGLE</affectScope>
 		<castRange>700</castRange>
 		<effectPoint>-760</effectPoint>
+		<effectRange>900</effectRange>
+		<isMagic>0</isMagic>
+		<effects>
+			<effect name="TriggerSkillByDualRange">
+				<closeSkill>47446</closeSkill> <!-- Panther's Storm -->
+				<closeSkillLevel>1</closeSkillLevel>
+				<rangeSkill>47393</rangeSkill> <!-- Panther's Charge -->
+				<rangeSkillLevel>1</rangeSkillLevel>
+				<distance>150</distance>
+				<adjustLevel>false</adjustLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="47468" toLevel="1" name="Dark Panther - Recall">
+		<!-- Goes back. -->
 		<icon>icon.hell</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -6425,13 +6544,17 @@
 		<castRange>700</castRange>
 	</skill>
 	<skill id="47469" toLevel="1" name="Shock Resistance Reduction">
+		<!-- Shock Resistance -30% -->
 		<icon>icon.hell</icon>
 		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalTime>20</abnormalTime>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<isDebuff>true</isDebuff>
 		<isMagic>5</isMagic>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<abnormalTime>10</abnormalTime>
+		<isTriggeredSkill>true</isTriggeredSkill>
 		<effects>
 			<effect name="DefenceTrait">
 				<SHOCK>-30</SHOCK>
@@ -6439,35 +6562,52 @@
 		</effects>
 	</skill>
 	<skill id="47498" toLevel="1" name="Panther's Stun">
+		<!-- You are stunned and immobilized. -->
 		<icon>icon.skill0092</icon>
 		<operateType>A2</operateType>
-		<isDebuff>true</isDebuff>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<castRange>200</castRange>
-		<effectPoint>-1150</effectPoint>
+		<targetType>ENEMY_ONLY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3</abnormalTime>
 		<abnormalType>STUN</abnormalType>
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
-		<abnormalTime>3</abnormalTime>
+		<activateRate>70</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<castRange>200</castRange>
+		<effectPoint>-1150</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<lvlBonusRate>3</lvlBonusRate>
+		<magicLevel>76</magicLevel>
+		<trait>SHOCK</trait>
 		<effects>
-			<effect name="BlockActions" />
-		</effects>
-	</skill>
-	<skill id="47499" toLevel="1" name="Panther's Storm">
-		<icon>icon.hell</icon>
-		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>POINT_BLANK</affectScope>
-		<affectObject>NOT_FRIEND</affectObject>
-		<effectPoint>-8100</effectPoint>
-		<effects>
-			<effect name="PhysicalDamage">
-				<power>7000</power>
+			<effect name="PhysicalDefence">
+				<amount>-10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="BlockActions">
+				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47459" toLevel="1" name="Response to Call">
-		<icon>icon.skill0000</icon>
-		<operateType>P</operateType>
+	<skill id="47499" toLevel="1" name="Panther's Storm">
+		<!-- Attacks nearby enemies twice. Power 7000. -->
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectLimit>10-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>POINT_BLANK</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint>-8100</effectPoint>
+		<isMagic>0</isMagic>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>7000</power>
+				<criticalChance>15</criticalChance>
+				<repeatCount>2</repeatCount>
+			</effect>
+		</effects>
 	</skill>
 </list>

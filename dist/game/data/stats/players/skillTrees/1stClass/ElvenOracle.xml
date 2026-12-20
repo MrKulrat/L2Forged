@@ -31,8 +31,6 @@
 		<skill skillName="Clarity" skillId="1397" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Acumen" skillId="45104" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Empower" skillId="45105" skillLevel="1" getLevel="20" levelUpSp="1" />
-		<skill skillName="Focus" skillId="45109" skillLevel="1" getLevel="20" levelUpSp="1" />
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Haste" skillId="45111" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="HP Recovery" skillId="45176" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="MP Recovery" skillId="45177" skillLevel="1" getLevel="20" levelUpSp="1" />
@@ -114,8 +112,6 @@
 		<skill skillName="Acumen" skillId="45104" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Empower" skillId="45105" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Magic Barrier" skillId="45108" skillLevel="1" getLevel="30" levelUpSp="6" />
-		<skill skillName="Focus" skillId="45109" skillLevel="2" getLevel="30" levelUpSp="6" />
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Berserker Spirit" skillId="45112" skillLevel="1" getLevel="30" levelUpSp="6" />
 		<skill skillName="Mana Effect Boost" skillId="47269" skillLevel="1" getLevel="30" levelUpSp="6" />
 		

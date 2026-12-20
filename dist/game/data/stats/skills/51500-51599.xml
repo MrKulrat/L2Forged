@@ -244,7 +244,12 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="51510" toLevel="6" name="Fafurion's Protection">
+	<skill id="51508" toLevel="1" name="Tempest Doll Presentation">
+		<icon>icon.harpy_queen_doll_00</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+	</skill>
+	<skill id="51510" toLevel="6" name="Fafurion's Protection">
 		<icon>icon.default</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>

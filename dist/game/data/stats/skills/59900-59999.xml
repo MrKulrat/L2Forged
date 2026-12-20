@@ -1,16 +1,76 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="59900" toLevel="1" name="Appearance Stone: Dark Star">
-		<operateType>A1</operateType>
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="59901" toLevel="1" name="Transformation Scroll: Dark Star">
-		<icon>icon.armor_t2000_b_i00</icon>
-		<operateType>A1</operateType>
+		<!-- P. Atk. +100. M. Atk. +100. Atk. Spd. +10. Casting Spd. +10. P. Critical Rate +5. Skill Critical Rate +5%. Acquired XP/ SP +20%. Sayha's Grace Consumption -3%. XP recovery fee -20%. Duration: 20 min. Cooldown: 10 sec. The effect remains after death. -->
+		<icon>BranchIcon.icon.g_ev_darkstar_clothes</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>RANDOM_TRANSFORMATION_SCROLL</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>true</canBeDispelled>
 		<effectPoint>1</effectPoint>
 		<isMagic>4</isMagic>
 		<reuseDelay>10000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="CriticalRate">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="VitalityPointsRate">
+				<amount>-3</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="59902" toLevel="11" name="4th Stone of Seven Shadows' Power">
+		<!-- Level 1: P. Atk. +1%. M. Atk. +1% -->
+		<!-- Level 2: P. Atk. +2%. M. Atk. +2% -->
+		<!-- Level 3: P. Atk. +3%. M. Atk. +3% -->
+		<!-- Level 4: P. Atk. +4%. M. Atk. +4% -->
+		<!-- Level 5: P. Atk. +5%. M. Atk. +5% -->
+		<!-- Level 6: P. Atk. +6%. M. Atk. +6%. Hold Atk. Rate +2%. Sleep Atk. Rate +2%. Paralysis Atk. Rate +2% -->
+		<!-- Level 7: P. Atk. +7%. M. Atk. +7%. Hold Atk. Rate +5%. Sleep Atk. Rate +5%. Paralysis Atk. Rate +5% -->
+		<!-- Level 8: P. Atk. +9%. M. Atk. +9%. Hold Atk. Rate +8%. Sleep Atk. Rate +8%. Paralysis Atk. Rate +8% -->
+		<!-- Level 9: P. Atk. +11%. M. Atk. +11%. Hold Atk. Rate +14%. Sleep Atk. Rate +14%. Paralysis Atk. Rate +14% -->
+		<!-- Level 10: P. Atk. +13%. M. Atk. +13%. Hold Atk. Rate +22%. Sleep Atk. Rate +22%. Paralysis Atk. Rate +22% -->
+		<!-- Level 11: P. Atk. +15%. M. Atk. +15%. Hold Atk. Rate +30%. Sleep Atk. Rate +30%. Paralysis Atk. Rate +30% -->
 		<icon>BranchIcon.icon.g_bm_delta_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -46,13 +106,8 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<HOLD>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -61,13 +116,8 @@
 					<value level="11">30</value>
 				</HOLD>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<SLEEP>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -76,13 +126,8 @@
 					<value level="11">30</value>
 				</SLEEP>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<PARALYZE>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -94,6 +139,17 @@
 		</effects>
 	</skill>
 	<skill id="59903" toLevel="11" name="6th Stone of Seven Shadows' Power">
+		<!-- Level 1: P. Atk. +1%. M. Atk. +1% -->
+		<!-- Level 2: P. Atk. +2%. M. Atk. +2% -->
+		<!-- Level 3: P. Atk. +3%. M. Atk. +3% -->
+		<!-- Level 4: P. Atk. +4%. M. Atk. +4% -->
+		<!-- Level 5: P. Atk. +5%. M. Atk. +5% -->
+		<!-- Level 6: P. Atk. +6%. M. Atk. +6%. Hold Atk. Rate +2%. Sleep Atk. Rate +2%. Paralysis Atk. Rate +2% -->
+		<!-- Level 7: P. Atk. +7%. M. Atk. +7%. Hold Atk. Rate +5%. Sleep Atk. Rate +5%. Paralysis Atk. Rate +5% -->
+		<!-- Level 8: P. Atk. +9%. M. Atk. +9%. Hold Atk. Rate +8%. Sleep Atk. Rate +8%. Paralysis Atk. Rate +8% -->
+		<!-- Level 9: P. Atk. +11%. M. Atk. +11%. Hold Atk. Rate +14%. Sleep Atk. Rate +14%. Paralysis Atk. Rate +14% -->
+		<!-- Level 10: P. Atk. +13%. M. Atk. +13%. Hold Atk. Rate +22%. Sleep Atk. Rate +22%. Paralysis Atk. Rate +22% -->
+		<!-- Level 11: P. Atk. +15%. M. Atk. +15%. Hold Atk. Rate +30%. Sleep Atk. Rate +30%. Paralysis Atk. Rate +30% -->
 		<icon>BranchIcon.icon.g_bm_zeta_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -129,13 +185,8 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<HOLD>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -144,13 +195,8 @@
 					<value level="11">30</value>
 				</HOLD>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<SLEEP>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -159,13 +205,8 @@
 					<value level="11">30</value>
 				</SLEEP>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<PARALYZE>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -177,6 +218,17 @@
 		</effects>
 	</skill>
 	<skill id="59904" toLevel="11" name="Ruler of Darkness">
+		<!-- Level 1: All Critical Rate +1% -->
+		<!-- Level 2: All Critical Rate +2% -->
+		<!-- Level 3: All Critical Rate +3% -->
+		<!-- Level 4: All Critical Rate +4% -->
+		<!-- Level 5: All Critical Rate +5% -->
+		<!-- Level 6: All Critical Rate +7%. Skill cooldown -1% -->
+		<!-- Level 7: All Critical Rate +9%. Skill cooldown -2% -->
+		<!-- Level 8: All Critical Rate +12%. Skill cooldown -3% -->
+		<!-- Level 9: All Critical Rate +15%. Skill cooldown -5% -->
+		<!-- Level 10: All Critical Rate +18%. Skill cooldown -7% -->
+		<!-- Level 11: All Critical Rate +22%. Skill cooldown -10% -->
 		<icon>BranchIcon.icon.g_bm_shadow_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -267,6 +319,17 @@
 		</effects>
 	</skill>
 	<skill id="59905" toLevel="11" name="1st Stone of Seven Shadows' Power">
+		<!-- Level 1: All Critical Rate +1% -->
+		<!-- Level 2: All Critical Rate +2% -->
+		<!-- Level 3: All Critical Rate +3% -->
+		<!-- Level 4: All Critical Rate +4% -->
+		<!-- Level 5: All Critical Rate +5% -->
+		<!-- Level 6: All Critical Rate +7%. Skill cooldown -1% -->
+		<!-- Level 7: All Critical Rate +9%. Skill cooldown -2% -->
+		<!-- Level 8: All Critical Rate +12%. Skill cooldown -3% -->
+		<!-- Level 9: All Critical Rate +15%. Skill cooldown -5% -->
+		<!-- Level 10: All Critical Rate +18%. Skill cooldown -7% -->
+		<!-- Level 11: All Critical Rate +22%. Skill cooldown -10% -->
 		<icon>BranchIcon.icon.g_bm_alpha_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -357,6 +420,17 @@
 		</effects>
 	</skill>
 	<skill id="59906" toLevel="11" name="3rd Stone of Seven Shadows' Power">
+		<!-- Level 1: Atk. Spd. +2. Casting Spd. +2 -->
+		<!-- Level 2: Atk. Spd. +4. Casting Spd. +4 -->
+		<!-- Level 3: Atk. Spd. +7. Casting Spd. +7 -->
+		<!-- Level 4: Atk. Spd. +10. Casting Spd. +10 -->
+		<!-- Level 5: Atk. Spd. +15. Casting Spd. +15 -->
+		<!-- Level 6: Atk. Spd. +20. Casting Spd. +20. MP Consumption -1% -->
+		<!-- Level 7: Atk. Spd. +30. Casting Spd. +30. MP Consumption -2% -->
+		<!-- Level 8: Atk. Spd. +50. Casting Spd. +50. MP Consumption -4% -->
+		<!-- Level 9: Atk. Spd. +80. Casting Spd. +80. MP Consumption -6% -->
+		<!-- Level 10: Atk. Spd. +110. Casting Spd. +110. MP Consumption -8% -->
+		<!-- Level 11: Atk. Spd. +150. Casting Spd. +150. MP Consumption -12% -->
 		<icon>BranchIcon.icon.g_bm_gamma_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -431,6 +505,17 @@
 		</effects>
 	</skill>
 	<skill id="59907" toLevel="11" name="7th Stone of Seven Shadows' Power">
+		<!-- Level 1: Atk. Spd. +2. Casting Spd. +2 -->
+		<!-- Level 2: Atk. Spd. +4. Casting Spd. +4 -->
+		<!-- Level 3: Atk. Spd. +7. Casting Spd. +7 -->
+		<!-- Level 4: Atk. Spd. +10. Casting Spd. +10 -->
+		<!-- Level 5: Atk. Spd. +15. Casting Spd. +15 -->
+		<!-- Level 6: Atk. Spd. +20. Casting Spd. +20. MP Consumption -1% -->
+		<!-- Level 7: Atk. Spd. +30. Casting Spd. +30. MP Consumption -2% -->
+		<!-- Level 8: Atk. Spd. +50. Casting Spd. +50. MP Consumption -4% -->
+		<!-- Level 9: Atk. Spd. +80. Casting Spd. +80. MP Consumption -6% -->
+		<!-- Level 10: Atk. Spd. +110. Casting Spd. +110. MP Consumption -8% -->
+		<!-- Level 11: Atk. Spd. +150. Casting Spd. +150. MP Consumption -12% -->
 		<icon>BranchIcon.icon.g_bm_eta_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -505,6 +590,17 @@
 		</effects>
 	</skill>
 	<skill id="59908" toLevel="11" name="2nd Stone of Seven Shadows' Power">
+		<!-- Level 1: P. Def. +1%. M. Def. +1% -->
+		<!-- Level 2: P. Def. +2%. M. Def. +2% -->
+		<!-- Level 3: P. Def. +3%. M. Def. +3% -->
+		<!-- Level 4: P. Def. +4%. M. Def. +4% -->
+		<!-- Level 5: P. Def. +5%. M. Def. +5% -->
+		<!-- Level 6: P. Def. +6%. M. Def. +6%. Shock Atk. Rate +2%. Silence Atk. Rate +2%. Fear Atk. Rate +2% -->
+		<!-- Level 7: P. Def. +7%. M. Def. +7%. Shock Atk. Rate +5%. Silence Atk. Rate +5%. Fear Atk. Rate +5% -->
+		<!-- Level 8: P. Def. +9%. M. Def. +9%. Shock Atk. Rate +8%. Silence Atk. Rate +8%. Fear Atk. Rate +8% -->
+		<!-- Level 9: P. Def. +11%. M. Def. +11%. Speed +2. Shock Atk. Rate +14%. Silence Atk. Rate +14%. Fear Atk. Rate +14% -->
+		<!-- Level 10: P. Def. +13%. M. Def. +13%. Speed +3. Shock Atk. Rate +22%. Silence Atk. Rate +22%. Fear Atk. Rate +22% -->
+		<!-- Level 11: P. Def. +15%. M. Def. +15%. Speed +4. Shock Atk. Rate +30%. Silence Atk. Rate +30%. Fear Atk. Rate +30% -->
 		<icon>BranchIcon.icon.g_bm_beta_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -540,13 +636,8 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<SHOCK>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -555,13 +646,8 @@
 					<value level="11">30</value>
 				</SHOCK>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<SILENCE>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -570,13 +656,8 @@
 					<value level="11">30</value>
 				</SILENCE>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<FEAR>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -585,7 +666,7 @@
 					<value level="11">30</value>
 				</FEAR>
 			</effect>
-			<effect name="Speed">
+			<effect name="Speed" fromLevel="9" toLevel="11">
 				<amount>
 					<value level="9">2</value>
 					<value level="10">3</value>
@@ -596,6 +677,17 @@
 		</effects>
 	</skill>
 	<skill id="59909" toLevel="11" name="5th Stone of Seven Shadows' Power">
+		<!-- Level 1: P. Def. +1%. M. Def. +1% -->
+		<!-- Level 2: P. Def. +2%. M. Def. +2% -->
+		<!-- Level 3: P. Def. +3%. M. Def. +3% -->
+		<!-- Level 4: P. Def. +4%. M. Def. +4% -->
+		<!-- Level 5: P. Def. +5%. M. Def. +5% -->
+		<!-- Level 6: P. Def. +6%. M. Def. +6%. Shock Atk. Rate +2%. Silence Atk. Rate +2%. Fear Atk. Rate +2% -->
+		<!-- Level 7: P. Def. +7%. M. Def. +7%. Shock Atk. Rate +5%. Silence Atk. Rate +5%. Fear Atk. Rate +5% -->
+		<!-- Level 8: P. Def. +9%. M. Def. +9%. Shock Atk. Rate +8%. Silence Atk. Rate +8%. Fear Atk. Rate +8% -->
+		<!-- Level 9: P. Def. +11%. M. Def. +11%. Speed +2. Shock Atk. Rate +14%. Silence Atk. Rate +14%. Fear Atk. Rate +14% -->
+		<!-- Level 10: P. Def. +13%. M. Def. +13%. Speed +3. Shock Atk. Rate +22%. Silence Atk. Rate +22%. Fear Atk. Rate +22% -->
+		<!-- Level 11: P. Def. +15%. M. Def. +15%. Speed +4. Shock Atk. Rate +30%. Silence Atk. Rate +30%. Fear Atk. Rate +30% -->
 		<icon>BranchIcon.icon.g_bm_epsilon_agathion_charm</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -631,13 +723,8 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<SHOCK>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -646,13 +733,8 @@
 					<value level="11">30</value>
 				</SHOCK>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<SILENCE>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -661,13 +743,8 @@
 					<value level="11">30</value>
 				</SILENCE>
 			</effect>
-			<effect name="AttackTrait">
+			<effect name="AttackTrait" fromLevel="6" toLevel="11">
 				<FEAR>
-					<value level="1">0</value>
-					<value level="2">0</value>
-					<value level="3">0</value>
-					<value level="4">0</value>
-					<value level="5">0</value>
 					<value level="6">2</value>
 					<value level="7">5</value>
 					<value level="8">8</value>
@@ -676,7 +753,7 @@
 					<value level="11">30</value>
 				</FEAR>
 			</effect>
-			<effect name="Speed">
+			<effect name="Speed" fromLevel="9" toLevel="11">
 				<amount>
 					<value level="9">2</value>
 					<value level="10">3</value>
@@ -687,14 +764,64 @@
 		</effects>
 	</skill>
 	<skill id="59910" toLevel="1" name="Transformation Scroll: Dark Star - Heavenly Cloak">
+		<!-- P. Atk. +100. M. Atk. +100. Atk. Spd. +10. Casting Spd. +10. P. Critical Rate +5. Skill Critical Rate +5%. Acquired XP/ SP +20%. XP recovery fee -20%. Duration: 20 min. Cooldown: 10 sec. The effect remains after death. -->
 		<icon>BranchIcon.icon.g_ev_darkstar_clothes</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>RANDOM_TRANSFORMATION_SCROLL</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<canBeDispelled>true</canBeDispelled>
 		<effectPoint>1</effectPoint>
 		<isMagic>4</isMagic>
 		<reuseDelay>10000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="CriticalRate">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>20</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="59911" toLevel="1" name="Scroll: Enchant Shining Bladed Weapon">
 		<operateType>A1</operateType>
+		<targetType>ITEM</targetType>
+		<affectScope>SINGLE</affectScope>
+		<hitCancelTime>0</hitCancelTime>
+		<isMagic>2</isMagic> <!-- Static Skill -->
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>1</magicLevel>
 	</skill>
 	<skill id="59912" toLevel="1" name="Han Young-hoon's Gratitude">
 		<icon>icon.etc_paper_blue_i00</icon>
@@ -812,12 +939,9 @@
 		</effects>
 	</skill>
 	<skill id="59920" toLevel="1" name="Spirit Power Blade">
-		<icon>icon.skill0000</icon>
-		<operateType>A2</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>SINGLE</affectScope>
-		<abnormalTime>1200</abnormalTime>
-		<isMagic>4</isMagic>
+		<!-- When Spirit Power Blade is triggered, summons a sword that slices air and pierces the enemy's body. Your every step leaves a trace due to the blade's powerful aura. -->
+		<icon>BranchIcon.Icon.l2pass_s1_sword_ave</icon>
+		<operateType>P</operateType>
 	</skill>
 	<skill id="59921" toLevel="1" name="Groll's Gift">
 		<icon>icon.skill0000</icon>
@@ -890,12 +1014,16 @@
 		</effects>
 	</skill>
 	<skill id="59925" toLevel="1" name="Elmore's Codex Grace (Time-limited)">
-		<icon>icon.skill0000</icon>
+		<!-- All stats +1. P. Atk. +100. M. Atk. +100. P. Def. +100. M. Def. +100. Acquired XP/ SP +10%. PvE damage bonus +2%. Received PvP damage -2%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. Can be cancelled by yourself. -->
+		<icon>BranchIcon.Icon.g_bm_l2pass_scrl</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
-		<affectScope>SINGLE</affectScope>
 		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>true</canBeDispelled>
+		<effectPoint>1</effectPoint>
 		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
 			<effect name="StatUp">
 				<amount>1</amount>
@@ -947,12 +1075,20 @@
 				<amount>2</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>2</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="PveMagicalSkillDamageBonus">
 				<amount>2</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvpPhysicalAttackDamageBonus">
-				<amount>-2</amount>
+			<effect name="PvpPhysicalAttackDefenceBonus">
+				<amount>2</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDefenceBonus">
+				<amount>2</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PvpMagicalSkillDefenceBonus">

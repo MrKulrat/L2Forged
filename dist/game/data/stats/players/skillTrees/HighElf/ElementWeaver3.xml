@@ -95,17 +95,14 @@
 		<skill skillName="Berserker Spirit" skillId="87918" skillLevel="3" getLevel="76" levelUpSp="6700">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
-		<skill skillName="Focus" skillId="87919" skillLevel="4" getLevel="76" levelUpSp="6700">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
-		<skill skillName="Death Whisper" skillId="87920" skillLevel="4" getLevel="76" levelUpSp="6700">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Wild Magic" skillId="87921" skillLevel="3" getLevel="76" levelUpSp="6700">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Clarity" skillId="87922" skillLevel="4" getLevel="76" levelUpSp="6700">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="6700">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Blazing Tempest" skillId="87703" skillLevel="2" getLevel="77" levelUpSp="6700" />
@@ -263,6 +260,9 @@
 		
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Glorious Warrior: XP Recovery" skillId="47240" skillLevel="1" getLevel="91">
 			<item id="98841" count="1" /> <!-- Spellbook: Glorious Warrior: XP Recovery - Sealed -->

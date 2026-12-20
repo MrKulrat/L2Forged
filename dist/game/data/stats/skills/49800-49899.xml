@@ -27,9 +27,9 @@
 		<castRange>2500</castRange>
 		<effectPoint>-500</effectPoint>
 		<hitTime>5000</hitTime>
-<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic> <!-- Magic Skill -->
 	</skill>
-	<skill id="49804" toLevel="2" name="Crystal Fragment's Special Power">
+	<skill id="49804" toLevel="1" name="Crystal Fragment's Special Power">
 		<!-- Allows you to research Crystal Fragments and encounter the Water Dragon with a certain chance. Speed +30. Increases breath gauge. -->
 		<icon>icon.amor_upgrade_crystal</icon>
 		<operateType>A1</operateType>

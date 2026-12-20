@@ -870,8 +870,8 @@
 		</effects>
 	</skill>
 	<skill id="87813" toLevel="2" name="Holy Circle">
-		<!-- Level 1: <font color="FED7A0">On using the skill, its effect affects both enemies and allies.</font>. Creates a circle of light. <font color="FF0000">Enemies:</font>. <font color="FED7A0">Judgment of Light</font>. Attacks nearby enemies twice. Power 20,000. For 10 sec., the attacked targets' Debuff/ Anomaly Resistance -4%. Ignores 30% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. <font color="00FFFF">Allies:</font>. <font color="FED7A0">Light Protection</font>. Duration: 10 sec. Buff:. - Recovers 3000 HP every 2 sec. - Received damage -10%. Affects up to 16 targets. After learning the <font color="FED7A0">Divine Guardian</font> skill:. Grants Light points on using the skill on an enemy. Grants 50,000 Light points regardless of your combat power. -->
-		<!-- Level 2: <font color="FED7A0">On using the skill, its effect affects both enemies and allies.</font>. Creates a circle of light. <font color="FF0000">Enemies:</font>. <font color="FED7A0">Judgment of Light: Master</font>. Attacks nearby enemies thrice. Power 20,000. For 10 sec., the attacked targets' Debuff/ Anomaly Resistance -8%. Additionally, applies <font color="FED7A0">Light Prison</font> for 3 sec. Removes <font color="FED7A0">Light Protection</font> from the attacked target. (Light Protection: Master cannot be removed.). Ignores 30% of the target's defense. <font color="FED7A0">Light Prison</font>. Makes the target unable to perform any actions for a short time. Not all dispel skills can remove this effect. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. <font color="00FFFF">Allies:</font>. <font color="FED7A0">Light Protection: Master</font>. Duration: 10 sec. Buff:. - Recovers 20,000 HP every 2 sec. - Received damage -10%. Grants immunity to <font color="FED7A0">Light Prison</font>. Affects up to 16 targets. After learning the <font color="FED7A0">Divine Guardian</font> skill:. Grants Light points on using the skill on an enemy. Grants 50,000 Light points regardless of your combat power. -->
+		<!-- Level 1: <font color="FED7A0">On using the skill, its effect affects both enemies and allies.</font>. Creates a circle of light. <font color="FF0000">Enemies:</font>. <font color="FED7A0">Judgment of Light</font>. Attacks nearby enemies twice. Power 20,000. For 10 sec., the attacked targets' Debuff/ Anomaly Resistance -4%. Ignores 30% of the target's defense. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. <font color="00FFFF">Allies:</font>. <font color="FED7A0">Light Protection</font>. Duration: 10 sec. Buff:. - Recovers 3000 HP every 2 sec. - Received damage -10%. Affects up to 16 targets. <font color="00FF99">For caster:</font>. <font color="FFBB00">Light Punishment</font>. Duration: 20 sec. Buff: When Divine Templar uses a common or unique skill, makes an additional hit with a 20% chance. Power 9000. After learning the <font color="FED7A0">Divine Guardian</font> skill:. Grants Light points on using the skill on an enemy. Grants 50,000 Light points regardless of your combat power. -->
+		<!-- Level 2: <font color="FED7A0">On using the skill, its effect affects both enemies and allies.</font>. Creates a circle of light. <font color="FF0000">Enemies:</font>. <font color="FED7A0">Judgment of Light: Master</font>. Attacks nearby enemies thrice. Power 20,000. For 10 sec., the attacked targets' Debuff/ Anomaly Resistance -8%. Additionally, applies <font color="FED7A0">Light Prison</font> for 3 sec. Removes <font color="FED7A0">Light Protection</font> from the attacked target. (Light Protection: Master cannot be removed.). Ignores 30% of the target's defense. <font color="FED7A0">Light Prison</font>. Makes the target unable to perform any actions for a short time. Not all dispel skills can remove this effect. PvP: Attacks up to 16 targets. PvE: Attacks up to 16 targets. <font color="00FFFF">Allies:</font>. <font color="FED7A0">Light Protection: Master</font>. Duration: 10 sec. Buff:. - Recovers 20,000 HP every 2 sec. - Received damage -10%. Grants immunity to <font color="FED7A0">Light Prison</font>. Affects up to 16 targets. <font color="00FF99">For caster:</font>. <font color="FFBB00">Light Punishment</font>. Duration: 20 sec. Buff: When Divine Templar uses a common or unique skill, makes an additional hit with a 30% chance. Power 12,000. After learning the <font color="FED7A0">Divine Guardian</font> skill:. Grants Light points on using the skill on an enemy. Grants 50,000 Light points regardless of your combat power. -->
 		<icon>
 			<value level="1">icon.s_st_sacrosanctity</value>
 			<value level="2">icon.s_st_sacrosanctity_master</value>
@@ -897,13 +897,20 @@
 			<value level="1">200</value>
 			<value level="2">250</value>
 		</mpConsume>
-		<reuseDelay>180000</reuseDelay>
+		<reuseDelay>120000</reuseDelay>
 		<selfEffects>
 			<effect name="ModifyLightPoints">
 				<amount>500</amount>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>87815</skillId> <!-- Light Protection -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</skillLevel>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>87819</skillId> <!-- Light Punishment -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -1056,6 +1063,89 @@
 			</effect>
 		</effects>
 	</skill>
+	<skill id="87819" toLevel="2" name="Light Punishment">
+		<!-- Level 1: On the Divine Templar's basic or unique attack, triggers an additional hit with a 20% chance. Power 9000. -->
+		<!-- Level 2: On the Divine Templar's basic or unique attack, triggers an additional hit with a 30% chance. Power 12,000. -->
+		<icon>icon.s_st_sacrosanctity</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+		</abnormalLevel>
+		<abnormalTime>20</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<coolTime>500</coolTime>
+		<hitTime>1000</hitTime>
+		<isMagic>0</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>
+					<value level="1">20</value>
+					<value level="2">30</value>
+				</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>87820</skillId> <!-- Light Punishment -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>
+					<value level="1">20</value>
+					<value level="2">30</value>
+				</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>true</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>87820</skillId> <!-- Light Punishment -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="87820" toLevel="2" name="Light Punishment">
+		<!-- Level 1: Attacks the target. Power 9000. Ignores 10% of the target's defense. -->
+		<!-- Level 2: Attacks the target. Power 12,000. Ignores 10% of the target's defense. -->
+		<icon>icon.s_st_sacrosanctity</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-990</effectPoint>
+		<effectRange>900</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>0</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">9000</value>
+					<value level="2">12000</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
 	<skill id="87817" toLevel="2" name="Judgment of Light: Master">
 		<icon>
 			<value level="1">icon.s_st_sacrosanctity</value>
@@ -1108,6 +1198,89 @@
 		<effects>
 			<effect name="BlockActions">
 				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="87819" toLevel="2" name="Light Punishment">
+		<!-- Level 1: On the Divine Templar's basic or unique attack, triggers an additional hit with a 20% chance. Power 9000. -->
+		<!-- Level 2: On the Divine Templar's basic or unique attack, triggers an additional hit with a 30% chance. Power 12,000. -->
+		<icon>icon.s_st_sacrosanctity</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+		</abnormalLevel>
+		<abnormalTime>20</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<coolTime>500</coolTime>
+		<hitTime>1000</hitTime>
+		<isMagic>0</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>
+					<value level="1">20</value>
+					<value level="2">30</value>
+				</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>87820</skillId> <!-- Light Punishment -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</skillLevel>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>
+					<value level="1">20</value>
+					<value level="2">30</value>
+				</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>true</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>87820</skillId> <!-- Light Punishment -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+				</skillLevel>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="87820" toLevel="2" name="Light Punishment">
+		<!-- Level 1: Attacks the target. Power 9000. Ignores 10% of the target's defense. -->
+		<!-- Level 2: Attacks the target. Power 12,000. Ignores 10% of the target's defense. -->
+		<icon>icon.s_st_sacrosanctity</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>-990</effectPoint>
+		<effectRange>900</effectRange>
+		<hitTime>1500</hitTime>
+		<isMagic>0</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">9000</value>
+					<value level="2">12000</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
 			</effect>
 		</effects>
 	</skill>
@@ -1853,10 +2026,11 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="87850" toLevel="4" name="Divine Guardian">
+	<skill id="87850" toLevel="4" name="Divine Guardian">
 		<!-- Level 1: Summons Divine Guardian. Divine Guardian uses skills that match Divine Templar's skills. <List of twin skills>. <font color="FED7A0">Sacral Strike</font> → <font color="FED7A0">Sacral Strike</font>. <font color="FED7A0">Purify</font> → <font color="FED7A0">Purify</font>. To learn more about the twin skill, check the Divine Templar buff icon. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
 		<!-- Level 2: Summons Divine Guardian. Divine Guardian uses skills that match Divine Templar's skills. <List of twin skills>. <font color="FED7A0">Sacral Strike</font> → <font color="FED7A0">Sacral Strike</font>. <font color="FED7A0">Purify</font> → <font color="FED7A0">Purify</font>. <font color="FED7A0">Judgment</font> → <font color="FED7A0">Judgment</font>. <font color="FED7A0">Light Discharge</font> → <font color="FED7A0">Light Discharge</font>. To learn more about the twin skill, check the Divine Templar buff icon. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
 		<!-- Level 3: Summons Divine Guardian. Divine Guardian uses skills that match Divine Templar's skills. <List of twin skills>. <font color="FED7A0">Sacral Strike</font> → <font color="FED7A0">Sacral Strike</font>. <font color="FED7A0">Purify</font> → <font color="FED7A0">Purify</font>. <font color="FED7A0">Judgment</font> → <font color="FED7A0">Judgment</font>. <font color="FED7A0">Light Discharge</font> → <font color="FED7A0">Light Discharge</font>. <font color="FED7A0">Holy Circle</font> → <font color="FED7A0">Vow</font>. To learn more about the twin skill, check the Divine Templar buff icon. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
+		<!-- Level 4: Summons Divine Guardian (duration: 45 sec.). Divine Guardian uses skills that match Divine Templar's skills. -->
 		<icon>icon.s_st_sacred_guardian</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
@@ -1878,9 +2052,13 @@
 					<value level="1">34205</value>
 					<value level="2">34206</value>
 					<value level="3">34207</value>
+					<value level="4">34207</value>
 				</npcId>
 				<npcCount>1</npcCount>
-				<despawnDelay>30000</despawnDelay>
+				<despawnDelay>
+					<value fromLevel="1" toLevel="3">30000</value>
+					<value level="4">45000</value>
+				</despawnDelay>
 				<singleInstance>true</singleInstance>
 			</effect>
 			<effect name="ModifyLightPoints">
@@ -2351,7 +2529,7 @@
 		<castRange>700</castRange>
 		<hitTime>1000</hitTime>
 	</skill>
-<skill id="87869" toLevel="4" name="Divine Guardian">
+	<skill id="87869" toLevel="4" name="Divine Guardian">
 		<!-- Level 1: Summons Divine Guardian. <font color="FED7A0">Sacral Strike</font>. <font color="FF0000">For enemies:</font>. - Attacks the enemy. Power 7550. <font color="00FFFF">For allies:</font>. - Recovers the target's HP. Power 1140. <font color="FED7A0">Purify</font>. <font color="FF0000">For enemies:</font>. - Attacks a single target. Power 8045. <font color="00FFFF">For allies:</font>. - Removes Imprisonment from the target. Effects are equal to those of Divine Templar. Divine Guardian teleports to Divine Templar if they are too far away from each other. -->
 		<!-- Level 2: Summons Divine Guardian. <font color="FED7A0">Sacral Strike</font>. <font color="FF0000">For enemies:</font>. - Attacks the enemy. Power 8060. <font color="FED7A0">For allies:</font>. - Recovers the target's HP. Power 1275. <font color="00FFFF">Purify</font>. <font color="FF0000">For enemies:</font>. - Attacks a single target. Power 9156. <font color="00FFFF">For allies:</font>. - Removes Imprisonment from the target. <font color="FED7A0">Judgment</font>. - Attacks enemies at the front. Power 8306. <font color="FED7A0">Light Discharge</font>. <font color="FF0000">For enemies:</font>. - Attacks nearby enemies. Power 6523. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="00FFFF">For allies:</font>. Recovers nearby allies' HP once. Power 2150. Recovers HP over time. Divine Guardian teleports to Divine Templar if they are too far from each other. -->
 		<!-- Level 3: Summons Divine Guardian. <font color="FED7A0">Sacral Strike</font>. <font color="FF0000">For enemies:</font>. - Attacks the enemy. Power 8460. <font color="FED7A0">For allies:</font>. - Recovers the target's HP based on your M. Atk. Power 1425. <font color="00FFFF">Purify</font>. <font color="FF0000">For enemies:</font>. - Attacks a single target. Power 10,066. <font color="00FFFF">For allies:</font>. - Removes Imprisonment from the target. <font color="FED7A0">Judgment</font>. - Attacks enemies at the front. Power 8817. <font color="FED7A0">Light Discharge</font>. <font color="FF0000">For enemies:</font>. - Attacks nearby enemies. Power 6948. PvP: Attacks up to 12 targets. PvE: Attacks up to 12 targets. <font color="00FFFF">For allies:</font>. Recovers nearby allies' HP once based on your M. Atk. Power 2250. Recovers HP over time. <font color="FED7A0">Vow</font>. <font color="FF0000">For enemies:</font>. - Attacks nearby enemies. Power 15,000. Duration: 5 sec. Debuff: P./ M. Def. -30%. <font color="00FFFF">For allies:</font>. Duration: 10 sec. Buff: Max HP +10%, Max HP +2500, Atk. Spd. +20%, Speed +10. Divine Guardian teleports to Divine Templar if they are too far from each other. -->
@@ -2409,7 +2587,7 @@
 		<operateType>A1</operateType>
 	</skill>
 	<skill id="87880" toLevel="1" name="Ability of Light">
-		<!-- Using the power of light in the battle increases the character's stats. <Basic stats>. P. Atk. +30%. PvE damage +10%. <Special stats>. When using Sacral Strike, Purify, Judgment, Light Discharge against the enemies,. the character receives the <font color="FED7A0">Might of Light</font> buff. Attacking the enemy while <font color="FED7A0">Might of Light</font> is active. increases the level of <font color="FED7A0">Might of Light</font>. When using Holy Circle, <font color="FED7A0">Might of Light</font> Lv. 3. is immediately applied. Upon achieving Lv. 3, constantly resets time. <font color="FED7A0">Might of Light Lv. 1</font>. Duration: 8 sec. P. Skill Critical Damage +5%. <font color="FED7A0">Might of Light Lv. 2</font>. Duration: 8 sec. P. Skill Critical Damage +12%. <font color="FED7A0">Might of Light Lv. 3</font>. Duration: 8 sec. P. Skill Critical Damage +20% -->
+		<!-- Using the power of light in battle increases your stats. <Basic stats>. P. Atk. +30%. PvE damage +10%. <Special stats>. When using Sacral Strike, Purify, Judgment, Light Discharge against the enemies:. Applies <font color="FED7A0">Might of Light</font> on you. On attacking the enemy with <font color="FED7A0">Might of Light</font> applied:. Increases <font color="FED7A0">Might of Light's</font> level. On using Holy Circle, <font color="FED7A0">Might of Light</font> Lv. 3. is immediately applied. On reaching Lv. 3, constantly resets time. <font color="FED7A0">Might of Light Lv. 1</font>. Duration: 8 sec. Buff: P. Skill Critical Damage +5%. <font color="FED7A0">Might of Light Lv. 2</font>. Duration: 8 sec. Buff: P. Skill Critical Damage +12%. <font color="FED7A0">Might of Light Lv. 3</font>. Duration: 8 sec. Buff: P. Skill Critical Damage +20% -->
 		<icon>icon.skill31159</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -2417,22 +2595,41 @@
 				<amount>30</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>10</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="TriggerSkillByDamageDealt">
 				<attackerType>Creature</attackerType>
-				<targetType>SELF</targetType>
 				<skillId>87892</skillId> <!-- Might of Light Lv. 1 -->
 				<skillLevel>1</skillLevel>
 				<skillLevelScaleTo>3</skillLevelScaleTo>
+				<targetType>SELF</targetType>
 				<allowNormalAttack>false</allowNormalAttack>
 				<allowSkillAttack>true</allowSkillAttack>
 			</effect>
 			<effect name="TriggerSkillBySkill">
-				<castSkillId>87813</castSkillId> <!-- Shelter -->
-				<castSkillLevel>2</castSkillLevel>
+				<castSkillId>87813</castSkillId> <!-- Holy Circle -->
 				<skillId>87892</skillId> <!-- Might of Light Lv. 1 -->
 				<skillLevel>3</skillLevel>
 				<targetType>SELF</targetType>
@@ -3040,7 +3237,47 @@
 				<amount>5</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="PveDamageBonus">
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
 				<amount>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
 					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
@@ -3067,18 +3304,6 @@
 		<!-- <font color="FF8000">Note!</font>. The effect is only enabled if you have Divine Guardian learned. Max Light points: 100,000. Light points are granted for using attack skills. Their acquired amount is shown in the skills' tooltips. -->
 		<icon>icon.s_st_sacred_light</icon>
 		<operateType>P</operateType>
-		<effects>
-			<effect name="TriggerSkillByDamageDealt">
-				<attackerType>Creature</attackerType>
-				<minDamage>1</minDamage>
-				<targetType>SELF</targetType>
-				<isCritical>false</isCritical>
-				<allowSkillAttack>true</allowSkillAttack>
-				<allowWeapons>ALL</allowWeapons>
-				<skillId>87871</skillId> <!-- Light Points Acquisition -->
-				<skillLevel>1</skillLevel>
-			</effect>
-		</effects>
 	</skill>
 	<skill id="87889" toLevel="1" name="Privilege">
 		<!-- When High Elves increase basic stats with hidden power,. some additional stats are also enhanced. <Basic stats>. Max HP/ MP +300. P./ M. Def. +300. P. Skill Critical Rate +3%. <Special stats>. Increases stats based on your STR value. <STR 100-109>. - P. Skill Power +1%. <STR 110-119>. - P. Skill Power +3%. <STR 120+>. - P. Skill Power +7%. Increases stats based on your CON value. <CON 120-129>. - Skill Evasion +10%. <CON 130-139>. - Skill Evasion +15%. <CON 140+>. - Skill Evasion +30% -->
@@ -3222,6 +3447,75 @@
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>87810</existingSkillId> <!-- Light Discharge -->
 				<replacementSkillId>87960</replacementSkillId> <!-- Noblesse Light Discharge -->
+			</effect>
+		</effects>
+	</skill>
+	<skill id="87891" toLevel="7" name="Noblesse Shield Mastery">
+		<!-- Level 1: When using shields: P. Def. +400, Shield Defense Rate +10%, Shield Defense +20%. -->
+		<!-- Level 2: When using shields: P. Def. +500, Shield Defense Rate +20%, Shield Defense +30%. -->
+		<!-- Level 3: When using shields: P. Def. +600, Shield Defense Rate +30%, Shield Defense +40%. -->
+		<!-- Level 4: When using shields: P. Def. +700, Shield Defense Rate +40%, Shield Defense +50%. -->
+		<!-- Level 5: When using shields: P. Atk. +300, P. Def. +800, Shield Defense Rate +50%, Shield Defense +60%. -->
+		<!-- Level 6: When using shields: P. Atk. +400, P. Def. +900, Shield Defense Rate +60%, Shield Defense +70%. -->
+		<!-- Level 7: When using shields: P. Atk. +500, P. Def. +1000, Shield Defense Rate +70%, Shield Defense +80%. -->
+		<icon>icon.skill10003</icon>
+		<operateType>P</operateType>
+		<magicLevel>
+			<value level="1">20</value>
+			<value level="2">28</value>
+			<value level="3">40</value>
+			<value level="4">52</value>
+			<value level="5">76</value>
+			<value level="6">81</value>
+			<value level="7">90</value>
+		</magicLevel>
+		<passiveConditions>
+			<condition name="EquipShield" />
+		</passiveConditions>
+		<effects>
+			<effect name="PhysicalAttack" fromLevel="5" toLevel="7">
+				<amount>
+					<value level="5">300</value>
+					<value level="6">400</value>
+					<value level="7">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">400</value>
+					<value level="2">500</value>
+					<value level="3">600</value>
+					<value level="4">700</value>
+					<value level="5">800</value>
+					<value level="6">900</value>
+					<value level="7">1000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ShieldDefenceRate">
+				<amount>
+					<value level="1">10</value>
+					<value level="2">20</value>
+					<value level="3">30</value>
+					<value level="4">40</value>
+					<value level="5">50</value>
+					<value level="6">60</value>
+					<value level="7">70</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ShieldDefence">
+				<amount>
+					<value level="1">20</value>
+					<value level="2">30</value>
+					<value level="3">40</value>
+					<value level="4">50</value>
+					<value level="5">60</value>
+					<value level="6">70</value>
+					<value level="7">80</value>
+				</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -3389,20 +3683,5 @@
 				<mode>PER</mode>
 			</effect>
 		</effects>
-	</skill>
-<skill id="87819" toLevel="2" name="Light Punishment">
-		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
-		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
-	</skill>
-	<skill id="87820" toLevel="2" name="Light Punishment">
-		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
-		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
-	</skill>
-	<skill id="87891" toLevel="7" name="Noblesse Shield Mastery">
-		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
-		<icon>icon.skill0000</icon>
-		<operateType>P</operateType>
 	</skill>
 </list>

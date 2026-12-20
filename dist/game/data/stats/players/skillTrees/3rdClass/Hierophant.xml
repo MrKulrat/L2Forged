@@ -19,9 +19,6 @@
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Sleep" skillId="1069" skillLevel="46" getLevel="76" levelUpSp="8000" />
-		<skill skillName="Focus" skillId="1077" skillLevel="4" getLevel="76" levelUpSp="8000">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Acumen" skillId="1085" skillLevel="4" getLevel="76" levelUpSp="8000">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
@@ -31,9 +28,6 @@
 		<skill skillName="Weakness" skillId="1164" skillLevel="20" getLevel="76" levelUpSp="8000" />
 		<skill skillName="Dryad Root" skillId="1201" skillLevel="33" getLevel="76" levelUpSp="8000" />
 		<skill skillName="Wind Walk" skillId="1204" skillLevel="3" getLevel="76" levelUpSp="8000">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
-		<skill skillName="Death Whisper" skillId="1242" skillLevel="4" getLevel="76" levelUpSp="8000">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Word of Fear" skillId="1272" skillLevel="14" getLevel="76" levelUpSp="8000" />
@@ -118,6 +112,9 @@
 			<removeSkill id="1032" onlyReplaceByLearn="true" /> <!-- Magic Evasion -->
 			<removeSkill id="1087" onlyReplaceByLearn="true" /> <!-- Physical Evasion -->
 			<removeSkill id="1240" onlyReplaceByLearn="true" /> <!-- Physical Hit -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="8000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Fatal Strike" skillId="190" skillLevel="39" getLevel="77" levelUpSp="8000" />
@@ -373,6 +370,9 @@
 		<skill skillName="Enchanter Mastery" skillId="87017" skillLevel="14" getLevel="90" levelUpSp="840000" />
 		<skill skillName="Enchanter's Weapon Mastery" skillId="87020" skillLevel="9" getLevel="90" levelUpSp="840000">
 			<item id="57" count="40000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Divine Beam" skillId="45241" skillLevel="16" getLevel="91" levelUpSp="1500000">

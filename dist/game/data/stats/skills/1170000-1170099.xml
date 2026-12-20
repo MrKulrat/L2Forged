@@ -1,88 +1,952 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="1170000" toLevel="25" name="Lucky Shot">
+		<!-- Cherished Dream effect. Attacks the target (Power 480..11440), ignores Shield Defense and 15% defense. -->
+		<icon>
+			<value fromLevel="1" toLevel="10">icon.s_jump_smash1</value>
+			<value fromLevel="11" toLevel="25">icon.s_jump_smash2</value>
+		</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint><value level="1">-200</value>
+			<value level="2">-205</value>
+			<value level="3">-210</value>
+			<value level="4">-215</value>
+			<value level="5">-280</value>
+			<value level="6">-340</value>
+			<value level="7">-410</value>
+			<value level="8">-480</value>
+			<value level="9">-500</value>
+			<value level="10">-530</value>
+			<value level="11">-790</value>
+			<value level="12">-810</value>
+			<value level="13">-830</value>
+			<value level="14">-850</value>
+			<value level="15">-870</value>
+			<value level="16">-880</value>
+			<value level="17">-890</value>
+			<value level="18">-900</value>
+			<value level="19">-905</value>
+			<value level="20">-910</value>
+			<value level="21">-915</value>
+			<value level="22">-920</value>
+			<value level="23">-925</value>
+			<value level="24">-930</value>
+			<value level="25">-935</value></effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">40</value>
+			<value level="2">40</value>
+			<value level="3">40</value>
+			<value level="4">40</value>
+			<value level="5">47</value>
+			<value level="6">54</value>
+			<value level="7">61</value>
+			<value level="8">68</value>
+			<value level="9">70</value>
+			<value level="10">73</value>
+			<value level="11">76</value>
+			<value level="12">78</value>
+			<value level="13">80</value>
+			<value level="14">82</value>
+			<value level="15">84</value>
+			<value level="16">86</value>
+			<value level="17">87</value>
+			<value level="18">88</value>
+			<value level="19">89</value>
+			<value level="20">90</value>
+			<value level="21">91</value>
+			<value level="22">92</value>
+			<value level="23">93</value>
+			<value level="24">94</value>
+			<value level="25">95</value></magicLevel>
+		<mpConsume><value level="1">34</value>
+			<value level="2">50</value>
+			<value level="3">58</value>
+			<value level="4">67</value>
+			<value level="5">73</value>
+			<value level="6">79</value>
+			<value level="7">85</value>
+			<value level="8">91</value>
+			<value level="9">92</value>
+			<value level="10">95</value>
+			<value level="11">97</value>
+			<value level="12">100</value>
+			<value level="13">102</value>
+			<value level="14">103</value>
+			<value level="15">105</value>
+			<value level="16">106</value>
+			<value level="17">107</value>
+			<value level="18">108</value>
+			<value level="19">108</value>
+			<value level="20">109</value>
+			<value level="21">110</value>
+			<value level="22">111</value>
+			<value level="23">112</value>
+			<value level="24">113</value>
+			<value level="25">114</value></mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power><value level="1">480</value>
+				<value level="2">569</value>
+				<value level="3">674</value>
+				<value level="4">1182</value>
+				<value level="5">1848</value>
+				<value level="6">2496</value>
+				<value level="7">3636</value>
+				<value level="8">5256</value>
+				<value level="9">5640</value>
+				<value level="10">6024</value>
+				<value level="11">6890</value>
+				<value level="12">7367</value>
+				<value level="13">7843</value>
+				<value level="14">8322</value>
+				<value level="15">8799</value>
+				<value level="16">9277</value>
+				<value level="17">9506</value>
+				<value level="18">9747</value>
+				<value level="19">9991</value>
+				<value level="20">10252</value>
+				<value level="21">10490</value>
+				<value level="22">10727</value>
+				<value level="23">10965</value>
+				<value level="24">11202</value>
+				<value level="25">11440</value></power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170001" toLevel="1" name="Cherished Dream">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<!-- P. Atk. +3/5/10/15%, +300/500/1500/2000, PvE damage bonus +5/10/15/20%. Lucky Hit -> Lucky Hit: Dream. Chance 5/10/15/30% to accumulate Dream Bubble (at 7 stacks triggers Dream Bubble Shot Power 10000). -->
+		<icon>icon.s_fortune_dream</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">2</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">3</value>
+			<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">4</value>
+		</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<hitTime>500</hitTime>
+		<isMagic>0</isMagic>
+		<itemConsumeCount>5</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId>
+		<magicLevel>76</magicLevel>
+		<mpConsume>50</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">3</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">15</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">300</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">500</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">1500</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">2000</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">15</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">15</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">20</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>1169999</existingSkillId> <!-- Lucky Shot / Lucky Hit -->
+				<replacementSkillId>1170000</replacementSkillId> <!-- Lucky Hit: Dream -->
+			</effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>
+					<value level="1">5</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1001" toSubLevel="1001">10</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1002" toSubLevel="1002">15</value>
+					<value fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">30</value>
+				</chance>
+				<targetType>SELF</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>1170002</skillId> <!-- Dream Bubble -->
+				<skillLevel>1</skillLevel>
+				<skillLevelScaleTo>7</skillLevelScaleTo>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170002" toLevel="7" name="Dream Bubble">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<!-- P. Atk. +10..+70. At 7 stacks, triggers Dream Bubble Shot on attack and disappears. -->
+		<icon>icon.s_dreaming_fortune</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value><value level="2">2</value><value level="3">3</value><value level="4">4</value>
+			<value level="5">5</value><value level="6">6</value><value level="7">7</value>
+		</abnormalLevel>
+		<abnormalTime>
+			<value fromLevel="1" toLevel="6">60</value>
+			<value level="7">1</value>
+		</abnormalTime>
+		<abnormalType>BUFF_SPECIAL_MULTI</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<isMagic>5</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>
+					<value level="1">10</value><value level="2">20</value><value level="3">30</value><value level="4">40</value>
+					<value level="5">50</value><value level="6">60</value><value level="7">70</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="TriggerSkillByDamageDealt" fromLevel="7" toLevel="7">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>1170004</skillId> <!-- Dream Bubble Shot -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170003" toLevel="1" name="Dream Bubble Dispel">
+		<icon>icon.s_dreaming_fortune</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="DispelBySkillId"><skillId>1170002</skillId></effect>
+		</effects>
 	</skill>
 	<skill id="1170004" toLevel="1" name="Dream Bubble Shot">
+		<icon>icon.s_dreaming_fortune</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>250</castRange>
+		<effectPoint>-210</effectPoint>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<selfEffects>
+			<effect name="DispelBySkillId"><skillId>1170002</skillId></effect>
+		</selfEffects>
+		<effects>
+			<effect name="PhysicalDamage"><power>10000</power><ignoreShieldDefence>true</ignoreShieldDefence></effect>
+		</effects>
 	</skill>
 	<skill id="1170006" toLevel="25" name="Lucky Throw">
+		<!-- Attacks the target and up to 3 nearby enemies (Power 466..11000), ignores Shield Defense and 15% defense. Lv.11+: Lucky Wheel. -->
+		<icon>icon.s_fortune_spin</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>3-3</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint><value level="1">-1560</value>
+			<value level="2">-1580</value>
+			<value level="3">-1600</value>
+			<value level="4">-1620</value>
+			<value level="5">-1640</value>
+			<value level="6">-1660</value>
+			<value level="7">-1680</value>
+			<value level="8">-1700</value>
+			<value level="9">-1720</value>
+			<value level="10">-1740</value>
+			<value level="11">-1760</value>
+			<value level="12">-1780</value>
+			<value level="13">-1780</value>
+			<value level="14">-1780</value>
+			<value level="15">-1780</value>
+			<value level="16">-1780</value>
+			<value level="17">-1780</value>
+			<value level="18">-1780</value>
+			<value level="19">-1780</value>
+			<value level="20">-1780</value>
+			<value level="21">-1780</value>
+			<value level="22">-1780</value>
+			<value level="23">-1780</value>
+			<value level="24">-1780</value>
+			<value level="25">-1780</value></effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>1500</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">40</value>
+			<value level="2">40</value>
+			<value level="3">40</value>
+			<value level="4">40</value>
+			<value level="5">47</value>
+			<value level="6">54</value>
+			<value level="7">61</value>
+			<value level="8">68</value>
+			<value level="9">70</value>
+			<value level="10">73</value>
+			<value level="11">76</value>
+			<value level="12">78</value>
+			<value level="13">80</value>
+			<value level="14">82</value>
+			<value level="15">84</value>
+			<value level="16">86</value>
+			<value level="17">87</value>
+			<value level="18">88</value>
+			<value level="19">89</value>
+			<value level="20">90</value>
+			<value level="21">91</value>
+			<value level="22">92</value>
+			<value level="23">93</value>
+			<value level="24">94</value>
+			<value level="25">95</value></magicLevel>
+		<mpConsume><value level="1">34</value>
+			<value level="2">50</value>
+			<value level="3">58</value>
+			<value level="4">67</value>
+			<value level="5">73</value>
+			<value level="6">79</value>
+			<value level="7">85</value>
+			<value level="8">91</value>
+			<value level="9">92</value>
+			<value level="10">95</value>
+			<value level="11">97</value>
+			<value level="12">100</value>
+			<value level="13">102</value>
+			<value level="14">103</value>
+			<value level="15">105</value>
+			<value level="16">106</value>
+			<value level="17">107</value>
+			<value level="18">108</value>
+			<value level="19">108</value>
+			<value level="20">109</value>
+			<value level="21">110</value>
+			<value level="22">111</value>
+			<value level="23">112</value>
+			<value level="24">113</value>
+			<value level="25">114</value></mpConsume>
+		<reuseDelay>20000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power><value level="1">466</value>
+				<value level="2">552</value>
+				<value level="3">654</value>
+				<value level="4">1147</value>
+				<value level="5">1793</value>
+				<value level="6">2421</value>
+				<value level="7">3527</value>
+				<value level="8">5098</value>
+				<value level="9">5471</value>
+				<value level="10">5843</value>
+				<value level="11">6536</value>
+				<value level="12">6880</value>
+				<value level="13">7223</value>
+				<value level="14">7566</value>
+				<value level="15">7910</value>
+				<value level="16">8252</value>
+				<value level="17">8595</value>
+				<value level="18">8939</value>
+				<value level="19">9282</value>
+				<value level="20">9626</value>
+				<value level="21">9969</value>
+				<value level="22">10312</value>
+				<value level="23">10656</value>
+				<value level="24">10999</value>
+				<value level="25">11000</value></power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="CallSkill" fromLevel="11" toLevel="25">
+				<skillId>1170040</skillId> <!-- Lucky Wheel - Debuff -->
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170007" toLevel="25" name="Lucky Throw">
+		<!-- Lucky Reinforcement effect. Lucky Wheel: Reinforcement. -->
+		<icon>icon.s_fortune_spin</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>3-3</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint><value level="1">-1560</value>
+			<value level="2">-1580</value>
+			<value level="3">-1600</value>
+			<value level="4">-1620</value>
+			<value level="5">-1640</value>
+			<value level="6">-1660</value>
+			<value level="7">-1680</value>
+			<value level="8">-1700</value>
+			<value level="9">-1720</value>
+			<value level="10">-1740</value>
+			<value level="11">-1760</value>
+			<value level="12">-1780</value>
+			<value level="13">-1780</value>
+			<value level="14">-1780</value>
+			<value level="15">-1780</value>
+			<value level="16">-1780</value>
+			<value level="17">-1780</value>
+			<value level="18">-1780</value>
+			<value level="19">-1780</value>
+			<value level="20">-1780</value>
+			<value level="21">-1780</value>
+			<value level="22">-1780</value>
+			<value level="23">-1780</value>
+			<value level="24">-1780</value>
+			<value level="25">-1780</value></effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>1500</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">40</value>
+			<value level="2">40</value>
+			<value level="3">40</value>
+			<value level="4">40</value>
+			<value level="5">47</value>
+			<value level="6">54</value>
+			<value level="7">61</value>
+			<value level="8">68</value>
+			<value level="9">70</value>
+			<value level="10">73</value>
+			<value level="11">76</value>
+			<value level="12">78</value>
+			<value level="13">80</value>
+			<value level="14">82</value>
+			<value level="15">84</value>
+			<value level="16">86</value>
+			<value level="17">87</value>
+			<value level="18">88</value>
+			<value level="19">89</value>
+			<value level="20">90</value>
+			<value level="21">91</value>
+			<value level="22">92</value>
+			<value level="23">93</value>
+			<value level="24">94</value>
+			<value level="25">95</value></magicLevel>
+		<mpConsume><value level="1">34</value>
+			<value level="2">50</value>
+			<value level="3">58</value>
+			<value level="4">67</value>
+			<value level="5">73</value>
+			<value level="6">79</value>
+			<value level="7">85</value>
+			<value level="8">91</value>
+			<value level="9">92</value>
+			<value level="10">95</value>
+			<value level="11">34</value>
+			<value level="12">50</value>
+			<value level="13">58</value>
+			<value level="14">67</value>
+			<value level="15">73</value>
+			<value level="16">79</value>
+			<value level="17">85</value>
+			<value level="18">91</value>
+			<value level="19">92</value>
+			<value level="20">95</value>
+			<value level="21">97</value>
+			<value level="22">100</value>
+			<value level="23">102</value>
+			<value level="24">103</value>
+			<value level="25">105</value></mpConsume>
+		<reuseDelay>20000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power><value level="1">466</value>
+				<value level="2">552</value>
+				<value level="3">654</value>
+				<value level="4">1147</value>
+				<value level="5">1793</value>
+				<value level="6">2421</value>
+				<value level="7">3527</value>
+				<value level="8">5098</value>
+				<value level="9">5471</value>
+				<value level="10">5843</value>
+				<value level="11">6536</value>
+				<value level="12">6880</value>
+				<value level="13">7223</value>
+				<value level="14">7566</value>
+				<value level="15">7910</value>
+				<value level="16">8252</value>
+				<value level="17">8595</value>
+				<value level="18">8939</value>
+				<value level="19">9282</value>
+				<value level="20">9626</value>
+				<value level="21">9969</value>
+				<value level="22">10312</value>
+				<value level="23">10656</value>
+				<value level="24">10999</value>
+				<value level="25">11000</value></power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="CallSkill" fromLevel="11" toLevel="25">
+				<skillId>1170040</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170009" toLevel="12" name="Lucky Smash">
+		<!-- Attacks the target (Power 4916..7777), ignores Shield Defense and 15% defense. With a certain chance, stuns and applies P./M. Def. -30% (3 sec.). -->
+		<icon>icon.s_fortune_crush</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint><value level="1">-405</value>
+			<value level="2">-410</value>
+			<value level="3">-415</value>
+			<value level="4">-420</value>
+			<value level="5">-425</value>
+			<value level="6">-430</value>
+			<value level="7">-435</value>
+			<value level="8">-440</value>
+			<value level="9">-445</value>
+			<value level="10">-450</value>
+			<value level="11">-455</value>
+			<value level="12">-460</value></effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">77</value>
+			<value level="2">78</value>
+			<value level="3">79</value>
+			<value level="4">80</value>
+			<value level="5">81</value>
+			<value level="6">82</value>
+			<value level="7">83</value>
+			<value level="8">84</value>
+			<value level="9">86</value>
+			<value level="10">88</value>
+			<value level="11">90</value>
+			<value level="12">90</value></magicLevel>
+		<mpConsume><value level="1">60</value>
+			<value level="2">61</value>
+			<value level="3">62</value>
+			<value level="4">63</value>
+			<value level="5">63</value>
+			<value level="6">64</value>
+			<value level="7">65</value>
+			<value level="8">66</value>
+			<value level="9">68</value>
+			<value level="10">70</value>
+			<value level="11">72</value>
+			<value level="12">72</value></mpConsume>
+		<reuseDelay>20000</reuseDelay>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power><value level="1">4916</value>
+				<value level="2">4985</value>
+				<value level="3">5054</value>
+				<value level="4">5124</value>
+				<value level="5">5193</value>
+				<value level="6">5262</value>
+				<value level="7">5331</value>
+				<value level="8">5402</value>
+				<value level="9">5541</value>
+				<value level="10">5680</value>
+				<value level="11">5820</value>
+				<value level="12">7777</value></power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+			<effect name="CallSkill"><skillId>1170010</skillId><skillLevel><value level="1">1</value>
+				<value level="2">2</value>
+				<value level="3">3</value>
+				<value level="4">4</value>
+				<value level="5">5</value>
+				<value level="6">6</value>
+				<value level="7">7</value>
+				<value level="8">8</value>
+				<value level="9">9</value>
+				<value level="10">10</value>
+				<value level="11">11</value>
+				<value level="12">12</value></skillLevel></effect>
+			<effect name="CallSkill"><skillId>1170011</skillId><skillLevel><value level="1">1</value>
+				<value level="2">2</value>
+				<value level="3">3</value>
+				<value level="4">4</value>
+				<value level="5">5</value>
+				<value level="6">6</value>
+				<value level="7">7</value>
+				<value level="8">8</value>
+				<value level="9">9</value>
+				<value level="10">10</value>
+				<value level="11">11</value>
+				<value level="12">12</value></skillLevel></effect>
+		</effects>
 	</skill>
 	<skill id="1170010" toLevel="12" name="Lucky Smash">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_crush</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+			<value level="9">9</value>
+			<value level="10">10</value>
+			<value level="11">11</value>
+			<value level="12">12</value></abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>PD_DOWN</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint><value level="1">-405</value>
+			<value level="2">-410</value>
+			<value level="3">-415</value>
+			<value level="4">-420</value>
+			<value level="5">-425</value>
+			<value level="6">-430</value>
+			<value level="7">-435</value>
+			<value level="8">-440</value>
+			<value level="9">-445</value>
+			<value level="10">-450</value>
+			<value level="11">-455</value>
+			<value level="12">-460</value></effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="PhysicalDefence"><amount>-30</amount><mode>PER</mode></effect>
+			<effect name="MagicalDefence"><amount>-30</amount><mode>PER</mode></effect>
+		</effects>
 	</skill>
 	<skill id="1170011" toLevel="12" name="Lucky Smash">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_crush</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+			<value level="9">9</value>
+			<value level="10">10</value>
+			<value level="11">11</value>
+			<value level="12">12</value></abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>50</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint><value level="1">-405</value>
+			<value level="2">-410</value>
+			<value level="3">-415</value>
+			<value level="4">-420</value>
+			<value level="5">-425</value>
+			<value level="6">-430</value>
+			<value level="7">-435</value>
+			<value level="8">-440</value>
+			<value level="9">-445</value>
+			<value level="10">-450</value>
+			<value level="11">-455</value>
+			<value level="12">-460</value></effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<lvlBonusRate>20</lvlBonusRate>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="BlockActions"><allowedSkills>35016;35045;18103</allowedSkills></effect>
+		</effects>
 	</skill>
 	<skill id="1170012" toLevel="2" name="Secret to Luck">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<!-- P. Skill Power +10/15%. PvP damage bonus +15%. Bow / Ranged Resistance +60%. M. Damage Resistance +60%. -->
+		<icon>icon.s_fortune_sesret</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime>30</abnormalTime>
+		<abnormalType>BUFF_SPECIAL_DEFENCE</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<hitTime>1500</hitTime>
+		<itemConsumeCount>5</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">76</value><value level="2">80</value></magicLevel>
+		<mpConsume><value level="1">50</value><value level="2">60</value></mpConsume>
+		<reuseDelay>150000</reuseDelay>
+		<effects>
+			<effect name="PhysicalSkillPower"><amount><value level="1">10</value><value level="2">15</value></amount><mode>PER</mode></effect>
+			<effect name="PvpPhysicalAttackDamageBonus"><amount>15</amount><mode>PER</mode></effect>
+			<effect name="PvpPhysicalSkillDamageBonus" fromLevel="2" toLevel="2"><amount>15</amount><mode>PER</mode></effect>
+			<effect name="DefenceTrait" fromLevel="1" toLevel="1"><BOW>60</BOW></effect>
+			<effect name="DefenceTrait" fromLevel="2" toLevel="2"><BOW>60</BOW><CROSSBOW>60</CROSSBOW><TWOHANDCROSSBOW>60</TWOHANDCROSSBOW><PISTOLS>60</PISTOLS></effect>
+			<effect name="MagicalSuccessResistance"><amount>60</amount><mode>PER</mode></effect>
+		</effects>
 	</skill>
 	<skill id="1170013" toLevel="2" name="Tough Heart">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<!-- PvE damage bonus +3/5%. Paralysis/Hold/Sleep Res +10/25%, Shock Res +13/28%, Buff Cancel Res +15/30%. Recovers 500/600 HP when hit (5 sec. cd). -->
+		<icon>icon.s_stubborn_hart</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>RESIST_SPIRITLESS</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<hitTime>2000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">76</value><value level="2">80</value></magicLevel>
+		<mpConsume>24</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PvePhysicalAttackDamageBonus"><amount><value level="1">3</value><value level="2">5</value></amount><mode>PER</mode></effect>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">3</value><value level="2">5</value></amount><mode>PER</mode></effect>
+			<effect name="DefenceTrait">
+				<PARALYZE><value level="1">10</value><value level="2">25</value></PARALYZE>
+				<HOLD><value level="1">10</value><value level="2">25</value></HOLD>
+				<SLEEP><value level="1">10</value><value level="2">25</value></SLEEP>
+				<SHOCK><value level="1">13</value><value level="2">28</value></SHOCK>
+			</effect>
+			<effect name="ResistDispelByCategory">
+				<amount><value level="1">-15</value><value level="2">-30</value></amount>
+				<slot>BUFF</slot>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>15</chance>
+				<targetType>SELF</targetType>
+				<skillId>1170054</skillId> <!-- Body Reconstruction -->
+				<skillLevel><value level="1">1</value><value level="2">2</value></skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170014" toLevel="1" name="Perfect Body">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<!-- Absolute skill. Max HP +50% (recovers bonus HP), recovers 5000 HP and 1000 CP, P. Def. +5000. -->
+		<icon>icon.s_maximize_body</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>MAX_HP_UP</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<hitTime>500</hitTime>
+		<itemConsumeCount>10</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>78</magicLevel>
+		<mpConsume>57</mpConsume>
+		<reuseDelay>150000</reuseDelay>
+		<effects>
+			<effect name="MaxHp"><amount>50</amount><mode>PER</mode><heal>true</heal></effect>
+			<effect name="Heal"><power>5000</power></effect>
+			<effect name="CpHeal"><power>1000</power></effect>
+			<effect name="PhysicalDefence"><amount>5000</amount><mode>DIFF</mode></effect>
+		</effects>
 	</skill>
 	<skill id="1170022" toLevel="2" name="Wave of Luck">
+		<!-- Attacks target and up to 5 enemies (Power 7000/7777), ignores Shield Defense and 20% defense. Applies Weak Luck (Paralysis/Imprisonment/Shock/Hold Res -50/-70%, 5 sec.). -->
+		<icon>icon.s_fortune_wave</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>5-5</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint>-800</effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>76</magicLevel>
+		<mpConsume>84</mpConsume>
+		<reuseDelay>15000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power><value level="1">7000</value><value level="2">7777</value></power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.80</pDefMod>
+			</effect>
+			<effect name="CallRandomSkill" fromLevel="1" toLevel="1">
+				<skills>1170023,1;1170024,1;1170025,1;1170026,1</skills>
+			</effect>
+			<effect name="CallRandomSkill" fromLevel="2" toLevel="2">
+				<skills>1170023,2;1170024,2;1170025,2;1170026,2</skills>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170023" toLevel="2" name="Weak Luck - Paralysis">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_wave</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>MULTI_DEBUFF</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint>-500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>10000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="DefenceTrait"><PARALYZE><value level="1">-50</value><value level="2">-70</value></PARALYZE></effect>
+		</effects>
 	</skill>
 	<skill id="1170024" toLevel="2" name="Weak Luck - Imprisonment">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_wave</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>MULTI_DEBUFF</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint>-500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>10000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="DefenceTrait"><IMPRISON><value level="1">-50</value><value level="2">-70</value></IMPRISON></effect>
+		</effects>
 	</skill>
 	<skill id="1170025" toLevel="2" name="Weak Luck - Shock">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_wave</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>MULTI_DEBUFF</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint>-500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>10000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="DefenceTrait"><SHOCK><value level="1">-50</value><value level="2">-70</value></SHOCK></effect>
+		</effects>
 	</skill>
 	<skill id="1170026" toLevel="2" name="Weak Luck - Hold">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_wave</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>MULTI_DEBUFF</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint>-500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>10000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="DefenceTrait"><HOLD><value level="1">-50</value><value level="2">-70</value></HOLD></effect>
+		</effects>
 	</skill>
 	<skill id="1170027" toLevel="2" name="Rolling Dice - Lottery">
+		<icon>icon.s_rolling_dice</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay><value level="1">20000</value><value level="2">17000</value></reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="CallRandomSkill" fromLevel="1" toLevel="1">
+				<skills>1170083,1;1170084,1;1170085,1</skills>
+			</effect>
+			<effect name="CallRandomSkill" fromLevel="2" toLevel="2">
+				<skills>1170083,2;1170084,2;1170085,2</skills>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170028" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon>icon.s_immortal_slash</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>4</abnormalTime>
+		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>40000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>100</chance>
+				<targetType>ENEMY</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowSkillAttack>true</allowSkillAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>1170029</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170029" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
+		<icon>icon.s_immortal_slash</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<conditions>
+			<condition name="RemainHpPer"><amount>80</amount><percentType>LESS</percentType><affectType>TARGET</affectType></condition>
+		</conditions>
+		<effects>
+			<effect name="DispelByCategory"><slot>BUFF</slot><rate>100</rate><max>1</max></effect>
+		</effects>
 	</skill>
 	<skill id="1170030" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
 		<operateType>A1</operateType>
@@ -93,24 +957,111 @@
 		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1170032" toLevel="1" name="Fortune Seeker's Blessing Lv. 3">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon>icon.s_bless_fortune</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<isMagic>5</isMagic>
+		<effects>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>47201</existingSkillId>
+				<replacementSkillId>1170082</replacementSkillId>
+				<replacementSkillPriority>1</replacementSkillPriority>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170033" toLevel="2" name="Lucky Reinforcement">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<!-- P. Atk. +11/22%, P. Atk. +1000, P. Skill damage bonus +5/10%, PvE damage bonus +3/8%. Lv.2 upgrades Lucky Wheel and Lucky Smash. -->
+		<icon>icon.s_fortune_reinforce</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
+		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<hitTime>1000</hitTime>
+		<magicLevel><value level="1">42</value><value level="2">76</value></magicLevel>
+		<mpConsume>25</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack"><amount><value level="1">11</value><value level="2">22</value></amount><mode>PER</mode></effect>
+			<effect name="PhysicalAttack"><amount>1000</amount><mode>DIFF</mode></effect>
+			<effect name="PhysicalSkillPower"><amount><value level="1">5</value><value level="2">10</value></amount><mode>PER</mode></effect>
+			<effect name="PvePhysicalAttackDamageBonus"><amount><value level="1">3</value><value level="2">8</value></amount><mode>PER</mode></effect>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">3</value><value level="2">8</value></amount><mode>PER</mode></effect>
+			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
+				<existingSkillId>1170006</existingSkillId>
+				<replacementSkillId>1170007</replacementSkillId>
+			</effect>
+			<effect name="ReplaceSkillBySkill" fromLevel="2" toLevel="2">
+				<existingSkillId>1170009</existingSkillId>
+				<replacementSkillId>1170090</replacementSkillId>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170034" toLevel="2" name="Rolling Dice - Hot!">
+		<icon>icon.s_rolling_dice</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="PhysicalDamage"><power><value level="1">4000</value><value level="2">5500</value></power><ignoreShieldDefence>true</ignoreShieldDefence></effect>
+		</effects>
 	</skill>
-	<skill id="1170040" toLevel="15" name="Lucky Wheel - Debuff">
-		<operateType>A1</operateType>
+	<skill id="1170040" toLevel="1" name="Lucky Wheel - Debuff">
+		<icon>icon.s_fortune_spin</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<abnormalType>MULTI_DEBUFF</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint>-500</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="DefenceTrait">
+				<SWORD>-15</SWORD><BLUNT>-15</BLUNT><POLE>-15</POLE><DUAL>-15</DUAL><ANCIENTSWORD>-15</ANCIENTSWORD>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170041" toLevel="1" name="Random Weapon">
+		<!-- Spins a roulette applying Stun/Knockdown/Fear (2 sec.) on target and attacks up to 7 enemies twice (Power 15,555), ignores Shield Defense and 20% defense. Fixed cooldown. -->
+		<icon>icon.s_random_weapon</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectLimit>7-7</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint>-950</effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>0</hitTime>
+		<itemConsumeCount>10</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel>76</magicLevel>
+		<mpConsume>200</mpConsume>
+		<reuseDelay>30000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>15555</power>
+				<repeatCount>2</repeatCount>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.80</pDefMod>
+			</effect>
+			<effect name="CallRandomSkill">
+				<skills>1170044,1;1170047,1;1170050,1</skills>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170042" toLevel="1" name="Random Weapon - Stun">
 		<operateType>A1</operateType>
@@ -121,8 +1072,20 @@
 		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1170044" toLevel="1" name="Random Weapon - Stun">
-		<operateType>A1</operateType>
+		<icon>icon.s_random_weapon</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>2</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<trait>SHOCK</trait>
+		<effects><effect name="BlockActions"><allowedSkills>35016;35045;18103</allowedSkills></effect></effects>
 	</skill>
 	<skill id="1170045" toLevel="1" name="Random Weapon - Knockdown">
 		<operateType>A1</operateType>
@@ -133,8 +1096,20 @@
 		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1170047" toLevel="1" name="Random Weapon - Knockdown">
-		<operateType>A1</operateType>
+		<icon>icon.s_random_weapon</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>2</abnormalTime>
+		<abnormalType>KNOCKDOWN</abnormalType>
+		<abnormalVisualEffect>KNOCKDOWN</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<trait>KNOCKBACK</trait>
+		<effects><effect name="KnockBack"><distance>50</distance><speed>300</speed><knockDown>true</knockDown></effect></effects>
 	</skill>
 	<skill id="1170048" toLevel="1" name="Random Weapon - Fear">
 		<operateType>A1</operateType>
@@ -145,8 +1120,20 @@
 		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1170050" toLevel="1" name="Random Weapon - Fear">
-		<operateType>A1</operateType>
+		<icon>icon.s_random_weapon</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>2</abnormalTime>
+		<abnormalType>TURN_FLEE</abnormalType>
+		<abnormalVisualEffect>TURN_FLEE</abnormalVisualEffect>
+		<activateRate>70</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<trait>FEAR</trait>
+		<effects><effect name="Fear" /></effects>
 	</skill>
 	<skill id="1170051" toLevel="1" name="Rolling Dice: Master - Buff Destroyer">
 		<operateType>A1</operateType>
@@ -157,12 +1144,135 @@
 		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1170054" toLevel="2" name="Body Reconstruction">
+		<icon>icon.skill0054</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<isMagic>1</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>5000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<effects>
+			<effect name="Heal"><power><value level="1">500</value><value level="2">600</value></power></effect>
+		</effects>
 	</skill>
 	<skill id="1170056" toLevel="25" name="Transcendent Lucky Hit">
+		<icon>icon.s_jump_smash2</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint><value level="1">-200</value>
+			<value level="2">-205</value>
+			<value level="3">-210</value>
+			<value level="4">-215</value>
+			<value level="5">-280</value>
+			<value level="6">-340</value>
+			<value level="7">-410</value>
+			<value level="8">-480</value>
+			<value level="9">-500</value>
+			<value level="10">-530</value>
+			<value level="11">-790</value>
+			<value level="12">-810</value>
+			<value level="13">-830</value>
+			<value level="14">-850</value>
+			<value level="15">-870</value>
+			<value level="16">-880</value>
+			<value level="17">-890</value>
+			<value level="18">-900</value>
+			<value level="19">-905</value>
+			<value level="20">-910</value>
+			<value level="21">-915</value>
+			<value level="22">-920</value>
+			<value level="23">-925</value>
+			<value level="24">-930</value>
+			<value level="25">-935</value></effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">40</value>
+			<value level="2">40</value>
+			<value level="3">40</value>
+			<value level="4">40</value>
+			<value level="5">47</value>
+			<value level="6">54</value>
+			<value level="7">61</value>
+			<value level="8">68</value>
+			<value level="9">70</value>
+			<value level="10">73</value>
+			<value level="11">76</value>
+			<value level="12">78</value>
+			<value level="13">80</value>
+			<value level="14">82</value>
+			<value level="15">84</value>
+			<value level="16">86</value>
+			<value level="17">87</value>
+			<value level="18">88</value>
+			<value level="19">89</value>
+			<value level="20">90</value>
+			<value level="21">91</value>
+			<value level="22">92</value>
+			<value level="23">93</value>
+			<value level="24">94</value>
+			<value level="25">95</value></magicLevel>
+		<mpConsume><value level="1">34</value>
+			<value level="2">50</value>
+			<value level="3">58</value>
+			<value level="4">67</value>
+			<value level="5">73</value>
+			<value level="6">79</value>
+			<value level="7">85</value>
+			<value level="8">91</value>
+			<value level="9">92</value>
+			<value level="10">95</value>
+			<value level="11">97</value>
+			<value level="12">100</value>
+			<value level="13">102</value>
+			<value level="14">103</value>
+			<value level="15">105</value>
+			<value level="16">106</value>
+			<value level="17">107</value>
+			<value level="18">108</value>
+			<value level="19">108</value>
+			<value level="20">109</value>
+			<value level="21">110</value>
+			<value level="22">111</value>
+			<value level="23">112</value>
+			<value level="24">113</value>
+			<value level="25">114</value></mpConsume>
+		<reuseDelay>1000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power><value level="1">480</value>
+				<value level="2">569</value>
+				<value level="3">674</value>
+				<value level="4">1182</value>
+				<value level="5">1848</value>
+				<value level="6">2496</value>
+				<value level="7">3636</value>
+				<value level="8">5256</value>
+				<value level="9">5640</value>
+				<value level="10">6024</value>
+				<value level="11">6890</value>
+				<value level="12">7367</value>
+				<value level="13">7843</value>
+				<value level="14">8322</value>
+				<value level="15">8799</value>
+				<value level="16">9277</value>
+				<value level="17">9506</value>
+				<value level="18">9747</value>
+				<value level="19">9991</value>
+				<value level="20">10252</value>
+				<value level="21">10490</value>
+				<value level="22">10727</value>
+				<value level="23">10965</value>
+				<value level="24">11202</value>
+				<value level="25">11440</value></power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.85</pDefMod>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170057" toLevel="3" name="Rolling Dice - Jackpot - Not Used">
 		<operateType>A1</operateType>
@@ -196,9 +1306,16 @@
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 	</skill>
-	<skill id="1170065" toLevel="11" name="Spoil Mastery">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+	<skill id="1170065" toLevel="1" name="Spoil Mastery">
+		<!-- Drop rate for items obtained through Spoil is doubled. P. Atk. +1000. Max HP +1000. -->
+		<icon>icon.s_spoil_destroy</icon>
+		<operateType>P</operateType>
+		<magicLevel>90</magicLevel>
+		<effects>
+			<effect name="BonusSpoilRate"><amount>100</amount><mode>PER</mode></effect>
+			<effect name="PhysicalAttack"><amount>1000</amount><mode>DIFF</mode></effect>
+			<effect name="MaxHp"><amount>1000</amount><mode>DIFF</mode></effect>
+		</effects>
 	</skill>
 	<skill id="1170071" toLevel="1" name="Fortune Seeker's Mark">
 		<operateType>A1</operateType>
@@ -209,43 +1326,384 @@
 		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1170080" toLevel="4" name="Blessed Fortune Time">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon>icon.s_bless_fortune</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>600</abnormalTime>
+		<abnormalVisualEffect>V_FORTUNE_TIME_BLESSED_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<effectPoint>50</effectPoint>
+		<hitTime>1000</hitTime>
+		<isMagic>0</isMagic>
+		<itemConsumeCount>250</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">76</value><value level="2">85</value><value level="3">92</value><value level="4">94</value></magicLevel>
+		<mpConsume>102</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack"><amount><value level="1">100</value><value level="2">150</value><value level="3">200</value><value level="4">300</value></amount><mode>DIFF</mode></effect>
+			<effect name="MaxHp"><amount><value level="1">20</value><value level="2">22</value><value level="3">23</value><value level="4">25</value></amount><mode>PER</mode></effect>
+			<effect name="MaxHp"><amount><value level="1">2500</value><value level="2">3000</value><value level="3">5000</value><value level="4">10000</value></amount><mode>DIFF</mode></effect>
+			<effect name="PhysicalSkillPower"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PhysicalSkillCriticalRate"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="DefencePhysicalSkillCriticalRate"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PveMagicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvePhysicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvpMagicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvpPhysicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvePhysicalAttackDamageBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PvpPhysicalSkillDamageBonus"><amount><value level="1">1</value><value level="2">2</value><value level="3">3</value><value level="4">5</value></amount><mode>PER</mode></effect>
+			<effect name="PhysicalDefence"><amount><value level="1">1</value><value level="2">1</value><value level="3">2</value><value level="4">3</value></amount><mode>PER</mode></effect>
+			<effect name="ReplaceSkillBySkill"><existingSkillId>994</existingSkillId><replacementSkillId>47329</replacementSkillId></effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>7</chance>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>47202</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170081" toLevel="4" name="Blessed Fortune Time">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon>icon.s_bless_fortune</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>600</abnormalTime>
+		<abnormalVisualEffect>V_FORTUNE_TIME_BLESSED_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<effectPoint>50</effectPoint>
+		<hitTime>1000</hitTime>
+		<isMagic>0</isMagic>
+		<itemConsumeCount>250</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">76</value><value level="2">85</value><value level="3">92</value><value level="4">94</value></magicLevel>
+		<mpConsume>102</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack"><amount><value level="1">100</value><value level="2">150</value><value level="3">200</value><value level="4">300</value></amount><mode>DIFF</mode></effect>
+			<effect name="MaxHp"><amount><value level="1">20</value><value level="2">22</value><value level="3">23</value><value level="4">25</value></amount><mode>PER</mode></effect>
+			<effect name="MaxHp"><amount><value level="1">2500</value><value level="2">3000</value><value level="3">5000</value><value level="4">10000</value></amount><mode>DIFF</mode></effect>
+			<effect name="PhysicalSkillPower"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PhysicalSkillCriticalRate"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="DefencePhysicalSkillCriticalRate"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PveMagicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvePhysicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvpMagicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvpPhysicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvePhysicalAttackDamageBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PvpPhysicalSkillDamageBonus"><amount><value level="1">1</value><value level="2">2</value><value level="3">3</value><value level="4">5</value></amount><mode>PER</mode></effect>
+			<effect name="PhysicalDefence"><amount><value level="1">1</value><value level="2">1</value><value level="3">2</value><value level="4">3</value></amount><mode>PER</mode></effect>
+			<effect name="ReplaceSkillBySkill"><existingSkillId>994</existingSkillId><replacementSkillId>47329</replacementSkillId></effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>7</chance>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>47202</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170082" toLevel="4" name="Blessed Fortune Time">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon>icon.s_bless_fortune</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>600</abnormalTime>
+		<abnormalVisualEffect>V_FORTUNE_TIME_BLESSED_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<effectPoint>50</effectPoint>
+		<hitTime>1000</hitTime>
+		<isMagic>0</isMagic>
+		<itemConsumeCount>250</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">76</value><value level="2">85</value><value level="3">92</value><value level="4">94</value></magicLevel>
+		<mpConsume>102</mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttack"><amount><value level="1">100</value><value level="2">150</value><value level="3">200</value><value level="4">300</value></amount><mode>DIFF</mode></effect>
+			<effect name="MaxHp"><amount><value level="1">20</value><value level="2">22</value><value level="3">23</value><value level="4">25</value></amount><mode>PER</mode></effect>
+			<effect name="MaxHp"><amount><value level="1">2500</value><value level="2">3000</value><value level="3">5000</value><value level="4">10000</value></amount><mode>DIFF</mode></effect>
+			<effect name="PhysicalSkillPower"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PhysicalSkillCriticalRate"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="DefencePhysicalSkillCriticalRate"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PveMagicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvePhysicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvpMagicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvpPhysicalSkillDefenceBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount></effect>
+			<effect name="PvePhysicalAttackDamageBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">5</value><value level="2">7</value><value level="3">10</value><value level="4">13</value></amount><mode>PER</mode></effect>
+			<effect name="PvpPhysicalSkillDamageBonus"><amount><value level="1">1</value><value level="2">2</value><value level="3">3</value><value level="4">5</value></amount><mode>PER</mode></effect>
+			<effect name="PhysicalDefence"><amount><value level="1">1</value><value level="2">1</value><value level="3">2</value><value level="4">3</value></amount><mode>PER</mode></effect>
+			<effect name="ReplaceSkillBySkill"><existingSkillId>994</existingSkillId><replacementSkillId>47329</replacementSkillId></effect>
+			<effect name="TriggerSkillByDamageDealt">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>7</chance>
+				<targetType>TARGET</targetType>
+				<isCritical>false</isCritical>
+				<allowNormalAttack>true</allowNormalAttack>
+				<allowWeapons>ALL</allowWeapons>
+				<skillId>47202</skillId>
+				<skillLevel>1</skillLevel>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170083" toLevel="2" name="Rolling Dice - Lucky!">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon><value level="1">icon.s_rolling_dice</value><value level="2">icon.s_rolling_dice_master</value></icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime><value level="1">5</value><value level="2">7</value></abnormalTime>
+		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<abnormalVisualEffect>H_Y_ROLLING_DICEA_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">3</value><value level="2">5</value></amount><mode>PER</mode></effect>
+			<effect name="TriggerSkillBySkill">
+				<castSkillId>1169999</castSkillId>
+				<skillId>1170034</skillId>
+				<skillLevel><value level="1">1</value><value level="2">2</value></skillLevel>
+				<chance>100</chance>
+				<targetType>TARGET</targetType>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170084" toLevel="2" name="Rolling Dice - Very Lucky!!">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon><value level="1">icon.s_rolling_dice</value><value level="2">icon.s_rolling_dice_master</value></icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime><value level="1">5</value><value level="2">7</value></abnormalTime>
+		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<abnormalVisualEffect>H_Y_ROLLING_DICEB_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">5</value><value level="2">7</value></amount><mode>PER</mode></effect>
+			<effect name="TriggerSkillBySkill">
+				<castSkillId>1169999</castSkillId>
+				<skillId>1170034</skillId>
+				<skillLevel><value level="1">1</value><value level="2">2</value></skillLevel>
+				<chance>100</chance>
+				<targetType>TARGET</targetType>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170085" toLevel="2" name="Rolling Dice - Super Lucky!!!">
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
+		<icon><value level="1">icon.s_rolling_dice</value><value level="2">icon.s_rolling_dice_master</value></icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel><value level="1">1</value><value level="2">2</value></abnormalLevel>
+		<abnormalTime><value level="1">5</value><value level="2">7</value></abnormalTime>
+		<abnormalType>BUFF_SPECIAL_ATTACK</abnormalType>
+		<abnormalVisualEffect>H_Y_ROLLING_DICEC_AVE</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="PvePhysicalSkillDamageBonus"><amount><value level="1">7</value><value level="2">10</value></amount><mode>PER</mode></effect>
+			<effect name="TriggerSkillBySkill">
+				<castSkillId>1169999</castSkillId>
+				<skillId>1170034</skillId>
+				<skillLevel><value level="1">1</value><value level="2">2</value></skillLevel>
+				<chance>100</chance>
+				<targetType>TARGET</targetType>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="1170086" toLevel="10" name="Spoil Mastery - Test 10%">
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1170090" toLevel="12" name="Lucky Smash: Reinforcement">
+		<icon>icon.s_fortune_crush</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>250</castRange>
+		<effectPoint><value level="1">-405</value>
+			<value level="2">-410</value>
+			<value level="3">-415</value>
+			<value level="4">-420</value>
+			<value level="5">-425</value>
+			<value level="6">-430</value>
+			<value level="7">-435</value>
+			<value level="8">-440</value>
+			<value level="9">-445</value>
+			<value level="10">-450</value>
+			<value level="11">-455</value>
+			<value level="12">-460</value></effectPoint>
+		<effectRange>600</effectRange>
+		<hitTime>1000</hitTime>
+		<magicCriticalRate>5</magicCriticalRate>
+		<magicLevel><value level="1">77</value>
+			<value level="2">78</value>
+			<value level="3">79</value>
+			<value level="4">80</value>
+			<value level="5">81</value>
+			<value level="6">82</value>
+			<value level="7">83</value>
+			<value level="8">84</value>
+			<value level="9">86</value>
+			<value level="10">88</value>
+			<value level="11">90</value>
+			<value level="12">90</value></magicLevel>
+		<mpConsume><value level="1">60</value>
+			<value level="2">61</value>
+			<value level="3">62</value>
+			<value level="4">63</value>
+			<value level="5">63</value>
+			<value level="6">64</value>
+			<value level="7">65</value>
+			<value level="8">66</value>
+			<value level="9">68</value>
+			<value level="10">70</value>
+			<value level="11">72</value>
+			<value level="12">72</value></mpConsume>
+		<reuseDelay>10000</reuseDelay>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power><value level="1">5162</value>
+				<value level="2">5234</value>
+				<value level="3">5307</value>
+				<value level="4">5380</value>
+				<value level="5">5453</value>
+				<value level="6">5525</value>
+				<value level="7">5598</value>
+				<value level="8">5672</value>
+				<value level="9">5818</value>
+				<value level="10">5964</value>
+				<value level="11">6111</value>
+				<value level="12">8166</value></power>
+				<ignoreShieldDefence>true</ignoreShieldDefence>
+				<pDefMod>0.80</pDefMod>
+			</effect>
+			<effect name="CallSkill"><skillId>1170091</skillId><skillLevel><value level="1">1</value>
+				<value level="2">2</value>
+				<value level="3">3</value>
+				<value level="4">4</value>
+				<value level="5">5</value>
+				<value level="6">6</value>
+				<value level="7">7</value>
+				<value level="8">8</value>
+				<value level="9">9</value>
+				<value level="10">10</value>
+				<value level="11">11</value>
+				<value level="12">12</value></skillLevel></effect>
+			<effect name="CallSkill"><skillId>1170092</skillId><skillLevel><value level="1">1</value>
+				<value level="2">2</value>
+				<value level="3">3</value>
+				<value level="4">4</value>
+				<value level="5">5</value>
+				<value level="6">6</value>
+				<value level="7">7</value>
+				<value level="8">8</value>
+				<value level="9">9</value>
+				<value level="10">10</value>
+				<value level="11">11</value>
+				<value level="12">12</value></skillLevel></effect>
+		</effects>
 	</skill>
 	<skill id="1170091" toLevel="12" name="Lucky Smash: Reinforcement">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_crush</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+			<value level="9">9</value>
+			<value level="10">10</value>
+			<value level="11">11</value>
+			<value level="12">12</value></abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>PD_DOWN</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint><value level="1">-405</value>
+			<value level="2">-410</value>
+			<value level="3">-415</value>
+			<value level="4">-420</value>
+			<value level="5">-425</value>
+			<value level="6">-430</value>
+			<value level="7">-435</value>
+			<value level="8">-440</value>
+			<value level="9">-445</value>
+			<value level="10">-450</value>
+			<value level="11">-455</value>
+			<value level="12">-460</value></effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<effects>
+			<effect name="PhysicalDefence"><amount>-30</amount><mode>PER</mode></effect>
+			<effect name="MagicalDefence"><amount>-30</amount><mode>PER</mode></effect>
+		</effects>
 	</skill>
 	<skill id="1170092" toLevel="12" name="Lucky Smash: Reinforcement">
-		<operateType>A1</operateType>
+		<icon>icon.s_fortune_crush</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel><value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+			<value level="4">4</value>
+			<value level="5">5</value>
+			<value level="6">6</value>
+			<value level="7">7</value>
+			<value level="8">8</value>
+			<value level="9">9</value>
+			<value level="10">10</value>
+			<value level="11">11</value>
+			<value level="12">12</value></abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<activateRate>50</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<effectPoint><value level="1">-405</value>
+			<value level="2">-410</value>
+			<value level="3">-415</value>
+			<value level="4">-420</value>
+			<value level="5">-425</value>
+			<value level="6">-430</value>
+			<value level="7">-435</value>
+			<value level="8">-440</value>
+			<value level="9">-445</value>
+			<value level="10">-450</value>
+			<value level="11">-455</value>
+			<value level="12">-460</value></effectPoint>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<lvlBonusRate>20</lvlBonusRate>
+		<trait>SHOCK</trait>
+		<effects>
+			<effect name="BlockActions"><allowedSkills>35016;35045;18103</allowedSkills></effect>
+		</effects>
 	</skill>
 </list>

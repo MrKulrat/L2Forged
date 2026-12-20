@@ -6400,6 +6400,26 @@
 				<replacementSkillId>89225</replacementSkillId> <!-- Transcendent Void Explosion: Mastery -->
 				<replacementSkillPriority>0</replacementSkillPriority>
 			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>88760</existingSkillId> <!-- Hammer Smash -->
+				<replacementSkillId>88762</replacementSkillId> <!-- Transcendent Hammer Smash -->
+				<replacementSkillPriority>1</replacementSkillPriority>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>88763</existingSkillId> <!-- Heavy Strike -->
+				<replacementSkillId>88765</replacementSkillId> <!-- Transcendent Iron Break -->
+				<replacementSkillPriority>1</replacementSkillPriority>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>1169999</existingSkillId> <!-- Lucky Shot / Lucky Hit -->
+				<replacementSkillId>1170056</replacementSkillId> <!-- Transcendent Lucky Hit -->
+				<replacementSkillPriority>1</replacementSkillPriority>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>1170000</existingSkillId> <!-- Lucky Hit: Dream -->
+				<replacementSkillId>1170056</replacementSkillId> <!-- Transcendent Lucky Hit -->
+				<replacementSkillPriority>1</replacementSkillPriority>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="45198" toLevel="2" name="Grand Master's Transcendent Blessing">

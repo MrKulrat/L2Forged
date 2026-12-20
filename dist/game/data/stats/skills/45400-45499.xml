@@ -4278,50 +4278,43 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="45477" toLevel="5" name="Flying Dagger">
-		<!-- Level 1: <Infection skill>. Attacks the target. Power 7200. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -146. -->
-		<!-- Level 2: <Infection skill>. Attacks the target. Power 8100. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -193. -->
-		<!-- Level 3: <Infection skill>. Attacks the target. Power 9500. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -239. -->
-		<!-- Level 4: <Infection skill>. Attacks the target. Power 10000. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -286. -->
-		<!-- Level 5: <Infection skill>. Attacks the target. Power 10500. Ignores Shield Defense. Ignores 15% of the target's defense. <Infection effect>. Atk. Spd. -10%. Casting Spd. -10%. Speed -20%. Every 0.66 sec. HP -333. -->
+	<skill id="45477" toLevel="5" name="Flying Dagger">
+		<!-- Level 1: The dagger flies true. Attacks the enemy's vital spot. Power 8500. -->
+		<!-- Level 2: The dagger flies true. Attacks the enemy's vital spot. Power 9000. -->
+		<!-- Level 3: The dagger flies true. Attacks the enemy's vital spot. Power 9500. -->
+		<!-- Level 4: The dagger flies true. Attacks the enemy's vital spot. Power 10,000. -->
+		<!-- Level 5: The dagger flies true. Attacks the enemy's vital spot. Power 10,500. -->
 		<icon>icon.flying_dagger</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>600</castRange>
+		<castRange>700</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
-			<value level="1">-420</value>
-			<value level="2">-445</value>
-			<value level="3">-470</value>
-			<value level="4">-495</value>
-			<value level="5">-520</value>
+			<value level="1">-800</value>
+			<value level="2">-850</value>
+			<value level="3">-910</value>
+			<value level="4">-930</value>
+			<value level="5">-950</value>
 		</effectPoint>
-		<effectRange>800</effectRange>
+		<effectRange>900</effectRange>
 		<hitTime>1000</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">85</value>
-			<value level="3">94</value>
-			<value level="4">103</value>
-			<value level="5">112</value>
+			<value level="3">91</value>
+			<value level="4">93</value>
+			<value level="5">95</value>
 		</magicLevel>
 		<mpConsume>
-			<value level="1">50</value>
-			<value level="2">53</value>
-			<value level="3">56</value>
-			<value level="4">59</value>
-			<value level="5">62</value>
+			<value level="1">62</value>
+			<value level="2">66</value>
+			<value level="3">70</value>
+			<value level="4">74</value>
+			<value level="5">78</value>
 		</mpConsume>
-		<mpInitialConsume>
-			<value level="1">12</value>
-			<value level="2">13</value>
-			<value level="3">14</value>
-			<value level="4">15</value>
-			<value level="5">16</value>
-		</mpInitialConsume>
 		<reuseDelay>5000</reuseDelay>
 		<reuseDelayGroup>45477</reuseDelayGroup>
 		<conditions>
@@ -4332,96 +4325,112 @@
 				</weaponType>
 			</condition>
 		</conditions>
-		<pveEffects>
-			<effect name="PhysicalDamage">
+		<effects>
+			<effect name="FatalBlow">
 				<power>
-					<value level="1">3227</value>
-					<value level="2">3471</value>
+					<value level="1">8500</value>
+					<value level="2">9000</value>
 					<value level="3">9500</value>
 					<value level="4">10000</value>
 					<value level="5">10500</value>
 				</power>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>45522</skillId> <!-- Flying Dagger -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">1</value>
-					<value level="3">1</value>
-					<value level="4">1</value>
-					<value level="5">1</value>
-				</skillLevel>
-			</effect>
-		</pveEffects>
-		<pvpEffects>
-			<effect name="PhysicalDamage">
-				<power>
-					<value level="1">3227</value>
-					<value level="2">3471</value>
-				</power>
+				<chanceBoost>300</chanceBoost>
+				<overHit>true</overHit>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>45522</skillId> <!-- Flying Dagger -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
 				</skillLevel>
 			</effect>
-		</pvpEffects>
-</skill>
-	<skill id="45478" toLevel="5" name="Not used - Maximum Sonic Focus">
-		<icon>icon.skill0000</icon>
+		</effects>
+	</skill>
+	<skill id="45478" toLevel="5" name="Grim Dagger">
+		<!-- Level 1: Grim Blade effect: Increases number of targets and attacks. Attacks vital points of the target and nearby enemies twice. Power 8500. PvP/PvE: up to 5 targets. -->
+		<!-- Level 2: Grim Blade effect: Increases number of targets and attacks. Attacks vital points of the target and nearby enemies twice. Power 9000. PvP/PvE: up to 5 targets. -->
+		<!-- Level 3: Grim Blade effect: Increases number of targets and attacks. Attacks vital points of the target and nearby enemies twice. Power 9500. PvP/PvE: up to 5 targets. -->
+		<!-- Level 4: Grim Blade effect: Increases number of targets and attacks. Attacks vital points of the target and nearby enemies twice. Power 10,000. PvP/PvE: up to 5 targets. -->
+		<!-- Level 5: Grim Blade effect: Increases number of targets and attacks. Attacks vital points of the target and nearby enemies twice. Power 10,500. PvP/PvE: up to 5 targets. -->
+		<icon>icon.skill10510</icon>
 		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>SINGLE</affectScope>
-		<effectPoint>0</effectPoint>
-		<hitTime>0</hitTime>
-		<hpConsume>25</hpConsume>
+		<targetType>ENEMY</targetType>
+		<affectLimit>1-4</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<coolTime>500</coolTime>
+		<effectPoint>
+			<value level="1">-800</value>
+			<value level="2">-850</value>
+			<value level="3">-910</value>
+			<value level="4">-930</value>
+			<value level="5">-950</value>
+		</effectPoint>
+		<effectRange>900</effectRange>
+		<hitTime>1000</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
-			<value level="1">40</value>
-			<value level="2">43</value>
-			<value level="3">49</value>
-			<value level="4">55</value>
-			<value level="5">60</value>
-			<value level="6">66</value>
-			<value level="7">70</value>
-			<value level="8">79</value>
+			<value level="1">76</value>
+			<value level="2">85</value>
+			<value level="3">91</value>
+			<value level="4">93</value>
+			<value level="5">95</value>
 		</magicLevel>
-		<mpConsume>5</mpConsume>
+		<mpConsume>
+			<value level="1">62</value>
+			<value level="2">66</value>
+			<value level="3">70</value>
+			<value level="4">74</value>
+			<value level="5">78</value>
+		</mpConsume>
+		<reuseDelay>5000</reuseDelay>
+		<reuseDelayGroup>45477</reuseDelayGroup>
 		<conditions>
 			<condition name="EquipWeapon">
 				<weaponType>
-					<item>DUAL</item>
-					<item>SWORD</item>
-					<item>BLUNT</item>
+					<item>DAGGER</item>
+					<item>DUALDAGGER</item>
 				</weaponType>
-			</condition>
-			<condition name="OpEnergyMax">
-				<amount>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-					<value level="4">4</value>
-					<value level="5">5</value>
-					<value level="6">6</value>
-					<value level="7">7</value>
-					<value level="8">8</value>
-				</amount>
 			</condition>
 		</conditions>
 		<effects>
-			<effect name="FocusMomentum">
-				<maxCharges>
+			<effect name="FatalBlow">
+				<power>
+					<value level="1">8500</value>
+					<value level="2">9000</value>
+					<value level="3">9500</value>
+					<value level="4">10000</value>
+					<value level="5">10500</value>
+				</power>
+				<chanceBoost>300</chanceBoost>
+				<overHit>true</overHit>
+			</effect>
+			<effect name="FatalBlow">
+				<power>
+					<value level="1">8500</value>
+					<value level="2">9000</value>
+					<value level="3">9500</value>
+					<value level="4">10000</value>
+					<value level="5">10500</value>
+				</power>
+				<chanceBoost>300</chanceBoost>
+				<overHit>true</overHit>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>45522</skillId> <!-- Flying Dagger -->
+				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
 					<value level="3">3</value>
 					<value level="4">4</value>
 					<value level="5">5</value>
-					<value level="6">6</value>
-					<value level="7">7</value>
-					<value level="8">8</value>
-				</maxCharges>
+				</skillLevel>
 			</effect>
 		</effects>
 	</skill>

@@ -109,6 +109,9 @@
 		<skill skillName="Detect Vulnerability" skillId="88082" skillLevel="1" getLevel="76" levelUpSp="5900">
 			<item id="105275,105276,105277,105278" count="1" /> <!-- Enhanced Spellbook -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="5900">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		
 		<skill skillName="Shadow Attack" skillId="87304" skillLevel="6" getLevel="77" levelUpSp="5900" />
 		
@@ -234,6 +237,9 @@
 		<skill skillName="Maximum Critical" skillId="87397" skillLevel="3" getLevel="90" levelUpSp="840000">
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->
@@ -269,7 +275,16 @@
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="5" getLevel="94">
 			<item id="98835" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 5 - Sealed -->
 		</skill>
+		<skill skillName="Clone Dance" skillId="87309" skillLevel="4" getLevel="93" levelUpSp="2000000">
+			<item id="57" count="20000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Relentless Attack" skillId="87319" skillLevel="9" getLevel="93" levelUpSp="2000000">
+			<item id="57" count="20000000" /> <!-- Adena -->
+		</skill>
 		<skill skillName="Blow" skillId="87301" skillLevel="24" getLevel="94" levelUpSp="2400000">
+			<item id="57" count="50000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Relentless Attack" skillId="87319" skillLevel="10" getLevel="94" levelUpSp="2400000">
 			<item id="57" count="50000000" /> <!-- Adena -->
 		</skill>
 		
@@ -277,6 +292,9 @@
 			<item id="98836" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 6 - Sealed -->
 		</skill>
 		<skill skillName="Blow" skillId="87301" skillLevel="25" getLevel="95" levelUpSp="2900000">
+			<item id="57" count="100000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Relentless Attack" skillId="87319" skillLevel="11" getLevel="95" levelUpSp="2900000">
 			<item id="57" count="100000000" /> <!-- Adena -->
 		</skill>
 	</skillTree>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="87101" toLevel="1" name="Amadeus">
 		<!-- A beautiful melody flows from a string instrument and covers all the battlefield. <font color="FFFFFF">For the caster:</font>. Max HP +1000. P. Atk. +1000. P./ M. Def. +1000. Received P. Skill Critical Damage -500. P. Skill damage bonus in PvE +10%. Speed +15. <font color="FFFFFF"><Skill upgrade></font>. Ultimate Defense → Ultimate Defense: Bard. <font color="FF8000">Amadeus - B</font>. Duration: 8 sec.; affects up to 20 targets. Applies the following effect on the caster and their allies:. P./ M. Def. +400. Received P. Skill Critical Damage -2000. The effect is cancelled when too far from the caster. -->
@@ -2027,7 +2027,7 @@
 		</effects>
 	</skill>
 	<skill id="87151" toLevel="1" name="Stigma Explosion">
-<icon>icon.skill0000</icon>
+		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<effectPoint>-500</effectPoint>
 	</skill>
@@ -2049,13 +2049,13 @@
 					<value level="6">3244</value>
 					<value level="7">3530</value>
 					<value level="8">5148</value>
-					<value level="9">5341</value>
-					<value level="10">5534</value>
-					<value level="11">5663</value>
-					<value level="12">5857</value>
-					<value level="13">6049</value>
-					<value level="14">6241</value>
-					<value level="15">6433</value>
+					<value level="9">5551</value>
+					<value level="10">5984</value>
+					<value level="11">6443</value>
+					<value level="12">6917</value>
+					<value level="13">7429</value>
+					<value level="14">7984</value>
+					<value level="15">8584</value>
 				</power>
 			</effect>
 		</effects>
@@ -2069,7 +2069,7 @@
 		<!-- Level 2: <font color="FFFF00">Absolute skill</font>. P. Def. +3600. M. Def. +3240. Buff Cancel Resistance +80%. The target is unable to move. -->
 		<!-- Level 3: <font color="FFFF00">Absolute skill</font>. When used, recovers 6000 HP. For 3 sec., only 1 skill attack can be received. P. Def. +4500. M. Def. +4500. Buff Cancel Resistance +90%. Max HP +6000. Enhanced Body 45%. Defense Ignore Resistance 45%. All received Critical Rate -5% -->
 		<icon>
-			<value level="1">icon.skill0110</value> /think
+			<value level="1">icon.skill0110</value>
 			<value level="2">icon.skill0110</value>
 			<value level="3">icon.s_ultimate_defence3_eva</value>
 		</icon>

@@ -53,12 +53,6 @@
 		<skill skillName="Magic Barrier" skillId="45108" skillLevel="3" getLevel="76" levelUpSp="6800">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
-		<skill skillName="Focus" skillId="45109" skillLevel="4" getLevel="76" levelUpSp="6800">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="4" getLevel="76" levelUpSp="6800">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Haste" skillId="45111" skillLevel="3" getLevel="76" levelUpSp="6800">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
@@ -127,6 +121,9 @@
 		<skill skillName="Mighty Children of Eva" skillId="88348" skillLevel="1" getLevel="76" levelUpSp="6800">
 			<removeSkill id="53008" onlyReplaceByLearn="true" /> <!-- Children of Eva -->
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="6800">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Might of Heaven" skillId="1028" skillLevel="22" getLevel="77" levelUpSp="6800" />
@@ -346,6 +343,9 @@
 		
 		<skill skillName="Divine Beam" skillId="45241" skillLevel="16" getLevel="91" levelUpSp="1500000">
 			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->

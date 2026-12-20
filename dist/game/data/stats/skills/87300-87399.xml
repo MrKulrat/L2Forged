@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="87301" toLevel="25" name="Blow">
 		<!-- Level 1: <<font color="00FF00">Changing skill</font>>. Strikes at the target. The attack type is based on the distance to the target. Deals damage to the enemy. Power 200. Ignores Shield Defense. Ignores 10% of the target's defense. -->
@@ -798,25 +798,19 @@
 				<skillId>88086</skillId> <!-- Assassination -->
 				<skillLevel>1</skillLevel>
 			</effect>
-</effects>
+		</effects>
 	</skill>
 	<skill id="87309" toLevel="4" name="Clone Dance">
 		<!-- Level 1: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemy 2 times. Power 5500. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 7 targets. PvE: Attacks up to 7 targets. -->
 		<!-- Level 2: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemy 2 times. Power 5800. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 7 targets. PvE: Attacks up to 7 targets. -->
 		<!-- Level 3: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemy 2 times. Power 6200. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 7 targets. PvE: Attacks up to 7 targets. -->
-		<!-- Level 1 - SubLevel 1001: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemies 2 times. Power <font color="C270F6">6000</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
-		<!-- Level 1 - SubLevel 1002: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemies 2 times. Power <font color="C270F6">6800</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
-		<!-- Level 1 - SubLevel 1003: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets, and applies the <font color="C270F6">Cramp</font> debuff. Attacks the enemies <font color="C270F6">3 times</font>. Power <font color="C270F6">9500</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">16</font> targets. PvE: Attacks up to <font color="C270F6">16</font> targets. <<font color="C270F6">Cramp</font>>. Dagger Resistance -5%. Received P. Skill Critical Rate +5%. P. Skill Power when hit +1%. Duration: 5 sec. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks. Increases number of targets. Adds the Cramp debuff.</font> -->
-		<!-- Level 2 - SubLevel 1001: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemies 2 times. Power <font color="C270F6">6400</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
-		<!-- Level 2 - SubLevel 1002: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemies 2 times. Power <font color="C270F6">7200</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
-		<!-- Level 2 - SubLevel 1003: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets, and applies the <font color="C270F6">Cramp</font> debuff. Attacks the enemies <font color="C270F6">3 times</font>. Power <font color="C270F6">9900</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">16</font> targets. PvE: Attacks up to <font color="C270F6">16</font> targets. <<font color="C270F6">Cramp</font>>. Dagger Resistance -5%. Received P. Skill Critical Rate +5%. P. Skill Power when hit +1%. Duration: 5 sec. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks. Increases number of targets. Adds the Cramp debuff.</font> -->
-		<!-- Level 3 - SubLevel 1001: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemies 2 times. Power <font color="C270F6">6900</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">10</font> targets. PvE: Attacks up to <font color="C270F6">10</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
-		<!-- Level 3 - SubLevel 1002: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemies 2 times. Power <font color="C270F6">7800</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">12</font> targets. PvE: Attacks up to <font color="C270F6">12</font> targets. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of targets.</font> -->
-		<!-- Level 3 - SubLevel 1003: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets, and applies the <font color="C270F6">Cramp</font> debuff. Attacks the enemies <font color="C270F6">3 times</font>. Power <font color="C270F6">10,500</font>. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to <font color="C270F6">16</font> targets. PvE: Attacks up to <font color="C270F6">16</font> targets. <<font color="C270F6">Cramp</font>>. Dagger Resistance -5%. Received P. Skill Critical Rate +5%. P. Skill Power when hit +1%. Duration: 5 sec. <font color="C270F6"><Enchant effect>. Increases attack power. Increases number of attacks. Increases number of targets. Adds the Cramp debuff.</font> -->
+		<!-- Level 4: <<font color="00FF00">Changing skill</font>>. Creates shadow clones that attack several targets. Attacks the enemy 2 times. Power 6800. Ignores Shield Defense. Ignores 15% of the target's defense. PvP: Attacks up to 7 targets. PvE: Attacks up to 7 targets. -->
+		<!-- Level 1..4 - SubLevel 1001..1003: Enchanted Clone Dance (10/12/16 targets, 2/2/3 hits, Cramp on +3). -->
 		<icon>
 			<value level="1">icon.s_assassin_combo_attack</value>
 			<value level="2">icon.s_assassin_combo_attack_enhance</value>
 			<value level="3">icon.s_assassin_combo_attack_enhance</value>
+			<value level="4">icon.s_assassin_combo_attack_enhance</value>
 		</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -827,13 +821,16 @@
 			<value level="1">-390</value>
 			<value level="2">-435</value>
 			<value level="3">-460</value>
+			<value level="4">-480</value>
 		</effectPoint>
-		<hitTime>1200</hitTime>
+		<hitTime>1000</hitTime>
+		<coolTime>200</coolTime>
 		<isMagic>0</isMagic>
 		<mpConsume>
 			<value level="1">99</value>
 			<value level="2">112</value>
 			<value level="3">120</value>
+			<value level="4">128</value>
 		</mpConsume>
 		<reuseDelay>20000</reuseDelay>
 		<reuseDelayGroup>87309</reuseDelayGroup>
@@ -848,15 +845,18 @@
 					<value level="1">1</value>
 					<value level="2">2</value>
 					<value level="3">3</value>
+					<value level="4">4</value>
 				</skillLevel>
+				<skillSubLevel>
+					<value fromLevel="1" toLevel="4">0</value>
+					<value fromLevel="1" toLevel="4" fromSubLevel="1001" toSubLevel="1001">1001</value>
+					<value fromLevel="1" toLevel="4" fromSubLevel="1002" toSubLevel="1002">1002</value>
+					<value fromLevel="1" toLevel="4" fromSubLevel="1003" toSubLevel="1003">1003</value>
+				</skillSubLevel>
 			</effect>
-			<effect name="CallSkill" fromLevel="1" toLevel="3" fromSubLevel="1001" toSubLevel="1003">
-				<skillId>87422</skillId> <!-- Clone Dance -->
-				<skillLevel>
-					<value level="1">1</value>
-					<value level="2">2</value>
-					<value level="3">3</value>
-				</skillLevel>
+			<effect name="CallSkill" fromLevel="1" toLevel="4" fromSubLevel="1003" toSubLevel="1003">
+				<skillId>88083</skillId> <!-- Cramp -->
+				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
@@ -1899,7 +1899,7 @@
 				<pDefMod>0.9</pDefMod>
 				<repeatCount>2</repeatCount>
 			</effect>
-</effects>
+		</effects>
 	</skill>
 	<skill id="87319" toLevel="11" name="Relentless Attack">
 		<!-- Level 1: Strikes at the target several times in a row. Attacks the enemy thrice. Power 4800. Ignores Shield Defense. Ignores 15% of the target's defense. -->
@@ -1910,6 +1910,9 @@
 		<!-- Level 6: Strikes at the target several times in a row. Attacks the enemy thrice. Power 5739. Ignores Shield Defense. Ignores 15% of the target's defense. -->
 		<!-- Level 7: Strikes at the target several times in a row. Attacks the enemy thrice. Power 5898. Ignores Shield Defense. Ignores 15% of the target's defense. -->
 		<!-- Level 8: Strikes at the target several times in a row. Attacks the enemy thrice. Power 6257. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 9: Strikes at the target several times in a row. Attacks the enemy thrice. Power 7016. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 10: Strikes at the target several times in a row. Attacks the enemy thrice. Power 8075. Ignores Shield Defense. Ignores 15% of the target's defense. -->
+		<!-- Level 11: Strikes at the target several times in a row. Attacks the enemy thrice. Power 9414. Ignores Shield Defense. Ignores 15% of the target's defense. -->
 		<icon>icon.s_assassin_triple_attack</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -1927,11 +1930,27 @@
 			<value level="6">-450</value>
 			<value level="7">-460</value>
 			<value level="8">-470</value>
+			<value level="9">-480</value>
+			<value level="10">-490</value>
+			<value level="11">-500</value>
 		</effectPoint>
 		<effectRange>800</effectRange>
 		<hitTime>2000</hitTime>
 		<hpConsume>0</hpConsume>
 		<isMagic>0</isMagic>
+		<magicLevel>
+			<value level="1">76</value>
+			<value level="2">79</value>
+			<value level="3">82</value>
+			<value level="4">84</value>
+			<value level="5">86</value>
+			<value level="6">88</value>
+			<value level="7">90</value>
+			<value level="8">92</value>
+			<value level="9">93</value>
+			<value level="10">94</value>
+			<value level="11">95</value>
+		</magicLevel>
 		<mpConsume>
 			<value level="1">77</value>
 			<value level="2">87</value>
@@ -1941,6 +1960,9 @@
 			<value level="6">97</value>
 			<value level="7">99</value>
 			<value level="8">101</value>
+			<value level="9">103</value>
+			<value level="10">105</value>
+			<value level="11">107</value>
 		</mpConsume>
 		<reuseDelay>5000</reuseDelay>
 		<conditions>
@@ -1962,6 +1984,9 @@
 					<value level="6">5739</value>
 					<value level="7">5898</value>
 					<value level="8">6257</value>
+					<value level="9">7016</value>
+					<value level="10">8075</value>
+					<value level="11">9414</value>
 				</power>
 				<overHit>true</overHit>
 				<repeatCount>3</repeatCount>
@@ -3071,6 +3096,11 @@
 			</effect>
 		</effects>
 	</skill>
+	<skill id="87383" toLevel="1" name="Limit_Demonstration">
+		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
+	</skill>
 	<skill id="87390" toLevel="1" name="Acquiring Kill Points">
 		<icon>icon.dark_assassin</icon>
 		<operateType>P</operateType>
@@ -3420,10 +3450,5 @@
 				<targetType>SELF</targetType>
 			</effect>
 		</effects>
-	</skill>
-<skill id="87383" toLevel="1" name="Limit_Demonstration">
-		<!-- Placeholder from SkillName_ClassicAden-eu.txt -->
-		<icon>icon.skill0000</icon>
-		<operateType>P</operateType>
 	</skill>
 </list>

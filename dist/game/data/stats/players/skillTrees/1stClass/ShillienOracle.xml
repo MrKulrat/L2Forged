@@ -22,13 +22,11 @@
 		<skill skillName="Might" skillId="1068" skillLevel="2" getLevel="20" levelUpSp="1" />
 		<skill skillName="Sleep" skillId="1069" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Increased Power of Magic" skillId="1073" skillLevel="1" getLevel="20" levelUpSp="1" />
-		<skill skillName="Focus" skillId="1077" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Concentration" skillId="1078" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Dryad Root" skillId="1201" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Wind Walk" skillId="1204" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Wind Shackles" skillId="1206" skillLevel="2" getLevel="20" levelUpSp="1" />
 		<skill skillName="Self Heal" skillId="1216" skillLevel="4" getLevel="20" levelUpSp="1" />
-		<skill skillName="Death Whisper" skillId="1242" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Acumen" skillId="45104" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Haste" skillId="45111" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Clarity" skillId="45113" skillLevel="1" getLevel="20" levelUpSp="1" />
@@ -101,12 +99,10 @@
 		<skill skillName="Divine Strike" skillId="1031" skillLevel="7" getLevel="30" levelUpSp="6" />
 		<skill skillName="Empower" skillId="1059" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Sleep" skillId="1069" skillLevel="6" getLevel="30" levelUpSp="6" />
-		<skill skillName="Focus" skillId="1077" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Concentration" skillId="1078" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Dryad Root" skillId="1201" skillLevel="6" getLevel="30" levelUpSp="6" />
 		<skill skillName="Wind Walk" skillId="1204" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Wind Shackles" skillId="1206" skillLevel="4" getLevel="30" levelUpSp="6" />
-		<skill skillName="Death Whisper" skillId="1242" skillLevel="2" getLevel="30" levelUpSp="6" />
 		<skill skillName="Vampiric Rage" skillId="1268" skillLevel="1" getLevel="30" levelUpSp="6" />
 		<skill skillName="Wild Magic" skillId="1303" skillLevel="1" getLevel="30" levelUpSp="6" />
 		<skill skillName="Acumen" skillId="45104" skillLevel="2" getLevel="30" levelUpSp="6" />

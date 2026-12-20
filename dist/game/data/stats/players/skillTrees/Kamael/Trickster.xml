@@ -123,6 +123,9 @@
 		<skill skillName="Death Mark" skillId="1435" skillLevel="4" getLevel="78" levelUpSp="12000">
 			<item id="57" count="1000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="8000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		<skill skillName="Cunning Shot" skillId="1145001" skillLevel="10" getLevel="78" autoGet="true" />
 		<skill skillName="Ruse" skillId="1145012" skillLevel="2" getLevel="78" autoGet="true" />
 		<skill skillName="Soul Wound" skillId="1145080" skillLevel="2" getLevel="78" autoGet="true" />
@@ -231,6 +234,9 @@
 		
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Glorious Warrior: XP Recovery" skillId="47240" skillLevel="1" getLevel="91">
 			<item id="98841" count="1" /> <!-- Spellbook: Glorious Warrior: XP Recovery - Sealed -->

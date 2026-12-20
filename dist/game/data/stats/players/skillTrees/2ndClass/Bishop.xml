@@ -15,7 +15,6 @@
 		<skill skillName="Berserker Spirit" skillId="1062" skillLevel="2" getLevel="40" levelUpSp="69" />
 		<skill skillName="Might" skillId="1068" skillLevel="3" getLevel="40" levelUpSp="69" />
 		<skill skillName="Peace" skillId="1075" skillLevel="2" getLevel="40" levelUpSp="69" />
-		<skill skillName="Focus" skillId="1077" skillLevel="3" getLevel="40" levelUpSp="69" />
 		<skill skillName="Acumen" skillId="1085" skillLevel="3" getLevel="40" levelUpSp="69" />
 		<skill skillName="Haste" skillId="1086" skillLevel="2" getLevel="40" levelUpSp="69" />
 		<skill skillName="Weakness" skillId="1164" skillLevel="6" getLevel="40" levelUpSp="69" />
@@ -34,7 +33,6 @@
 		</skill>
 		<skill skillName="Greater Group Heal" skillId="1219" skillLevel="2" getLevel="40" levelUpSp="69" />
 		<skill skillName="Greater Group Heal" skillId="1219" skillLevel="3" getLevel="40" levelUpSp="69" />
-		<skill skillName="Death Whisper" skillId="1242" skillLevel="3" getLevel="40" levelUpSp="69" />
 		<skill skillName="Mass Resurrection" skillId="1254" skillLevel="1" getLevel="40" levelUpSp="69" />
 		<skill skillName="Wild Magic" skillId="1303" skillLevel="2" getLevel="40" levelUpSp="69" />
 		<skill skillName="Spell Master" skillId="1829" skillLevel="1" getLevel="40" autoGet="true" />

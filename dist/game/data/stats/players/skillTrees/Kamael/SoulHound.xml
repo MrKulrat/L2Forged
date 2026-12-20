@@ -111,6 +111,9 @@
 		<skill skillName="Soul Hound's Training" skillId="89336" skillLevel="1" getLevel="76" levelUpSp="8000">
 			<item id="105275,105276,105277,105278" count="1" /> <!-- Enhanced Spellbook -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="8000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		
 		<skill skillName="Crescent Swing" skillId="165" skillLevel="2" getLevel="78" levelUpSp="12000" />
 		<skill skillName="Critical Sense" skillId="626" skillLevel="4" getLevel="78" levelUpSp="12000" />
@@ -271,6 +274,9 @@
 		
 		<skill skillName="Crescent Swing" skillId="165" skillLevel="11" getLevel="91" levelUpSp="840000">
 			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Chain Lightning" skillId="167" skillLevel="6" getLevel="91" levelUpSp="840000">
 			<item id="57" count="10000000" /> <!-- Adena -->

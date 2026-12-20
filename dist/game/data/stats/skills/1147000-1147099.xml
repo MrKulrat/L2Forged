@@ -1,31 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="1147001" toLevel="2" name="Critical Assault">
+		<icon>icon.skill10508</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1147002" toLevel="2" name="Fury Blade">
+		<icon>icon.s_fury_blade</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1147003" toLevel="2" name="Mortal Piercing">
+		<icon>icon.s_mortal_piercing</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1147004" toLevel="1" name="Shadow Step: Assault">
+		<icon>icon.skill10520</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1147005" toLevel="1" name="Dark Blow">
+		<icon>icon.skill10510</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1147006" toLevel="1" name="Dark Blow">
+		<icon>icon.skill10510</icon>
 		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
 	</skill>
 	<skill id="1147007" toLevel="12" name="Knife Edge">
-		<operateType>A1</operateType>
+		<!-- Dagger Resistance -5% -->
+		<icon>icon.skill10607</icon>
+		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>5</abnormalTime>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<castRange>700</castRange>
+		<effectPoint>-500</effectPoint>
+		<effectRange>900</effectRange>
+		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicCriticalRate>5</magicCriticalRate>
+		<reuseDelay>6000</reuseDelay>
+		<staticReuse>true</staticReuse>
+		<conditions>
+			<condition name="OpTargetPc" />
+		</conditions>
+		<effects>
+			<effect name="DefenceTrait">
+				<DAGGER>-5</DAGGER>
+				<DUALDAGGER>-5</DUALDAGGER>
+			</effect>
+		</effects>
 	</skill>
 </list>

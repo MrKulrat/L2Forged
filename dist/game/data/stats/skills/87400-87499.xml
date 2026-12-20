@@ -664,9 +664,9 @@
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
-</skill>
-	<skill id="87421" toLevel="4" name="Clone Dance">
-		<icon> /think
+	</skill>
+	<skill id="87421" toLevel="3" name="Clone Dance">
+		<icon>
 			<value level="1">icon.s_assassin_combo_attack</value>
 			<value level="2">icon.s_assassin_combo_attack_enhance</value>
 			<value level="3">icon.s_assassin_combo_attack_enhance</value>
@@ -710,30 +710,29 @@
 					<value fromLevel="2" toLevel="2" toSubLevel="1001" fromSubLevel="1001">6400</value>
 					<value fromLevel="2" toLevel="2" toSubLevel="1002" fromSubLevel="1003">7200</value>
 					<value level="3">6200</value>
-<value fromLevel="3" toLevel="4" toSubLevel="1001" fromSubLevel="1001">6900</value>
-					<value fromLevel="3" toLevel="4" toSubLevel="1002" fromSubLevel="1003">7800</value>
+					<value fromLevel="3" toLevel="3" toSubLevel="1001" fromSubLevel="1001">6900</value>
+					<value fromLevel="3" toLevel="3" toSubLevel="1002" fromSubLevel="1003">7800</value>
 				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.9</pDefMod>
 				<criticalChance>10</criticalChance>
 			</effect>
 		</effects>
-</skill>
+	</skill>
 	<skill id="87422" toLevel="4" name="Clone Dance">
 		<icon>
 			<value level="1">icon.s_assassin_combo_attack</value>
 			<value level="2">icon.s_assassin_combo_attack_enhance</value>
 			<value level="3">icon.s_assassin_combo_attack_enhance</value>
+			<value level="4">icon.s_assassin_combo_attack_enhance</value>
 		</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectLimit>
-			<value level="1">5-2</value>
-			<value level="2">5-2</value>
-			<value level="3">5-2</value>
-			<value toLevel="1" fromLevel="3" fromSubLevel="1001" toSubLevel="1001">8-2</value>
-			<value toLevel="1" fromLevel="3" fromSubLevel="1002" toSubLevel="1002">10-2</value>
-			<value toLevel="1" fromLevel="3" fromSubLevel="1003" toSubLevel="1003">14-2</value>
+			<value fromLevel="1" toLevel="4">7-0</value>
+			<value fromLevel="1" toLevel="4" fromSubLevel="1001" toSubLevel="1001">10-0</value>
+			<value fromLevel="1" toLevel="4" fromSubLevel="1002" toSubLevel="1002">12-0</value>
+			<value fromLevel="1" toLevel="4" fromSubLevel="1003" toSubLevel="1003">16-0</value>
 		</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>300</affectRange>
@@ -743,28 +742,42 @@
 			<value level="1">-410</value>
 			<value level="2">-435</value>
 			<value level="3">-460</value>
+			<value level="4">-480</value>
 		</effectPoint>
 		<isTriggeredSkill>true</isTriggeredSkill>
 		<mpConsume>
-			<value level="1">105</value>
+			<value level="1">99</value>
 			<value level="2">112</value>
 			<value level="3">120</value>
+			<value level="4">128</value>
 		</mpConsume>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
 					<value level="1">5500</value>
 					<value fromLevel="1" toLevel="1" toSubLevel="1001" fromSubLevel="1001">6000</value>
-					<value fromLevel="1" toLevel="1" toSubLevel="1002" fromSubLevel="1003">6800</value>
+					<value fromLevel="1" toLevel="1" toSubLevel="1002" fromSubLevel="1002">6800</value>
+					<value fromLevel="1" toLevel="1" toSubLevel="1003" fromSubLevel="1003">9500</value>
 					<value level="2">5800</value>
 					<value fromLevel="2" toLevel="2" toSubLevel="1001" fromSubLevel="1001">6400</value>
-					<value fromLevel="2" toLevel="2" toSubLevel="1002" fromSubLevel="1003">7200</value>
+					<value fromLevel="2" toLevel="2" toSubLevel="1002" fromSubLevel="1002">7200</value>
+					<value fromLevel="2" toLevel="2" toSubLevel="1003" fromSubLevel="1003">9900</value>
 					<value level="3">6200</value>
 					<value fromLevel="3" toLevel="3" toSubLevel="1001" fromSubLevel="1001">6900</value>
-					<value fromLevel="3" toLevel="3" toSubLevel="1002" fromSubLevel="1003">7800</value>
+					<value fromLevel="3" toLevel="3" toSubLevel="1002" fromSubLevel="1002">7800</value>
+					<value fromLevel="3" toLevel="3" toSubLevel="1003" fromSubLevel="1003">10500</value>
+					<value level="4">6800</value>
+					<value fromLevel="4" toLevel="4" toSubLevel="1001" fromSubLevel="1001">7900</value>
+					<value fromLevel="4" toLevel="4" toSubLevel="1002" fromSubLevel="1002">9100</value>
+					<value fromLevel="4" toLevel="4" toSubLevel="1003" fromSubLevel="1003">11300</value>
 				</power>
+				<repeatCount>
+					<value fromLevel="1" toLevel="4">2</value>
+					<value fromLevel="1" toLevel="4" fromSubLevel="1001" toSubLevel="1002">2</value>
+					<value fromLevel="1" toLevel="4" fromSubLevel="1003" toSubLevel="1003">3</value>
+				</repeatCount>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.9</pDefMod>
+				<pDefMod>0.85</pDefMod>
 				<criticalChance>10</criticalChance>
 			</effect>
 		</effects>

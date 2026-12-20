@@ -758,8 +758,8 @@
 		<!-- The Earth Dragon, one the six dragon children of Shillien. Deeply wounded in the war against the gods, he had hidden away in the Dragon Valley in Giran. Fearing his possible return, humans tried to seal him away with a pact with Dasparion, but failed. Having gained Maluk's support, Antharas fell into a deep slumber, but now Shillien's call has awakened him. -->
 		<icon>icon.skillboss</icon>
 		<operateType>A2</operateType>
-</skill>
-	<skill id="49987" toLevel="1" name="Total Damage Reduction">
+	</skill>
+	<skill id="49987" toLevel="100" name="Total Damage Reduction">
 		<!-- Level 1: Received damage -1% -->
 		<!-- Level 2: Received damage -2% -->
 		<!-- Level 3: Received damage -3% -->
@@ -1081,17 +1081,12 @@
 		<!-- Level 42: Received damage +420% -->
 		<!-- Level 43: Received damage +430% -->
 		<!-- Level 44: Received damage +440% -->
-<!-- Level 45: Received damage +450% -->
+		<!-- Level 45: Received damage +450% -->
 		<!-- Level 46: Received damage +460% -->
 		<!-- Level 47: Received damage +470% -->
 		<!-- Level 48: Received damage +480% -->
 		<!-- Level 49: Received damage +490% -->
 		<!-- Level 50: Received damage +500% -->
 		<operateType>A2</operateType>
-	</skill>
-	<skill>
-		<name>MP Drain Resistance</name>
-		<toLevel>20</toLevel>
-<passive>true</passive>
 	</skill>
 </list>

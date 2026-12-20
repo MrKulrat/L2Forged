@@ -73,6 +73,9 @@
 		<skill skillName="Noblesse Circlet" skillId="87890" skillLevel="1" getLevel="76" levelUpSp="5900">
 			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
+		<skill skillName="Noblesse Shield Mastery" skillId="87891" skillLevel="5" getLevel="76" levelUpSp="5900">
+			<item id="90045,98423" count="3" /> <!-- Magic Tablet -->
+		</skill>
 		<skill skillName="Might" skillId="87911" skillLevel="4" getLevel="76" levelUpSp="5900">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
@@ -97,17 +100,14 @@
 		<skill skillName="Berserker Spirit" skillId="87918" skillLevel="3" getLevel="76" levelUpSp="5900">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
-		<skill skillName="Focus" skillId="87919" skillLevel="4" getLevel="76" levelUpSp="5900">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
-		<skill skillName="Death Whisper" skillId="87920" skillLevel="4" getLevel="76" levelUpSp="5900">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Wild Magic" skillId="87921" skillLevel="3" getLevel="76" levelUpSp="5900">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Clarity" skillId="87922" skillLevel="4" getLevel="76" levelUpSp="5900">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="5900">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Sacral Strike" skillId="87801" skillLevel="12" getLevel="77" levelUpSp="5900" />
@@ -141,6 +141,9 @@
 		
 		<skill skillName="Sacral Strike" skillId="87801" skillLevel="15" getLevel="81" levelUpSp="160000" />
 		<skill skillName="Judgment" skillId="87807" skillLevel="3" getLevel="81" levelUpSp="160000" />
+		<skill skillName="Noblesse Shield Mastery" skillId="87891" skillLevel="6" getLevel="81" levelUpSp="160000">
+			<item id="90045,98423" count="4" /> <!-- Magic Tablet -->
+		</skill>
 		
 		<skill skillName="Dragon Slayer Appearance" skillId="54231" skillLevel="1" getLevel="82">
 			<item id="96300,96780" count="1" /> <!-- Spellbook: Dragon Slayer -->
@@ -246,9 +249,15 @@
 		<skill skillName="Divine Guardian" skillId="87850" skillLevel="3" getLevel="90" levelUpSp="840000" />
 		<skill skillName="Sacral Weapon Mastery" skillId="87881" skillLevel="15" getLevel="90" levelUpSp="840000" />
 		<skill skillName="Sacral Armor Mastery" skillId="87882" skillLevel="15" getLevel="90" levelUpSp="840000" />
+		<skill skillName="Noblesse Shield Mastery" skillId="87891" skillLevel="7" getLevel="90" levelUpSp="840000">
+			<item id="90045,98423" count="5" /> <!-- Magic Tablet -->
+		</skill>
 		
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Glorious Warrior: XP Recovery" skillId="47240" skillLevel="1" getLevel="91">
 			<item id="98841" count="1" /> <!-- Spellbook: Glorious Warrior: XP Recovery - Sealed -->
@@ -279,6 +288,7 @@
 		<skill skillName="Purify" skillId="87804" skillLevel="13" getLevel="93" levelUpSp="2000000" />
 		<skill skillName="Judgment" skillId="87807" skillLevel="13" getLevel="93" levelUpSp="2000000" />
 		<skill skillName="Light Discharge" skillId="87810" skillLevel="8" getLevel="93" levelUpSp="2000000" />
+		<skill skillName="Divine Guardian" skillId="87850" skillLevel="4" getLevel="93" levelUpSp="840000" />
 		<skill skillName="Sacral Weapon Mastery" skillId="87881" skillLevel="18" getLevel="93" levelUpSp="840000" />
 		<skill skillName="Sacral Armor Mastery" skillId="87882" skillLevel="18" getLevel="93" levelUpSp="840000" />
 		

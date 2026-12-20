@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="60001" toLevel="1" name="Siege Spectator Mode">
 		<!-- Turn on Siege Spectator Mode -->
@@ -315,7 +315,7 @@
 		</effects>
 	</skill>
 	<skill id="60010" toLevel="1" name="Dwarf Level Ranking - 1st Place">
-		<!-- A buff for the 1st place in the level ranking among Dwarves. Enchant success rate +1% when using weapon enchant scrolls. Enchant success rate +1% when using armor enchant scrolls. P. Atk. +300. Max HP +500 -->
+		<!-- A buff for the 1st place in the level ranking among Dwarves. P. Atk. +500. Max HP +500 -->
 		<icon>icon.race_ranking_1</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -330,11 +330,8 @@
 		<magicLevel>40</magicLevel>
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="EnchantRate">
-				<amount>1</amount>
-			</effect>
 			<effect name="PhysicalAttack">
-				<amount>300</amount>
+				<amount>500</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="MaxHp">
@@ -433,7 +430,7 @@
 		</effects>
 	</skill>
 	<skill id="60015" toLevel="1" name="Race Ranking Effect">
-		<!-- For adventurers who have taken the 1st place in rankings among their race. Humans: Skill Critical Damage increased. High Elves: Skill Power increased. Elves: Max HP/ MP/ CP increased. Dark Elves: Received skill damage decreased. Orcs: All Critical Rate increased. Dwarves: Weapon/ armor enchant success rate/ P. Atk./ Max HP increased. Kamael: Debuff/ Anomaly Resistance increased. Sylphs: Soulshot damage increased. For those who placed 1st-3rd:. All races: Worthy Warrior Transformation with unique appearance available. Death Knights: Unique cloak appearance (only for the 1st place) and Worthy Warrior Bonus available. Sylphs: Unique transformation and appearance modification via the Elemental Spirit Lv. 5 skill -->
+		<!-- For adventurers who have taken the 1st place in rankings among their race. Humans: Skill Critical Damage increased. High Elves: Skill Power increased. Elves: Max HP/ MP/ CP increased. Dark Elves: Received skill damage decreased. Orcs: All Critical Rate increased. Dwarves: P. Atk./ Max HP increased. Kamael: Debuff/ Anomaly Resistance increased. Sylphs: Soulshot damage increased. For those who placed 1st-3rd:. All races: Worthy Warrior Transformation with unique appearance available. Death Knights: Unique cloak appearance (only for the 1st place) and Worthy Warrior Bonus available. Sylphs: Unique transformation and appearance modification via the Elemental Spirit Lv. 5 skill -->
 		<icon>icon.UI_race_ranking_1</icon>
 		<operateType>P</operateType>
 	</skill>

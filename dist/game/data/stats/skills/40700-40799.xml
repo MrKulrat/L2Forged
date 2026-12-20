@@ -1,7 +1,6 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="40700" toLevel="1" name="Rune - Children's Day (Time-limited)">
-		<!-- P./ M. Atk. +100. Speed +3 -->
 		<icon>icon.ev_family_badge_love</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -20,7 +19,6 @@
 		</effects>
 	</skill>
 	<skill id="40701" toLevel="1" name="Rune - Parents' Day (Time-limited)">
-		<!-- P./ M. Def. +100. PvE damage bonus +1% -->
 		<icon>icon.ev_family_badge_thank</icon>
 		<operateType>P</operateType>
 		<effects>
@@ -47,7 +45,6 @@
 		</effects>
 	</skill>
 	<skill id="40702" toLevel="1" name="Maphr's Scroll (Time-limited)">
-		<!-- Spirit Ore consumption -50%. The effect remains after death. You can cancel the effect by yourself. -->
 		<icon>icon.scrl_of_ench_amber</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -63,7 +60,6 @@
 		<targetType>SELF</targetType>
 	</skill>
 	<skill id="40704" toLevel="1" name="Giran Scroll (Time-limited)">
-		<!-- P./ M. Atk. +100. P./ M. Def. +100. PvE damage bonus +2%. Acquired XP/ SP +50%. HP Recovery Potions' Effect +20. The effect remains after death. Can be cancelled by yourself. -->
 		<icon>icon.ev_charge_scroll</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -114,7 +110,6 @@
 		</effects>
 	</skill>
 	<skill id="40705" toLevel="1" name="Patterned Summer Slushie (Time-limited)">
-		<!-- P./ M. Atk. +200. P./ M. Def. +300. Skill Power +3%. MP Recovery Rate +5. Acquired XP/ SP +30%. The effect remains after death. You can cancel the effect by yourself. -->
 		<icon>BranchSys3.icon1.g_ev_sweet_icewater</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -152,7 +147,7 @@
 				<amount>5</amount>
 				<mode>DIFF</mode>
 			</effect>
-<effect name="ExpModify">
+			<effect name="ExpModify">
 				<amount>30</amount>
 			</effect>
 			<effect name="SpModify">
@@ -254,7 +249,7 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="40711">
+	<skill id="40711">
 		<name>Elixir of Life</name>
 		<effects>
 			<effect name="toLevel">
@@ -267,113 +262,127 @@
 	</skill>
 	<skill id="40712">
 		<name>Berserker's Scroll - Artisan</name>
-				<toLevel>1</toLevel>
-				<level>1</level>
-				<type>A2</type>
-				<target>SELF</target>
-				<abnormalTime>1200</abnormalTime>
-				<stayAfterDeath>true</stayAfterDeath>
-				<effects>
-					<effect name="STR"><amount>1</amount></effect>
-					<effect name="INT"><amount>1</amount></effect>
-					<effect name="PAtk"><amount>200</amount></effect>
-					<effect name="MAtk"><amount>200</amount></effect>
-					<effect name="PhysicalAttackSpeed"><amount>200</amount></effect>
-					<effect name="MagicalAttackSpeed"><amount>200</amount></effect>
-					<effect name="Speed"><amount>7</amount></effect>
-					<effect name="PhysicalSkillPower"><amount>5</amount></effect>
-					<effect name="MagicalSkillPower"><amount>5</amount></effect>
-					<effect name="MaxHp"><amount>10</amount></effect>
-					<effect name="MaxMp"><amount>10</amount></effect>
-					<effect name="ExpModify"><amount>40</amount></effect>
-					<effect name="SpModify"><amount>40</amount></effect>
-					<effect name="ResistAbnormalByCategory"><amount>20</amount></effect>
-				</effects>
-			</skill>
-			<skill id="40713">
-				<name>Berserker's Scroll - Artisan</name>
-				<toLevel>1</toLevel>
-				<level>1</level>
-				<type>A2</type>
-				<target>SELF</target>
-				<abnormalTime>1200</abnormalTime>
-				<stayAfterDeath>true</stayAfterDeath>
-				<effects>
-					<effect name="STR"><amount>1</amount></effect>
-					<effect name="INT"><amount>1</amount></effect>
-					<effect name="PAtk"><amount>200</amount></effect>
-					<effect name="MAtk"><amount>200</amount></effect>
-					<effect name="PhysicalAttackSpeed"><amount>200</amount></effect>
-					<effect name="MagicalAttackSpeed"><amount>200</amount></effect>
-					<effect name="Speed"><amount>7</amount></effect>
-					<effect name="PhysicalSkillPower"><amount>5</amount></effect>
-					<effect name="MagicalSkillPower"><amount>5</amount></effect>
-					<effect name="MaxHp"><amount>10</amount></effect>
-					<effect name="MaxMp"><amount>10</amount></effect>
-					<effect name="ExpModify"><amount>40</amount></effect>
-					<effect name="SpModify"><amount>40</amount></effect>
-					<effect name="ResistAbnormalByCategory"><amount>20</amount></effect>
-				</effects>
-			</skill>
-			<skill id="40714">
-				<name>Berserker's Scroll - Artisan (Time-limited)</name>
-				<toLevel>1</toLevel>
-				<level>1</level>
-				<type>A2</type>
-				<target>SELF</target>
-				<abnormalTime>1200</abnormalTime>
-				<stayAfterDeath>true</stayAfterDeath>
-				<effects>
-					<effect name="STR"><amount>1</amount></effect>
-					<effect name="INT"><amount>1</amount></effect>
-					<effect name="PAtk"><amount>200</amount></effect>
-					<effect name="MAtk"><amount>200</amount></effect>
-					<effect name="PhysicalAttackSpeed"><amount>200</amount></effect>
-					<effect name="MagicalAttackSpeed"><amount>200</amount></effect>
-					<effect name="Speed"><amount>7</amount></effect>
-					<effect name="PhysicalSkillPower"><amount>5</amount></effect>
-					<effect name="MagicalSkillPower"><amount>5</amount></effect>
-					<effect name="MaxHp"><amount>10</amount></effect>
-					<effect name="MaxMp"><amount>10</amount></effect>
-<effect name="ExpModify"><amount>40</amount></effect>
-					<effect name="SpModify"><amount>40</amount></effect>
-					<effect name="ResistAbnormalByCategory"><amount>20</amount></effect>
-				</effects>
-			</skill>
-			<skill id="40713" name="Berserker's Scroll - Artisan">
-				<effects>
-					<effect name="ExpModify"><amount>40</amount></effect>
-					<effect name="SpModify"><amount>40</amount></effect>
-					<effect name="ResistAbnormalByCategory"><amount>20</amount></effect>
-				</effects>
-			</skill>
-			<skill id="40714" name="Berserker's Scroll - Artisan (Time-limited)">
-				<effects>
-					<effect name="ExpModify"><amount>40</amount></effect>
-					<effect name="SpModify"><amount>40</amount></effect>
-					<effect name="ResistAbnormalByCategory"><amount>20</amount></effect>
-				</effects>
-			</skill>
-			<skill id="40715" name="Berserker's Scroll - Artisan (Time-limited)">
-<skill id="40716" name="Special Scroll of Escape: Elite Orc Barracks" toLevel="1" A1="SELF" hitTime="20000">
-					<effects>
-						<effect name="ExpModify"><amount>40</amount></effect>
-						<effect name="SpModify"><amount>40</amount></effect>
-						<effect name="ResistAbnormalByCategory"><amount>20</amount></effect>
-					</effects>
-				</skill>
-				<skill id="40717" name="Sweet Honey Dark Beer (Time-limited)" toLevel="1" A1="SELF" hitTime="20000">
-					<effects>
-						<effect name="PAtk"><amount>200</amount></effect>
-						<effect name="MAtk"><amount>200</amount></effect>
-						<effect name="PhysicalDefence"><amount>300</amount></effect>
-						<effect name="MagicalDefence"><amount>300</amount></effect>
-						<effect name="PhysicalSkillPower"><amount>3</amount></effect>
-						<effect name="MagicalSkillPower"><amount>3</amount></effect>
-						<effect name="MpRegen"><amount>5</amount></effect>
-						<effect name="ExpModify"><amount>30</amount></effect>
-						<effect name="SpModify"><amount>30</amount></effect>
-					</effects>
+		<toLevel>1</toLevel>
+		<level>1</level>
+		<type>A2</type>
+		<target>SELF</target>
+		<abnormalTime>1200</abnormalTime>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="STR">
+				<amount>1</amount>
+			</effect>
+			<effect name="INT">
+				<amount>1</amount>
+			</effect>
+			<effect name="PAtk">
+				<amount>200</amount>
+			</effect>
+			<effect name="MAtk">
+				<amount>200</amount>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>200</amount>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>200</amount>
+			</effect>
+			<effect name="Speed">
+				<amount>7</amount>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>5</amount>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>5</amount>
+			</effect>
+			<effect name="MaxHp">
+				<amount>10</amount>
+			</effect>
+			<effect name="MaxMp">
+				<amount>10</amount>
+			</effect>
+			<effect name="ExpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="ResistAbnormalByCategory">
+				<amount>20</amount>
+			</effect>
+		</effects>
 	</skill>
+	<skill id="40713" name="Berserker's Scroll - Artisan">
+		<effects>
+			<effect name="ExpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="ResistAbnormalByCategory">
+				<amount>20</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="40714" name="Berserker's Scroll - Artisan (Time-limited)">
+		<effects>
+			<effect name="ExpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="ResistAbnormalByCategory">
+				<amount>20</amount>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="40715" name="Berserker's Scroll - Artisan (Time-limited)">
+		<skill id="40716" name="Special Scroll of Escape: Elite Orc Barracks" toLevel="1" A1="SELF" hitTime="20000">
+			<effects>
+				<effect name="ExpModify">
+					<amount>40</amount>
+				</effect>
+				<effect name="SpModify">
+					<amount>40</amount>
+				</effect>
+				<effect name="ResistAbnormalByCategory">
+					<amount>20</amount>
+				</effect>
+			</effects>
+		</skill>
+		<skill id="40717" name="Sweet Honey Dark Beer (Time-limited)" toLevel="1" A1="SELF" hitTime="20000">
+			<effects>
+				<effect name="PAtk">
+					<amount>200</amount>
+				</effect>
+				<effect name="MAtk">
+					<amount>200</amount>
+				</effect>
+				<effect name="PhysicalDefence">
+					<amount>300</amount>
+				</effect>
+				<effect name="MagicalDefence">
+					<amount>300</amount>
+				</effect>
+				<effect name="PhysicalSkillPower">
+					<amount>3</amount>
+				</effect>
+				<effect name="MagicalSkillPower">
+					<amount>3</amount>
+				</effect>
+				<effect name="MpRegen">
+					<amount>5</amount>
+				</effect>
+				<effect name="ExpModify">
+					<amount>30</amount>
+				</effect>
+				<effect name="SpModify">
+					<amount>30</amount>
+				</effect>
+			</effects>
+		</skill>
 	</skill>
 </list>

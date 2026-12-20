@@ -21,13 +21,11 @@
 		<skill skillName="Empower" skillId="1059" skillLevel="3" getLevel="40" levelUpSp="97" />
 		<skill skillName="Berserker Spirit" skillId="1062" skillLevel="2" getLevel="40" levelUpSp="97" />
 		<skill skillName="Might" skillId="1068" skillLevel="3" getLevel="40" levelUpSp="97" />
-		<skill skillName="Focus" skillId="1077" skillLevel="3" getLevel="40" levelUpSp="97" />
 		<skill skillName="Acumen" skillId="1085" skillLevel="3" getLevel="40" levelUpSp="97" />
 		<skill skillName="Haste" skillId="1086" skillLevel="2" getLevel="40" levelUpSp="97" />
 		<skill skillName="Physical Evasion" skillId="1087" skillLevel="1" getLevel="40" levelUpSp="97" />
 		<skill skillName="Weakness" skillId="1164" skillLevel="6" getLevel="40" levelUpSp="97" />
 		<skill skillName="Physical Hit" skillId="1240" skillLevel="1" getLevel="40" levelUpSp="97" />
-		<skill skillName="Death Whisper" skillId="1242" skillLevel="3" getLevel="40" levelUpSp="97" />
 		<skill skillName="Blessed Shield" skillId="1243" skillLevel="1" getLevel="40" levelUpSp="97" />
 		<skill skillName="Decrease Weight" skillId="1257" skillLevel="1" getLevel="40" levelUpSp="97" />
 		<skill skillName="Resilience" skillId="1259" skillLevel="1" getLevel="40" levelUpSp="97" />

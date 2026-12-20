@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="89101" toLevel="25" name="Single Flash">
 		<!-- Level 1: Attacks the target. Power 400. Ignores Shield Defense. Ignores 15% of the target's defense. -->
@@ -2700,8 +2700,8 @@
 		</effects>
 	</skill>
 	<skill id="89165" toLevel="2" name="Adamant Will">
-		<!-- Level 1: P. Atk. +20%. P. Skill Damage +10%. When using a one-handed sword, damage +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash â†’ Double Flash. <font color="B39E7B">When using Double Flash,</font> deals an additional attack. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack -->
-		<!-- Level 2: P. Atk. +30%. P. Skill Damage +15%. When using a one-handed sword, damage +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash â†’ Double Flash. <font color="B39E7B">When using Double Flash,</font> deals an additional attack with a certain chance. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack. <font color="FFFFFF">Skill upgrade</font>. Maneuver â†’ <font color="FFFFFF">Clever Maneuver</font>. Applies different effects based on the target. <font color="FFFFFF">Skill upgrade</font>. Strike â†’ <font color="FFFFFF">Disastrous Shriek</font>. Increases number of targets. -->
+		<!-- Level 1: P. Atk. +20%. P. Skill damage bonus +10%. One-handed sword damage bonus +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash → <font color="FFFFFF">Double Flash</font>. <font color="B39E7B">When using Double Flash,</font> deals an additional attack. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack -->
+		<!-- Level 2: P. Atk. +30%. P. Skill damage bonus +15%. One-handed sword damage bonus +10%. <font color="FFFFFF">Skill upgrade</font>. Single Flash → <font color="FFFFFF">Double Flash</font>. <font color="B39E7B">When using Double Flash,</font> deals an additional attack with a certain chance. <font color="FFFFFF">Triple Strike</font> (trigger rate: 40%). 1 additional attack. <font color="FFFFFF">Skill upgrade</font>. Maneuver → <font color="FFFFFF">Clever Maneuver</font>. Applies different effects based on the target. <font color="FFFFFF">Skill upgrade</font>. Strike → <font color="FFFFFF">Disastrous Shriek</font>. Increases number of targets. -->
 		<icon>icon.s_decision</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -2804,8 +2804,8 @@
 		</effects>
 	</skill>
 	<skill id="89166" toLevel="2" name="Omen">
-		<!-- Level 1: You feel the presence of an unknown alien power. Nearby enemies' CP -35%. Max HP +20% (momentarily recovers bonus HP). Max MP +20%. P. Def. +10%. M. Def. +10%. P. Atk. +30%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill Damage +10%. P. Skill Power +5%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. Battojutsu -->
-		<!-- Level 2: An unknown nightmare comes to Aden. Nearby enemies' CP -70%. Max HP +30% (momentarily recovers bonus HP). Max MP +30%. P. Def. +20%. M. Def. +20%. P. Atk. +35%. P. Skill Critical Rate +30%. P. Skill Critical Damage +30%. P. Skill Damage +20%. P. Skill Power +5%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. <font color="F05650">Perception: Battojutsu</font>. Applies <font color="FFFFFF">Embodiment</font> <font color="F05650">on attack</font>. <font color="FFFFFF">Embodiment</font>. Duration: 4 sec. Trigger rate: 1%, trigger cooldown: 40 sec. Debuff/ Anomaly Resistance +40%. Received Skill Critical Rate -25%. Received Skill Critical Damage -20%. <font color="FFFFFF">Resets cooldown.</font>. <font color="B39E7B">Perception: Battojutsu</font>. <font color="B39E7B">When using attack skills while Embodiment is active,</font> triggers <font color="FFFFFF">Retaliation</font>. Trigger rate: 50%. Attacks nearby enemies. Power 9600. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. -->
+		<!-- Level 1: You feel the presence of an alien power. Nearby enemies' CP -35%. Max HP +20% (momentarily recovers bonus HP). Max MP +20%. P. Def. +10%. M. Def. +10%. P. Atk. +30%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill damage bonus +10%. P. Skill Power +5%. Knockback/ Knockdown Atk. Rate +15%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. Battojutsu -->
+		<!-- Level 2: An unknown nightmare comes to Aden. Nearby enemies' CP -70%. Max HP +30% (momentarily recovers bonus HP). Max MP +30%. P. Def. +20%. M. Def. +20%. P. Atk. +35%. P. Skill Critical Rate +30%. P. Skill Critical Damage +30%. P. Skill damage bonus +20%. P. Skill Power +5%. Knockback/ Knockdown Atk. Rate +30%. Debuff/ Anomaly Resistance +10%. <font color="FFFFFF">Enables the following skill:</font>. <font color="F05650">Perception: Battojutsu</font>. Applies <font color="FFFFFF">Embodiment</font> <font color="F05650">on attack</font>. <font color="FFFFFF">Embodiment</font>. Duration: 4 sec. Trigger rate: 1%, trigger cooldown: 40 sec. Debuff/ Anomaly Resistance +40%. Received Skill Critical Rate -25%. Received Skill Critical Damage -20%. <font color="FFFFFF">Resets cooldown.</font>. <font color="B39E7B">Perception: Battojutsu</font>. <font color="B39E7B">When using attack skills while Embodiment is active,</font> triggers <font color="FFFFFF">Retaliation</font>. Trigger rate: 50%. Attacks nearby enemies. Power 9600. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 10 targets. PvE: Attacks up to 10 targets. -->
 		<icon>
 			<value level="1">icon.s_oni_is_coming1</value>
 			<value level="2">icon.s_oni_has_come2</value>
@@ -2819,8 +2819,8 @@
 		<abnormalTime>1200</abnormalTime>
 		<abnormalType>OMEN_ADVENT</abnormalType>
 		<abnormalVisualEffect>
-        <value level="1">V_C_R_ONI_THUNDER_AVE</value>
-        <value level="2">V_C_R_ONI_THUNDER_AVE</value>
+			<value level="1">V_C_R_ONI_THUNDER_AVE</value>
+			<value level="2">V_C_R_ONI_HEAR_AVE</value>
 		</abnormalVisualEffect>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
@@ -2838,7 +2838,7 @@
 		<reuseDelay>60000</reuseDelay>
 		<effects>
 			<effect name="CallSkill">
-				<skillId>89160</skillId> <!-- CP Decrease -->
+				<skillId>89160</skillId> <!-- CP Reduction -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -3193,10 +3193,10 @@
 		</effects>
 	</skill>
 	<skill id="89179" toLevel="4" name="Sword Seizure">
-		<!-- Level 1: When using a <font color="00FF00">one-handed sword</font>:. Damage +1%. Knockback/ Knockdown Atk. Rate +10%. Unequip Resistance +10% -->
-		<!-- Level 2: When using a <font color="00FF00">one-handed sword</font>:. Damage +2%. Knockback/ Knockdown Atk. Rate +15%. Unequip Resistance +15% -->
-		<!-- Level 3: When using a <font color="00FF00">one-handed sword</font>:. Damage +3%. Knockback/ Knockdown Atk. Rate +20%. Unequip Resistance +20% -->
-		<!-- Level 4: When using a <font color="00FF00">one-handed sword</font>:. Damage +10%. Knockback/ Knockdown Atk. Rate +40%. Unequip Resistance +25% -->
+		<!-- Level 1: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +1%. Knockback/ Knockdown Atk. Rate +10%. Unequip Resistance +10% -->
+		<!-- Level 2: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. Knockback/ Knockdown Atk. Rate +15%. Unequip Resistance +15% -->
+		<!-- Level 3: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. Knockback/ Knockdown Atk. Rate +20%. Unequip Resistance +20% -->
+		<!-- Level 4: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +10%. Knockback/ Knockdown Atk. Rate +40%. Unequip Resistance +25% -->
 		<icon>
 			<value level="1">icon.s_grabbing_training_low</value>
 			<value level="2">icon.s_grabbing_training</value>
@@ -3212,13 +3212,88 @@
 			</condition>
 		</passiveConditions>
 		<effects>
-			<effect name="AttackTrait">
-				<SWORD>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>
 					<value level="1">1</value>
 					<value level="2">2</value>
 					<value level="3">3</value>
 					<value level="4">10</value>
-				</SWORD>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvpMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalAttackDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidPhysicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveRaidMagicalSkillDamageBonus">
+				<amount>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">10</value>
+				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="AttackTrait">
 				<KNOCKBACK>
 					<value level="1">10</value>
 					<value level="2">15</value>
@@ -3231,15 +3306,6 @@
 					<value level="3">20</value>
 					<value level="4">40</value>
 				</KNOCKDOWN>
-			</effect>
-			<effect name="UnequipResist">
-				<amount>
-					<value level="1">10</value>
-					<value level="2">15</value>
-					<value level="3">20</value>
-					<value level="4">25</value>
-				</amount>
-				<mode>DIFF</mode>
 			</effect>
 			<effect name="DefenceTrait">
 				<DISARM>
@@ -3585,26 +3651,26 @@
 		</effects>
 	</skill>
 	<skill id="89187" toLevel="20" name="Katana Master">
-		<!-- Level 1: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +20 -->
-		<!-- Level 2: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +40 -->
-		<!-- Level 3: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +80 -->
-		<!-- Level 4: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +120 -->
-		<!-- Level 5: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +140 -->
-		<!-- Level 6: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +160 -->
-		<!-- Level 7: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +180 -->
-		<!-- Level 8: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +200 -->
-		<!-- Level 9: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +220 -->
-		<!-- Level 10: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +240 -->
-		<!-- Level 11: When using a <font color="00FF00">one-handed sword</font>:. P. Atk. +260 -->
-		<!-- Level 12: When using <font color="00FF00">a one-handed sword</font>:. Damage +2%. P. Atk. +400 -->
-		<!-- Level 13: When using <font color="00FF00">a one-handed sword</font>:. Damage +2%. P. Atk. +450 -->
-		<!-- Level 14: When using <font color="00FF00">a one-handed sword</font>:. Damage +2%. P. Atk. +500 -->
-		<!-- Level 15: When using <font color="00FF00">a one-handed sword</font>:. Damage +3%. P. Atk. +600 -->
-		<!-- Level 16: When using <font color="00FF00">a one-handed sword</font>:. Damage +3%. P. Atk. +800 -->
-		<!-- Level 17: When using <font color="00FF00">a one-handed sword</font>:. Damage +3%. P. Atk. +950 -->
-		<!-- Level 18: When using <font color="00FF00">a one-handed sword</font>:. Damage +4%. P. Atk. +1100 -->
-		<!-- Level 19: When using <font color="00FF00">a one-handed sword</font>:. Damage +4%. P. Atk. +1250 -->
-		<!-- Level 20: When using <font color="00FF00">a one-handed sword</font>:. Damage +5%. P. Atk. +1400 -->
+		<!-- Level 1: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +20 -->
+		<!-- Level 2: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +40 -->
+		<!-- Level 3: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +80 -->
+		<!-- Level 4: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +120 -->
+		<!-- Level 5: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +140 -->
+		<!-- Level 6: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +160 -->
+		<!-- Level 7: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +180 -->
+		<!-- Level 8: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +200 -->
+		<!-- Level 9: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +220 -->
+		<!-- Level 10: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +240 -->
+		<!-- Level 11: When using <font color="00FF00">a one-handed sword</font>:. P. Atk. +260 -->
+		<!-- Level 12: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. P. Atk. +400 -->
+		<!-- Level 13: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. P. Atk. +450 -->
+		<!-- Level 14: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +2%. P. Atk. +500 -->
+		<!-- Level 15: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. P. Atk. +600 -->
+		<!-- Level 16: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. P. Atk. +800 -->
+		<!-- Level 17: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +3%. P. Atk. +950 -->
+		<!-- Level 18: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +4%. P. Atk. +1100 -->
+		<!-- Level 19: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +4%. P. Atk. +1250 -->
+		<!-- Level 20: When using <font color="00FF00">a one-handed sword</font>:. One-handed sword damage bonus +5%. P. Atk. +1400 -->
 		<icon>icon.s_crow_weapon_mastery</icon>
 		<operateType>P</operateType>
 		<passiveConditions>

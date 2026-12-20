@@ -415,8 +415,8 @@
 		<icon>icon.skill6301</icon>
 		<operateType>A1</operateType>
 		<hitTime>1000</hitTime>
-</skill>
-	<skill id="1048139" toLevel="2" name="Heat Eruption">
+	</skill>
+	<skill id="1048139" toLevel="1" name="Heat Eruption">
 		<icon>icon.skill0834</icon>
 		<operateType>A1</operateType>
 		<coolTime>500</coolTime>
@@ -430,7 +430,7 @@
 		<effectPoint>-1000</effectPoint>
 		<isDebuff>true</isDebuff>
 	</skill>
-	<skill id="1048141" toLevel="2" name="High Temperature Strike">
+	<skill id="1048141" toLevel="1" name="High Temperature Strike">
 		<icon>icon.skill30007</icon>
 		<operateType>A1</operateType>
 		<coolTime>500</coolTime>

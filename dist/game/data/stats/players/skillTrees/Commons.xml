@@ -14,11 +14,5 @@
 		<skill skillName="Glorious Warrior: Elixir Upgrade" skillId="45471" skillLevel="10" getLevel="95" autoGet="true" />
 		<skill skillName="Glorious Warrior: Elixir Upgrade" skillId="45471" skillLevel="11" getLevel="96" autoGet="true" />
 		<skill skillName="Glorious Warrior: Elixir Upgrade" skillId="45471" skillLevel="12" getLevel="97" autoGet="true" />
-		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76">
-			<item id="105283" count="1" /> <!-- Rare Spellbook -->
-		</skill>
-		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90">
-			<item id="105283" count="1" /> <!-- Rare Spellbook -->
-		</skill>
 	</skillTree>
 </list>

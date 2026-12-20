@@ -18,8 +18,6 @@
 		<skill skillName="Haste" skillId="87915" skillLevel="2" getLevel="40" levelUpSp="82" />
 		<skill skillName="Acumen" skillId="87916" skillLevel="3" getLevel="40" levelUpSp="82" />
 		<skill skillName="Berserker Spirit" skillId="87918" skillLevel="2" getLevel="40" levelUpSp="82" />
-		<skill skillName="Focus" skillId="87919" skillLevel="3" getLevel="40" levelUpSp="82" />
-		<skill skillName="Death Whisper" skillId="87920" skillLevel="3" getLevel="40" levelUpSp="82" />
 		<skill skillName="Wild Magic" skillId="87921" skillLevel="2" getLevel="40" levelUpSp="82" />
 		<skill skillName="Clarity" skillId="87922" skillLevel="3" getLevel="40" levelUpSp="82" />
 		<skill skillName="HP Recovery" skillId="87923" skillLevel="2" getLevel="40" levelUpSp="82">

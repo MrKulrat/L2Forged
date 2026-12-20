@@ -223,18 +223,18 @@
 		</effects>
 	</skill>
 	<skill id="47307" toLevel="1" name="Phoenix Shield">
-		<!-- Imbues with the phoenix power. Applies <font color="FFFF00">Phoenix Shield</font> and <font color="FFFF00">Phoenix Damage Limit</font> on up to 25 nearby allies. <font color="FFFF00">Phoenix Shield</font>. Buff: Creates a barrier with <font color="00FF00">5000 HP + 25% of your Max HP</font>. Disappears upon reaching 0 HP. The effect is cancelled if the caster is too far. Duration: 20 sec. <font color="FFFF00">Phoenix Damage Limit</font>. Received damage limit: 5000. Duration: 5 sec. -->
+		<!-- Imbues with the phoenix power. Applies Phoenix Shield and Phoenix Damage Limit on up to 20 nearby allies. Creates a barrier with 7500 HP + 30% of the caster's Max HP for 20 sec. -->
 		<icon>icon.pheonix_shield</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>20</abnormalTime>
-		<abnormalType>ABSORB</abnormalType>
+		<abnormalType>PHOENIX_SHIELD</abnormalType>
 		<abnormalVisualEffect>V_KNIGHT_PHOENIX</abnormalVisualEffect>
-		<affectLimit>5-12</affectLimit>
+		<affectLimit>20-0</affectLimit>
 		<affectObject>FRIEND</affectObject>
 		<affectRange>700</affectRange>
-		<affectScope>RANGE</affectScope>
+		<affectScope>POINT_BLANK</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<coolTime>800</coolTime>
 		<hitTime>3000</hitTime>
@@ -249,25 +249,52 @@
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="AbsorbDamage">
-				<casterHpMod>25</casterHpMod>
-				<damage>5000</damage>
+				<casterHpMod>30</casterHpMod>
+				<damage>7500</damage>
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
-</skill>
+	</skill>
 	<skill id="47308" toLevel="2" name="Hell">
-		<!-- <Unequip skill>. Makes staggering blows on nearby enemies. <PvE effect>. Attacks nearby enemies twice. Power 14,600. <PvP effect>. With a certain chance, removes up to 5 buffs. Inflicts a curse: Momentarily the enemy's Max HP/ MP -30%. When the curse expires, applies <font color="FFFF00">Hell Resistance</font> on the enemy for 10 sec. (protects from HP/ MP-decreasing effects). With a certain chance, disarms (duration: 5 sec.). Attacks nearby enemies twice. Power 11,638. Ignores Shield Defense. Ignores 25% of the target's defense. PvP: Attacks up to 20 targets. PvE: Attacks up to 20 targets. -->
+		<!-- Level 1: <Unequip skill>. Makes staggering blows on nearby enemies. PvE: 3 hits Power 16,600. PvP: 3 hits Power 14,638, cancels buffs, Max HP/MP -30%, Shock Res -30%, Disarm. -->
+		<!-- Level 2: <Unequip skill>. Rushes to the target, summons Hell Panther for 20 sec., applies Shadow of Hell, deals 3 hits (PvE 19,600 / PvP 17,638), cancels buffs, Max HP/MP -30% then Hellish Pain (-50% heal/potion), Shock Res -30%, Disarm. -->
 		<icon>icon.hell</icon>
-		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
+		<operateType>
+			<value level="1">A1</value>
+			<value level="2">DA1</value>
+		</operateType>
+		<targetType>
+			<value level="1">SELF</value>
+			<value level="2">ENEMY</value>
+		</targetType>
 		<affectLimit>20-0</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>300</affectRange>
-		<affectScope>POINT_BLANK</affectScope>
+		<affectScope>
+			<value level="1">POINT_BLANK</value>
+			<value level="2">RANGE</value>
+		</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<coolTime>800</coolTime>
-		<effectPoint>-6100</effectPoint>
-		<hitTime>2000</hitTime>
+		<castRange>
+			<value level="1">-1</value>
+			<value level="2">700</value>
+		</castRange>
+		<coolTime>
+			<value level="1">800</value>
+			<value level="2">500</value>
+		</coolTime>
+		<effectPoint>
+			<value level="1">-6100</value>
+			<value level="2">-760</value>
+		</effectPoint>
+		<effectRange>
+			<value level="1">300</value>
+			<value level="2">900</value>
+		</effectRange>
+		<hitTime>
+			<value level="1">2000</value>
+			<value level="2">800</value>
+		</hitTime>
 		<isMagic>0</isMagic>
 		<itemConsumeCount>50</itemConsumeCount>
 		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
@@ -282,22 +309,47 @@
 				</weaponType>
 			</condition>
 		</conditions>
+		<selfEffects>
+			<effect name="CallSkill" fromLevel="2" toLevel="2">
+				<skillId>47460</skillId> <!-- Hell Panther -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="SummonGuardian" fromLevel="2" toLevel="2">
+				<npcId>17100</npcId> <!-- Hell Panther -->
+				<despawnDelay>20000</despawnDelay>
+				<singleInstance>true</singleInstance>
+			</effect>
+		</selfEffects>
 		<pveEffects>
 			<effect name="PhysicalDamage">
-				<power>14600</power>
+				<power>
+					<value level="1">16600</value>
+					<value level="2">19600</value>
+				</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.75</pDefMod>
-				<repeatCount>2</repeatCount>
+				<repeatCount>3</repeatCount>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>47469</skillId> <!-- Shock Resistance Reduction -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill" fromLevel="2" toLevel="2">
+				<skillId>47379</skillId> <!-- Shadow of Hell -->
+				<skillLevel>1</skillLevel>
 			</effect>
 		</pveEffects>
 		<pvpEffects>
 			<effect name="PhysicalDamage">
-				<power>11638</power>
+				<power>
+					<value level="1">14638</value>
+					<value level="2">17638</value>
+				</power>
 				<criticalChance>15</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.75</pDefMod>
-				<repeatCount>2</repeatCount>
+				<repeatCount>3</repeatCount>
 			</effect>
 			<effect name="DispelByCategory">
 				<slot>BUFF</slot>
@@ -310,6 +362,14 @@
 			</effect>
 			<effect name="CallSkill">
 				<skillId>47309</skillId> <!-- Hell -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill">
+				<skillId>47469</skillId> <!-- Shock Resistance Reduction -->
+				<skillLevel>1</skillLevel>
+			</effect>
+			<effect name="CallSkill" fromLevel="2" toLevel="2">
+				<skillId>47379</skillId> <!-- Shadow of Hell -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</pvpEffects>
@@ -973,7 +1033,7 @@
 		</effects>
 	</skill>
 	<skill id="47323" toLevel="2" name="Hell Resistance">
-		<!-- When taking damage from the Hell skill, protects from HP/ MP decrease. -->
+		<!-- On receiving damage from the Hell skill, protects from HP/ MP reduction and the Hellish Pain effect. -->
 		<icon>icon.skill0000</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -990,14 +1050,14 @@
 				<amount>-30</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="BlockAbnormalSlot">
+			<effect name="BlockAbnormalSlot" fromLevel="2" toLevel="2">
 				<slot>MAX_HP_DOWN</slot>
 			</effect>
 		</effects>
 		<endEffects>
 			<effect name="CallSkill" fromLevel="1" toLevel="1">
-				<skillId>47323</skillId> <!-- Hell Resistance -->
-				<skillLevel>2</skillLevel>
+				<skillId>47503</skillId> <!-- Hellish Pain -->
+				<skillLevel>1</skillLevel>
 			</effect>
 		</endEffects>
 	</skill>
@@ -1005,14 +1065,14 @@
 		<!-- Received damage limit: 4000. -->
 		<icon>icon.skill1299</icon>
 		<operateType>A1</operateType>
-</skill>
-	<skill id="47325" toLevel="4" name="Fortune Seeker's Mark ave Summon">
+	</skill>
+	<skill id="47325" toLevel="3" name="Fortune Seeker's Mark ave Summon">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<effectPoint>-175</effectPoint>
 		<isDebuff>true</isDebuff>
 	</skill>
-	<skill id="47326" toLevel="3" name="Fortune Seeker's Mark Rate Bonus 2">
+	<skill id="47326" toLevel="2" name="Fortune Seeker's Mark Rate Bonus 2">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<effectPoint>50</effectPoint>
@@ -1142,30 +1202,23 @@
 		<operateType>A1</operateType>
 		<effectPoint>-1000</effectPoint>
 	</skill>
-	<skill id="47329" toLevel="3" name="Blessed Rush">
-		<!-- Level 1: <<font color="FF8000">Rush skill</font>>. Charges at the target. Attacks the target and nearby enemies. Power 6500. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 3 targets. PvE: Attacks up to 3 targets. -->
-		<!-- Level 2: <<font color="FF8000">Rush skill</font>>. Charges at the target. Attacks the target and nearby enemies. Power 7000. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 3 targets. PvE: Attacks up to 3 targets. -->
-		<!-- Level 3: <<font color="FF8000">Rush skill</font>>. Charges at the target. Attacks the target and nearby enemies. Power 7500. Ignores Shield Defense. Ignores 10% of the target's defense. PvP: Attacks up to 3 targets. PvE: Attacks up to 3 targets. -->
+	<skill id="47329" toLevel="3" name="Lucky Rush">
+		<!-- Lucky Fortune Time enhancement. Charges at the target (700 range, distance >= 80). Attacks up to 3 enemies (Power 7475/8050/8625), ignores Shield Defense and 15% defense. -->
 		<icon>icon.s_rush_attack</icon>
 		<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectLimit>2-1</affectLimit>
+		<affectLimit>3-3</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
 		<affectRange>100</affectRange>
 		<affectScope>RANGE</affectScope>
-		<castRange>
-			<value level="1">500</value>
-			<value level="2">600</value>
-			<value level="3">700</value>
-		</castRange>
-		<coolTime>200</coolTime>
+		<castRange>700</castRange>
 		<effectPoint>
 			<value level="1">-840</value>
 			<value level="2">-850</value>
 			<value level="3">-920</value>
 		</effectPoint>
-		<effectRange>600</effectRange>
-		<hitTime>800</hitTime>
+		<effectRange>1500</effectRange>
+		<hitTime>1000</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">40</value>
@@ -1176,48 +1229,58 @@
 		<reuseDelay>3000</reuseDelay>
 		<conditions>
 			<condition name="NotInUnderwater" />
+			<condition name="OpCheckCastRange">
+				<distance>80</distance>
+			</condition>
 		</conditions>
 		<effects>
 			<effect name="PhysicalDamage">
 				<power>
-					<value level="1">6500</value>
-					<value level="2">7000</value>
-					<value level="3">7500</value>
+					<value level="1">7475</value>
+					<value level="2">8050</value>
+					<value level="3">8625</value>
 				</power>
 				<criticalChance>10</criticalChance>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
-				<pDefMod>0.90</pDefMod>
+				<pDefMod>0.85</pDefMod>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="47330" toLevel="1" name="Fortune Seeker's Blessing">
-		<!-- The blessing of luck fills you with power. When using <font color="FF8000">Fortune Seeker's Mark</font>, increases an additional reward's acquisition rate based on your <font color="FFFFFF">combat power</font> level. <<font color="FFFFFF">Combat power</font> 1000-1999>. Additional reward's acquisition rate +20%. <<font color="FFFFFF">Combat power</font> 2000+>. Additional reward's acquisition rate +50%. <Special property>. <font color="FFBB00">Fortune Time</font> → <font color="FFBB00">Blessed Fortune Time</font>. Adds base effects:. - P. Skill Critical Rate. - Received P. Skill Critical Rate reduction. - Received skill damage reduction. - PvE damage bonus. Blessed Fortune Time enhances the following skill:. <font color="FFBB00">Rush</font> → <font color="FFBB00">Blessed Rush</font>. - Turns into an AoE P. skill. - Can be used regardless of the distance to the target. - Increases skill range. -->
 		<icon>icon.s_bless_fortune</icon>
 		<operateType>P</operateType>
 		<effects>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>47201</existingSkillId> <!-- Fortune Time -->
 				<replacementSkillId>47327</replacementSkillId> <!-- Blessed Fortune Time -->
+				<replacementSkillPriority>0</replacementSkillPriority>
 			</effect>
 			<effect name="ReplaceSkillBySkill">
 				<existingSkillId>994</existingSkillId> <!-- Rush -->
 				<replacementSkillId>47329</replacementSkillId> <!-- Blessed Rush -->
 			</effect>
-</effects>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>47376</skillId> <!-- Fortune Seeker's Blessing Lv. 1 -->
+				<skillLevel>1</skillLevel>
+				<min>1000</min>
+				<max>1999</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>47377</skillId> <!-- Fortune Seeker's Blessing Lv. 2 -->
+				<skillLevel>1</skillLevel>
+				<min>2000</min>
+				<max>2999</max>
+			</effect>
+			<effect name="TriggerSkillByCombatPower">
+				<skillId>1170032</skillId> <!-- Fortune Seeker's Blessing Lv. 3 -->
+				<skillLevel>1</skillLevel>
+				<min>3000</min>
+				<max>99999</max>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="47331" toLevel="15" name="Rogue's Weapon Mastery">
-		<!-- Level 1: <font color="00FF00">When using daggers:</font>. P. Atk. +45 -->
-		<!-- Level 2: <font color="00FF00">When using daggers:</font>. P. Atk. +70 -->
-		<!-- Level 3: <font color="00FF00">When using daggers:</font>. P. Atk. +100 -->
-		<!-- Level 4: <font color="00FF00">When using daggers:</font>. P. Atk. +115 -->
-		<!-- Level 5: <font color="00FF00">When using daggers:</font>. P. Atk. +125 -->
-		<!-- Level 6: <font color="00FF00">When using daggers:</font>. P. Atk. +135 -->
-		<!-- Level 7: <font color="00FF00">When using daggers:</font>. P. Atk. +145 -->
-		<!-- Level 8: <font color="00FF00">When using daggers:</font>. P. Atk. +155 -->
-		<!-- Level 9: <font color="00FF00">When using daggers:</font>. P. Atk. +165 -->
-		<!-- Level 10: <font color="00FF00">When using daggers:</font>. P. Atk. +175 -->
-		<!-- Level 11: <font color="00FF00">When using daggers:</font>. P. Atk. +185 -->
-		<!-- Level 12: <font color="00FF00">When using daggers:</font>. P. Atk. +200 -->
+		<!-- Level 1..15: When using daggers: P. Atk. +50/+80/+130/+180/+220/+260/+300/+340/+380/+420/+460/+500/+600/+800/+1000. -->
 		<icon>icon.skill10501</icon>
 		<operateType>P</operateType>
 		<magicLevel>
@@ -1233,22 +1296,28 @@
 			<value level="10">86</value>
 			<value level="11">88</value>
 			<value level="12">90</value>
+			<value level="13">92</value>
+			<value level="14">94</value>
+			<value level="15">95</value>
 		</magicLevel>
 		<effects>
 			<effect name="PhysicalAttack">
 				<amount>
-					<value level="1">45</value>
-					<value level="2">70</value>
-					<value level="3">100</value>
-					<value level="4">115</value>
-					<value level="5">125</value>
-					<value level="6">135</value>
-					<value level="7">145</value>
-					<value level="8">155</value>
-					<value level="9">165</value>
-					<value level="10">175</value>
-					<value level="11">185</value>
-					<value level="12">200</value>
+					<value level="1">50</value>
+					<value level="2">80</value>
+					<value level="3">130</value>
+					<value level="4">180</value>
+					<value level="5">220</value>
+					<value level="6">260</value>
+					<value level="7">300</value>
+					<value level="8">340</value>
+					<value level="9">380</value>
+					<value level="10">420</value>
+					<value level="11">460</value>
+					<value level="12">500</value>
+					<value level="13">600</value>
+					<value level="14">800</value>
+					<value level="15">1000</value>
 				</amount>
 				<mode>DIFF</mode>
 				<weaponType>
@@ -1256,27 +1325,10 @@
 					<item>DUALDAGGER</item>
 				</weaponType>
 			</effect>
-</effects>
+		</effects>
 	</skill>
 	<skill id="47332" toLevel="20" name="Rogue's Armor Mastery">
-		<!-- Level 1: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +150. P. Evasion +9. All received Critical Rate -10%. Skill Power +1% -->
-		<!-- Level 2: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +200. P. Evasion +10. All received Critical Rate -10%. Skill Power +1% -->
-		<!-- Level 3: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +250. P. Evasion +11. All received Critical Rate -10%. Skill Power +2% -->
-		<!-- Level 4: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +300. P. Evasion +12. All received Critical Rate -10%. Skill Power +2% -->
-		<!-- Level 5: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +350. P. Evasion +12. All received Critical Rate -11%. Skill Power +3% -->
-		<!-- Level 6: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +370. P. Evasion +12. All received Critical Rate -12%. Skill Power +3% -->
-		<!-- Level 7: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +390. P. Evasion +12. All received Critical Rate -13%. Skill Power +4% -->
-		<!-- Level 8: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +410. P. Evasion +13. All received Critical Rate -14%. Skill Power +4% -->
-		<!-- Level 9: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +430. P. Evasion +14. All received Critical Rate -15%. Skill Power +4% -->
-		<!-- Level 10: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +460. P. Evasion +15. All received Critical Rate -15%. Skill Power +5% -->
-		<!-- Level 11: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +490. P. Evasion +15. All received Critical Rate -16%. Skill Power +5%. Max HP +200 -->
-		<!-- Level 12: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +520. P. Evasion +15. All received Critical Rate -17%. Skill Power +5%. Max HP +400 -->
-		<!-- Level 13: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +550. P. Evasion +15. All received Critical Rate -18%. Skill Power +5%. Max HP +600 -->
-		<!-- Level 14: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +600. P. Evasion +15. All received Critical Rate -19%. Skill Power +5%. Max HP +800 -->
-		<!-- Level 15: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +650. P. Evasion +15. All received Critical Rate -20%. Skill Power +5%. Max HP +1000 -->
-		<!-- Level 16: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +700. P. Evasion +15. All received Critical Rate -20%. Skill Power +5%. Max HP +1250 -->
-		<!-- Level 17: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +750. P. Evasion +15. All received Critical Rate -20%. Skill Power +5%. Max HP +1500 -->
-		<!-- Level 18: Enhances defense when using light armor. <font color="00FF00">Light armor effect</font>. P. Def. +800. P. Evasion +15. All received Critical Rate -20%. Skill Power +5%. Max HP +1750 -->
+		<!-- Level 1..20: Light armor effect: P. Def. +150..+1000, P. Evasion +9..+15, All received Critical Rate -10%..-20%, Skill Power +1%..+5%, Max HP +200..+2500 (from Lv.11). -->
 		<icon>icon.skill10254</icon>
 		<operateType>P</operateType>
 		<magicLevel>
@@ -1298,6 +1350,8 @@
 			<value level="16">91</value>
 			<value level="17">92</value>
 			<value level="18">93</value>
+			<value level="19">94</value>
+			<value level="20">95</value>
 		</magicLevel>
 		<passiveConditions>
 			<condition name="EquipArmor">
@@ -1327,6 +1381,8 @@
 					<value level="16">700</value>
 					<value level="17">750</value>
 					<value level="18">800</value>
+					<value level="19">900</value>
+					<value level="20">1000</value>
 				</amount>
 				<mode>DIFF</mode>
 				<armorType>
@@ -1353,6 +1409,8 @@
 					<value level="16">15</value>
 					<value level="17">15</value>
 					<value level="18">15</value>
+					<value level="19">15</value>
+					<value level="20">15</value>
 				</amount>
 				<mode>DIFF</mode>
 				<armorType>
@@ -1379,6 +1437,8 @@
 					<value level="16">20</value>
 					<value level="17">20</value>
 					<value level="18">20</value>
+					<value level="19">20</value>
+					<value level="20">20</value>
 				</amount>
 				<mode>PER</mode>
 				<armorType>
@@ -1405,6 +1465,8 @@
 					<value level="16">20</value>
 					<value level="17">20</value>
 					<value level="18">20</value>
+					<value level="19">20</value>
+					<value level="20">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -1428,6 +1490,8 @@
 					<value level="16">20</value>
 					<value level="17">20</value>
 					<value level="18">20</value>
+					<value level="19">20</value>
+					<value level="20">20</value>
 				</amount>
 				<mode>PER</mode>
 				<armorType>
@@ -1454,6 +1518,8 @@
 					<value level="16">5</value>
 					<value level="17">5</value>
 					<value level="18">5</value>
+					<value level="19">5</value>
+					<value level="20">5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -1477,6 +1543,8 @@
 					<value level="16">5</value>
 					<value level="17">5</value>
 					<value level="18">5</value>
+					<value level="19">5</value>
+					<value level="20">5</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -1500,6 +1568,8 @@
 					<value level="16">1250</value>
 					<value level="17">1500</value>
 					<value level="18">1750</value>
+					<value level="19">2000</value>
+					<value level="20">2500</value>
 				</amount>
 				<mode>DIFF</mode>
 				<armorType>
@@ -1677,7 +1747,7 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47335" toLevel="1" name="Backstab: Blood">
+	<skill id="47335" toLevel="12" name="Backstab: Blood">
 		<!-- Level 1: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 2988 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
 		<!-- Level 2: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 4080 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
 		<!-- Level 3: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 6600 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
@@ -1926,141 +1996,42 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47338" toLevel="12" name="Bluff: Edge">
-		<!-- Level 1: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 2: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 3: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 4: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 5: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 6: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 7: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 8: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 9: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 80% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 10: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 90% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 11: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 90% chance, makes the target turn their back to you. The target stops attacking you. -->
-		<!-- Level 12: <font color="FFFF00">Rogue Mastery effect</font>. Increases Stupor Atk. Rate. Increases the success rate of turning the enemy around. <Shock skill>. Inflicts Stupor on the target. With a 90% chance, makes the target turn their back to you. The target stops attacking you. -->
+	<skill id="47338" toLevel="12" name="Bluff">
+		<!-- Unable to move. -->
 		<icon>icon.s_bluff_edge</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY_ONLY</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>3</abnormalTime>
+		<abnormalTime>1</abnormalTime>
 		<abnormalType>STUN</abnormalType>
 		<abnormalVisualEffect>STUN</abnormalVisualEffect>
 		<activateRate>80</activateRate>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<castRange>40</castRange>
-		<coolTime>500</coolTime>
-		<effectPoint>
-			<value level="1">-760</value>
-			<value level="2">-770</value>
-			<value level="3">-780</value>
-			<value level="4">-790</value>
-			<value level="5">-800</value>
-			<value level="6">-810</value>
-			<value level="7">-820</value>
-			<value level="8">-830</value>
-			<value level="9">-840</value>
-			<value level="10">-850</value>
-			<value level="11">-860</value>
-			<value level="12">-870</value>
-		</effectPoint>
-		<effectRange>400</effectRange>
-		<hitTime>1000</hitTime>
+		<castRange>700</castRange>
+		<effectPoint>-760</effectPoint>
+		<effectRange>900</effectRange>
 		<isDebuff>true</isDebuff>
+		<isTriggeredSkill>true</isTriggeredSkill>
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel>
-			<value level="1">76</value>
-			<value level="2">77</value>
-			<value level="3">78</value>
-			<value level="4">79</value>
-			<value level="5">80</value>
-			<value level="6">81</value>
-			<value level="7">82</value>
-			<value level="8">83</value>
-			<value level="9">84</value>
-			<value level="10">86</value>
-			<value level="11">88</value>
-			<value level="12">90</value>
-		</magicLevel>
-		<mpConsume>
-			<value level="1">35</value>
-			<value level="2">35</value>
-			<value level="3">35</value>
-			<value level="4">35</value>
-			<value level="5">40</value>
-			<value level="6">40</value>
-			<value level="7">40</value>
-			<value level="8">40</value>
-			<value level="9">40</value>
-			<value level="10">45</value>
-			<value level="11">45</value>
-			<value level="12">45</value>
-		</mpConsume>
 		<reuseDelay>6000</reuseDelay>
+		<staticReuse>true</staticReuse>
 		<trait>ANOMALY</trait>
-		<conditions>
-			<condition name="EquipWeapon">
-				<weaponType>
-					<item>DAGGER</item>
-					<item>DUALDAGGER</item>
-				</weaponType>
-			</condition>
-		</conditions>
-		<effects>
+		<pveEffects>
 			<effect name="Bluff">
-				<chance>
-					<value level="1">80</value>
-					<value level="2">80</value>
-					<value level="3">80</value>
-					<value level="4">80</value>
-					<value level="5">80</value>
-					<value level="6">80</value>
-					<value level="7">80</value>
-					<value level="8">80</value>
-					<value level="9">80</value>
-					<value level="10">90</value>
-					<value level="11">90</value>
-					<value level="12">90</value>
-				</chance>
+				<chance>80</chance>
 			</effect>
 			<effect name="TargetCancel">
-				<chance>
-					<value level="1">80</value>
-					<value level="2">80</value>
-					<value level="3">80</value>
-					<value level="4">80</value>
-					<value level="5">80</value>
-					<value level="6">80</value>
-					<value level="7">80</value>
-					<value level="8">80</value>
-					<value level="9">80</value>
-					<value level="10">90</value>
-					<value level="11">90</value>
-					<value level="12">90</value>
-				</chance>
+				<chance>80</chance>
 			</effect>
 			<effect name="DeleteHateOfMe">
-				<chance>
-					<value level="1">80</value>
-					<value level="2">80</value>
-					<value level="3">80</value>
-					<value level="4">80</value>
-					<value level="5">80</value>
-					<value level="6">80</value>
-					<value level="7">80</value>
-					<value level="8">80</value>
-					<value level="9">80</value>
-					<value level="10">90</value>
-					<value level="11">90</value>
-					<value level="12">90</value>
-				</chance>
+				<chance>80</chance>
 			</effect>
 			<effect name="BlockActions">
 				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
 			</effect>
-		</effects>
+		</pveEffects>
 	</skill>
 	<skill id="47339" toLevel="1" name="Seclusion">
 		<!-- <Skill with fixed cooldown/ invisibility effect>. Received AoE Skill Damage -30%. Makes you invisible to enemies. The effect is cancelled on taking any action except movement. The invisibility effect is not removed when hit. <DEX: 75+>. With a 100% chance, the effect cannot be removed by <font color="FF8000">common de-stealthing skills</font>. -->
@@ -2611,17 +2582,13 @@
 		</effects>
 	</skill>
 	<skill id="47345" toLevel="1" name="Rogue Mastery">
-		<!-- <font color="FF8000">Bluff</font> → <font color="FF8000">Bluff: Edge</font>. <Enhancement effect>. Increases Stupor Atk. Rate. Increases the success rate of turning the target around. <font color="FF8000">Critical Wound</font> → <font color="FF8000">Critical Wound: Focus</font>. <Upgrade effect>. Increases the target's received P. Critical Rate. Increases the target's received Critical Damage. Increases the target's received Vital Point Attack Rate. -->
+		<!-- <font color="FF8000">Critical Wound</font> -> <font color="FF8000">Critical Wound: Focus</font>. Increases the target's received P. Critical Rate, Critical Damage, and Vital Point Attack Rate. -->
 		<icon>icon.skill10562</icon>
 		<operateType>P</operateType>
 		<magicLevel>76</magicLevel>
 		<effects>
 			<effect name="AttackTrait">
 				<SHOCK>10</SHOCK>
-			</effect>
-			<effect name="ReplaceSkillBySkill">
-				<existingSkillId>358</existingSkillId> <!-- Bluff -->
-				<replacementSkillId>47338</replacementSkillId> <!-- Bluff: Edge -->
 			</effect>
 		</effects>
 	</skill>
@@ -2827,70 +2794,48 @@
 				<targetType>ENEMY</targetType>
 			</effect>
 		</effects>
-</skill>
-	<skill id="47352" toLevel="1" name="Not used - Bloody Nightmare">
-		<!-- Level 1: The target is covered in cursed blood. Max HP -10%. P. Def. -5%. M. Def. -5%. When the effect expires, the Bloody Stigma debuff is applied on enemies around the target. <Bloody Stigma>. Max HP -30%. P. Def. -25%. M. Def. -25% -->
-		<!-- Level 2: The target is covered in cursed blood. Max HP -30%. P. Def. -25%. M. Def. -25% -->
-		<icon> /think
-			<value level="1">icon.skill11866</value>
-			<value level="2">icon.skill0509</value>
-		</icon>
+	</skill>
+	<skill id="47352" toLevel="1" name="Grim Blade">
+		<!-- Base effect: P. Atk. +15%, P. Skill Critical Rate +20%, P. Skill Critical Damage +8%, Dagger damage bonus +10%, Vital Point Attack Rate +50%. Special effect: Flying Dagger -> Grim Dagger. -->
+		<icon>icon.skill10300</icon>
 		<operateType>A2</operateType>
-		<targetType>ENEMY</targetType>
-		<abnormalLevel>
-			<value level="1">1</value>
-			<value level="2">2</value>
-		</abnormalLevel>
-		<abnormalTime>
-			<value level="1">10</value>
-			<value level="2">5</value>
-		</abnormalTime>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>1200</abnormalTime>
 		<affectScope>SINGLE</affectScope>
-		<effectPoint>-500</effectPoint>
-		<isDebuff>true</isDebuff>
-		<isTriggeredSkill>true</isTriggeredSkill>
-		<magicCriticalRate>5</magicCriticalRate>
+		<basicProperty>NONE</basicProperty>
+		<coolTime>500</coolTime>
+		<hitTime>500</hitTime>
+		<isMagic>0</isMagic>
+		<magicLevel>76</magicLevel>
+		<mpConsume>80</mpConsume>
+		<reuseDelay>10000</reuseDelay>
 		<effects>
-			<effect name="MaxMp">
-				<amount>
-					<value level="1">-10</value>
-					<value level="2">-30</value>
-				</amount>
+			<effect name="PhysicalAttack">
+				<amount>15</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalDefence">
-				<amount>
-					<value level="1">-5</value>
-					<value level="2">-25</value>
-				</amount>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>20</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="MagicalDefence">
-				<amount>
-					<value level="1">-5</value>
-					<value level="2">-25</value>
-				</amount>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>8</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="MaxHp">
-				<amount>
-					<value level="1">-10</value>
-					<value level="2">-30</value>
-				</amount>
+			<effect name="AttackTrait">
+				<DAGGER>10</DAGGER>
+				<DUALDAGGER>10</DUALDAGGER>
+			</effect>
+			<effect name="FatalBlowRate">
+				<amount>50</amount>
 				<mode>PER</mode>
+			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>45477</existingSkillId> <!-- Flying Dagger -->
+				<replacementSkillId>45478</replacementSkillId> <!-- Grim Dagger -->
 			</effect>
 		</effects>
-		<endEffects>
-			<effect name="CallSkill">
-				<skillId>47352</skillId> <!-- Not used - Bloody Nightmare -->
-				<skillLevel>2</skillLevel>
-				<skillLevelScaleTo>2</skillLevelScaleTo>
-			</effect>
-			<effect name="CallSkill">
-				<skillId>47352</skillId> <!-- Not used - Bloody Nightmare -->
-				<skillLevel>2</skillLevel>
-			</effect>
-		</endEffects>
 	</skill>
 	<skill id="47353" toLevel="1" name="Critical Assault">
 		<!-- Performs a series of dagger attacks. Makes 4 quick vital point strikes at the target and nearby enemies. Power 10,500. Successful attack rate: <font color="FF8000">100%</font>. Applies <font color="FF8000">Critical Blade</font> on the attacked target. Triggers <font color="FF8000">Recovery Decrease</font> with a certain chance. PvP: Attacks up to 4 targets. PvE: Attacks up to 4 targets. <font color="FF8000">Critical Blade</font>. Duration: 10 sec. Debuff: Received Vital Point Critical Damage +50%. <font color="FF8000">Recovery Decrease</font>. Duration: 3 sec. Debuff: HP Recovery -90% on attack. -->
@@ -3114,23 +3059,18 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47358" toLevel="1" name="Revenge Counterattack">
-		<!-- Attacks the enemy dealing them damage equal to 200% of P. Atk. -->
-		<icon>icon.skill0321</icon>
+	<skill id="47358" toLevel="1" name="Grim Dagger">
+		<!-- Grim Dagger Effect -->
+		<icon>icon.skill10510</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
 		<castRange>700</castRange>
-		<effectPoint>-1000</effectPoint>
+		<effectPoint>-950</effectPoint>
 		<effectRange>900</effectRange>
-		<hitTime>0</hitTime>
+		<hitTime>1000</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>
-		<reuseDelay>10000</reuseDelay>
-		<effects>
-			<effect name="PhysicalDamage">
-				<pAtkMod>2.0</pAtkMod>
-			</effect>
-		</effects>
+		<isTriggeredSkill>true</isTriggeredSkill>
 	</skill>
 	<skill id="47359" toLevel="1" name="Seclusion">
 		<!-- <Skill with fixed cooldown/ invisibility effect>. <font color="FFFF00">Rogue Agility effect</font>. Cannot be removed by <font color="FF8000">common de-stealthing effects</font>. Received AoE Skill Damage -30%. Makes you invisible to enemies. The effect is cancelled on taking any action except movement. The invisibility effect is not removed when hit. -->
@@ -3222,6 +3162,27 @@
 			<effect name="Mute" />
 			<effect name="PhysicalMute" />
 		</effects>
+	</skill>
+	<skill id="47364" toLevel="12" name="Shadow Step: Assault">
+		<icon>icon.skill10520</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effectPoint>
+			<value level="1">-500</value>
+			<value level="2">-540</value>
+			<value level="3">-580</value>
+			<value level="4">-620</value>
+			<value level="5">-660</value>
+			<value level="6">-700</value>
+			<value level="7">-740</value>
+			<value level="8">-780</value>
+			<value level="9">-820</value>
+			<value level="10">-860</value>
+			<value level="11">-880</value>
+			<value level="12">-900</value>
+		</effectPoint>
+		<isDebuff>true</isDebuff>
 	</skill>
 	<skill id="47365" toLevel="2" name="Fatal Accuracy">
 		<!-- Level 1: Improves your dagger mastery by enhancing the following skills. <font color="FF8000">Backstab</font>:. Frontal attack accuracy +25%. All skills:. PvE damage bonus +5% -->
@@ -3583,16 +3544,54 @@
 		<isMagic>5</isMagic>
 	</skill>
 	<skill id="47376" toLevel="1" name="Fortune Seeker's Blessing Lv. 1">
-		<!-- Grants the blessing of luck. The chance of getting an additional Fortune Time reward <font color="FFBB00">+20%</font>. <<font color="00FF00">Additional rewards and their drop rates</font>>. <font color="FFFF00">Fortune Time Box - Boss Raid</font>: <font color="FFBB00">1.2%</font>. Scroll: Enchant Rare Accessories, Improved Scroll: Enchant Rare Accessories, Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Command Channel Raid</font>: <font color="FFBB00">0.96%</font>. Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor, Charging Stone: Skill Enchant - 3-star (10%), Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Special Monster</font>: <font color="FFBB00">1.2%</font>. Fire/ Water/ Earth/ Wind Spirit Evolution Stone, Scroll: Enchant A-grade Weapon/ Armor, Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor. <font color="FFFF00">Fortune Time Box - Guardian Raid</font>: <font color="FFBB00">0.96%</font>. Guardian's Pendant Lv. 1, Guardian Book Coupon - 1-3 Stars, Guardian Ring/ Earring, Scroll: Enchant Guardian Ornaments -->
 		<icon>icon.s_bless_fortune</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>5</isMagic>
+		<effects>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>47201</existingSkillId>
+				<replacementSkillId>1170080</replacementSkillId>
+				<replacementSkillPriority>1</replacementSkillPriority>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="47377" toLevel="1" name="Fortune Seeker's Blessing Lv. 2">
-		<!-- Grants the blessing of luck. The chance of getting an additional Fortune Time reward <font color="FFBB00">+50%</font>. <<font color="00FF00">Additional rewards and their drop rates</font>>. <font color="FFFF00">Fortune Time Box - Boss Raid</font>: <font color="FFBB00">1.5%</font>. Scroll: Enchant Rare Accessories, Improved Scroll: Enchant Rare Accessories, Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Command Channel Raid</font>: <font color="FFBB00">1.2%</font>. Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor, Charging Stone: Skill Enchant - 3-star (10%), Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Special Monster</font>: <font color="FFBB00">1.5%</font>. Fire/ Water/ Earth/ Wind Spirit Evolution Stone, Scroll: Enchant A-grade Weapon/ Armor, Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor. <font color="FFFF00">Fortune Time Box - Guardian Raid</font>: <font color="FFBB00">1.2%</font>. Guardian's Pendant Lv. 1, Guardian Book Coupon - 1-3 Stars, Guardian Ring/ Earring, Scroll: Enchant Guardian Ornaments -->
 		<icon>icon.s_bless_fortune</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>-1</abnormalTime>
+		<affectScope>SINGLE</affectScope>
 		<isMagic>5</isMagic>
+		<effects>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>47201</existingSkillId>
+				<replacementSkillId>1170081</replacementSkillId>
+				<replacementSkillPriority>1</replacementSkillPriority>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47378" toLevel="1" name="Hell: Master - Effect Presentation">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+	</skill>
+	<skill id="47379" toLevel="1" name="Shadow of Hell">
+		<!-- Deals additional damage to enemies attacked by Hell Panther inflicting Stun on them. Also, decreases their P. Def. -->
+		<icon>icon.hell</icon>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>20</abnormalTime>
+		<abnormalType>HELLFIRE_DEBUFF</abnormalType>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
+		<isDebuff>true</isDebuff>
+		<isMagic>5</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
 	</skill>
 	<skill id="47380" toLevel="2" name="Legendary Archer">
 		<!-- Level 1: Gives the power of a legendary archer. Max HP +10%. P. Atk. +25%. P. Skill Critical Rate +20%. P. Skill Critical Damage +20%. P. Skill Critical Damage +20. P. Skill Power +2%. PvE damage bonus +5%. Received P. Skill Critical Rate -2%. Melee Weapon Resistance +10%. When using <font color="00FF00">Lethal Shot</font>, an <font color="FFBB00">additional attack</font> is triggered. Trigger rate: 50% -->
@@ -4830,9 +4829,36 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="ReplaceSkillBySkill">
+				<existingSkillId>45168</existingSkillId> <!-- Twin Shot -->
+				<replacementSkillId>47394</replacementSkillId> <!-- Legendary Twin Shot -->
+			</effect>
+			<effect name="TriggerSkillBySkill">
+				<castSkillId>47394</castSkillId>
+				<skillId>47395</skillId> <!-- Legendary Twin Shot -->
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+					<value level="11">11</value>
+					<value level="12">12</value>
+					<value level="13">13</value>
+					<value level="14">14</value>
+					<value level="15">15</value>
+				</skillLevel>
+				<chance>20</chance>
+				<targetType>ENEMY</targetType>
+			</effect>
 			<effect name="TriggerSkillByMagicType">
 				<magicTypes>0</magicTypes>
-				<skillId>1145096</skillId> <!-- Carpet Bombing -->
+				<skillId>1145098</skillId> <!-- Carpet Bombing -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -4845,7 +4871,7 @@
 			</effect>
 			<effect name="TriggerSkillByMagicType">
 				<magicTypes>0</magicTypes>
-				<skillId>1145091</skillId> <!-- Tactical Error -->
+				<skillId>1145087</skillId> <!-- Tactical Error -->
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -4869,6 +4895,27 @@
 			</effect>
 			<effect name="DefenceTrait" fromLevel="2" toLevel="2">
 				<DISARM>10</DISARM>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47393" toLevel="1" name="Panther's Charge">
+		<!-- Rushes to the target dealing damage to nearby enemies. Power 5000. -->
+		<icon>icon.hell</icon>
+		<operateType>DA1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectLimit>10-0</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>200</affectRange>
+		<affectScope>RANGE</affectScope>
+		<basicProperty>PHYSICAL</basicProperty>
+		<castRange>700</castRange>
+		<effectPoint>-760</effectPoint>
+		<effectRange>900</effectRange>
+		<isMagic>0</isMagic>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>5000</power>
+				<criticalChance>15</criticalChance>
 			</effect>
 		</effects>
 	</skill>
@@ -5391,70 +5438,12 @@
 		<isTriggeredSkill>true</isTriggeredSkill>
 		<reuseDelay>10000</reuseDelay>
 		<effects>
-<effect name="DefenceTrait">
+			<effect name="DefenceTrait">
 				<BOW>
 					<value level="1">-30</value>
 					<value level="2">-33</value>
 					<value level="3">-40</value>
 				</BOW>
-			</effect>
-		</effects>
-	</skill>
-	<skill id="47364" toLevel="12" name="Shadow Step: Assault">
-		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<effectPoint>
-			<value level="1">-500</value>
-			<value level="2">-540</value>
-			<value level="3">-580</value>
-			<value level="4">-620</value>
-			<value level="5">-660</value>
-			<value level="6">-700</value>
-			<value level="7">-740</value>
-			<value level="8">-780</value>
-			<value level="9">-820</value>
-			<value level="10">-860</value>
-			<value level="11">-880</value>
-			<value level="12">-900</value>
-		</effectPoint>
-	</skill>
-	<skill id="47378" toLevel="1" name="Hell: Master - Effect Presentation">
-		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
-		<targetType>SELF</targetType>
-		<affectScope>SINGLE</affectScope>
-	</skill>
-	<skill id="47379" toLevel="1" name="Shadow of Hell">
-		<icon>icon.skill0000</icon>
-		<operateType>A2</operateType>
-		<isDebuff>true</isDebuff>
-		<isMagic>5</isMagic>
-		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
-		<abnormalType>STUN</abnormalType>
-		<abnormalVisualEffect>STUN</abnormalVisualEffect>
-		<abnormalTime>3</abnormalTime>
-		<effects>
-			<effect name="BlockActions" />
-			<effect name="PhysicalDefence">
-				<amount>-15</amount>
-				<mode>PER</mode>
-			</effect>
-		</effects>
-	</skill>
-	<skill id="47393" toLevel="1" name="Panther's Charge">
-		<icon>icon.skill0000</icon>
-		<operateType>A1</operateType>
-		<targetType>ENEMY</targetType>
-		<affectScope>RANGE</affectScope>
-		<affectObject>NOT_FRIEND</affectObject>
-		<castRange>700</castRange>
-		<effectPoint>-760</effectPoint>
-		<effects>
-			<effect name="PhysicalDamage">
-				<power>5000</power>
 			</effect>
 		</effects>
 	</skill>

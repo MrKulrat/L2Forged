@@ -113,6 +113,9 @@
 			<removeSkill id="440" onlyReplaceByLearn="true" /> <!-- Braveheart -->
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="5900">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
 		
 		<skill skillName="Emergency Rescue" skillId="70" skillLevel="47" getLevel="77" levelUpSp="5900" />
 		<skill skillName="Fatal Strike" skillId="190" skillLevel="42" getLevel="77" levelUpSp="5900" />
@@ -392,6 +395,9 @@
 		<skill skillName="Destructive Shriek" skillId="47487" skillLevel="1" getLevel="90" levelUpSp="840000">
 			<removeSkill id="1627" onlyReplaceByLearn="true" /> <!-- Destroyer's Roar -->
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		
 		<skill skillName="Demolition Impact" skillId="777" skillLevel="16" getLevel="91" levelUpSp="1500000">

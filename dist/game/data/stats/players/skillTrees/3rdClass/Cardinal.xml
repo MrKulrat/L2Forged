@@ -19,9 +19,6 @@
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
 		<skill skillName="Sleep" skillId="1069" skillLevel="46" getLevel="76" levelUpSp="5700" />
-		<skill skillName="Focus" skillId="1077" skillLevel="4" getLevel="76" levelUpSp="5700">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Acumen" skillId="1085" skillLevel="4" getLevel="76" levelUpSp="5700">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
@@ -36,9 +33,6 @@
 		<skill skillName="Greater Heal" skillId="1217" skillLevel="34" getLevel="76" levelUpSp="5700" />
 		<skill skillName="Greater Battle Heal" skillId="1218" skillLevel="34" getLevel="76" levelUpSp="5700" />
 		<skill skillName="Greater Group Heal" skillId="1219" skillLevel="34" getLevel="76" levelUpSp="5700" />
-		<skill skillName="Death Whisper" skillId="1242" skillLevel="4" getLevel="76" levelUpSp="5700">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Restore Life" skillId="1258" skillLevel="5" getLevel="76" levelUpSp="5700">
 			<item id="105275,105276,105277,105278" count="1" /> <!-- Enhanced Spellbook -->
 		</skill>
@@ -164,6 +158,7 @@
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
 		</skill>
 		<skill skillName="Divine Power Acquisition" skillId="88336" skillLevel="1" getLevel="76" autoGet="true" />
+		<skill skillName="Abyssal Celebrant" skillId="88794" skillLevel="1" getLevel="76" autoGet="true" />
 		
 		<skill skillName="Might of Heaven" skillId="1028" skillLevel="22" getLevel="77" levelUpSp="5700" />
 		<skill skillName="Sleep" skillId="1069" skillLevel="47" getLevel="77" levelUpSp="5700" />
@@ -172,6 +167,9 @@
 		<skill skillName="Greater Group Heal" skillId="1219" skillLevel="35" getLevel="77" levelUpSp="5700" />
 		<skill skillName="Cleanse" skillId="1409" skillLevel="1" getLevel="77" levelUpSp="5700">
 			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="5700">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Mana Gain" skillId="1460" skillLevel="2" getLevel="77" levelUpSp="5700" />
 		<skill skillName="Shining Beam" skillId="45566" skillLevel="2" getLevel="77" levelUpSp="5700" />
@@ -429,6 +427,9 @@
 		
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="2" getLevel="91">
 			<item id="95890" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 2 - Sealed -->
+		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
 		</skill>
 		<skill skillName="Shining Beam" skillId="45566" skillLevel="16" getLevel="91" levelUpSp="840000" />
 		<skill skillName="Glorious Warrior: XP Recovery" skillId="47240" skillLevel="1" getLevel="91">

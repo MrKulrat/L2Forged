@@ -44,12 +44,6 @@
 		<skill skillName="Magic Barrier" skillId="45108" skillLevel="3" getLevel="76" levelUpSp="8300">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
-		<skill skillName="Focus" skillId="45109" skillLevel="4" getLevel="76" levelUpSp="8300">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
-		<skill skillName="Death Whisper" skillId="45110" skillLevel="4" getLevel="76" levelUpSp="8300">
-			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
-		</skill>
 		<skill skillName="Haste" skillId="45111" skillLevel="3" getLevel="76" levelUpSp="8300">
 			<item id="105271,105272,105273,105274" count="1" /> <!-- Common Spellbook -->
 		</skill>
@@ -109,6 +103,15 @@
 		<skill skillName="Veil of Darkness: Master" skillId="88710" skillLevel="1" getLevel="76" levelUpSp="8300">
 			<item id="104092,104093" count="1" /> <!-- Spellbook: Veil of Darkness: Master -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="1" getLevel="76" levelUpSp="8300">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
+		<skill skillName="Grim Blade" skillId="47352" skillLevel="1" getLevel="76" levelUpSp="8300">
+			<removeSkill id="357" onlyReplaceByLearn="true" />
+			<removeSkill id="356" onlyReplaceByLearn="true" />
+			<removeSkill id="355" onlyReplaceByLearn="true" />
+			<item id="105283,105284,105285,105286" count="1" />
+		</skill>
 		
 		<skill skillName="Deadly Blow" skillId="263" skillLevel="42" getLevel="77" levelUpSp="8300" />
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="2" getLevel="77" levelUpSp="8300" />
@@ -137,7 +140,7 @@
 		<skill skillName="Deadly Blow" skillId="263" skillLevel="44" getLevel="79" levelUpSp="19400" />
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="4" getLevel="79" levelUpSp="19400" />
 		<skill skillName="Bluff" skillId="358" skillLevel="4" getLevel="79" levelUpSp="19400" />
-		<skill skillName="Mirage" skillId="445" skillLevel="1" getLevel="79" levelUpSp="19400">
+		<skill skillName="Avoidance" skillId="445" skillLevel="1" getLevel="79" levelUpSp="19400">
 			<item id="90045,98423" count="31" /> <!-- Magic Tablet -->
 		</skill>
 		
@@ -179,7 +182,7 @@
 		<skill skillName="Deadly Blow" skillId="263" skillLevel="47" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="7" getLevel="82" levelUpSp="170000" />
 		<skill skillName="Bluff" skillId="358" skillLevel="7" getLevel="82" levelUpSp="170000" />
-		<skill skillName="Mirage" skillId="445" skillLevel="2" getLevel="82" levelUpSp="170000">
+		<skill skillName="Avoidance" skillId="445" skillLevel="2" getLevel="82" levelUpSp="170000">
 			<item id="57" count="50000000" /> <!-- Adena -->
 		</skill>
 		<skill skillName="Shadow Step" skillId="821" skillLevel="9" getLevel="82" levelUpSp="170000">
@@ -218,6 +221,15 @@
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
 		</skill>
 		<skill skillName="Extended Life" skillId="45271" skillLevel="2" getLevel="85">
+			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
+		</skill>
+		<skill skillName="Extended Life" skillId="45271" skillLevel="3" getLevel="85">
+			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
+		</skill>
+		<skill skillName="Extended Life" skillId="45271" skillLevel="4" getLevel="85">
+			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
+		</skill>
+		<skill skillName="Extended Life" skillId="45271" skillLevel="5" getLevel="85">
 			<item id="105279,105280,105281,105282" count="1" /> <!-- Superior Spellbook -->
 		</skill>
 		<skill skillName="Blessed by Sayha" skillId="45408" skillLevel="3" getLevel="85">
@@ -316,6 +328,12 @@
 		<skill skillName="Dark Blow" skillId="47341" skillLevel="5" getLevel="90" levelUpSp="840000">
 			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Battle Edge" skillId="1145101" skillLevel="2" getLevel="90" levelUpSp="840000">
+			<item id="105283,105284,105285,105286" count="1" /> <!-- Rare Spellbook -->
+		</skill>
+		<skill skillName="Clear Movements" skillId="1631" skillLevel="3" getLevel="90" levelUpSp="840000">
+			<item id="57" count="5000000" /> <!-- Adena -->
+		</skill>
 		
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="16" getLevel="91" levelUpSp="1500000">
 			<item id="57" count="10000000" /> <!-- Adena -->
@@ -330,6 +348,9 @@
 		<skill skillName="Dark Blow" skillId="47341" skillLevel="6" getLevel="91" levelUpSp="1500000">
 			<item id="57" count="10000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Flying Dagger" skillId="45477" skillLevel="3" getLevel="91" levelUpSp="1500000">
+			<item id="57" count="5000000" /> <!-- Adena -->
+		</skill>
 		
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="17" getLevel="92" levelUpSp="1700000">
 			<item id="57" count="15000000" /> <!-- Adena -->
@@ -341,6 +362,7 @@
 		<skill skillName="Dark Blow" skillId="47341" skillLevel="7" getLevel="92" levelUpSp="1700000">
 			<item id="57" count="15000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Rogue's Weapon Mastery" skillId="47331" skillLevel="13" getLevel="92" levelUpSp="840000" />
 		
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="18" getLevel="93" levelUpSp="2000000">
 			<item id="57" count="20000000" /> <!-- Adena -->
@@ -355,6 +377,12 @@
 		<skill skillName="Dark Blow" skillId="47341" skillLevel="8" getLevel="93" levelUpSp="2000000">
 			<item id="57" count="20000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Clear Movements" skillId="1631" skillLevel="4" getLevel="93" levelUpSp="2000000">
+			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Flying Dagger" skillId="45477" skillLevel="4" getLevel="93" levelUpSp="2000000">
+			<item id="57" count="10000000" /> <!-- Adena -->
+		</skill>
 		
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="19" getLevel="94" levelUpSp="2400000">
 			<item id="57" count="50000000" /> <!-- Adena -->
@@ -365,15 +393,25 @@
 		<skill skillName="Dark Blow" skillId="47341" skillLevel="9" getLevel="94" levelUpSp="2400000">
 			<item id="57" count="50000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Rogue's Weapon Mastery" skillId="47331" skillLevel="14" getLevel="94" levelUpSp="840000" />
 		
 		<skill skillName="Lethal Blow" skillId="344" skillLevel="20" getLevel="95" levelUpSp="2900000">
 			<item id="57" count="100000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Rogue's Armor Mastery" skillId="47332" skillLevel="19" getLevel="94" levelUpSp="840000" />
 		<skill skillName="Glorious Warrior: Enhanced Abilities" skillId="45361" skillLevel="6" getLevel="95">
 			<item id="98836" count="1" /> <!-- Spellbook: Glorious Warrior: Enhanced Abilities Lv. 6 - Sealed -->
 		</skill>
 		<skill skillName="Dark Blow" skillId="47341" skillLevel="10" getLevel="95" levelUpSp="2900000">
 			<item id="57" count="100000000" /> <!-- Adena -->
 		</skill>
+		<skill skillName="Clear Movements" skillId="1631" skillLevel="5" getLevel="95" levelUpSp="2900000">
+			<item id="57" count="30000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Flying Dagger" skillId="45477" skillLevel="5" getLevel="95" levelUpSp="2900000">
+			<item id="57" count="50000000" /> <!-- Adena -->
+		</skill>
+		<skill skillName="Rogue's Weapon Mastery" skillId="47331" skillLevel="15" getLevel="95" levelUpSp="840000" />
+		<skill skillName="Rogue's Armor Mastery" skillId="47332" skillLevel="20" getLevel="95" levelUpSp="840000" />
 	</skillTree>
 </list>
