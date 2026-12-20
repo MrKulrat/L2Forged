@@ -1014,6 +1014,15 @@
 				<item id="106370" count="1" />
 			</activateCost>
 		</style>
+		<style styleId="14" name="Kill Effect - Fairytale Firecracker" skillId="40666" skillLevel="1">
+			<activateCost>
+				<item id="106743" count="1" />
+				<item id="106744" count="1" />
+			</activateCost>
+			<deactivateCost>
+				<item id="106743" count="1" />
+			</deactivateCost>
+		</style>
 	</category>
 	<category id="2" type="CHAT_BACKGROUND" swapCostId="57" swapCostCount="1">
 		<style styleId="1" name="Name Background - Flowers">

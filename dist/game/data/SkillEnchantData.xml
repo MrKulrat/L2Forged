@@ -119,6 +119,10 @@
 		<skill id="89159" starLevel="3" maxEnchantLevel="3" /> <!-- Thousand Wounds -->
 		<skill id="89181" starLevel="2" maxEnchantLevel="3" /> <!-- Workout -->
 		<skill id="89336" starLevel="1" maxEnchantLevel="3" /> <!-- Soul Hound's Training -->
+		<skill id="88760" starLevel="2" maxEnchantLevel="3" /> <!-- Hammer Smash -->
+		<skill id="88762" starLevel="2" maxEnchantLevel="3" /> <!-- Transcendent Hammer Smash -->
+		<skill id="1145101" starLevel="3" maxEnchantLevel="3" /> <!-- Battle Edge -->
+		<skill id="1170001" starLevel="2" maxEnchantLevel="3" /> <!-- Cherished Dream -->
 	</skills>
 	<!-- Enchant levels -->
 	<stars>
@@ -397,6 +401,14 @@
 			<item id="105284" exp="3800" starLevel="4" /> <!-- Rare Spellbook - Sealed -->
 			<item id="105285" exp="3800" starLevel="4" /> <!-- Rare Spellbook (Time-limited) -->
 			<item id="105286" exp="3800" starLevel="4" /> <!-- Rare Spellbook (Time-limited) - Sealed -->
+			<item id="106832" exp="300000" starLevel="4" /> <!-- Spellbook: Prime Master -->
+			<item id="106833" exp="300000" starLevel="4" /> <!-- Spellbook: Prime Master - Sealed -->
+			<item id="106834" exp="300000" starLevel="4" /> <!-- Spellbook: Rolling Dice: Master -->
+			<item id="106835" exp="300000" starLevel="4" /> <!-- Spellbook: Rolling Dice: Master - Sealed -->
+			<item id="107063" exp="300000" starLevel="4" /> <!-- Spellbook: Phoenix Might: Master -->
+			<item id="107064" exp="300000" starLevel="4" /> <!-- Spellbook: Phoenix Might: Master - Sealed -->
+			<item id="107065" exp="300000" starLevel="4" /> <!-- Spellbook: Hell: Master -->
+			<item id="107066" exp="300000" starLevel="4" /> <!-- Spellbook: Hell: Master - Sealed -->
 		</star>
 	</itemsPoints>
 </list>

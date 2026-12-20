@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+	<item id="106832" name="Spellbook: Prime Master: Master" type="EtcItem">
+		<!-- A spellbook for learning the Prime Master skill. <Class>. Maestro. <Skill effect>. Increases Max HP momentarily recovering bonus HP. Increases P. Atk. Increases P. Skill damage bonus. Increases P. Skill Critical Rate. Increases P. Skill Critical Damage. Increases Shock Atk. Rate. Increases Debuff/ Anomaly Resistance. Increases Speed. Applies a debuff on nearby enemies (decreases base P. Def. and a special effect's trigger rate). -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_dropable" val="false" />
+		<set name="is_depositable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106833" name="Spellbook: Prime Master: Master" additionalName="Sealed" type="EtcItem">
+		<!-- A spellbook for learning the Prime Master skill. <Class>. Maestro. <Skill effect>. Increases Max HP momentarily recovering bonus HP. Increases P. Atk. Increases P. Skill damage bonus. Increases P. Skill Critical Rate. Increases P. Skill Critical Damage. Increases Shock Atk. Rate. Increases Debuff/ Anomaly Resistance. Increases Speed. Applies a debuff on nearby enemies (decreases base P. Def. and a special effect's trigger rate). -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106834" name="Spellbook: Rolling Dice: Master" type="EtcItem">
+		<!-- Increases P. Atk. Increases P. Skill Critical Rate. Increases P. Skill Critical Damage. Increases P. Skill damage bonus. Increases P. Def. Increases Shock Atk. Rate. Increases Fear Atk. Rate. Increases Knockback/ Knockdown Atk. Rate. Increases Max HP. (Momentarily recovers bonus HP.). While the Rolling Dice buff is active, triggers Buff Destroyer on attack with a certain chance. Buff Destroyer. Enlarges your weapon allowing you to remove buffs. If the target's HP is lower than a certain value, removes a random buff. Duration is active. Trigger cooldown is active. While the Rolling Dice buff is active, applies one of the following effects on attack with a certain chance:. - Lucky!. - Very Lucky!!. - Super Lucky!!!. Increases P. Skill damage bonus in PvE based on the buff. On using an attack skill, triggers an additional hit. Duration is active. Trigger cooldown is active. -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_dropable" val="false" />
+		<set name="is_depositable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106835" name="Spellbook: Rolling Dice: Master" additionalName="Sealed" type="EtcItem">
+		<!-- Increases P. Atk. Increases P. Skill Critical Rate. Increases P. Skill Critical Damage. Increases P. Skill damage bonus. Increases P. Def. Increases Shock Atk. Rate. Increases Fear Atk. Rate. Increases Knockback/ Knockdown Atk. Rate. Increases Max HP. (Momentarily recovers bonus HP.). While the Rolling Dice buff is active, triggers Buff Destroyer on attack with a certain chance. Buff Destroyer. Enlarges your weapon allowing you to remove buffs. If the target's HP is lower than a certain value, removes a random buff. Duration is active. Trigger cooldown is active. While the Rolling Dice buff is active, applies one of the following effects on attack with a certain chance:. - Lucky!. - Very Lucky!!. - Super Lucky!!!. Increases P. Skill damage bonus in PvE based on the buff. On using an attack skill, triggers an additional hit. Duration is active. Trigger cooldown is active. -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+</list>

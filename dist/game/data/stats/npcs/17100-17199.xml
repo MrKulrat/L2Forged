@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/npcs.xsd">
+	<npc id="17100" level="99" type="Guardian" name="Hell Panther">
+		<race>ANIMAL</race>
+		<sex>MALE</sex>
+		<stats str="88" int="79" dex="55" wit="78" con="82" men="78">
+			<vitals hp="4300" hpRegen="10.5" mp="1778.90666666667" mpRegen="3.6" />
+			<speed>
+				<walk ground="60" />
+				<run ground="280" />
+			</speed>
+			<attack physical="6104" magical="4166" critical="12" attackSpeed="350" range="80" />
+			<defence physical="4876" magical="1612" />
+			<attribute>
+				<defence fire="150" water="150" wind="150" earth="150" holy="150" dark="150" />
+				<attack type="DARK" value="450" />
+			</attribute>
+			<hitTime>200</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" undying="true" targetable="false" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- Animals -->
+			<skill id="47393" level="1" /> <!-- Panther's Charge -->
+			<skill id="47446" level="1" /> <!-- Panther's Storm -->
+			<skill id="47449" level="1" /> <!-- Panther's Shadow -->
+			<skill id="47467" level="1" /> <!-- Panther's Attack -->
+			<skill id="47498" level="1" /> <!-- Panther's Stun -->
+			<skill id="47499" level="1" /> <!-- Panther's Storm -->
+		</skillList>
+		<ai type="FIGHTER" />
+		<collision>
+			<radius normal="10.5" />
+			<height normal="21" />
+		</collision>
+	</npc>
+</list>

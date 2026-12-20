@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
-    <item id="107068" name="Fafurion's Belt" additionalName="Sealed" type="Armor">
+	<item id="107063" name="Spellbook: Phoenix Might: Master" type="EtcItem">
+		<!-- A spellbook for learning the Phoenix Might: Master skill. <Class>. Phoenix Knight. <Skill effect>. Increases Max HP. Increases PvE damage bonus. Increases Bow/ Dagger Resistance. Increases Speed. On receiving fatal damage, triggers <font color="FFFF00">Phoenix Support</font>. <font color="FFFF00">Phoenix Support</font>. The target is temporarily immobilized. Momentarily recovers full HP. Applies a barrier. <font color="FFBB00">Phoenix Shield</font> -> <font color="FFBB00">Phoenix Shield: Master</font>. Increases the barrier's HP. Adds an effect for allies that decreases and recovers their Max HP. -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_dropable" val="false" />
+		<set name="is_depositable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="107064" name="Spellbook: Phoenix Might: Master" additionalName="Sealed" type="EtcItem">
+		<!-- A spellbook for learning the Phoenix Might: Master skill. <Class>. Phoenix Knight. <Skill effect>. Increases Max HP. Increases PvE damage bonus. Increases Bow/ Dagger Resistance. Increases Speed. On receiving fatal damage, triggers <font color="FFFF00">Phoenix Support</font>. <font color="FFFF00">Phoenix Support</font>. The target is temporarily immobilized. Momentarily recovers full HP. Applies a barrier. <font color="FFBB00">Phoenix Shield</font> -> <font color="FFBB00">Phoenix Shield: Master</font>. Increases the barrier's HP. Adds an effect for allies that decreases and recovers their Max HP. -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="107065" name="Spellbook: Hell: Master" type="EtcItem">
+		<!-- A spellbook for learning the Hell: Master skill. <Class>. Hell Knight. <Skill effect>. Rushes to the target and deals a heavy blow to nearby enemies. Summons Hell Panther that helps in battle. <PvP effect>. With a certain chance, removes a buff. Decreases Max HP/ MP. Decreases Received Healing/ Recovery Potions' Effect. With a certain chance, disarms. Decreases Shock Resistance. -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_dropable" val="false" />
+		<set name="is_depositable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="107066" name="Spellbook: Hell: Master" additionalName="Sealed" type="EtcItem">
+		<!-- A spellbook for learning the Hell: Master skill. <Class>. Hell Knight. <Skill effect>. Rushes to the target and deals a heavy blow to nearby enemies. Summons Hell Panther that helps in battle. <PvP effect>. With a certain chance, removes a buff. Decreases Max HP/ MP. Decreases Received Healing/ Recovery Potions' Effect. With a certain chance, disarms. Decreases Shock Resistance. -->
+		<set name="icon" val="icon.etc_magic_book_red_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="107068" name="Fafurion's Belt" additionalName="Sealed" type="Armor">
 		<!-- A belt imbued with Fafurion's power. -->
 		<set name="icon" val="icon.fafurion_belt" />
 		<set name="default_action" val="EQUIP" />

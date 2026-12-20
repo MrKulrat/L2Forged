@@ -133,4 +133,74 @@
 			<item id="106350" min="1" max="1" chance="100" /> <!-- Seasonal Spirit Ore Coupon - Sealed -->
 		</capsuled_items>
 	</item>
+	<item id="72634" name="Ivory Tower Adept's Equipment" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. Each mystic in the Ivory Tower is given a special pack of equipment to help them save mana and protect them from Elmoreden's dangers. Not long ago, one of such packs somehow made its way into the market. -->
+		<set name="icon" val="icon.sayha2017_box_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="94690" min="50" max="50" chance="100" /> <!-- Package: Scroll: Boost Attack (10 pcs.) - Sealed -->
+			<item id="94691" min="50" max="50" chance="100" /> <!-- Package: Scroll: Boost Defense (10 pcs.) - Sealed -->
+			<item id="98423" min="28" max="28" chance="100" /> <!-- Magic Tablet - Sealed -->
+			<item id="3031" min="10000" max="10000" chance="100" /> <!-- Spirit Ore - Sealed -->
+			<item id="90907" min="10000" max="10000" chance="100" /> <!-- Soulshot Ticket - Sealed -->
+			<item id="92018" min="1" max="1" minEnchant="5" maxEnchant="5" chance="100" /> <!-- Talisman of Eva - Sealed -->
+			<item id="98931" min="1" max="1" minEnchant="6" maxEnchant="6" chance="100" /> <!-- Hunter's Earring - Sealed -->
+			<item id="100913" min="1" max="1" chance="100" /> <!-- Superior Glakias Doll Summon Coupon - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="72657" name="Spirit Power Blade" additionalName="Sealed" type="EtcItem">
+		<!-- A material for registering an ornament. <Spirit Power Blade>. When Spirit Power Blade is triggered, summons a sword that slices air and pierces the enemy's body. Your every step leaves a trace due to the blade's powerful aura. -->
+		<set name="icon" val="BranchIcon.Icon.l2pass_s1_sword_ave" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72669" name="Elmore's Codex Ticket" additionalName="Sealed" type="EtcItem">
+		<!-- Allows you to activate Plus and Premium codices. <Required quantity>. - Plus codex: 1 pc. - Premium codex: 10 pcs. <How to use>. Elmore's Codex -->
+		<set name="icon" val="BranchIcon.Icon.g_bm_l2pass_ticket_plus" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72671" name="Elmore's Codex Grace (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Applies a buff when used. <Buff effect>. All stats +1. P. Atk. +100. M. Atk. +100. P. Def. +100. M. Def. +100. Acquired XP/ SP +10%. PvE damage bonus +2%. Received PvP damage -2%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
+		<set name="icon" val="BranchIcon.Icon.g_bm_l2pass_scrl" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<skills>
+			<skill id="59925" level="1" /> <!-- Elmore's Codex Grace (Time-limited) -->
+		</skills>
+	</item>
+	<item id="72672" name="+7 Sealed Collection Book" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.bm_skill_book_lock" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="98314" min="1" max="1" minEnchant="7" maxEnchant="7" chance="100" /> <!-- Sealed Collection Book - Sealed -->
+		</capsuled_items>
+	</item>
 </list>
