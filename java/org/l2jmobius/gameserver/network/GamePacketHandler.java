@@ -100,7 +100,7 @@ if (!packetEnum.getConnectionStates().contains(client.getConnectionState()))
 				{
 					if (client.getConnectionState() != ConnectionState.ENTERING)
 					{
-						LOGGER.warning("GamePacketHandler: Unexpected ExClientPacket " + packetEnum.name() + " (0xD0:0x" + Integer.toHexString(exPacketId).toUpperCase() + ") in state " + client.getConnectionState() + " (allowed=" + packetEnum.getConnectionStates() + ") from " + client);
+						// LOGGER.warning("GamePacketHandler: Unexpected ExClientPacket " + packetEnum.name() + " (0xD0:0x" + Integer.toHexString(exPacketId).toUpperCase() + ") in state " + client.getConnectionState() + " (allowed=" + packetEnum.getConnectionStates() + ") from " + client);
 					}
 				}
 				return null;

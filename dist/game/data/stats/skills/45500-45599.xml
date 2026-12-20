@@ -1924,17 +1924,18 @@
 				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalSkillDamageBonus">
+			<effect name="PhysicalSkillPower">
 				<amount>27</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalDefense">
+			<effect name="PhysicalDefence">
 				<amount>7</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="ShockFearKnockbackAtkRate">
-				<amount>7</amount>
-				<mode>PER</mode>
+			<effect name="AttackTrait">
+				<SHOCK>7</SHOCK>
+				<FEAR>7</FEAR>
+				<KNOCKBACK>7</KNOCKBACK>
 			</effect>
 		</effects>
 </skill>
@@ -1959,7 +1960,7 @@
 			</effect>
 			<effect name="PhysicalAttack">
 				<amount>777</amount>
-				<mode>ABS</mode>
+				<mode>DIFF</mode>
 			</effect>
 			<effect name="CriticalRate">
 				<amount>17</amount>
@@ -1969,25 +1970,18 @@
 				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalSkillDamageBonus">
+			<effect name="PhysicalSkillPower">
 				<amount>27</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalDefense">
+			<effect name="PhysicalDefence">
 				<amount>7</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="ShockAtkRate">
-				<amount>7</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="FearAtkRate">
-				<amount>7</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="KnockbackAtkRate">
-				<amount>7</amount>
-				<mode>PER</mode>
+			<effect name="AttackTrait">
+				<SHOCK>7</SHOCK>
+				<FEAR>7</FEAR>
+				<KNOCKBACK>7</KNOCKBACK>
 			</effect>
 			<!-- Skill Effect Rolling Dice - Wind Walk -->
 			<effect name="Speed">
@@ -2017,7 +2011,7 @@
 			</effect>
 			<effect name="PhysicalAttack">
 				<amount>777</amount>
-				<mode>ABS</mode>
+				<mode>DIFF</mode>
 			</effect>
 			<effect name="CriticalRate">
 				<amount>17</amount>
@@ -2035,29 +2029,22 @@
 				<amount>17</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PhysicalSkillDamageBonus">
+			<effect name="PhysicalSkillPower">
 				<amount>27</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PDef">
+			<effect name="PhysicalDefence">
 				<amount>7</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="ShockAtkRate">
-				<amount>7</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="FearAtkRate">
-				<amount>7</amount>
-				<mode>PER</mode>
-			</effect>
-			<effect name="KnockbackAtkRate">
-				<amount>7</amount>
-				<mode>PER</mode>
+			<effect name="AttackTrait">
+				<SHOCK>7</SHOCK>
+				<FEAR>7</FEAR>
+				<KNOCKBACK>7</KNOCKBACK>
 			</effect>
 			<effect name="MaxHp">
 				<amount>77777</amount>
-				<mode>ABS</mode>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>

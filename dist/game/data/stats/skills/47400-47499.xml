@@ -6348,103 +6348,126 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill>
-		<name>Panther's Charge</name>
-		<toLevel>1</toLevel>
-		<selfEffects>
-			<effect name="DuelistFury" />
-		</selfEffects>
+	<skill id="47426" toLevel="1" name="Panther's Charge">
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>200</castRange>
+		<effectPoint>-8100</effectPoint>
 		<effects>
-			<effect name="CallSkill">
-				<skillId>47426</skillId>
-				<skillLevel>1</skillLevel>
-			</effect>
-		</effects>
-	</skill>
-	<skill>
-		<name>Panther's Charge - Effect Presentation</name>
-		<toLevel>1</toLevel>
-		<selfEffects>
-			<effect name="DuelistFury" />
-		</selfEffects>
-		<effects>
-			<effect name="CallSkill">
-				<skillId>47443</skillId>
-				<skillLevel>1</skillLevel>
-			</effect>
-		</effects>
-	</skill>
-	<skill>
-		<name>Panther's Storm</name>
-		<toLevel>1</toLevel>
-		<selfEffects>
-			<effect name="DuelistFury" />
-		</selfEffects>
-		<effects>
-			<effect name="CallSkill">
-				<skillId>47446</skillId>
-				<skillLevel>1</skillLevel>
-				<power>7000</power>
-			</effect>
-		</effects>
-	</skill>
-	<skill>
-		<name>Panther's Shadow</name>
-		<toLevel>1</toLevel>
-		<selfEffects>
-			<effect name="DuelistFury" />
-		</selfEffects>
-		<effects>
-			<effect name="CallSkill">
-				<skillId>47449</skillId>
-				<skillLevel>1</skillLevel>
+			<effect name="PhysicalDamage">
 				<power>5000</power>
 			</effect>
 		</effects>
 	</skill>
-	<skill>
-		<name>Hell Panther's Aura</name>
-		<toLevel>1</toLevel>
-		<selfEffects>
-			<effect name="DuelistFury" />
-</selfEffects>
+	<skill id="47443" toLevel="1" name="Panther's Charge - Effect Presentation">
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+	</skill>
+	<skill id="47446" toLevel="1" name="Panther's Storm">
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>POINT_BLANK</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<castRange>100</castRange>
+		<effectPoint>-8100</effectPoint>
 		<effects>
-			<effect name="CallSkill">
-				<skillId>47452</skillId>
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="Response to Call">
-				<skillId>47459</skillId>
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="Hell Panther">
-				<skillId>47460</skillId>
-				<skillLevel>1</skillLevel>
-				<summon>1</summon>
-			</effect>
-			<effect name="Panther's Attack">
-				<skillId>47467</skillId>
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="Dark Panther - Recall">
-				<skillId>47468</skillId>
-				<skillLevel>1</skillLevel>
-			</effect>
-			<effect name="Shock Resistance Reduction">
-				<skillId>47469</skillId>
-<skillLevel>1</skillLevel>
-				<shockResistance>-30%</shockResistance>
-			</effect>
-			<effect name="Panther's Stun">
-				<skillId>47498</skillId>
-				<skillLevel>1</skillLevel>
-				<stun>1</stun>
-			</effect>
-			<effect name="Panther's Storm">
-				<skillId>47499</skillId>
-				<skillLevel>1</skillLevel>
+			<effect name="PhysicalDamage">
 				<power>7000</power>
 			</effect>
 		</effects>
+	</skill>
+	<skill id="47449" toLevel="1" name="Panther's Shadow">
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effectPoint>-760</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>5000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47452" toLevel="1" name="Hell Panther's Aura">
+		<icon>icon.hell</icon>
+		<operateType>A2</operateType>
+		<isMagic>5</isMagic>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>10</abnormalTime>
+	</skill>
+	<skill id="47460" toLevel="1" name="Hell Panther">
+		<icon>icon.hell</icon>
+		<operateType>A2</operateType>
+		<isMagic>5</isMagic>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>10</abnormalTime>
+	</skill>
+	<skill id="47467" toLevel="1" name="Panther's Attack">
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>700</castRange>
+		<effectPoint>-760</effectPoint>
+	</skill>
+	<skill id="47468" toLevel="1" name="Dark Panther - Recall">
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>700</castRange>
+	</skill>
+	<skill id="47469" toLevel="1" name="Shock Resistance Reduction">
+		<icon>icon.hell</icon>
+		<operateType>A2</operateType>
+		<isDebuff>true</isDebuff>
+		<isMagic>5</isMagic>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalTime>10</abnormalTime>
+		<effects>
+			<effect name="DefenceTrait">
+				<SHOCK>-30</SHOCK>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47498" toLevel="1" name="Panther's Stun">
+		<icon>icon.skill0092</icon>
+		<operateType>A2</operateType>
+		<isDebuff>true</isDebuff>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<castRange>200</castRange>
+		<effectPoint>-1150</effectPoint>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<abnormalTime>3</abnormalTime>
+		<effects>
+			<effect name="BlockActions" />
+		</effects>
+	</skill>
+	<skill id="47499" toLevel="1" name="Panther's Storm">
+		<icon>icon.hell</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>POINT_BLANK</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<effectPoint>-8100</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>7000</power>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47459" toLevel="1" name="Response to Call">
+		<icon>icon.skill0000</icon>
+		<operateType>P</operateType>
 	</skill>
 </list>

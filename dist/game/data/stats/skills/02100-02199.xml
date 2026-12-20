@@ -929,7 +929,8 @@
 				<mode>DIFF</mode>
 			</effect>
 		</effects>
-<skill id="2167" toLevel="4" name="SP Scroll">
+	</skill>
+	<skill id="2167" toLevel="4" name="SP Scroll">
 		<icon>icon.skill0000</icon>
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>

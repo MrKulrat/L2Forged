@@ -18,14 +18,6 @@
       "projectName": "Essence_ForgedInBattle_591",
       "cwd": "${workspaceFolder}/dist/game",
       "vmArgs": "--enable-native-access=ALL-UNNAMED -Xms2g -Xmx4g"
-    },
-    {
-      "type": "java",
-      "name": "DatabaseInstaller",
-      "request": "launch",
-      "mainClass": "org.l2jmobius.tools.DatabaseInstaller",
-      "projectName": "Essence_ForgedInBattle_591",
-      "cwd": "${workspaceFolder}/dist/db_installer"
     }
   ]
 }

@@ -7,3 +7,4 @@ dist/login/log/
 dist/game/data/geodata/
 .settings/
 *.tmp
+update/

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47300" toLevel="2" name="Knight's Power Lv. 1">
 		<!-- Level 1: The effect is based on your P. Def. <P. Def. < 5000>. - P. Atk. +500 -->
@@ -1676,7 +1676,8 @@
 				<overHit>true</overHit>
 			</effect>
 		</effects>
-<skill id="47335" toLevel="1" name="Backstab: Blood">
+	</skill>
+	<skill id="47335" toLevel="1" name="Backstab: Blood">
 		<!-- Level 1: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 2988 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
 		<!-- Level 2: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 4080 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
 		<!-- Level 3: <CP-ignoring skill>. Aims and attacks the target. Pierces the target's vital spot with 6600 power. If your target is another character, the <font color="FF8000">Blood Stab</font> effect is applied. <font color="FF8000"><Blood Stab></font>. Deals damage equal to 7% of Max HP. (Trigger cooldown: 8 sec.). Critical. -->
@@ -5399,8 +5400,62 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="47364" name="Shadow Step: Assault" toLevel="12"/>
-	<skill id="47378" name="Hell: Master - Effect Presentation" toLevel="1"/>
-	<skill id="47379" name="Shadow of Hell" toLevel="1"/>
-	<skill id="47393" name="Panther's Charge" toLevel="1" power="5000"/>
+	<skill id="47364" toLevel="12" name="Shadow Step: Assault">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<effectPoint>
+			<value level="1">-500</value>
+			<value level="2">-540</value>
+			<value level="3">-580</value>
+			<value level="4">-620</value>
+			<value level="5">-660</value>
+			<value level="6">-700</value>
+			<value level="7">-740</value>
+			<value level="8">-780</value>
+			<value level="9">-820</value>
+			<value level="10">-860</value>
+			<value level="11">-880</value>
+			<value level="12">-900</value>
+		</effectPoint>
+	</skill>
+	<skill id="47378" toLevel="1" name="Hell: Master - Effect Presentation">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+	</skill>
+	<skill id="47379" toLevel="1" name="Shadow of Hell">
+		<icon>icon.skill0000</icon>
+		<operateType>A2</operateType>
+		<isDebuff>true</isDebuff>
+		<isMagic>5</isMagic>
+		<targetType>ENEMY</targetType>
+		<affectScope>SINGLE</affectScope>
+		<abnormalType>STUN</abnormalType>
+		<abnormalVisualEffect>STUN</abnormalVisualEffect>
+		<abnormalTime>3</abnormalTime>
+		<effects>
+			<effect name="BlockActions" />
+			<effect name="PhysicalDefence">
+				<amount>-15</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="47393" toLevel="1" name="Panther's Charge">
+		<icon>icon.skill0000</icon>
+		<operateType>A1</operateType>
+		<targetType>ENEMY</targetType>
+		<affectScope>RANGE</affectScope>
+		<affectObject>NOT_FRIEND</affectObject>
+		<castRange>700</castRange>
+		<effectPoint>-760</effectPoint>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>5000</power>
+			</effect>
+		</effects>
+	</skill>
 </list>

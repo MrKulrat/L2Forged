@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="47201" toLevel="4" name="Fortune Time">
 		<!-- Level 1: Max HP +20%. Max HP +2500. P. Skill Power +5%. With a certain chance when attacking a raid boss and some monsters:. For 2 min., the <font color="FF8000">Fortune Seeker's Mark</font> debuff is applied. (Trigger cooldown: 10 sec.). <font color="FF8000">When Fortune Seeker's Mark is active:. An additional reward is dropped on killing a raid boss and some monsters.</font>. <<font color="00FF00">Additional rewards and their drop rates</font>>. <font color="FFFF00">Fortune Time Box - Boss Raid</font>: <font color="FFBB00">1%</font>. Scroll: Enchant Rare Accessories, Improved Scroll: Enchant Rare Accessories, Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Command Channel Raid</font>: <font color="FFBB00">0.8%</font>. Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor, Charging Stone: Skill Enchant - 3-star (10%), Transcendent Upgrade Stone. <font color="FFFF00">Fortune Time Box - Special Monster</font>: <font color="FFBB00">1%</font>. Fire/ Water/ Earth/ Wind Spirit Evolution Stone, Scroll: Enchant A-grade Weapon/ Armor, Improved/ Cursed Scroll: Enchant A-grade Weapon/ Armor, Scroll of Blessing - Weapon/ Armor. <font color="FFFF00">Fortune Time Box - Guardian Raid</font>: <font color="FFBB00">0.8%</font>. Guardian's Pendant Lv. 1, Guardian Book Coupon - 1-3 Stars, Guardian Ring/ Earring, Scroll: Enchant Guardian Ornaments. <<font color="FF0000">Note!</font>>. The additional reward can only be obtained from certain bosses and monsters. Re-applying <font color="FF8000">Fortune Seeker's Mark</font> will not renew <font color="FF8000">Fortune Seeker's Mark</font> that is already applied to a boss or monster. -->
@@ -5536,5 +5536,57 @@
 			<amount>+100/+200/+500/+600/+700/+800/+900/+1000/+1300/+1900/+2200</amount>
 			<amount>+0/+0/+120/+130/+140/+160/+180/+200/+250/+300/+350</amount>
 		</effect>
+	</skill>
+	<skill id="47299" toLevel="11" name="Last Patience">
+		<icon>icon.skill0072</icon>
+		<operateType>P</operateType>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">30</value>
+					<value level="2">50</value>
+					<value level="3">70</value>
+					<value level="4">100</value>
+					<value level="5">100</value>
+					<value level="6">100</value>
+					<value level="7">200</value>
+					<value level="8">200</value>
+					<value level="9">200</value>
+					<value level="10">300</value>
+					<value level="11">300</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>
+					<value level="1">100</value>
+					<value level="2">200</value>
+					<value level="3">500</value>
+					<value level="4">600</value>
+					<value level="5">700</value>
+					<value level="6">800</value>
+					<value level="7">900</value>
+					<value level="8">1000</value>
+					<value level="9">1300</value>
+					<value level="10">1900</value>
+					<value level="11">2200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ShieldDefence" fromLevel="3" toLevel="11">
+				<amount>
+					<value level="3">120</value>
+					<value level="4">130</value>
+					<value level="5">140</value>
+					<value level="6">160</value>
+					<value level="7">180</value>
+					<value level="8">200</value>
+					<value level="9">250</value>
+					<value level="10">300</value>
+					<value level="11">350</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 </list>

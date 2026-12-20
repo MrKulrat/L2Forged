@@ -260,15 +260,54 @@
 		<removedOnDamage>true</removedOnDamage>
 		<reuseDelay>60000</reuseDelay>
 		<countHitsRemoveOnDamage>5</countHitsRemoveOnDamage>
-		<effect>
-			<DispelByCategory slot="DEBUFF" rate="100" max="10" />
-</effect>
-			<effect>
-				<PhysicalDefence MagicalDefence DIFF fromLevel="10" toLevel="20" amount="lv10=20, lv11=30, lv12=40, lv13=60, lv14=80, lv15=100, lv16=150, lv17=200, lv18=300, lv19=400, lv20=500" />
+		<effects>
+			<effect name="DispelByCategory">
+				<slot>DEBUFF</slot>
+				<rate>100</rate>
+				<max>10</max>
 			</effect>
-			<effect>
-				<DamageByAttack type="ENEMY_ALL" fromLevel="16" toLevel="20" mode="PER" amount="lv16=-0.5, lv17=-1, lv18=-2, lv19=-3, lv20=-4" />
+			<effect name="PhysicalDefence" fromLevel="10" toLevel="20">
+				<amount>
+					<value level="10">20</value>
+					<value level="11">30</value>
+					<value level="12">40</value>
+					<value level="13">60</value>
+					<value level="14">80</value>
+					<value level="15">100</value>
+					<value level="16">150</value>
+					<value level="17">200</value>
+					<value level="18">300</value>
+					<value level="19">400</value>
+					<value level="20">500</value>
+				</amount>
+				<mode>DIFF</mode>
 			</effect>
-		</skill>
+			<effect name="MagicalDefence" fromLevel="10" toLevel="20">
+				<amount>
+					<value level="10">20</value>
+					<value level="11">30</value>
+					<value level="12">40</value>
+					<value level="13">60</value>
+					<value level="14">80</value>
+					<value level="15">100</value>
+					<value level="16">150</value>
+					<value level="17">200</value>
+					<value level="18">300</value>
+					<value level="19">400</value>
+					<value level="20">500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DamageByAttack" fromLevel="16" toLevel="20">
+				<amount>
+					<value level="16">-0.5</value>
+					<value level="17">-1</value>
+					<value level="18">-2</value>
+					<value level="19">-3</value>
+					<value level="20">-4</value>
+				</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+		</effects>
 	</skill>
 </list>

@@ -1,7 +1,6 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/skills.xsd">
 	<skill id="700" toLevel="1" name="Divine Healer Group Heal">
-		<!-- Restores party members' HP. Power 400. Additionally restores 27 HP per sec. for 15 sec. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>5</abnormalLevel>
@@ -14,7 +13,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>661</effectPoint>
 		<hitTime>7000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>201</mpConsume>
@@ -31,7 +30,6 @@
 		</effects>
 	</skill>
 	<skill id="701" toLevel="1" name="Divine Healer Resurrection">
-		<!-- Resurrects a dead party member. Additionally restores about 70% XP. -->
 		<operateType>A1</operateType>
 		<targetType>PC_BODY</targetType>
 		<affectScope>SINGLE</affectScope>
@@ -39,7 +37,7 @@
 		<effectPoint>661</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>201</mpConsume>
@@ -55,7 +53,6 @@
 		</effects>
 	</skill>
 	<skill id="702" toLevel="1" name="Divine Healer Cleanse">
-		<!-- Cancel all the debuffs of the target. -->
 		<operateType>A1</operateType>
 		<targetType>TARGET</targetType>
 		<affectScope>SINGLE</affectScope>
@@ -63,7 +60,7 @@
 		<effectPoint>676</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>47</mpConsume>
@@ -78,7 +75,6 @@
 		</effects>
 	</skill>
 	<skill id="703" toLevel="1" name="Sacrifice Healer">
-		<!-- Regenerate party member's HP and MP by sacrificing yourself. Usable only when MP is under 10 percent. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectObject>FRIEND</affectObject>
@@ -86,7 +82,7 @@
 		<affectScope>PARTY</affectScope>
 		<effectPoint>676</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<reuseDelay>1800000</reuseDelay>
@@ -107,13 +103,12 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
 	</skill>
 	<skill id="704" toLevel="1" name="Divine Enchanter Water Spirit">
-		<!-- For 2 min., the targeted party member's M. Skill Critical Rate +2, MP +20%, P. Atk. +10%, P. Def. +20%, Atk. Spd. +20%, M. Atk. +20%, M. Def. +20%, Casting Spd. +20%, Debuff Resistance +10%. Speed -20%, Skill MP consumption -5%. Consumes 10 Spirit Ore. -->
 		<operateType>A2</operateType>
 		<targetType>TARGET</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -125,9 +120,9 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>58</mpConsume>
@@ -187,7 +182,6 @@
 		</effects>
 	</skill>
 	<skill id="705" toLevel="1" name="Divine Enchanter Fire Spirit">
-		<!-- For 2 min., the targeted party member's Max MP +20%, HP Recovery Rate +20%, M. Skill Critical Rate +2%, P. Critical Damage +20%, P. Atk. +10%, P. Def. +20%, Atk. Spd. +20%, M. Atk. +20%, M. Def. +20%, Casting Spd. +20%, Debuff Resistance +10%. Speed -20%. Consumes 10 Spirit Ore. -->
 		<operateType>A2</operateType>
 		<targetType>TARGET</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -199,9 +193,9 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>58</mpConsume>
@@ -268,7 +262,6 @@
 		</effects>
 	</skill>
 	<skill id="706" toLevel="1" name="Divine Enchanter Wind Spirit">
-		<!-- For 2 min., the targeted party member's Max HP +20%, P. Critical Rate +20%, M. Skill Critical Damage +20%, P. Atk. +10%, P. Def. +20%, Atk. Spd. +20%, M. Atk. +20%, M. Def. +20%, Casting Spd. +20%, Debuff Resistance +10%. Speed -20%. With a certain chance, absorbs 5% of the inflicted damage as HP. Consumes 10 Spirit Ore. -->
 		<operateType>A2</operateType>
 		<targetType>TARGET</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -280,9 +273,9 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>58</mpConsume>
@@ -349,7 +342,6 @@
 		</effects>
 	</skill>
 	<skill id="707" toLevel="1" name="Divine Enchanter Hero Spirit">
-		<!-- For 2 min., the targeted party member's Max MP +20%, M. Skill Critical Rate +2, P. Critical Damage +20%, P. Atk. +10%, P. Def. +20%, Atk. Spd. +20%, M. Atk. +20%, M. Def. +20%, Casting Spd. +20%, Debuff Resistance +10%. Speed -20%. Consumes 10 Spirit Ore. -->
 		<operateType>A2</operateType>
 		<targetType>TARGET</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -361,9 +353,9 @@
 		<effectPoint>669</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>10</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>58</mpConsume>
@@ -426,7 +418,6 @@
 		</effects>
 	</skill>
 	<skill id="708" toLevel="1" name="Divine Enchanter Mass Binding">
-		<!-- Momentarily apply Hold to surrounding enemies. Additional Hold is not available while effects last. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -442,7 +433,7 @@
 		<effectPoint>-676</effectPoint>
 		<hitTime>4000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<lvlBonusRate>30</lvlBonusRate>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
@@ -458,7 +449,6 @@
 		</effects>
 	</skill>
 	<skill id="709" toLevel="1" name="Sacrifice Enchanter">
-		<!-- Sacrifices the character to increase party s stats. Can be used only when MP < 10%. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -470,7 +460,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>1</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<reuseDelay>1800000</reuseDelay>
@@ -525,20 +515,19 @@
 		</effects>
 		<selfEffects>
 			<effect name="CallSkill">
-				<skillId>5602</skillId> <!-- Transform Sacrifice -->
+				<skillId>5602</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 		</selfEffects>
 	</skill>
 	<skill id="710" toLevel="1" name="Powerful Charge">
-		<!-- <font color="FFFF00">Battle Will effect</font>. - Increases attack power. - Increases number of targets. - Increases range. - Applies the class effects. <<font color="FF8000">Rush skill</font>>. Charges at the target striking at them with the power of darkness. Attacks the target and nearby enemies. Power 5000. Can only be used if the distance to the target is more than 200. Ignores 10% of the target's defense. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<hitTime>15000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>2</itemConsumeCount>
-		<itemConsumeId>1461</itemConsumeId> <!-- Crystal (A-Grade) -->
+		<itemConsumeId>1461</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>116</mpConsume>
@@ -549,8 +538,8 @@
 		</conditions>
 		<effects>
 			<effect name="Summon">
-				<npcId>14870</npcId> <!-- Divine Beast -->
-				<consumeItemId>1461</consumeItemId> <!-- A-grade Crystal -->
+				<npcId>14870</npcId>
+				<consumeItemId>1461</consumeItemId>
 				<consumeItemCount>1</consumeItemCount>
 				<expMultiplier>0.7</expMultiplier>
 			</effect>
@@ -572,8 +561,7 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="712" toLevel="2" name="Phoenix Power">
-		<!-- The Phoenix power enhances your combat abilities. PvE damage bonus +15%. Stun Atk. Rate +15%. <Special property>. <font color="FFBB00">Shield Stun</font> → <font color="FFBB00">Phoenix Flame</font>. - Increases number of targets. - Increases number of attacks. - Removes Stun. - Triggers a basic attack. - Increases defense ignore. -->
+	<skill id="712" toLevel="2" name="Phoenix Power">
 		<icon>icon.skill0438</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -584,7 +572,7 @@
 		<hitTime>1000</hitTime>
 		<isMagic>0</isMagic>
 		<itemConsumeCount>100</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicLevel>85</magicLevel>
 		<mpConsume>57</mpConsume>
 		<mpInitialConsume>15</mpInitialConsume>
@@ -621,17 +609,16 @@
 				<SHOCK>15</SHOCK>
 			</effect>
 			<effect name="ReplaceSkillBySkill">
-				<existingSkillId>47282</existingSkillId> <!-- Shield Stun -->
-				<replacementSkillId>716</replacementSkillId> <!-- Phoenix Flame -->
+				<existingSkillId>47282</existingSkillId>
+				<replacementSkillId>716</replacementSkillId>
 			</effect>
 			<effect name="PhysicalSkillCriticalDamage" fromLevel="2" toLevel="2">
 				<amount>10</amount>
-<mode>PER</mode>
-	</effect>
-</effects>
-</skill>
+				<mode>PER</mode>
+			</effect>
+		</effects>
+	</skill>
 	<skill id="713" toLevel="2" name="Dark Might">
-		<!-- The power of darkness enhances your combat abilities. PvE damage bonus +15%. Stun Atk. Rate +15%. <Special property>. <font color="FFBB00">Shield Stun</font> → <font color="FFBB00">Dark Blade Hail</font>. - Increases number of targets. - Increases number of attacks. - Removes Stun. - Triggers a basic attack. - Increases defense ignore. -->
 		<icon>icon.skill31386</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -642,7 +629,7 @@
 		<hitTime>1000</hitTime>
 		<isMagic>0</isMagic>
 		<itemConsumeCount>100</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<mpConsume>101</mpConsume>
 		<mpInitialConsume>26</mpInitialConsume>
 		<reuseDelay>10000</reuseDelay>
@@ -675,8 +662,8 @@
 				<SHOCK>15</SHOCK>
 			</effect>
 			<effect name="ReplaceSkillBySkill">
-				<existingSkillId>47282</existingSkillId> <!-- Shield Stun -->
-				<replacementSkillId>717</replacementSkillId> <!-- Dark Blade Hail -->
+				<existingSkillId>47282</existingSkillId>
+				<replacementSkillId>717</replacementSkillId>
 			</effect>
 			<effect name="PhysicalSkillCriticalDamage" fromLevel="2" toLevel="2">
 				<amount>10</amount>
@@ -699,7 +686,7 @@
 		<hitTime>800</hitTime>
 		<isMagic>0</isMagic>
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicLevel>76</magicLevel>
 		<mpConsume>60</mpConsume>
 		<reuseDelay>3000</reuseDelay>
@@ -745,22 +732,7 @@
 			</effect>
 		</effects>
 	</skill>
-<skill id="716" toLevel="15" name="Phoenix Flame">
-		<!-- Level 1: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 315. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 2: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 2560. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 3: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 4452. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 4: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 4576. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 5: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 4699. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 6: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 4821. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 7: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 4945. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 8: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 5069. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 9: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 5193. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 10: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 5315. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 11: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 6539. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 12: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 6943. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 13: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 7377. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 14: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 7841. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 15: <font color="FFFF00">Phoenix Power effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense of the target's defense. The flame of Phoenix is burning brightly. Attacks the target and nearby enemies twice. Power 8336. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
+	<skill id="716" toLevel="15" name="Phoenix Flame">
 		<icon>icon.skill19552</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -822,18 +794,34 @@
 			<value level="11">74</value>
 			<value level="12">76</value>
 			<value level="13">78</value>
-			<value level="14">
+			<value level="14">80</value>
+			<value level="15">82</value>
+		</mpConsume>
+		<reuseDelay>3000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDamage">
+				<power>
+					<value level="1">315</value>
+					<value level="2">2560</value>
+					<value level="3">4452</value>
+					<value level="4">4576</value>
+					<value level="5">4699</value>
+					<value level="6">4821</value>
+					<value level="7">4945</value>
+					<value level="8">5069</value>
+					<value level="9">5193</value>
+					<value level="10">5315</value>
+					<value level="11">6539</value>
+					<value level="12">6943</value>
+					<value level="13">7377</value>
+					<value level="14">7841</value>
+					<value level="15">8336</value>
+				</power>
+				<pDefMod>0.9</pDefMod>
+			</effect>
+		</effects>
+	</skill>
 	<skill id="717" toLevel="10" name="Dark Blade Hail">
-		<!-- Level 1: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 315. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 2: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 2560. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 3: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4452. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 4: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4576. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 5: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4699. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-<!-- Level 6: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4821. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 7: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 4945. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 8: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 5069. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 9: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 5193. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
-		<!-- Level 10: <font color="FFFF00">Dark Might effect</font>. - Increases number of attacks. - Increases number of targets. - Removes Stun. - Makes a critical attack. - Increases defense ignore. Creates blades of darkness that attack the target. Attacks the target and nearby enemies twice. Power 5315. Ignores 10% of the target's defense. PvP: Attacks up to 8 targets. PvE: Attacks up to 8 targets. -->
 		<icon>icon.skill11138</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -888,7 +876,7 @@
 			<condition name="EquipShield" />
 		</conditions>
 		<effects>
-			<effect name="PhysicalAttack">
+			<effect name="PhysicalDamage">
 				<power>
 					<value level="1">315</value>
 					<value level="2">2560</value>
@@ -913,6 +901,8 @@
 		</effects>
 	</skill>
 	<skill id="718" toLevel="4" name="Zaken Dancing Sword">
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
 		<affectScope>POINT_BLANK</affectScope>
 		<coolTime>1500</coolTime>
 		<effectPoint>
@@ -949,7 +939,6 @@
 		</effects>
 	</skill>
 	<skill id="719" toLevel="1" name="Zaken Vampiric Rage">
-		<!-- Temporarily with a certain chance, absorbs some of the inflicted damage as HP. -->
 		<operateType>A2</operateType>
 		<targetType>TARGET</targetType>
 		<abnormalLevel>4</abnormalLevel>
@@ -961,7 +950,7 @@
 		<effectPoint>604</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>65</magicLevel>
 		<mpConsume>48</mpConsume>
@@ -975,7 +964,6 @@
 		</effects>
 	</skill>
 	<skill id="720" toLevel="2" name="Anakim Holy Light Burst">
-		<!-- Concentrates to deal heavy damage. Power $s1 Over-hit. -->
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
@@ -1022,57 +1010,57 @@
 		<effectPoint>
 			<value level="1">-335</value>
 			<value level="2">-342</value>
-			<value level="3">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">-342</value>
+			<value level="4">-342</value>
+			<value level="5">-342</value>
+			<value level="6">-342</value>
+			<value level="7">-342</value>
+			<value level="8">-342</value>
+			<value level="9">-342</value>
+			<value level="10">-342</value>
+			<value level="11">-342</value>
+			<value level="12">-342</value>
+			<value level="13">-342</value>
+			<value level="14">-342</value>
+			<value level="15">-342</value>
 		</effectPoint>
 		<effectRange>1200</effectRange>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">75</value>
 			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">80</value>
+			<value level="4">80</value>
+			<value level="5">80</value>
+			<value level="6">80</value>
+			<value level="7">80</value>
+			<value level="8">80</value>
+			<value level="9">80</value>
+			<value level="10">80</value>
+			<value level="11">80</value>
+			<value level="12">80</value>
+			<value level="13">80</value>
+			<value level="14">80</value>
+			<value level="15">80</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">69</value>
 			<value level="2">72</value>
-			<value level="3">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">72</value>
+			<value level="4">72</value>
+			<value level="5">72</value>
+			<value level="6">72</value>
+			<value level="7">72</value>
+			<value level="8">72</value>
+			<value level="9">72</value>
+			<value level="10">72</value>
+			<value level="11">72</value>
+			<value level="12">72</value>
+			<value level="13">72</value>
+			<value level="14">72</value>
+			<value level="15">72</value>
 		</mpConsume>
 		<reuseDelay>2000</reuseDelay>
 		<effects>
@@ -1080,19 +1068,19 @@
 				<power>
 					<value level="1">186</value>
 					<value level="2">197</value>
-					<value level="3">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="3">197</value>
+					<value level="4">197</value>
+					<value level="5">197</value>
+					<value level="6">197</value>
+					<value level="7">197</value>
+					<value level="8">197</value>
+					<value level="9">197</value>
+					<value level="10">197</value>
+					<value level="11">197</value>
+					<value level="12">197</value>
+					<value level="13">197</value>
+					<value level="14">197</value>
+					<value level="15">197</value>
 				</power>
 			</effect>
 		</effects>
@@ -1109,57 +1097,57 @@
 		<effectPoint>
 			<value level="1">-335</value>
 			<value level="2">-342</value>
-			<value level="3">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">-342</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">-342</value>
+			<value level="4">-342</value>
+			<value level="5">-342</value>
+			<value level="6">-342</value>
+			<value level="7">-342</value>
+			<value level="8">-342</value>
+			<value level="9">-342</value>
+			<value level="10">-342</value>
+			<value level="11">-342</value>
+			<value level="12">-342</value>
+			<value level="13">-342</value>
+			<value level="14">-342</value>
+			<value level="15">-342</value>
 		</effectPoint>
 		<effectRange>1200</effectRange>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">75</value>
 			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">80</value>
+			<value level="4">80</value>
+			<value level="5">80</value>
+			<value level="6">80</value>
+			<value level="7">80</value>
+			<value level="8">80</value>
+			<value level="9">80</value>
+			<value level="10">80</value>
+			<value level="11">80</value>
+			<value level="12">80</value>
+			<value level="13">80</value>
+			<value level="14">80</value>
+			<value level="15">80</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">69</value>
 			<value level="2">72</value>
-			<value level="3">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">72</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">72</value>
+			<value level="4">72</value>
+			<value level="5">72</value>
+			<value level="6">72</value>
+			<value level="7">72</value>
+			<value level="8">72</value>
+			<value level="9">72</value>
+			<value level="10">72</value>
+			<value level="11">72</value>
+			<value level="12">72</value>
+			<value level="13">72</value>
+			<value level="14">72</value>
+			<value level="15">72</value>
 		</mpConsume>
 		<reuseDelay>3000</reuseDelay>
 		<effects>
@@ -1167,19 +1155,19 @@
 				<power>
 					<value level="1">186</value>
 					<value level="2">197</value>
-					<value level="3">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">197</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="3">197</value>
+					<value level="4">197</value>
+					<value level="5">197</value>
+					<value level="6">197</value>
+					<value level="7">197</value>
+					<value level="8">197</value>
+					<value level="9">197</value>
+					<value level="10">197</value>
+					<value level="11">197</value>
+					<value level="12">197</value>
+					<value level="13">197</value>
+					<value level="14">197</value>
+					<value level="15">197</value>
 				</power>
 			</effect>
 		</effects>
@@ -1193,7 +1181,7 @@
 		<effectPoint>789</effectPoint>
 		<hitCancelTime>0.2</hitCancelTime>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>75</magicLevel>
 		<mpConsume>20</mpConsume>
@@ -1211,7 +1199,7 @@
 		<affectScope>SINGLE</affectScope>
 		<effectPoint>659</effectPoint>
 		<hitTime>1500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>75</magicLevel>
 		<mpConsume>20</mpConsume>
@@ -1238,19 +1226,19 @@
 		<magicLevel>
 			<value level="1">75</value>
 			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">80</value>
+			<value level="4">80</value>
+			<value level="5">80</value>
+			<value level="6">80</value>
+			<value level="7">80</value>
+			<value level="8">80</value>
+			<value level="9">80</value>
+			<value level="10">80</value>
+			<value level="11">80</value>
+			<value level="12">80</value>
+			<value level="13">80</value>
+			<value level="14">80</value>
+			<value level="15">80</value>
 		</magicLevel>
 		<mpConsume>88</mpConsume>
 		<reuseDelay>2000</reuseDelay>
@@ -1259,19 +1247,19 @@
 				<power>
 					<value level="1">2626</value>
 					<value level="2">2957</value>
-					<value level="3">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">2957</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="3">2957</value>
+					<value level="4">2957</value>
+					<value level="5">2957</value>
+					<value level="6">2957</value>
+					<value level="7">2957</value>
+					<value level="8">2957</value>
+					<value level="9">2957</value>
+					<value level="10">2957</value>
+					<value level="11">2957</value>
+					<value level="12">2957</value>
+					<value level="13">2957</value>
+					<value level="14">2957</value>
+					<value level="15">2957</value>
 				</power>
 				<overHit>true</overHit>
 			</effect>
@@ -1291,19 +1279,19 @@
 		<magicLevel>
 			<value level="1">75</value>
 			<value level="2">80</value>
-			<value level="3">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="4">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">80</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="3">80</value>
+			<value level="4">80</value>
+			<value level="5">80</value>
+			<value level="6">80</value>
+			<value level="7">80</value>
+			<value level="8">80</value>
+			<value level="9">80</value>
+			<value level="10">80</value>
+			<value level="11">80</value>
+			<value level="12">80</value>
+			<value level="13">80</value>
+			<value level="14">80</value>
+			<value level="15">80</value>
 		</magicLevel>
 		<mpConsume>88</mpConsume>
 		<reuseDelay>5000</reuseDelay>
@@ -1312,19 +1300,19 @@
 				<power>
 					<value level="1">1576</value>
 					<value level="2">1774</value>
-					<value level="3">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="4">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">1774</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="3">1774</value>
+					<value level="4">1774</value>
+					<value level="5">1774</value>
+					<value level="6">1774</value>
+					<value level="7">1774</value>
+					<value level="8">1774</value>
+					<value level="9">1774</value>
+					<value level="10">1774</value>
+					<value level="11">1774</value>
+					<value level="12">1774</value>
+					<value level="13">1774</value>
+					<value level="14">1774</value>
+					<value level="15">1774</value>
 				</power>
 			</effect>
 		</effects>
@@ -1339,7 +1327,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>138</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>75</magicLevel>
 		<mpConsume>28</mpConsume>
@@ -1408,7 +1396,7 @@
 		<effectPoint>-1</effectPoint>
 		<hitTime>1500</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
@@ -1442,7 +1430,7 @@
 		<effectPoint>-100</effectPoint>
 		<effectRange>1400</effectRange>
 		<hitTime>3300</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>112</mpConsume>
@@ -1535,7 +1523,7 @@
 		<attributeValue>20</attributeValue>
 		<effectPoint>-342</effectPoint>
 		<hitTime>3300</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>87</mpConsume>
@@ -1565,7 +1553,7 @@
 		<effectRange>1400</effectRange>
 		<hitTime>3300</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<lvlBonusRate>30</lvlBonusRate>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
@@ -1580,7 +1568,7 @@
 		</effects>
 		<endEffects>
 			<effect name="CallSkill">
-				<skillId>5248</skillId> <!-- Seed Explosion -->
+				<skillId>5248</skillId>
 				<skillLevel>9</skillLevel>
 			</effect>
 		</endEffects>
@@ -1623,19 +1611,19 @@
 		<effectPoint>575</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>5000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
 		</magicLevel>
 		<mpConsume>48</mpConsume>
 		<mpInitialConsume>12</mpInitialConsume>
@@ -1646,13 +1634,13 @@
 					<value level="1">892</value>
 					<value level="2">926</value>
 					<value level="3">956</value>
-					<value level="4">956</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">956</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">956</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">956</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">956</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">956</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">956</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">956</value>
+					<value level="5">956</value>
+					<value level="6">956</value>
+					<value level="7">956</value>
+					<value level="8">956</value>
+					<value level="9">956</value>
+					<value level="10">956</value>
 				</power>
 			</effect>
 		</effects>
@@ -1666,53 +1654,53 @@
 			<value level="1">595</value>
 			<value level="2">617</value>
 			<value level="3">637</value>
-			<value level="4">637</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">637</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">637</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">637</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">637</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">637</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">637</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">637</value>
+			<value level="5">637</value>
+			<value level="6">637</value>
+			<value level="7">637</value>
+			<value level="8">637</value>
+			<value level="9">637</value>
+			<value level="10">637</value>
 		</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>2000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">136</value>
 			<value level="2">142</value>
 			<value level="3">146</value>
-			<value level="4">146</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">146</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">146</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">146</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">146</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">146</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">146</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">146</value>
+			<value level="5">146</value>
+			<value level="6">146</value>
+			<value level="7">146</value>
+			<value level="8">146</value>
+			<value level="9">146</value>
+			<value level="10">146</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">34</value>
 			<value level="2">36</value>
 			<value level="3">37</value>
-			<value level="4">37</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">37</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">37</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">37</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">37</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">37</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">37</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">37</value>
+			<value level="5">37</value>
+			<value level="6">37</value>
+			<value level="7">37</value>
+			<value level="8">37</value>
+			<value level="9">37</value>
+			<value level="10">37</value>
 		</mpInitialConsume>
 		<reuseDelay>1000</reuseDelay>
 		<effects>
@@ -1721,19 +1709,18 @@
 					<value level="1">743</value>
 					<value level="2">772</value>
 					<value level="3">796</value>
-					<value level="4">796</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">796</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">796</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">796</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">796</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">796</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">796</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">796</value>
+					<value level="5">796</value>
+					<value level="6">796</value>
+					<value level="7">796</value>
+					<value level="8">796</value>
+					<value level="9">796</value>
+					<value level="10">796</value>
 				</power>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="740" toLevel="3" name="Heretic Resurrection">
-		<!-- Resurrects a dead party member restoring them $s1 of the lost XP. -->
 		<operateType>A1</operateType>
 		<targetType>PC_BODY</targetType>
 		<affectScope>SINGLE</affectScope>
@@ -1746,7 +1733,7 @@
 		</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>2000</hitTime>
-		<isMagic>4</isMagic> <!-- Magic Skill -->
+		<isMagic>4</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
@@ -1793,75 +1780,75 @@
 			<value level="1">-323</value>
 			<value level="2">-331</value>
 			<value level="3">-337</value>
-			<value level="4">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">-337</value>
+			<value level="5">-337</value>
+			<value level="6">-337</value>
+			<value level="7">-337</value>
+			<value level="8">-337</value>
+			<value level="9">-337</value>
+			<value level="10">-337</value>
+			<value level="11">-337</value>
+			<value level="12">-337</value>
+			<value level="13">-337</value>
+			<value level="14">-337</value>
+			<value level="15">-337</value>
 		</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>4000</hitTime>
 		<isDebuff>true</isDebuff>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<lvlBonusRate>20</lvlBonusRate>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
+			<value level="11">76</value>
+			<value level="12">76</value>
+			<value level="13">76</value>
+			<value level="14">76</value>
+			<value level="15">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">52</value>
 			<value level="2">54</value>
 			<value level="3">56</value>
-			<value level="4">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">56</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">56</value>
+			<value level="5">56</value>
+			<value level="6">56</value>
+			<value level="7">56</value>
+			<value level="8">56</value>
+			<value level="9">56</value>
+			<value level="10">56</value>
+			<value level="11">56</value>
+			<value level="12">56</value>
+			<value level="13">56</value>
+			<value level="14">56</value>
+			<value level="15">56</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">13</value>
 			<value level="2">14</value>
 			<value level="3">14</value>
-			<value level="4">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">14</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">14</value>
+			<value level="5">14</value>
+			<value level="6">14</value>
+			<value level="7">14</value>
+			<value level="8">14</value>
+			<value level="9">14</value>
+			<value level="10">14</value>
+			<value level="11">14</value>
+			<value level="12">14</value>
+			<value level="13">14</value>
+			<value level="14">14</value>
+			<value level="15">14</value>
 		</mpInitialConsume>
 		<reuseDelay>3000</reuseDelay>
 		<subordinationAbnormalType>POISON</subordinationAbnormalType>
@@ -1883,58 +1870,58 @@
 		<effectPoint>-92</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>1200</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
+			<value level="11">76</value>
+			<value level="12">76</value>
+			<value level="13">76</value>
+			<value level="14">76</value>
+			<value level="15">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">68</value>
 			<value level="2">70</value>
 			<value level="3">73</value>
-			<value level="4">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">73</value>
+			<value level="5">73</value>
+			<value level="6">73</value>
+			<value level="7">73</value>
+			<value level="8">73</value>
+			<value level="9">73</value>
+			<value level="10">73</value>
+			<value level="11">73</value>
+			<value level="12">73</value>
+			<value level="13">73</value>
+			<value level="14">73</value>
+			<value level="15">73</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">17</value>
 			<value level="2">18</value>
 			<value level="3">19</value>
-			<value level="4">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">19</value>
+			<value level="5">19</value>
+			<value level="6">19</value>
+			<value level="7">19</value>
+			<value level="8">19</value>
+			<value level="9">19</value>
+			<value level="10">19</value>
+			<value level="11">19</value>
+			<value level="12">19</value>
+			<value level="13">19</value>
+			<value level="14">19</value>
+			<value level="15">19</value>
 		</mpInitialConsume>
 		<reuseDelay>2000</reuseDelay>
 		<effects>
@@ -1943,18 +1930,18 @@
 					<value level="1">112</value>
 					<value level="2">117</value>
 					<value level="3">122</value>
-					<value level="4">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">122</value>
+					<value level="5">122</value>
+					<value level="6">122</value>
+					<value level="7">122</value>
+					<value level="8">122</value>
+					<value level="9">122</value>
+					<value level="10">122</value>
+					<value level="11">122</value>
+					<value level="12">122</value>
+					<value level="13">122</value>
+					<value level="14">122</value>
+					<value level="15">122</value>
 				</power>
 				<shieldDefPercent>40</shieldDefPercent>
 			</effect>
@@ -1974,73 +1961,73 @@
 			<value level="1">-323</value>
 			<value level="2">-331</value>
 			<value level="3">-337</value>
-			<value level="4">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">-337</value>
+			<value level="5">-337</value>
+			<value level="6">-337</value>
+			<value level="7">-337</value>
+			<value level="8">-337</value>
+			<value level="9">-337</value>
+			<value level="10">-337</value>
+			<value level="11">-337</value>
+			<value level="12">-337</value>
+			<value level="13">-337</value>
+			<value level="14">-337</value>
+			<value level="15">-337</value>
 		</effectPoint>
 		<effectRange>1000</effectRange>
 		<hitTime>1800</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
+			<value level="11">76</value>
+			<value level="12">76</value>
+			<value level="13">76</value>
+			<value level="14">76</value>
+			<value level="15">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">68</value>
 			<value level="2">70</value>
 			<value level="3">73</value>
-			<value level="4">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">73</value>
+			<value level="5">73</value>
+			<value level="6">73</value>
+			<value level="7">73</value>
+			<value level="8">73</value>
+			<value level="9">73</value>
+			<value level="10">73</value>
+			<value level="11">73</value>
+			<value level="12">73</value>
+			<value level="13">73</value>
+			<value level="14">73</value>
+			<value level="15">73</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">17</value>
 			<value level="2">18</value>
 			<value level="3">19</value>
-			<value level="4">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">19</value>
+			<value level="5">19</value>
+			<value level="6">19</value>
+			<value level="7">19</value>
+			<value level="8">19</value>
+			<value level="9">19</value>
+			<value level="10">19</value>
+			<value level="11">19</value>
+			<value level="12">19</value>
+			<value level="13">19</value>
+			<value level="14">19</value>
+			<value level="15">19</value>
 		</mpInitialConsume>
 		<reuseDelay>4000</reuseDelay>
 		<effects>
@@ -2049,18 +2036,18 @@
 					<value level="1">56</value>
 					<value level="2">59</value>
 					<value level="3">61</value>
-					<value level="4">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">61</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">61</value>
+					<value level="5">61</value>
+					<value level="6">61</value>
+					<value level="7">61</value>
+					<value level="8">61</value>
+					<value level="9">61</value>
+					<value level="10">61</value>
+					<value level="11">61</value>
+					<value level="12">61</value>
+					<value level="13">61</value>
+					<value level="14">61</value>
+					<value level="15">61</value>
 				</power>
 			</effect>
 		</effects>
@@ -2076,58 +2063,58 @@
 		<attributeValue>20</attributeValue>
 		<effectPoint>-275</effectPoint>
 		<hitTime>1800</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
+			<value level="11">76</value>
+			<value level="12">76</value>
+			<value level="13">76</value>
+			<value level="14">76</value>
+			<value level="15">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">68</value>
 			<value level="2">70</value>
 			<value level="3">73</value>
-			<value level="4">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">73</value>
+			<value level="5">73</value>
+			<value level="6">73</value>
+			<value level="7">73</value>
+			<value level="8">73</value>
+			<value level="9">73</value>
+			<value level="10">73</value>
+			<value level="11">73</value>
+			<value level="12">73</value>
+			<value level="13">73</value>
+			<value level="14">73</value>
+			<value level="15">73</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">17</value>
 			<value level="2">18</value>
 			<value level="3">19</value>
-			<value level="4">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">19</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">19</value>
+			<value level="5">19</value>
+			<value level="6">19</value>
+			<value level="7">19</value>
+			<value level="8">19</value>
+			<value level="9">19</value>
+			<value level="10">19</value>
+			<value level="11">19</value>
+			<value level="12">19</value>
+			<value level="13">19</value>
+			<value level="14">19</value>
+			<value level="15">19</value>
 		</mpInitialConsume>
 		<reuseDelay>5000</reuseDelay>
 		<effects>
@@ -2136,18 +2123,18 @@
 					<value level="1">112</value>
 					<value level="2">117</value>
 					<value level="3">122</value>
-					<value level="4">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">122</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">122</value>
+					<value level="5">122</value>
+					<value level="6">122</value>
+					<value level="7">122</value>
+					<value level="8">122</value>
+					<value level="9">122</value>
+					<value level="10">122</value>
+					<value level="11">122</value>
+					<value level="12">122</value>
+					<value level="13">122</value>
+					<value level="14">122</value>
+					<value level="15">122</value>
 				</power>
 			</effect>
 		</effects>
@@ -2161,73 +2148,73 @@
 			<value level="1">635</value>
 			<value level="2">650</value>
 			<value level="3">662</value>
-			<value level="4">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">662</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">662</value>
+			<value level="5">662</value>
+			<value level="6">662</value>
+			<value level="7">662</value>
+			<value level="8">662</value>
+			<value level="9">662</value>
+			<value level="10">662</value>
+			<value level="11">662</value>
+			<value level="12">662</value>
+			<value level="13">662</value>
+			<value level="14">662</value>
+			<value level="15">662</value>
 		</effectPoint>
 		<effectRange>1100</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
+			<value level="11">76</value>
+			<value level="12">76</value>
+			<value level="13">76</value>
+			<value level="14">76</value>
+			<value level="15">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">21</value>
 			<value level="2">22</value>
 			<value level="3">23</value>
-			<value level="4">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">23</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">23</value>
+			<value level="5">23</value>
+			<value level="6">23</value>
+			<value level="7">23</value>
+			<value level="8">23</value>
+			<value level="9">23</value>
+			<value level="10">23</value>
+			<value level="11">23</value>
+			<value level="12">23</value>
+			<value level="13">23</value>
+			<value level="14">23</value>
+			<value level="15">23</value>
 		</mpConsume>
 		<mpInitialConsume>
 			<value level="1">6</value>
 			<value level="2">6</value>
 			<value level="3">6</value>
-			<value level="4">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">6</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">6</value>
+			<value level="5">6</value>
+			<value level="6">6</value>
+			<value level="7">6</value>
+			<value level="8">6</value>
+			<value level="9">6</value>
+			<value level="10">6</value>
+			<value level="11">6</value>
+			<value level="12">6</value>
+			<value level="13">6</value>
+			<value level="14">6</value>
+			<value level="15">6</value>
 		</mpInitialConsume>
 		<reuseDelay>8000</reuseDelay>
 		<effects>
@@ -2248,18 +2235,18 @@
 			<value level="1">-648</value>
 			<value level="2">-660</value>
 			<value level="3">-671</value>
-			<value level="4">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">-671</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">-671</value>
+			<value level="5">-671</value>
+			<value level="6">-671</value>
+			<value level="7">-671</value>
+			<value level="8">-671</value>
+			<value level="9">-671</value>
+			<value level="10">-671</value>
+			<value level="11">-671</value>
+			<value level="12">-671</value>
+			<value level="13">-671</value>
+			<value level="14">-671</value>
+			<value level="15">-671</value>
 		</effectPoint>
 		<effectRange>200</effectRange>
 		<hitTime>830</hitTime>
@@ -2268,18 +2255,18 @@
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="11">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="12">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="13">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="14">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="15">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
+			<value level="11">76</value>
+			<value level="12">76</value>
+			<value level="13">76</value>
+			<value level="14">76</value>
+			<value level="15">76</value>
 		</magicLevel>
 		<mpConsume>88</mpConsume>
 		<nextAction>ATTACK</nextAction>
@@ -2290,18 +2277,18 @@
 					<value level="1">1789</value>
 					<value level="2">1955</value>
 					<value level="3">2117</value>
-					<value level="4">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="11">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="12">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="13">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="14">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="15">2117</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">2117</value>
+					<value level="5">2117</value>
+					<value level="6">2117</value>
+					<value level="7">2117</value>
+					<value level="8">2117</value>
+					<value level="9">2117</value>
+					<value level="10">2117</value>
+					<value level="11">2117</value>
+					<value level="12">2117</value>
+					<value level="13">2117</value>
+					<value level="14">2117</value>
+					<value level="15">2117</value>
 				</power>
 				<overHit>true</overHit>
 			</effect>
@@ -2324,13 +2311,13 @@
 			<value level="1">-323</value>
 			<value level="2">-331</value>
 			<value level="3">-337</value>
-			<value level="4">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">-337</value>
+			<value level="5">-337</value>
+			<value level="6">-337</value>
+			<value level="7">-337</value>
+			<value level="8">-337</value>
+			<value level="9">-337</value>
+			<value level="10">-337</value>
 		</effectPoint>
 		<hitTime>2000</hitTime>
 		<isDebuff>true</isDebuff>
@@ -2340,25 +2327,25 @@
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">150</value>
 			<value level="2">156</value>
 			<value level="3">160</value>
-			<value level="4">160</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">160</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">160</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">160</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">160</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">160</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">160</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">160</value>
+			<value level="5">160</value>
+			<value level="6">160</value>
+			<value level="7">160</value>
+			<value level="8">160</value>
+			<value level="9">160</value>
+			<value level="10">160</value>
 		</mpConsume>
 		<reuseDelay>15000</reuseDelay>
 		<trait>FEAR</trait>
@@ -2368,13 +2355,13 @@
 					<value level="1">895</value>
 					<value level="2">978</value>
 					<value level="3">1059</value>
-					<value level="4">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">1059</value>
+					<value level="5">1059</value>
+					<value level="6">1059</value>
+					<value level="7">1059</value>
+					<value level="8">1059</value>
+					<value level="9">1059</value>
+					<value level="10">1059</value>
 				</power>
 				<overHit>true</overHit>
 			</effect>
@@ -2392,7 +2379,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>495</effectPoint>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>70</magicLevel>
 		<mpConsume>19</mpConsume>
@@ -2421,13 +2408,13 @@
 			<value level="1">-323</value>
 			<value level="2">-331</value>
 			<value level="3">-337</value>
-			<value level="4">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">-337</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">-337</value>
+			<value level="5">-337</value>
+			<value level="6">-337</value>
+			<value level="7">-337</value>
+			<value level="8">-337</value>
+			<value level="9">-337</value>
+			<value level="10">-337</value>
 		</effectPoint>
 		<effectRange>400</effectRange>
 		<hitTime>1080</hitTime>
@@ -2438,25 +2425,25 @@
 			<value level="1">70</value>
 			<value level="2">73</value>
 			<value level="3">76</value>
-			<value level="4">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">76</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">76</value>
+			<value level="5">76</value>
+			<value level="6">76</value>
+			<value level="7">76</value>
+			<value level="8">76</value>
+			<value level="9">76</value>
+			<value level="10">76</value>
 		</magicLevel>
 		<mpConsume>
 			<value level="1">68</value>
 			<value level="2">71</value>
 			<value level="3">73</value>
-			<value level="4">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="5">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="6">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="7">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="8">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="9">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-			<value level="10">73</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+			<value level="4">73</value>
+			<value level="5">73</value>
+			<value level="6">73</value>
+			<value level="7">73</value>
+			<value level="8">73</value>
+			<value level="9">73</value>
+			<value level="10">73</value>
 		</mpConsume>
 		<nextAction>ATTACK</nextAction>
 		<reuseDelay>3000</reuseDelay>
@@ -2467,13 +2454,13 @@
 					<value level="1">895</value>
 					<value level="2">978</value>
 					<value level="3">1059</value>
-					<value level="4">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="5">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="6">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="7">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="8">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="9">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
-					<value level="10">1059</value> <!-- FIXME: AUTO GENERATED LEVEL -->
+					<value level="4">1059</value>
+					<value level="5">1059</value>
+					<value level="6">1059</value>
+					<value level="7">1059</value>
+					<value level="8">1059</value>
+					<value level="9">1059</value>
+					<value level="10">1059</value>
 				</power>
 				<overHit>true</overHit>
 			</effect>
@@ -2483,7 +2470,6 @@
 		</effects>
 	</skill>
 	<skill id="750" toLevel="1" name="Oel Mahum Ultimate Defense">
-		<!-- Momentarily and drastically increases resistance to attacks that decreases P. Def./ M. Def. or cancels buffs. The player cannot move while the effect lasts. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -2514,7 +2500,6 @@
 		</effects>
 	</skill>
 	<skill id="751" toLevel="3" name="Oel Mahum Arm Flourish">
-		<!-- Flourishes weapons to attack surrounding enemies. Power $s1 Over-hit. -->
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectLimit>5-12</affectLimit>
@@ -2556,7 +2541,6 @@
 		</effects>
 	</skill>
 	<skill id="752" toLevel="3" name="Doll Blader Sting">
-		<!-- Strikes the enemy making them bleed. Over-hit. -->
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>3</abnormalLevel>
@@ -2608,7 +2592,6 @@
 		</effects>
 	</skill>
 	<skill id="753" toLevel="3" name="Doll Blader Throwing Knife">
-		<!-- Throws a dagger to attack an enemy in the distance. Power $s1 Over-hit. -->
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectScope>SINGLE</affectScope>
@@ -2645,7 +2628,6 @@
 		</effects>
 	</skill>
 	<skill id="754" toLevel="1" name="Doll Blader Clairvoyance">
-		<!-- Temporarily P. Critical Rate +30%. -->
 		<operateType>A2</operateType>
 		<targetType>TARGET</targetType>
 		<abnormalLevel>3</abnormalLevel>
@@ -2657,7 +2639,7 @@
 		<effectPoint>635</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>4000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>70</magicLevel>
 		<mpConsume>52</mpConsume>
@@ -2671,18 +2653,16 @@
 		</effects>
 	</skill>
 	<skill id="755" toLevel="1" name="Protection of Rune">
-		<!-- M. Def. +15%. When damage is incurred, has a chance of additionally increasing M. Def. and Attribute Resistance momentarily. -->
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<effects>
 			<effect name="TriggerSkillByDamageReceived">
-				<!-- Protection Power -->
 				<attackerType>Creature</attackerType>
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>300</minDamage>
-				<skillId>5556</skillId> <!-- Protection Power -->
+				<skillId>5556</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="MagicalDefence">
@@ -2692,18 +2672,16 @@
 		</effects>
 	</skill>
 	<skill id="756" toLevel="1" name="Protection of Elemental">
-		<!-- Resistance to elemental attributes +20. When damage is incurred, has a chance of additionally increasing M. Def. and Resistance to elemental attributes momentarily. -->
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<effects>
 			<effect name="TriggerSkillByDamageReceived">
-				<!-- Protection Power -->
 				<attackerType>Creature</attackerType>
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>100</minDamage>
-				<skillId>5556</skillId> <!-- Protection Power -->
+				<skillId>5556</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="DefenceAttribute">
@@ -2725,18 +2703,16 @@
 		</effects>
 	</skill>
 	<skill id="757" toLevel="1" name="Protection of Alignment">
-		<!-- Attribute Resistance +20. When damage is incurred, has a chance of additionally increasing M. Def. and Resistance to elemental attributes momentarily. -->
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<effects>
 			<effect name="TriggerSkillByDamageReceived">
-				<!-- Protection Power -->
 				<attackerType>Creature</attackerType>
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>100</minDamage>
-				<skillId>5556</skillId> <!-- Protection Power -->
+				<skillId>5556</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="DefenceAttribute">
@@ -2750,20 +2726,18 @@
 		</effects>
 	</skill>
 	<skill id="758" toLevel="1" name="Fighter's Will">
-		<!-- When using a short-range weapon, P. Atk. +100 and Atk. Spd. +10%. When attacking, has a chance to increases physical skills' Power and P. Critical Rate. -->
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<effects>
 			<effect name="TriggerSkillByDamageDealt">
-				<!-- Physical Pose -->
 				<attackerType>Creature</attackerType>
 				<minDamage>1</minDamage>
 				<chance>3</chance>
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
 				<allowWeapons>SWORD,BLUNT,DUAL,DUALFIST,DAGGER,DUALDAGGER,POLE,ANCIENTSWORD,RAPIER</allowWeapons>
-				<skillId>5559</skillId> <!-- Physical Pose -->
+				<skillId>5559</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="PhysicalAttack">
@@ -2799,20 +2773,18 @@
 		</effects>
 	</skill>
 	<skill id="759" toLevel="1" name="Archer's Will">
-		<!-- When a bow is used, P. Accuracy +8 and range +50. When attacking, the physical skill's power and P. Critical Rate are increased at a fixed rate. -->
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<effects>
 			<effect name="TriggerSkillByDamageDealt">
-				<!-- Physical Pose -->
 				<attackerType>Creature</attackerType>
 				<minDamage>1</minDamage>
 				<chance>3</chance>
 				<targetType>SELF</targetType>
 				<isCritical>false</isCritical>
 				<allowWeapons>CROSSBOW,BOW</allowWeapons>
-				<skillId>5559</skillId> <!-- Physical Pose -->
+				<skillId>5559</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="Accuracy">
@@ -2834,7 +2806,6 @@
 		</effects>
 	</skill>
 	<skill id="760" toLevel="1" name="Powerful Charge">
-		<!-- <<font color="FF8000">Rush skill</font>>. Charges at the target and nearby enemies. Attacks the target. Power 4500. Can only be used if the distance to the target is more than 200. -->
 		<icon>icon.skill19303</icon>
 		<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
@@ -2872,7 +2843,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>679</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
@@ -2880,12 +2851,11 @@
 		<reuseDelay>15000</reuseDelay>
 		<effects>
 			<effect name="TriggerSkillByDamageReceived">
-				<!-- Seed of Revenge -->
 				<attackerType>Creature</attackerType>
 				<chance>8</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5561</skillId> <!-- Seed of Revenge -->
+				<skillId>5561</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="PhysicalAttack">
@@ -2895,15 +2865,6 @@
 		</effects>
 	</skill>
 	<skill id="762" toLevel="9" name="Hell Smashing">
-		<!-- Level 1: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 6075. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 2: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 6378. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 3: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 6506. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 4: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 6636. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 5: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 6835. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 6: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 7040. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 7: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 7251. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 8: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 7468. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
-		<!-- Level 9: Releases powerful energy of Hell. Attacks the target and nearby enemies. Power 7692. Ignores 10% of the target's defense. With a certain chance, removes up to 3 buffs from the target. For 60 sec., applies the Curse debuff:. Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30%. PvP: Attacks up to 6 targets. PvE: Attacks up to 6 targets. -->
 		<icon>icon.skill10330</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -2929,7 +2890,7 @@
 		<hitTime>1000</hitTime>
 		<isMagic>0</isMagic>
 		<itemConsumeCount>1</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">84</value>
@@ -2984,13 +2945,12 @@
 				<max>3</max>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>763</skillId> <!-- Hell Smashing -->
+				<skillId>763</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="763" toLevel="1" name="Hell Smashing">
-		<!-- Max CP -90%. Debuff/ Anomaly Resistance -30%. Received Healing -30% -->
 		<icon>icon.skill10330</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -3024,7 +2984,6 @@
 		</effects>
 	</skill>
 	<skill id="764" toLevel="1" name="Powerful Charge">
-		<!-- <<font color="FF8000">Rush skill</font>>. Charges at the target and nearby enemies. Attacks the target. Power 4500. Can only be used if the distance to the target is more than 200. -->
 		<icon>icon.skill19303</icon>
 		<operateType>DA1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3064,7 +3023,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>662</effectPoint>
 		<hitTime>1500</hitTime>
-		<isMagic>3</isMagic> <!-- Dance Skill -->
+		<isMagic>3</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>76</magicLevel>
 		<mpConsume>60</mpConsume>
@@ -3088,7 +3047,6 @@
 		</effects>
 	</skill>
 	<skill id="766" toLevel="1" name="Phoenix Strike">
-		<!-- You are stunned and immobilized. -->
 		<icon>icon.skill10097_2</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -3106,21 +3064,11 @@
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="BlockActions">
-				<allowedSkills>461;35016;50196</allowedSkills> <!-- Break Duress, Core's Blessing, Opal - Special Property -->
+				<allowedSkills>461;35016;50196</allowedSkills>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="767" toLevel="10" name="Bow Mastery">
-		<!-- Level 1: <font color="00FF00">When using bows:</font>. P. Atk. +95. Atk. Spd. +30. Attack range +100 -->
-		<!-- Level 2: <font color="00FF00">When using bows:</font>. P. Atk. +160. Atk. Spd. +30. Attack range +100 -->
-		<!-- Level 3: <font color="00FF00">When using bows:</font>. P. Atk. +300. Atk. Spd. +100. Attack range +200 -->
-		<!-- Level 4: <font color="00FF00">When using bows:</font>. P. Atk. +435. Atk. Spd. +100. Attack range +200 -->
-		<!-- Level 5: <font color="00FF00">When using bows:</font>. P. Atk. +720. Atk. Spd. +140. Attack range +200 -->
-		<!-- Level 6: <font color="00FF00">When using bows:</font>. P. Atk. +970. Atk. Spd. +140. Attack range +200 -->
-		<!-- Level 7: <font color="00FF00">When using bows:</font>. P. Atk. +1100. Atk. Spd. +140. Attack range +200 -->
-		<!-- Level 8: <font color="00FF00">When using bows:</font>. P. Atk. +1180. Atk. Spd. +180. Attack range +200 -->
-		<!-- Level 9: <font color="00FF00">When using bows:</font>. P. Atk. +1260. Atk. Spd. +200. Attack range +200 -->
-		<!-- Level 10: <font color="00FF00">When using bows:</font>. P. Atk. +1340. Atk. Spd. +200. Attack range +200 -->
 		<icon>icon.skill6441</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
@@ -3179,8 +3127,6 @@
 		</effects>
 	</skill>
 	<skill id="768" toLevel="2" name="Exciting Adventure">
-		<!-- Level 1: Speed +30. P. Evasion +15. Vital Point Attack Rate +20%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Can be used with Ultimate Evasion. -->
-		<!-- Level 2: P. Atk. +300. Speed +30. P. Evasion +20. Vital Point Attack Rate +25%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Suppression Resistance +20%. Can be used with Ultimate Evasion. -->
 		<icon>icon.skill0768</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -3195,7 +3141,7 @@
 			<value level="1">5</value>
 			<value level="2">10</value>
 		</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicLevel>76</magicLevel>
 		<mpConsume>
 			<value level="1">36</value>
@@ -3239,8 +3185,6 @@
 		</effects>
 	</skill>
 	<skill id="769" toLevel="2" name="Wind Riding">
-		<!-- Level 1: Speed +30. P. Evasion +15. Vital Point Attack Rate +20%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Can be used with Ultimate Evasion. -->
-		<!-- Level 2: P. Atk. +300. Speed +30. P. Evasion +20. Vital Point Attack Rate +25%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Suppression Resistance +20%. Can be used with Ultimate Evasion. -->
 		<icon>icon.skill0769</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -3252,7 +3196,7 @@
 		<basicProperty>NONE</basicProperty>
 		<hitTime>1000</hitTime>
 		<itemConsumeCount>2</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>76</magicLevel>
 		<mpConsume>36</mpConsume>
@@ -3281,8 +3225,6 @@
 		</effects>
 	</skill>
 	<skill id="770" toLevel="2" name="Ghost Walking">
-		<!-- Level 1: Speed +30. P. Evasion +15. Vital Point Attack Rate +20%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Can be used with Ultimate Evasion. -->
-		<!-- Level 2: P. Atk. +300. Speed +30. P. Evasion +20. Vital Point Attack Rate +25%. P. Skill Evasion +60%. Buff Cancel Resistance +90%. Suppression Resistance +20%. Can be used with Ultimate Evasion. -->
 		<icon>icon.skill0770</icon>
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
@@ -3294,7 +3236,7 @@
 		<basicProperty>NONE</basicProperty>
 		<hitTime>1000</hitTime>
 		<itemConsumeCount>5</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>76</magicLevel>
 		<mpConsume>36</mpConsume>
@@ -3323,7 +3265,6 @@
 		</effects>
 	</skill>
 	<skill id="771" toLevel="1" name="Not used - Arrow Rain">
-		<!-- Showers enemies with arrows. Attacks the target and nearby enemies. Power 8500. Ignores 5% of the target's defense. -->
 		<icon>icon.s_arrow_rain</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3357,13 +3298,12 @@
 				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>23298</skillId> <!-- Not used - Flame Hawk -->
+				<skillId>23298</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="772" toLevel="1" name="Not Used - Light Arrow Rain">
-		<!-- Showers enemies with light arrows. Attacks the target and nearby enemies. Power 8500. Ignores 5% of the target's defense. -->
 		<icon>icon.s_light_arrow_rain</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3395,13 +3335,12 @@
 				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>23299</skillId> <!-- Not used - Arrow Rain -->
+				<skillId>23299</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="773" toLevel="1" name="Not Used - Dark Arrow Rain">
-		<!-- Showers enemies with dark arrows. Attacks the target and nearby enemies. Power 8500. Ignores 5% of the target's defense. -->
 		<icon>icon.s_dark_arrow_rain</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3435,13 +3374,12 @@
 				<criticalChance>15</criticalChance>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>23300</skillId> <!-- Not used - Ghost Piercing -->
+				<skillId>23300</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="774" toLevel="1" name="Dread Pool">
-		<!-- Fear spreads around the area. Nearby enemies' Speed -33%, P. Def. -33%, and P. Evasion -10. Inflicts fear and causes them to flee for 8 sec. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -3482,7 +3420,6 @@
 		</effects>
 	</skill>
 	<skill id="775" toLevel="1" name="Weapon Blockade">
-		<!-- Cancels the enemy's weapon with a dazzling movement for 5 sec. Need to recharge Momentum level 2. Requires a dual sword. -->
 		<operateType>A2</operateType>
 		<targetType>ENEMY_ONLY</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -3525,7 +3462,6 @@
 		</effects>
 	</skill>
 	<skill id="776" toLevel="1" name="Force of Destruction">
-		<!-- Attacks the enemy with 4500 Power added to P. Atk. and penetrates the target with destructive energy. Momentum level 2 recharge needed. Requires a fist weapon. Critical. Over-hit. -->
 		<operateType>A2</operateType>
 		<targetType>ENEMY_ONLY</targetType>
 		<abnormalLevel>10</abnormalLevel>
@@ -3569,26 +3505,6 @@
 		</effects>
 	</skill>
 	<skill id="777" toLevel="20" name="Demolition Impact">
-		<!-- Level 1: Unleashes a destructive shockwave. Attacks the target. Power 4907. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 2: Unleashes a destructive shockwave. Attacks the target. Power 4976. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 3: Unleashes a destructive shockwave. Attacks the target. Power 5046. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 4: Unleashes a destructive shockwave. Attacks the target. Power 5117. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 5: Unleashes a destructive shockwave. Attacks the target. Power 5186. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 6: Unleashes a destructive shockwave. Attacks the target. Power 5256. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 7: Unleashes a destructive shockwave. Attacks the target. Power 5327. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 8: Unleashes a destructive shockwave. Attacks the target. Power 5397. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 9: Unleashes a destructive shockwave. Attacks the target. Power 5468. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 10: Unleashes a destructive shockwave. Attacks the target. Power 5538. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 11: Unleashes a destructive shockwave. Attacks the target. Power 5608. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 12: Unleashes a destructive shockwave. Attacks the target. Power 5679. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 13: Unleashes a destructive shockwave. Attacks the target. Power 5749. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 14: Unleashes a destructive shockwave. Attacks the target. Power 5821. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 15: Unleashes a destructive shockwave. Attacks the target. Power 5891. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 16: Unleashes a destructive shockwave. Attacks the target. Power 6067. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 17: Unleashes a destructive shockwave. Attacks the target. Power 6249. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 18: Unleashes a destructive shockwave. Attacks the target. Power 6436. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 19: Unleashes a destructive shockwave. Attacks the target. Power 6629. Ignores Shield Defense. Ignores 10% of the target's defense. -->
-		<!-- Level 20: Unleashes a destructive shockwave. Attacks the target. Power 6827. Ignores Shield Defense. Ignores 10% of the target's defense. -->
 		<icon>icon.skill0777</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -3704,14 +3620,13 @@
 		</effects>
 	</skill>
 	<skill id="779" toLevel="1" name="Summon Smart Cubic">
-		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
@@ -3728,14 +3643,13 @@
 		</effects>
 	</skill>
 	<skill id="780" toLevel="1" name="Summon Smart Cubic">
-		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
@@ -3752,14 +3666,13 @@
 		</effects>
 	</skill>
 	<skill id="781" toLevel="1" name="Summon Smart Cubic">
-		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
@@ -3776,14 +3689,13 @@
 		</effects>
 	</skill>
 	<skill id="782" toLevel="1" name="Summon Smart Cubic">
-		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
@@ -3800,14 +3712,13 @@
 		</effects>
 	</skill>
 	<skill id="783" toLevel="1" name="Summon Smart Cubic">
-		<!-- Summons Smart Cubic. Cancels all the bad abnormal conditions which were cast on the master, and uses useful skills additionally. Consumes 38 Spirit Ore when summoning. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectScope>SINGLE</affectScope>
 		<hitTime>6000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<itemConsumeCount>38</itemConsumeCount>
-		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
+		<itemConsumeId>3031</itemConsumeId>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>80</magicLevel>
 		<mpConsume>59</mpConsume>
@@ -3824,7 +3735,6 @@
 		</effects>
 	</skill>
 	<skill id="784" toLevel="1" name="Spirit of the Phoenix">
-		<!-- Share Phoenix's spirit and yours. There is a chance that the Spirit of the Phoenix will expand when being attacked. Additional effects appear as it expands. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -3834,7 +3744,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>138</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
@@ -3842,12 +3752,11 @@
 		<reuseDelay>15000</reuseDelay>
 		<effects>
 			<effect name="TriggerSkillByDamageReceived">
-				<!-- Spirit of Phoenix -->
 				<attackerType>Creature</attackerType>
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5562</skillId> <!-- Spirit of the Phoenix -->
+				<skillId>5562</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="PhysicalDefence">
@@ -3857,7 +3766,6 @@
 		</effects>
 	</skill>
 	<skill id="785" toLevel="1" name="Flame Archon">
-		<!-- Receives the will of the phoenix to drastically increase the fighting ability of party members. For 1 min., Debuff Resistance +40%, P. Def. +50%, M. Def. +50%, Atk. Spd. +30%, P. Accuracy +6, Speed +30, and Buff-canceling Attack Resistance +40%. Received Healing -80% . When a sword is equipped, Critical Rate +100. When a blunt is equipped, P. Critical Damage +100%. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>3</abnormalLevel>
@@ -3930,7 +3838,6 @@
 		</effects>
 	</skill>
 	<skill id="786" toLevel="1" name="Eva's Will">
-		<!-- Show Will of Eva through yourself. There is a chance that the Will of Eva will expand when being attacked. Additional effects appear with growth. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -3940,7 +3847,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>138</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
@@ -3948,12 +3855,11 @@
 		<reuseDelay>15000</reuseDelay>
 		<effects>
 			<effect name="TriggerSkillByDamageReceived">
-				<!-- Eva's Will -->
 				<attackerType>Creature</attackerType>
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5563</skillId> <!-- Eva's Will -->
+				<skillId>5563</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="MagicalDefence">
@@ -3963,7 +3869,6 @@
 		</effects>
 	</skill>
 	<skill id="787" toLevel="1" name="Touch of Eva">
-		<!-- Restores HP of party members by 50%. For 1 min., Buff-canceling Attack Resistance +100%, Healing power received +30%, and received HP Recovery Magic Power +30%. Restores 50 HP every sec. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -4013,7 +3918,6 @@
 		</effects>
 	</skill>
 	<skill id="788" toLevel="1" name="Pain of Shilen">
-		<!-- Shilen's pain becomes your own. Shilen's suffering wracks your body, having a chance to increase when you are being attacked. Additional effects appear with each increase. When level 3 is achieved, you can then use the Spirit of Shilen. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
@@ -4023,7 +3927,7 @@
 		<basicProperty>NONE</basicProperty>
 		<effectPoint>138</effectPoint>
 		<hitTime>2500</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>81</magicLevel>
 		<mpConsume>29</mpConsume>
@@ -4031,12 +3935,11 @@
 		<reuseDelay>15000</reuseDelay>
 		<effects>
 			<effect name="TriggerSkillByDamageReceived">
-				<!-- Pain of Shillien -->
 				<attackerType>Creature</attackerType>
 				<chance>20</chance>
 				<targetType>SELF</targetType>
 				<minDamage>1</minDamage>
-				<skillId>5564</skillId> <!-- Pain of Shilen -->
+				<skillId>5564</skillId>
 				<skillLevel>1</skillLevel>
 			</effect>
 			<effect name="CriticalDamage">
@@ -4046,7 +3949,6 @@
 		</effects>
 	</skill>
 	<skill id="789" toLevel="1" name="Spirit of Shilen">
-		<!-- Receives the will of Shilen to drastically increase the fighting ability of party members. For 1 min., P. Atk. +30%, Speed +30, Atk. Spd. +30%, P. Critical Rate when a sword is equipped +100, and P. Critical Damage when a blunt weapon is equipped +100%. Recovers as HP 40% of the damage inflicted on the enemy with a certain probability. Received Healing -80%. -->
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>3</abnormalLevel>
@@ -4111,9 +4013,6 @@
 		</effects>
 	</skill>
 	<skill id="790" toLevel="3" name="Critical Shot">
-		<!-- Level 1: <font color="00FF00">When using a bow:</font>. Applies <font color="FF8000">Enhanced Critical Shot</font> on attack. <font color="FF8000">Enhanced Critical Shot</font>. Trigger rate: 10%. Duration: 10 sec. Effect: Basic Critical Rate +10 -->
-		<!-- Level 2: <font color="00FF00">When using a bow:</font>. Applies <font color="FF8000">Enhanced Critical Shot</font> on attack. <font color="FF8000">Enhanced Critical Shot</font>. Trigger rate: 10%. Duration: 10 sec. Effect: Basic Critical Rate +20 -->
-		<!-- Level 3: <font color="00FF00">When using a bow:</font>. Applies <font color="FF8000">Enhanced Critical Shot</font> on attack. <font color="FF8000">Enhanced Critical Shot</font>. Trigger rate: 10%. Duration: 10 sec. Effect: Basic Critical Rate +30 -->
 		<icon>icon.skill11874</icon>
 		<operateType>P</operateType>
 		<magicCriticalRate>5</magicCriticalRate>
@@ -4137,17 +4036,6 @@
 		</effects>
 	</skill>
 	<skill id="791" toLevel="11" name="Lightning Squall">
-		<!-- Level 1: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 120. -->
-		<!-- Level 2: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 125. -->
-		<!-- Level 3: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 130. -->
-		<!-- Level 4: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 135. -->
-		<!-- Level 5: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 140. -->
-		<!-- Level 6: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 145. -->
-		<!-- Level 7: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 150. -->
-		<!-- Level 8: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 155. -->
-		<!-- Level 9: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 160. -->
-		<!-- Level 10: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 165. -->
-		<!-- Level 11: <Paralysis skill>. The effect lasts for 3 sec. Paralyzes the enemy (with a lightning). Deals M. damage. Power 170. -->
 		<icon>icon.skill0791</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
@@ -4170,7 +4058,7 @@
 		</effectPoint>
 		<effectRange>900</effectRange>
 		<hitTime>1000</hitTime>
-		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isMagic>1</isMagic>
 		<magicLevel>
 			<value level="1">76</value>
 			<value level="2">78</value>
@@ -4215,7 +4103,7 @@
 				</power>
 			</effect>
 			<effect name="CallSkill">
-				<skillId>47991</skillId> <!-- Lightning Squall -->
+				<skillId>47991</skillId>
 				<skillLevel>
 					<value level="1">1</value>
 					<value level="2">2</value>
@@ -4233,11 +4121,6 @@
 		</effects>
 	</skill>
 	<skill id="792" toLevel="5" name="Soul Stigma">
-		<!-- Level 1: Brands the target. Basic Critical Damage -20%. M. Skill Critical Damage -20% -->
-		<!-- Level 2: Brands the target. Basic Critical Damage -25%. M. Skill Critical Damage -25% -->
-		<!-- Level 3: Brands the target. Basic Critical Damage -30%. M. Skill Critical Damage -30% -->
-		<!-- Level 4: Brands the target. Basic Critical Damage -35%. M. Skill Critical Damage -35% -->
-		<!-- Level 5: Brands the target. Basic Critical Damage -40%. M. Skill Critical Damage -40% -->
 		<icon>icon.skill0792</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY_ONLY</targetType>
@@ -4303,7 +4186,6 @@
 		</effects>
 	</skill>
 	<skill id="793" toLevel="5" name="Rush Impact">
-		<!-- Rushes forward to attack enemies at the front with $s1 Power added to P. Atk. Inflicts Stun for $s2. Requires an ancient sword, two-handed sword, blunt weapon, spear, fist weapon, dual blunt weapon or dual sword. -->
 		<operateType>DA2</operateType>
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>
@@ -4396,11 +4278,8 @@
 		</effects>
 	</skill>
 	<skill id="794" toLevel="3" name="Enhanced Critical Shot">
-		<!-- Level 1: Basic Critical Rate +10 -->
-		<!-- Level 2: Basic Critical Rate +20 -->
-		<!-- Level 3: Basic Critical Rate +30 -->
 		<icon>icon.skill11874</icon>
-		<operateType>P</operateType> <!-- confirm -->
+		<operateType>P</operateType>
 		<targetType>SELF</targetType>
 		<magicCriticalRate>5</magicCriticalRate>
 		<effects>
@@ -4414,7 +4293,6 @@
 		</effects>
 	</skill>
 	<skill id="795" toLevel="1" name="Divine Knight Brandish">
-		<!-- Attacks the enemies in the front with 2322 power. Over-hit. -->
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectLimit>5-12</affectLimit>
@@ -4439,7 +4317,6 @@
 		</effects>
 	</skill>
 	<skill id="796" toLevel="1" name="Divine Knight Explosion Attack">
-		<!-- Detonates the floor by striking it hard. Power 1900. -->
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<affectLimit>5-12</affectLimit>
@@ -4460,7 +4337,6 @@
 		</effects>
 	</skill>
 	<skill id="797" toLevel="1" name="Divine Rogue Piercing Attack">
-		<!-- Attacks all surrounding enemies with 2111 power. Over-hit. -->
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectLimit>5-12</affectLimit>
@@ -4485,7 +4361,6 @@
 		</effects>
 	</skill>
 	<skill id="798" toLevel="1" name="Divine Warrior Crippling Attack">
-		<!-- Poisons the enemy with an unexpected poison attack. -->
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
 		<abnormalLevel>3</abnormalLevel>
@@ -4520,7 +4395,6 @@
 		</effects>
 	</skill>
 	<skill id="799" toLevel="3" name="Master Ability: Defense">
-		<!-- Increases P. Def. -->
 		<operateType>P</operateType>
 		<excludedFromCheck>true</excludedFromCheck>
 		<magicCriticalRate>5</magicCriticalRate>
@@ -4547,6 +4421,7 @@
 				<armorType>
 					<item>MAGIC</item>
 				</armorType>
-</effects>
+			</effect>
+		</effects>
 	</skill>
 </list>
