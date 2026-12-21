@@ -1037,7 +1037,14 @@ public class SkillData implements IXmlReader
 								final String baseText = String.valueOf(base);
 								if ((base != null) && !(base instanceof StatSet) && (!baseText.equalsIgnoreCase("true") && !baseText.equalsIgnoreCase("false")))
 								{
-									variables.put("base", Double.parseDouble(baseText));
+									try
+									{
+										variables.put("base", Double.parseDouble(baseText));
+									}
+									catch (NumberFormatException _)
+									{
+										// Ignore non-numeric base values (e.g. affectLimit "7-0").
+									}
 								}
 								
 								parsedValue = parseValue(n, false, false, variables);
