@@ -453,7 +453,7 @@ public class UserInfo extends AbstractComponentPacket<UserInfoType>
 		
 		if (containsMask(UserInfoType.SLOTS))
 		{
-			buffer.writeShort(16); // 520
+			buffer.writeShort(18); // 591
 			buffer.writeByte(_inventory.getTalismanSlots());
 			buffer.writeByte(_inventory.getBroochJewelSlots());
 			buffer.writeByte(_player.getTeam().getId());
@@ -471,6 +471,7 @@ public class UserInfo extends AbstractComponentPacket<UserInfoType>
 			
 			buffer.writeByte(_inventory.getArtifactSlots()); // Artifact set slots // 152
 			buffer.writeInt(0); // 520 - Perfect?
+			buffer.writeShort(0); // 591
 		}
 		
 		if (containsMask(UserInfoType.MOVEMENTS))

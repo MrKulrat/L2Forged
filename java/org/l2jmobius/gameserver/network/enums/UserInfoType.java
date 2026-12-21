@@ -49,7 +49,7 @@ public enum UserInfoType implements MaskComponent
 	
 	SOCIAL(0x10, 34),
 	VITA_FAME(0x11, 19),
-	SLOTS(0x12, 16),
+	SLOTS(0x12, 18),
 	MOVEMENTS(0x13, 4),
 	COLOR(0x14, 10),
 	INVENTORY_LIMIT(0x15, 17),
