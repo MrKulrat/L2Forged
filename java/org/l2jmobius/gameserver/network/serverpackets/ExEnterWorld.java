@@ -51,7 +51,8 @@ public class ExEnterWorld extends ServerPacket
 		_epochInSeconds = (int) now.getEpochSecond();
 		ZoneRules rules = ZoneId.systemDefault().getRules();
 		_zoneIdOffsetSeconds = rules.getStandardOffset(now).getTotalSeconds();
-		_daylight = (int) (rules.getDaylightSavings(now).toMillis() / 1000);
+		// Sending DST in seconds (e.g. 3600 during summer) shifts the 591 client's GetCurrentRealLocalTimeSec() backward by weeks and breaks L2PassWnd.IsSeasonTime().
+		_daylight = 0;
 	}
 	
 	@Override
