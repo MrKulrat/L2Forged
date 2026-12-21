@@ -5,11 +5,12 @@
 		<set name="default_action" val="EQUIP" />
 		<set name="immediate_effect" val="true" />
 		<set name="enchant_enabled" val="true" />
+		<set name="bodypart" val="rfinger;lfinger" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<set name="weight" val="150" />
 		<stats>
 			<stat type="mDef">80</stat>
