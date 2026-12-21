@@ -176,6 +176,9 @@ import org.l2jmobius.gameserver.network.clientpackets.huntingzones.ExTimedHuntin
 import org.l2jmobius.gameserver.network.clientpackets.huntingzones.ExTimedHuntingZoneList;
 import org.l2jmobius.gameserver.network.clientpackets.huntingzones.RequestMatchingzoneFieldEnterUserInfo;
 import org.l2jmobius.gameserver.network.clientpackets.huntpass.HuntpassSayhasToggle;
+import org.l2jmobius.gameserver.network.clientpackets.huntpass.RequestExL2PassBuyPass;
+import org.l2jmobius.gameserver.network.clientpackets.huntpass.RequestExL2PassInfoMain;
+import org.l2jmobius.gameserver.network.clientpackets.huntpass.RequestExL2PassReceiveReward;
 import org.l2jmobius.gameserver.network.clientpackets.huntpass.RequestHuntPassBuyPremium;
 import org.l2jmobius.gameserver.network.clientpackets.huntpass.RequestHuntPassInfo;
 import org.l2jmobius.gameserver.network.clientpackets.huntpass.RequestHuntPassReward;
@@ -1126,9 +1129,9 @@ public enum ExClientPackets
 	EX_SERVERBATTLE_BOSSBATTLE_RECEIVE_MATCH_FAIL_REWARD(0x2EE, null, ConnectionState.IN_GAME),
 	EX_WORLD_EXCHANGE_LOAD_PET_PREVIEW(0x2EF, null, ConnectionState.IN_GAME),
 	// 591 (REPLICA 15.1)
-	EX_L2PASS_INFO_MAIN(0x2F0, null, ConnectionState.IN_GAME),
-	EX_L2PASS_BUY_PASS(0x2F1, null, ConnectionState.IN_GAME),
-	EX_L2PASS_RECEIVE_REWARD(0x2F2, null, ConnectionState.IN_GAME),
+	EX_L2PASS_INFO_MAIN(0x2F0, RequestExL2PassInfoMain::new, ConnectionState.IN_GAME),
+	EX_L2PASS_BUY_PASS(0x2F1, RequestExL2PassBuyPass::new, ConnectionState.IN_GAME),
+	EX_L2PASS_RECEIVE_REWARD(0x2F2, RequestExL2PassReceiveReward::new, ConnectionState.IN_GAME),
 	EX_RECIPE_LIST(0x2F3, null, ConnectionState.IN_GAME),
 	EX_RECIPE_INFO(0x2F4, null, ConnectionState.IN_GAME),
 	EX_RECIPE_CRAFT(0x2F5, null, ConnectionState.IN_GAME),

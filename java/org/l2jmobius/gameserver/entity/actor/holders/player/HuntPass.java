@@ -25,6 +25,7 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.Calendar;
+import java.util.List;
 import java.util.concurrent.ScheduledFuture;
 import java.util.logging.Level;
 import java.util.logging.Logger;
@@ -33,9 +34,12 @@ import org.l2jmobius.commons.database.DatabaseFactory;
 import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.gameserver.config.HuntPassConfig;
 import org.l2jmobius.gameserver.data.xml.HuntPassData;
+import org.l2jmobius.gameserver.data.xml.HuntPassData.HuntPassRewardEntry;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.network.SystemMessageId;
-import org.l2jmobius.gameserver.network.serverpackets.huntpass.HuntPassSimpleInfo;
+import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoInit;
+import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoMain;
+import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassNotiRewardAcquirable;
 
 /**
  * Manages the logic and state for a player's hunt pass.<br>
@@ -46,12 +50,15 @@ public class HuntPass
 {
 	private static final Logger LOGGER = Logger.getLogger(HuntPass.class.getName());
 	
-	private static final String INSERT_SEASONPASS = "REPLACE INTO huntpass (`account_name`, `current_step`, `points`, `reward_step`, `is_premium`, `premium_reward_step`, `sayha_points_available`, `sayha_points_used`, `unclaimed_reward`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)";
+	private static final String INSERT_SEASONPASS = "REPLACE INTO huntpass (`account_name`, `current_step`, `points`, `reward_step`, `is_plus`, `is_premium`, `premium_reward_step`, `weekly_points`, `loop_reward_count`, `sayha_points_available`, `sayha_points_used`, `unclaimed_reward`) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)";
 	private static final String RESTORE_SEASONPASS = "SELECT * FROM huntpass WHERE account_name=?";
 	
 	private final Player _user;
 	private int _availableSayhaTime;
 	private int _points;
+	private int _weeklyPoints;
+	private int _loopRewardCount;
+	private boolean _isPlus = false;
 	private boolean _isPremium = false;
 	private boolean _rewardAlert = false;
 	
@@ -64,12 +71,13 @@ public class HuntPass
 	private int _toggleStartTime = 0;
 	private int _usedSayhaTime;
 	
+	private static int _seasonBegin = 0;
 	private static int _dayEnd = 0;
 	
 	/**
 	 * Creates a new {@code HuntPass} instance for a specific player.<br>
 	 * This constructor initializes the pass by restoring data from the database.<br>
-	 * It also calculates the day end and saves the initial state.
+	 * It also calculates the season boundaries and saves the initial state.
 	 * @param user The {@code Player} who owns this hunt pass.
 	 */
 	public HuntPass(Player user)
@@ -95,11 +103,14 @@ public class HuntPass
 			{
 				if (rset.next())
 				{
-					setPoints(rset.getInt("points"));
 					setCurrentStep(rset.getInt("current_step"));
-					setRewardStep(rset.getInt("reward_step"));
+					setPoints(rset.getInt("points"));
+					_rewardStep = rset.getInt("reward_step");
 					setPremium(rset.getBoolean("is_premium"));
-					setPremiumRewardStep(rset.getInt("premium_reward_step"));
+					_premiumRewardStep = rset.getInt("premium_reward_step");
+					_isPlus = rset.getBoolean("is_plus") || (_premiumRewardStep > 0);
+					_weeklyPoints = Math.max(0, rset.getInt("weekly_points"));
+					_loopRewardCount = Math.max(0, rset.getInt("loop_reward_count"));
 					setAvailableSayhaTime(rset.getInt("sayha_points_available"));
 					setUsedSayhaTime(rset.getInt("sayha_points_used"));
 					setRewardAlert(rset.getBoolean("unclaimed_reward"));
@@ -117,16 +128,19 @@ public class HuntPass
 	
 	/**
 	 * Resets all hunt pass data to their default values.<br>
-	 * This method clears points, steps, and premium status.<br>
+	 * This method clears points, steps, and pass tier flags.<br>
 	 * It also updates the database via {@code store()}.
 	 */
 	public void resetHuntPass()
 	{
 		setPoints(0);
+		_weeklyPoints = 0;
+		_loopRewardCount = 0;
 		setCurrentStep(0);
-		setRewardStep(0);
+		_rewardStep = 0;
+		setPlus(false);
 		setPremium(false);
-		setPremiumRewardStep(0);
+		_premiumRewardStep = 0;
 		setAvailableSayhaTime(0);
 		setUsedSayhaTime(0);
 		setRewardAlert(false);
@@ -145,7 +159,7 @@ public class HuntPass
 	
 	/**
 	 * Saves the current {@code HuntPass} data to the database.<br>
-	 * It uses an {@code INSERT} statement to update all player progress fields.<br>
+	 * It uses a {@code REPLACE} statement to update all player progress fields.<br>
 	 * If a {@code SQLException} occurs, it logs a severe error message.
 	 */
 	public void store()
@@ -156,12 +170,15 @@ public class HuntPass
 			statement.setString(1, getAccountName());
 			statement.setInt(2, getCurrentStep());
 			statement.setInt(3, getPoints());
-			statement.setInt(4, getRewardStep());
-			statement.setBoolean(5, isPremium());
-			statement.setInt(6, getPremiumRewardStep());
-			statement.setInt(7, getAvailableSayhaTime());
-			statement.setInt(8, getUsedSayhaTime());
-			statement.setBoolean(9, rewardAlert());
+			statement.setInt(4, _rewardStep);
+			statement.setBoolean(5, _isPlus);
+			statement.setBoolean(6, isPremium());
+			statement.setInt(7, _isPlus ? 1 : 0);
+			statement.setInt(8, _weeklyPoints);
+			statement.setInt(9, _loopRewardCount);
+			statement.setInt(10, getAvailableSayhaTime());
+			statement.setInt(11, getUsedSayhaTime());
+			statement.setBoolean(12, hasAcquirableReward());
 			statement.execute();
 			statement.close();
 		}
@@ -169,6 +186,24 @@ public class HuntPass
 		{
 			LOGGER.log(Level.SEVERE, "Could not store Season-Pass data for Account " + _user.getAccountName() + ": ", e);
 		}
+	}
+	
+	/**
+	 * Retrieves the begin timestamp (epoch seconds) for the current hunt pass season.
+	 * @return The begin time as an {@code int}.
+	 */
+	public int getSeasonBegin()
+	{
+		return _seasonBegin;
+	}
+	
+	/**
+	 * Retrieves the end time (epoch seconds) for the current hunt pass season.
+	 * @return The end time as an {@code int}.
+	 */
+	public int getSeasonEnd()
+	{
+		return _dayEnd;
 	}
 	
 	/**
@@ -181,23 +216,31 @@ public class HuntPass
 	}
 	
 	/**
-	 * Calculates the end of the current hunt pass day.<br>
-	 * This method determines the timestamp for the next reset period.<br>
-	 * It uses the configuration from {@code HuntPassConfig}.
+	 * Calculates the start and end epoch seconds of the current hunt pass season.<br>
+	 * Ensures {@code _seasonBegin <= now < _dayEnd} so the 591 client displays the L2Pass SideBar icon.
 	 */
 	public void huntPassDayEnd()
 	{
-		final Calendar calendar = Calendar.getInstance();
-		calendar.setTimeInMillis(System.currentTimeMillis());
-		calendar.set(Calendar.DAY_OF_MONTH, HuntPassConfig.HUNT_PASS_PERIOD);
-		calendar.set(Calendar.HOUR_OF_DAY, 6);
-		calendar.set(Calendar.MINUTE, 30);
-		if (calendar.getTimeInMillis() < System.currentTimeMillis())
+		final long nowMs = System.currentTimeMillis();
+		final Calendar endCal = Calendar.getInstance();
+		endCal.setTimeInMillis(nowMs);
+		final int targetDay = Math.min(HuntPassConfig.HUNT_PASS_PERIOD, endCal.getActualMaximum(Calendar.DAY_OF_MONTH));
+		endCal.set(Calendar.DAY_OF_MONTH, targetDay);
+		endCal.set(Calendar.HOUR_OF_DAY, 6);
+		endCal.set(Calendar.MINUTE, 30);
+		endCal.set(Calendar.SECOND, 0);
+		endCal.set(Calendar.MILLISECOND, 0);
+		if (endCal.getTimeInMillis() <= nowMs)
 		{
-			calendar.add(Calendar.MONTH, 1);
+			endCal.add(Calendar.MONTH, 1);
+			endCal.set(Calendar.DAY_OF_MONTH, Math.min(HuntPassConfig.HUNT_PASS_PERIOD, endCal.getActualMaximum(Calendar.DAY_OF_MONTH)));
 		}
 		
-		_dayEnd = (int) (calendar.getTimeInMillis() / 1000);
+		final Calendar beginCal = (Calendar) endCal.clone();
+		beginCal.add(Calendar.MONTH, -1);
+		
+		_seasonBegin = (int) (beginCal.getTimeInMillis() / 1000L);
+		_dayEnd = (int) (endCal.getTimeInMillis() / 1000L);
 	}
 	
 	/**
@@ -211,7 +254,7 @@ public class HuntPass
 	}
 	
 	/**
-	 * Retrieves the current number of points for the hunt pass.
+	 * Retrieves the current number of points for the current hunt pass step.
 	 * @return the total amount of {@code int} points.
 	 */
 	public int getPoints()
@@ -220,43 +263,238 @@ public class HuntPass
 	}
 	
 	/**
-	 * Increments the player's hunt pass points.<br>
-	 * This method checks if the user is in a timed hunting zone to grant extra points.<br>
-	 * It also updates the current step if enough points are earned.<br>
-	 * If a new level is reached, it sends a notification packet to the {@code Player}.
+	 * Returns the step index sent to 591 {@code L2PassWnd} ({@code 0..maxSteps}, or {@code maxSteps + 1} when at least one Loop Reward is ready).
+	 * @return display step index for {@code ExL2PassInfoMain}.
+	 */
+	public int getDisplayStep()
+	{
+		final int maxSteps = HuntPassData.getInstance().getPassStepsCount();
+		if ((maxSteps > 0) && (_currentStep > maxSteps))
+		{
+			return Math.min(maxSteps + 1, 31);
+		}
+		return _currentStep;
+	}
+	
+	/**
+	 * Scales the current step's point progress to the 0..1000 range expected by 591 {@code L2PassWnd}.
+	 * @return scaled step points in {@code [0, 1000]}.
+	 */
+	public int getScaledStepPoints()
+	{
+		final int maxSteps = HuntPassData.getInstance().getPassStepsCount();
+		if ((maxSteps > 0) && (_currentStep > maxSteps))
+		{
+			return 1000;
+		}
+		
+		final int required = ((maxSteps > 0) && (_currentStep == maxSteps)) ? Math.max(1, HuntPassConfig.HUNT_PASS_LOOP_REWARD_POINTS) : Math.max(1, HuntPassConfig.HUNT_PASS_POINTS_FOR_STEP);
+		return Math.max(0, Math.min(1000, (int) ((_points * 1000L) / required)));
+	}
+	
+	/**
+	 * Calculates the effective weekly cap matching 591 {@code L2PassWnd.GetWeeklyPointMax()}.<br>
+	 * Normal = 1x, Burning OR Premium = 2x, Burning AND Premium = 3x.
+	 * @return effective weekly point cap.
+	 */
+	public int getWeeklyPointMax()
+	{
+		final boolean burning = HuntPassConfig.isBurningActive();
+		final int multiplier = (burning && _isPremium) ? 3 : ((burning || _isPremium) ? 2 : 1);
+		return HuntPassConfig.HUNT_PASS_WEEKLY_POINT_MAX * multiplier;
+	}
+	
+	/**
+	 * Calculates the point gain multiplier matching 591 {@code L2PassWnd.GetGainMulti()}.<br>
+	 * Burning adds 2x and Premium adds 2x (4x combined).
+	 * @return point multiplier (1, 2, or 4).
+	 */
+	public int getPointMultiplier()
+	{
+		int multiplier = 1;
+		if (HuntPassConfig.isBurningActive())
+		{
+			multiplier *= 2;
+		}
+		if (_isPremium)
+		{
+			multiplier *= 2;
+		}
+		return multiplier;
+	}
+	
+	/**
+	 * Returns total weekly points accumulated for the UI gauge.
+	 * @return weekly points.
+	 */
+	public int getWeeklyPoints()
+	{
+		return Math.min(_weeklyPoints, getWeeklyPointMax());
+	}
+	
+	/**
+	 * Resets weekly hunt pass points without clearing seasonal step/tier progress.
+	 */
+	public void resetWeeklyPoints()
+	{
+		_weeklyPoints = 0;
+		store();
+		sendSyncPackets();
+	}
+	
+	/**
+	 * Sends {@code ExL2PassInfoInit} and {@code ExL2PassInfoMain} to refresh the online client's HuntPass UI.
+	 */
+	public void sendSyncPackets()
+	{
+		if ((_user != null) && _user.isOnline())
+		{
+			_user.sendPacket(new ExL2PassInfoInit(_user));
+			_user.sendPacket(new ExL2PassInfoMain(_user));
+		}
+	}
+	
+	/**
+	 * Increments the player's hunt pass points on monster kill.<br>
+	 * Grants {@code PointsPerTimedZoneKill} inside Timed Hunting Zones or {@code PointsPerKill} otherwise.
 	 */
 	public void addPassPoint()
 	{
-		if (!HuntPassConfig.ENABLE_HUNT_PASS)
+		final int basePoints = _user.isInTimedHuntingZone() ? HuntPassConfig.HUNT_PASS_POINTS_PER_TIMED_ZONE_KILL : HuntPassConfig.HUNT_PASS_POINTS_PER_KILL;
+		addPassPoints(basePoints);
+	}
+	
+	/**
+	 * Grants HuntPass points for entering a Transcendent / Solo instance zone.
+	 */
+	public void addTranscendentInstancePoints()
+	{
+		addPassPoints(HuntPassConfig.HUNT_PASS_POINTS_TRANSCENDENT_INSTANCE);
+	}
+	
+	/**
+	 * Grants HuntPass points for entering the Training Zone.
+	 */
+	public void addTrainingZonePoints()
+	{
+		addPassPoints(HuntPassConfig.HUNT_PASS_POINTS_TRAINING_ZONE);
+	}
+	
+	/**
+	 * Grants HuntPass points for completing a daily mission.
+	 */
+	public void addDailyMissionPoints()
+	{
+		addPassPoints(HuntPassConfig.HUNT_PASS_POINTS_DAILY_MISSION);
+	}
+	
+	/**
+	 * Adds {@code basePoints} scaled by Burning (2x) and Premium (2x), clamped to {@link #getWeeklyPointMax()},<br>
+	 * advancing seasonal steps (0..maxSteps) and accumulating repeatable Loop Rewards beyond the final step.
+	 * @param basePoints unscaled mission/kill points to add.
+	 */
+	public void addPassPoints(int basePoints)
+	{
+		if (!HuntPassConfig.ENABLE_HUNT_PASS || (basePoints <= 0))
 		{
 			return;
 		}
 		
-		// Add points.
-		int points = getPoints() + 1;
-		if (_user.isInTimedHuntingZone())
+		final int weeklyMax = getWeeklyPointMax();
+		final int remainingWeekly = Math.max(0, weeklyMax - _weeklyPoints);
+		if (remainingWeekly <= 0)
 		{
-			points++;
+			return;
 		}
 		
-		// Check current step.
+		final int scaledGain = Math.min(remainingWeekly, basePoints * getPointMultiplier());
+		if (scaledGain <= 0)
+		{
+			return;
+		}
+		
+		final int maxSteps = HuntPassData.getInstance().getPassStepsCount();
+		final int loopReq = Math.max(1, HuntPassConfig.HUNT_PASS_LOOP_REWARD_POINTS);
+		_weeklyPoints += scaledGain;
+		
+		int points = getPoints() + scaledGain;
 		boolean hasNewLevel = false;
-		while (points >= HuntPassConfig.HUNT_PASS_POINTS_FOR_STEP)
+		while ((_currentStep < maxSteps) && (points >= HuntPassConfig.HUNT_PASS_POINTS_FOR_STEP))
 		{
 			points -= HuntPassConfig.HUNT_PASS_POINTS_FOR_STEP;
 			setCurrentStep(getCurrentStep() + 1);
 			hasNewLevel = true;
 		}
 		
-		// Save the current point count.
+		if (maxSteps > 0)
+		{
+			while ((_currentStep >= maxSteps) && (points >= loopReq))
+			{
+				points -= loopReq;
+				setCurrentStep(getCurrentStep() + 1);
+				hasNewLevel = true;
+			}
+		}
+		
 		setPoints(points);
 		
-		// Send info when needed.
 		if (hasNewLevel)
 		{
-			setRewardAlert(true);
-			_user.sendPacket(new HuntPassSimpleInfo(_user));
+			updateRewardAlert();
+			store();
+			if ((_user != null) && _user.isOnline())
+			{
+				_user.sendPacket(ExL2PassNotiRewardAcquirable.STATIC_PACKET);
+				_user.sendPacket(new ExL2PassInfoInit(_user));
+			}
 		}
+		
+		if ((_user != null) && _user.isOnline())
+		{
+			_user.sendPacket(new ExL2PassInfoMain(_user));
+		}
+	}
+	
+	/**
+	 * Checks whether at least one post-Step-30 Loop Reward is unlocked and claimable (requires Plus or Premium).
+	 * @return {@code true} if a Loop Reward can be claimed.
+	 */
+	public boolean canClaimLoopReward()
+	{
+		final int maxSteps = HuntPassData.getInstance().getPassStepsCount();
+		return (maxSteps > 0) && (_currentStep > maxSteps) && (_isPlus || _isPremium);
+	}
+	
+	/**
+	 * Consumes one banked Loop Reward slot and increments the total claimed counter.
+	 */
+	public void consumeLoopReward()
+	{
+		final int maxSteps = HuntPassData.getInstance().getPassStepsCount();
+		if (_currentStep > maxSteps)
+		{
+			_currentStep--;
+			_loopRewardCount++;
+		}
+	}
+	
+	/**
+	 * Returns how many post-Step-30 Loop Rewards have been claimed in the current season.
+	 * @return loop reward claim count.
+	 */
+	public int getLoopRewardCount()
+	{
+		return _loopRewardCount;
+	}
+	
+	/**
+	 * Returns how many Loop Rewards are currently ready to claim.
+	 * @return available loop reward count.
+	 */
+	public int getAvailableLoopRewardCount()
+	{
+		final int maxSteps = HuntPassData.getInstance().getPassStepsCount();
+		return Math.max(0, _currentStep - maxSteps);
 	}
 	
 	/**
@@ -285,13 +523,89 @@ public class HuntPass
 	 */
 	public void setCurrentStep(int step)
 	{
-		_currentStep = Math.max(0, Math.min(step, HuntPassData.getInstance().getRewardsCount()));
+		_currentStep = Math.max(0, step);
 	}
 	
 	/**
-	 * Retrieves the current reward step for the hunt pass.<br>
-	 * This value indicates which reward is currently available to the player.
-	 * @return The current {@code int} value of the reward step.
+	 * Returns the 32-bit reward claim bitmask ({@code (mask & (1 << index)) != 0}) expected by 591 {@code L2PassWnd}.
+	 * @return reward status bitmask.
+	 */
+	public int getRewardStatusMask()
+	{
+		return _rewardStep;
+	}
+	
+	/**
+	 * Checks whether reward slot {@code index} (0-based) has already been claimed.
+	 * @param index 0-based reward slot index.
+	 * @return {@code true} if claimed.
+	 */
+	public boolean isRewardClaimed(int index)
+	{
+		if ((index < 0) || (index >= 31))
+		{
+			return false;
+		}
+		return (_rewardStep & (1 << index)) != 0;
+	}
+	
+	/**
+	 * Marks reward slot {@code index} (0-based) as claimed in the bitmask.
+	 * @param index 0-based reward slot index.
+	 */
+	public void markRewardClaimed(int index)
+	{
+		if ((index >= 0) && (index < 31))
+		{
+			_rewardStep |= (1 << index);
+		}
+	}
+	
+	/**
+	 * Checks if the player's unlocked tier permits claiming a reward of {@code passType}.
+	 * @param passType 0 = Normal, 1 = Plus, 2 = Premium.
+	 * @return {@code true} if allowed.
+	 */
+	public boolean canClaimPassType(int passType)
+	{
+		return switch (passType)
+		{
+			case 0 -> true;
+			case 1 -> _isPlus;
+			case 2 -> _isPremium;
+			default -> false;
+		};
+	}
+	
+	/**
+	 * Checks whether at least one unlocked reward slot is open and unclaimed.
+	 * @return {@code true} if any reward can be claimed right now.
+	 */
+	public boolean hasAcquirableReward()
+	{
+		final List<HuntPassRewardEntry> steps = HuntPassData.getInstance().getPassSteps();
+		final int limit = Math.min(_currentStep, Math.min(steps.size(), 30));
+		for (int i = 0; i < limit; i++)
+		{
+			if (!isRewardClaimed(i) && canClaimPassType(steps.get(i).getPassType()))
+			{
+				return true;
+			}
+		}
+		return canClaimLoopReward();
+	}
+	
+	/**
+	 * Synchronizes {@code _rewardAlert} with current acquirable reward state.
+	 */
+	public void updateRewardAlert()
+	{
+		_rewardAlert = hasAcquirableReward();
+	}
+	
+	/**
+	 * Retrieves the legacy reward step / bitmask value.
+	 * @return The current {@code int} value of {@code _rewardStep}.
 	 */
 	public int getRewardStep()
 	{
@@ -299,20 +613,30 @@ public class HuntPass
 	}
 	
 	/**
-	 * Sets the current reward step for the hunt pass.<br>
-	 * This method updates the {@code _rewardStep} value.<br>
-	 * It ensures the value stays within the valid range defined in {@code HuntPassData}.<br>
-	 * Premium accounts may have restrictions based on their premium reward step.
+	 * Sets the reward step value (legacy callers).
 	 * @param step The new reward step to set.
 	 */
 	public void setRewardStep(int step)
 	{
-		if (_isPremium && (_premiumRewardStep <= _rewardStep))
-		{
-			return;
-		}
-		
-		_rewardStep = Math.max(0, Math.min(step, HuntPassData.getInstance().getRewardsCount()));
+		_rewardStep = Math.max(0, step);
+	}
+	
+	/**
+	 * Checks if Plus tier is unlocked.
+	 * @return {@code true} if Plus tier is unlocked.
+	 */
+	public boolean isPlus()
+	{
+		return _isPlus;
+	}
+	
+	/**
+	 * Updates the Plus tier unlock state.
+	 * @param plus {@code true} to unlock Plus tier.
+	 */
+	public void setPlus(boolean plus)
+	{
+		_isPlus = plus;
 	}
 	
 	/**
@@ -335,9 +659,8 @@ public class HuntPass
 	}
 	
 	/**
-	 * Retrieves the current step for premium rewards.<br>
-	 * This value is used to track progress specifically for premium users.
-	 * @return The current {@code int} value of the premium reward step.
+	 * Retrieves the current step for premium rewards (legacy field used to persist Plus flag).
+	 * @return The current {@code int} value of {@code _premiumRewardStep}.
 	 */
 	public int getPremiumRewardStep()
 	{
@@ -345,13 +668,12 @@ public class HuntPass
 	}
 	
 	/**
-	 * Sets the current premium reward step for the player.<br>
-	 * The value is clamped between 0 and the maximum count defined in {@code HuntPassData}.
+	 * Sets the current premium reward step for the player.
 	 * @param step The new premium reward step to set.
 	 */
 	public void setPremiumRewardStep(int step)
 	{
-		_premiumRewardStep = Math.max(0, Math.min(step, HuntPassData.getInstance().getPremiumRewardsCount()));
+		_premiumRewardStep = Math.max(0, step);
 	}
 	
 	/**
@@ -360,7 +682,7 @@ public class HuntPass
 	 */
 	public boolean rewardAlert()
 	{
-		return _rewardAlert;
+		return _rewardAlert || hasAcquirableReward();
 	}
 	
 	/**

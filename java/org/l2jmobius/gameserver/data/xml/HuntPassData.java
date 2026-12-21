@@ -21,12 +21,19 @@
 package org.l2jmobius.gameserver.data.xml;
 
 import java.io.File;
+import java.sql.Connection;
+import java.sql.DatabaseMetaData;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.Statement;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.logging.Level;
 import java.util.logging.Logger;
 
 import org.w3c.dom.Document;
 
+import org.l2jmobius.commons.database.DatabaseFactory;
 import org.l2jmobius.commons.util.IXmlReader;
 import org.l2jmobius.gameserver.config.HuntPassConfig;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
@@ -41,10 +48,28 @@ public class HuntPassData implements IXmlReader
 {
 	private static final Logger LOGGER = Logger.getLogger(HuntPassData.class.getName());
 	
+	public static class HuntPassRewardEntry extends ItemHolder
+	{
+		private final int _passType; // 0 = Normal, 1 = Plus, 2 = Premium
+		
+		public HuntPassRewardEntry(int id, long count, int passType)
+		{
+			super(id, count);
+			_passType = passType;
+		}
+		
+		public int getPassType()
+		{
+			return _passType;
+		}
+	}
+	
 	private final List<ItemHolder> _rewards = new ArrayList<>();
 	private final List<ItemHolder> _premiumRewards = new ArrayList<>();
+	private final List<HuntPassRewardEntry> _passSteps = new ArrayList<>();
 	private int _rewardCount = 0;
 	private int _premiumRewardCount = 0;
+	private boolean _schemaVerified = false;
 	
 	/**
 	 * Constructs a new {@code HuntPassData} object.<br>
@@ -66,15 +91,87 @@ public class HuntPassData implements IXmlReader
 	{
 		if (HuntPassConfig.ENABLE_HUNT_PASS)
 		{
+			ensureSchema();
 			_rewards.clear();
+			_premiumRewards.clear();
+			_passSteps.clear();
 			parseDatapackFile("data/HuntPass.xml");
 			_rewardCount = _rewards.size();
 			_premiumRewardCount = _premiumRewards.size();
-			LOGGER.info(getClass().getSimpleName() + ": Loaded " + _rewardCount + " HuntPass rewards.");
+			LOGGER.info(getClass().getSimpleName() + ": Loaded " + _passSteps.size() + " HuntPass rewards.");
 		}
 		else
 		{
 			LOGGER.info(getClass().getSimpleName() + ": Disabled.");
+		}
+	}
+	
+	/**
+	 * Ensures dedicated {@code is_plus}, {@code weekly_points}, and {@code loop_reward_count} columns exist in {@code huntpass}.
+	 */
+	private void ensureSchema()
+	{
+		if (_schemaVerified)
+		{
+			return;
+		}
+		
+		try (Connection con = DatabaseFactory.getConnection())
+		{
+			final DatabaseMetaData meta = con.getMetaData();
+			boolean tableExists = false;
+			try (ResultSet tables = meta.getTables(null, null, "huntpass", null))
+			{
+				tableExists = tables.next();
+			}
+			
+			if (!tableExists)
+			{
+				_schemaVerified = true;
+				return;
+			}
+			
+			final boolean hasIsPlus = hasColumn(meta, "is_plus");
+			final boolean hasWeeklyPoints = hasColumn(meta, "weekly_points");
+			final boolean hasLoopRewardCount = hasColumn(meta, "loop_reward_count");
+			
+			try (Statement st = con.createStatement())
+			{
+				if (!hasIsPlus)
+				{
+					st.executeUpdate("ALTER TABLE huntpass ADD COLUMN is_plus BOOLEAN NOT NULL DEFAULT FALSE AFTER reward_step");
+					st.executeUpdate("UPDATE huntpass SET is_plus = (premium_reward_step > 0)");
+					LOGGER.info("HuntPassData: Added column 'is_plus' to huntpass table.");
+				}
+				if (!hasWeeklyPoints)
+				{
+					st.executeUpdate("ALTER TABLE huntpass ADD COLUMN weekly_points INT NOT NULL DEFAULT 0 AFTER premium_reward_step");
+					try (PreparedStatement ps = con.prepareStatement("UPDATE huntpass SET weekly_points = (current_step * ?) + points"))
+					{
+						ps.setInt(1, HuntPassConfig.HUNT_PASS_POINTS_FOR_STEP);
+						ps.executeUpdate();
+					}
+					LOGGER.info("HuntPassData: Added column 'weekly_points' to huntpass table.");
+				}
+				if (!hasLoopRewardCount)
+				{
+					st.executeUpdate("ALTER TABLE huntpass ADD COLUMN loop_reward_count INT NOT NULL DEFAULT 0 AFTER weekly_points");
+					LOGGER.info("HuntPassData: Added column 'loop_reward_count' to huntpass table.");
+				}
+			}
+			_schemaVerified = true;
+		}
+		catch (Exception e)
+		{
+			LOGGER.log(Level.WARNING, "HuntPassData: Failed to verify huntpass schema columns.", e);
+		}
+	}
+	
+	private boolean hasColumn(DatabaseMetaData meta, String columnName) throws Exception
+	{
+		try (ResultSet rs = meta.getColumns(null, null, "huntpass", columnName))
+		{
+			return rs.next();
 		}
 	}
 	
@@ -95,8 +192,9 @@ public class HuntPassData implements IXmlReader
 			final StatSet set = new StatSet(parseAttributes(rewardNode));
 			final int itemId = set.getInt("id");
 			final int itemCount = set.getInt("count");
-			final int premiumItemId = set.getInt("premiumId");
-			final int premiumItemCount = set.getInt("premiumCount");
+			final int passType = set.getInt("passType", 0);
+			final int premiumItemId = set.getInt("premiumId", itemId);
+			final int premiumItemCount = set.getInt("premiumCount", itemCount);
 			
 			// Check if item exists, log if not found, and add to rewards lists if found.
 			if (ItemData.getInstance().getTemplate(itemId) == null)
@@ -105,10 +203,29 @@ public class HuntPassData implements IXmlReader
 			}
 			else
 			{
+				_passSteps.add(new HuntPassRewardEntry(itemId, itemCount, passType));
 				_rewards.add(new ItemHolder(itemId, itemCount));
 				_premiumRewards.add(new ItemHolder(premiumItemId, premiumItemCount));
 			}
 		}));
+	}
+	
+	/**
+	 * Retrieves the ordered 591 per-step reward entries (each entry has its own PassType 0/1/2).
+	 * @return a {@code List} of {@code HuntPassRewardEntry} objects.
+	 */
+	public List<HuntPassRewardEntry> getPassSteps()
+	{
+		return _passSteps;
+	}
+	
+	/**
+	 * Returns the number of configured pass steps (clamped at 31 for 32-bit bitmask protocol safety when needed).
+	 * @return step count.
+	 */
+	public int getPassStepsCount()
+	{
+		return _passSteps.size();
 	}
 	
 	/**

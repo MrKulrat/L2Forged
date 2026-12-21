@@ -157,6 +157,7 @@ import org.l2jmobius.gameserver.network.serverpackets.dailymission.ExOneDayRecei
 import org.l2jmobius.gameserver.network.serverpackets.enchant.challengepoint.ExEnchantChallengePointInfo;
 import org.l2jmobius.gameserver.network.serverpackets.equipmentupgradenormal.ExShowUpgradeSystemNormal;
 import org.l2jmobius.gameserver.network.serverpackets.friend.L2FriendList;
+import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoInit;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.HuntPassSimpleInfo;
 import org.l2jmobius.gameserver.network.serverpackets.limitshop.ExBloodyCoinCount;
 import org.l2jmobius.gameserver.network.serverpackets.mablegame.ExMableGameUILauncher;
@@ -816,6 +817,7 @@ public class EnterWorld extends ClientPacket
 		if (HuntPassConfig.ENABLE_HUNT_PASS)
 		{
 			player.sendPacket(new HuntPassSimpleInfo(player));
+			player.sendPacket(new ExL2PassInfoInit(player));
 		}
 		
 		if (AchievementBoxConfig.ENABLE_ACHIEVEMENT_BOX)
