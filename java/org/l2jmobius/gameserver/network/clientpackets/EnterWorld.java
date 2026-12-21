@@ -158,7 +158,9 @@ import org.l2jmobius.gameserver.network.serverpackets.enchant.challengepoint.ExE
 import org.l2jmobius.gameserver.network.serverpackets.equipmentupgradenormal.ExShowUpgradeSystemNormal;
 import org.l2jmobius.gameserver.network.serverpackets.friend.L2FriendList;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoInit;
-import org.l2jmobius.gameserver.network.serverpackets.huntpass.HuntPassSimpleInfo;
+import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoMain;
+import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassNotiRewardAcquirable;
+import org.l2jmobius.gameserver.network.serverpackets.huntpass.HuntPassSayhasSupportInfo;
 import org.l2jmobius.gameserver.network.serverpackets.limitshop.ExBloodyCoinCount;
 import org.l2jmobius.gameserver.network.serverpackets.mablegame.ExMableGameUILauncher;
 import org.l2jmobius.gameserver.network.serverpackets.magiclamp.ExMagicLampInfo;
@@ -816,8 +818,13 @@ public class EnterWorld extends ClientPacket
 		
 		if (HuntPassConfig.ENABLE_HUNT_PASS)
 		{
-			player.sendPacket(new HuntPassSimpleInfo(player));
 			player.sendPacket(new ExL2PassInfoInit(player));
+			player.sendPacket(new ExL2PassInfoMain(player));
+			if ((player.getHuntPass() != null) && player.getHuntPass().rewardAlert())
+			{
+				player.sendPacket(ExL2PassNotiRewardAcquirable.STATIC_PACKET);
+			}
+			player.sendPacket(new HuntPassSayhasSupportInfo(player));
 		}
 		
 		if (AchievementBoxConfig.ENABLE_ACHIEVEMENT_BOX)
