@@ -825,6 +825,20 @@ public class EnterWorld extends ClientPacket
 				player.sendPacket(ExL2PassNotiRewardAcquirable.STATIC_PACKET);
 			}
 			player.sendPacket(new HuntPassSayhasSupportInfo(player));
+			
+			// Resend after client SideBar.HandleOnGameStart() (EV_GameStart) finishes resetting icon visibility.
+			ThreadPool.schedule(() ->
+			{
+				if (player.isOnlineInt() == 1)
+				{
+					player.sendPacket(new ExL2PassInfoInit(player));
+					player.sendPacket(new ExL2PassInfoMain(player));
+					if ((player.getHuntPass() != null) && player.getHuntPass().rewardAlert())
+					{
+						player.sendPacket(ExL2PassNotiRewardAcquirable.STATIC_PACKET);
+					}
+				}
+			}, 3000);
 		}
 		
 		if (AchievementBoxConfig.ENABLE_ACHIEVEMENT_BOX)
