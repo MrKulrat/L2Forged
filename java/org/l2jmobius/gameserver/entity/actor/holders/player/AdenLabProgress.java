@@ -74,7 +74,7 @@ public class AdenLabProgress
 	 */
 	public int getUnlockedPage(byte bossId)
 	{
-		return _unlockedPage.computeIfAbsent(bossId, k -> new AtomicInteger(1)).get();
+		return _unlockedPage.computeIfAbsent(bossId, k -> new AtomicInteger((bossId == 1) ? 1 : 0)).get();
 	}
 	
 	/**

@@ -802,28 +802,42 @@ public class AdenLaboratoryManager
 			return;
 		}
 		
-		for (int bossId : bossList)
+		final List<Integer> effectiveBossList;
+		if (bossList.isEmpty())
 		{
-			if (!holder.containsKey((byte) bossId))
+			effectiveBossList = new ArrayList<>(holder.size());
+			for (byte bossId : holder.keySet())
 			{
-				player.removeRequest(AdenLabRequest.class);
-				LOGGER.warning("Player " + player.getName() + " [" + player.getObjectId() + "] requested the wrong BOSS LIST, specifically missing a boss with ID: " + bossId);
-				return;
+				effectiveBossList.add((int) bossId);
+			}
+			Collections.sort(effectiveBossList);
+		}
+		else
+		{
+			effectiveBossList = bossList;
+			for (int bossId : effectiveBossList)
+			{
+				if (!holder.containsKey((byte) bossId))
+				{
+					player.removeRequest(AdenLabRequest.class);
+					LOGGER.warning("Player " + player.getName() + " [" + player.getObjectId() + "] requested the wrong BOSS LIST, specifically missing a boss with ID: " + bossId);
+					return;
+				}
 			}
 		}
 		
 		player.removeRequest(AdenLabRequest.class);
-		player.sendPacket(new ExAdenLabBossList(bossList));
+		player.sendPacket(new ExAdenLabBossList(effectiveBossList, player));
 	}
 	
 	/**
 	 * Unlocks a specific boss for the player in the Aden Laboratory.<br>
-	 * This method validates if the boss data exists before sending the unlock packet.<br>
-	 * It removes any existing {@code AdenLabRequest} from the player during processing.
+	 * Validates boss data and unlock fee items, consumes the fee, persists state, and sends {@code ExAdenLabBossUnlock}.
 	 * @param player The {@code Player} who is requesting the unlock.
 	 * @param bossId The unique identifier of the boss to be unlocked.
+	 * @param feeIndex The fee option index sent by the client.
 	 */
-	public static void processRequestAdenLabBossUnlock(Player player, int bossId)
+	public static void processRequestAdenLabBossUnlock(Player player, int bossId, int feeIndex)
 	{
 		player.addRequest(new AdenLabRequest(player));
 		
@@ -831,14 +845,43 @@ public class AdenLaboratoryManager
 		if ((adenLabHolder == null) || !adenLabHolder.containsKey((byte) bossId))
 		{
 			player.removeRequest(AdenLabRequest.class);
-			LOGGER.warning("Player " + player.getName() + " [" + player.getObjectId() + "] tried to access missing data for boss with ID " + bossId);
+			player.sendPacket(new ExAdenLabBossUnlock(bossId, false));
+			LOGGER.warning("Player " + player.getName() + " [" + player.getObjectId() + "] tried to unlock missing boss ID " + bossId);
 			return;
 		}
 		
-		player.removeRequest(AdenLabRequest.class);
+		final Map<Item, Long> feeItemsMap = getFeeItemsFromCache(player, AdenLaboratoryConfig.ADENLAB_BOSS_UNLOCK_FEE_CACHE, feeIndex);
+		if (feeItemsMap.isEmpty())
+		{
+			player.sendPacket(ActionFailed.STATIC_PACKET);
+			player.sendPacket(SystemMessageId.NOT_ENOUGH_ITEMS);
+			player.removeRequest(AdenLabRequest.class);
+			player.sendPacket(new ExAdenLabBossUnlock(bossId, false));
+			return;
+		}
 		
-		// TODO: FINISH when they introduce more bosses.
-		player.sendPacket(new ExAdenLabBossUnlock(bossId, false));
+		for (Entry<Item, Long> entry : feeItemsMap.entrySet())
+		{
+			final Item item = entry.getKey();
+			final long requiredAmount = entry.getValue();
+			if ((item == null) || (item.getCount() < requiredAmount))
+			{
+				player.sendPacket(ActionFailed.STATIC_PACKET);
+				player.sendPacket(SystemMessageId.NOT_ENOUGH_ITEMS);
+				player.removeRequest(AdenLabRequest.class);
+				player.sendPacket(new ExAdenLabBossUnlock(bossId, false));
+				return;
+			}
+		}
+		
+		takeItemsAndUpdateInventory(player, feeItemsMap, 0);
+		
+		final AdenLabProgress adenLab = player.getAdenLabProgress();
+		adenLab.setUnlockedPage((byte) bossId, Math.max(1, adenLab.getUnlockedPage((byte) bossId)));
+		storeAdenLabBossData(player);
+		
+		player.removeRequest(AdenLabRequest.class);
+		player.sendPacket(new ExAdenLabBossUnlock(bossId, true));
 	}
 	
 	/**

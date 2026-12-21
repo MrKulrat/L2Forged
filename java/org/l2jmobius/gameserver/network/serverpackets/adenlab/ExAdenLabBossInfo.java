@@ -20,9 +20,9 @@
  */
 package org.l2jmobius.gameserver.network.serverpackets.adenlab;
 
-import java.util.HashMap;
 import java.util.Map;
 import java.util.Map.Entry;
+import java.util.TreeMap;
 
 import org.l2jmobius.commons.network.buffer.WriteBuffer;
 import org.l2jmobius.gameserver.entity.actor.Player;
@@ -33,7 +33,7 @@ import org.l2jmobius.gameserver.network.serverpackets.ServerPacket;
 
 /**
  * This packet sends information about the bosses located in the Aden Lab to the client.<br>
- * It is used to synchronize boss data for the user interface.
+ * Protocol 591 wraps {@code PkAdenLabBoss} with a 2-byte total-size prefix (including the short itself).
  * @author SaltyMike
  */
 public class ExAdenLabBossInfo extends ServerPacket
@@ -41,9 +41,8 @@ public class ExAdenLabBossInfo extends ServerPacket
 	private final int _bossId;
 	private final int _currentUnlockedSlot;
 	private final int _transcendEnchant;
-	private final int _normalGameSaleDailyCount;
 	private final int _normalGameDailyCount;
-	private final Map<Byte, Map<Byte, Integer>> _specialSlots = new HashMap<>(); // <pageIndex, <optionIndex, stageLevel>>
+	private final Map<Byte, Map<Byte, Integer>> _specialSlots = new TreeMap<>(); // <pageIndex, <optionIndex, stageLevel>>
 	
 	/**
 	 * Creates a new {@code ExAdenLabBossInfo} packet for a specific boss.<br>
@@ -58,26 +57,41 @@ public class ExAdenLabBossInfo extends ServerPacket
 		final AdenLabProgress adenLab = player.getAdenLabProgress();
 		_currentUnlockedSlot = adenLab.getUnlockedPage(bossId);
 		_transcendEnchant = adenLab.getTranscendLevel(bossId);
-		_normalGameSaleDailyCount = 0; // UNK use-case
 		_normalGameDailyCount = 0; // UNK use-case
-		_specialSlots.putAll(adenLab.getConfirmedOptions().isEmpty() ? new HashMap<>() : adenLab.getConfirmedOptions().get(bossId)); // slotId (up to 4) + optionGrades (which is the stage)
+		copyConfirmedSlots(adenLab, bossId, _specialSlots);
 	}
 	
-	@Override
-	protected void writeImpl(GameClient client, WriteBuffer buffer)
+	static void copyConfirmedSlots(AdenLabProgress adenLab, byte bossId, Map<Byte, Map<Byte, Integer>> target)
 	{
-		ServerPackets.EX_ADENLAB_BOSS_INFO.writeId(this, buffer);
-		buffer.writeInt(_bossId);
-		buffer.writeInt(_currentUnlockedSlot);
-		buffer.writeInt(_transcendEnchant);
-		if (client.getProtocolVersion() < 591)
+		final Map<Byte, Map<Byte, Integer>> bossConfirmed = adenLab.getConfirmedOptions().get(bossId);
+		if (bossConfirmed == null)
 		{
-			buffer.writeInt(_normalGameSaleDailyCount);
+			return;
 		}
-		buffer.writeInt(_normalGameDailyCount);
 		
-		buffer.writeInt(_specialSlots.size());
-		for (Entry<Byte, Map<Byte, Integer>> slot : _specialSlots.entrySet())
+		for (Entry<Byte, Map<Byte, Integer>> entry : bossConfirmed.entrySet())
+		{
+			if ((entry.getValue() != null) && !entry.getValue().isEmpty())
+			{
+				target.put(entry.getKey(), new TreeMap<>(entry.getValue()));
+			}
+		}
+	}
+	
+	static int calculateBossInfoSize(Map<Byte, Map<Byte, Integer>> specialSlots)
+	{
+		int size = 4 + 16; // specialSlots.Length + nBossID + nCurrentSlot + nTranscendEnchant + nNormalGameDailyCount
+		for (Map<Byte, Integer> values : specialSlots.values())
+		{
+			size += 8 + (values.size() * 4); // nSlotID + optionGrades.Length + grades
+		}
+		return size;
+	}
+	
+	static void writeBossInfo(WriteBuffer buffer, int bossId, int currentUnlockedSlot, int transcendEnchant, int normalGameDailyCount, Map<Byte, Map<Byte, Integer>> specialSlots)
+	{
+		buffer.writeInt(specialSlots.size());
+		for (Entry<Byte, Map<Byte, Integer>> slot : specialSlots.entrySet())
 		{
 			final Map<Byte, Integer> values = slot.getValue();
 			buffer.writeInt(slot.getKey());
@@ -87,5 +101,17 @@ public class ExAdenLabBossInfo extends ServerPacket
 				buffer.writeInt(value);
 			}
 		}
+		buffer.writeInt(bossId);
+		buffer.writeInt(currentUnlockedSlot);
+		buffer.writeInt(transcendEnchant);
+		buffer.writeInt(normalGameDailyCount);
+	}
+	
+	@Override
+	protected void writeImpl(GameClient client, WriteBuffer buffer)
+	{
+		ServerPackets.EX_ADENLAB_BOSS_INFO.writeId(this, buffer);
+		buffer.writeShort(2 + calculateBossInfoSize(_specialSlots));
+		writeBossInfo(buffer, _bossId, _currentUnlockedSlot, _transcendEnchant, _normalGameDailyCount, _specialSlots);
 	}
 }

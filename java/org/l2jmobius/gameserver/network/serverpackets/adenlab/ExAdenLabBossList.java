@@ -22,29 +22,35 @@ package org.l2jmobius.gameserver.network.serverpackets.adenlab;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Map;
+import java.util.TreeMap;
 
 import org.l2jmobius.commons.network.buffer.WriteBuffer;
+import org.l2jmobius.gameserver.entity.actor.Player;
+import org.l2jmobius.gameserver.entity.actor.holders.player.AdenLabProgress;
 import org.l2jmobius.gameserver.network.GameClient;
 import org.l2jmobius.gameserver.network.ServerPackets;
 import org.l2jmobius.gameserver.network.serverpackets.ServerPacket;
 
 /**
  * This packet is used to send the list of bosses in the Aden Lab to the client.<br>
- * It allows the game client to display the correct boss information for this specific area.
+ * Protocol 591 expects an array of {@code PkAdenLabBoss} structures.
  * @author SaltyMike
  */
 public class ExAdenLabBossList extends ServerPacket
 {
 	private final List<Integer> _bossList = new ArrayList<>();
+	private final Player _player;
 	
 	/**
 	 * Creates a new {@code ExAdenLabBossList} packet.<br>
-	 * This constructor populates the internal boss list with provided IDs.
-	 * @param bossList A {@code List} of {@code Integer} values representing the bosses.
+	 * @param bossList A {@code List} of boss IDs requested by the client.
+	 * @param player The {@code Player} whose progress is serialized for each boss.
 	 */
-	public ExAdenLabBossList(List<Integer> bossList)
+	public ExAdenLabBossList(List<Integer> bossList, Player player)
 	{
 		_bossList.addAll(bossList);
+		_player = player;
 	}
 	
 	@Override
@@ -52,9 +58,12 @@ public class ExAdenLabBossList extends ServerPacket
 	{
 		ServerPackets.EX_ADENLAB_BOSS_LIST.writeId(this, buffer);
 		buffer.writeInt(_bossList.size());
-		for (int value : _bossList)
+		final AdenLabProgress adenLab = _player.getAdenLabProgress();
+		for (int bossId : _bossList)
 		{
-			buffer.writeInt(value);
+			final Map<Byte, Map<Byte, Integer>> specialSlots = new TreeMap<>();
+			ExAdenLabBossInfo.copyConfirmedSlots(adenLab, (byte) bossId, specialSlots);
+			ExAdenLabBossInfo.writeBossInfo(buffer, bossId, adenLab.getUnlockedPage((byte) bossId), adenLab.getTranscendLevel((byte) bossId), 0, specialSlots);
 		}
 	}
 }

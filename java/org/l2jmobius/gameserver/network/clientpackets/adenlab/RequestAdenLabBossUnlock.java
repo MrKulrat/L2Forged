@@ -40,7 +40,6 @@ public class RequestAdenLabBossUnlock extends ClientPacket
 	private static final Logger LOGGER = Logger.getLogger(RequestAdenLabBossUnlock.class.getName());
 	
 	private int _bossId;
-	@SuppressWarnings("unused")
 	private int _feeIndex;
 	
 	@Override
@@ -67,6 +66,6 @@ public class RequestAdenLabBossUnlock extends ClientPacket
 			return;
 		}
 		
-		AdenLaboratoryManager.processRequestAdenLabBossUnlock(player, _bossId);
+		AdenLaboratoryManager.processRequestAdenLabBossUnlock(player, _bossId, _feeIndex);
 	}
 }

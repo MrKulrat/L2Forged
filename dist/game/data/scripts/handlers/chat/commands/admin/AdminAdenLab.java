@@ -82,7 +82,7 @@ public class AdminAdenLab implements IAdminCommandHandler
 			for (Entry<Byte, Map<Integer, AdenLabHolder>> entry : AdenLaboratoryData.getInstance().getAllAdenLabData().entrySet())
 			{
 				final byte bossId = entry.getKey();
-				targetPlayer.getAdenLabProgress().setUnlockedPage(bossId, 1);
+				targetPlayer.getAdenLabProgress().setUnlockedPage(bossId, (bossId == 1) ? 1 : 0);
 				targetPlayer.getAdenLabProgress().setOpenedCardsCount(bossId, 0);
 				targetPlayer.getAdenLabProgress().getDrawnOptions().clear();
 				targetPlayer.getAdenLabProgress().getConfirmedOptions().clear();
@@ -117,6 +117,13 @@ public class AdminAdenLab implements IAdminCommandHandler
 			}
 			
 			final byte bossId = Byte.parseByte(parts[1]);
+			final Map<Integer, AdenLabHolder> bossData = AdenLaboratoryData.getInstance().getAdenLabData(bossId);
+			if (bossData == null)
+			{
+				activeChar.sendMessage("No Aden Lab data found for boss ID " + bossId + ".");
+				return false;
+			}
+			
 			final Player targetPlayer = target.asPlayer();
 			if ((targetPlayer.getAdenLabProgress().getUnlockedPage(bossId) >= 25) && (targetPlayer.getAdenLabProgress().getTranscendLevel(bossId) >= 3))
 			{
@@ -126,7 +133,22 @@ public class AdminAdenLab implements IAdminCommandHandler
 			
 			targetPlayer.getAdenLabProgress().setUnlockedPage(bossId, 25);
 			targetPlayer.getAdenLabProgress().setTranscendLevel(bossId, 3);
-			targetPlayer.getAdenLabProgress().setConfirmedOptions(AdenLaboratoryManager.getSpecialGameOptionsFromString("1,16,1,50;1,5,1,20;1,21,1,50;1,21,2,50;1,10,1,50"));
+			for (byte pageIndex : AdenLaboratoryData.getInstance().getSpecialStageIndicesByBossId(bossId))
+			{
+				final AdenLabHolder holder = bossData.get((int) pageIndex);
+				if (holder == null)
+				{
+					continue;
+				}
+				holder.getOptions().forEach((optionIndex, stageMap) ->
+				{
+					final int maxStage = stageMap.keySet().stream().mapToInt(Byte::intValue).max().orElse(0);
+					if (maxStage > 0)
+					{
+						targetPlayer.getAdenLabProgress().setConfirmedOption(bossId, pageIndex, optionIndex, maxStage);
+					}
+				});
+			}
 			targetPlayer.getAdenLabProgress().setOpenedCardsCount(bossId, 0);
 			
 			AdenLaboratoryManager.checkPlayerSkills(targetPlayer);

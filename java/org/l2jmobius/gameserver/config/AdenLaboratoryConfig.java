@@ -40,6 +40,7 @@ public class AdenLaboratoryConfig
 	
 	// Constants
 	public static boolean ADENLAB_ENABLED;
+	public static Map<Integer, Object[]> ADENLAB_BOSS_UNLOCK_FEE_CACHE;
 	public static Map<Integer, Object[]> ADENLAB_NORMAL_ROLL_FEE_TYPE_CACHE;
 	public static long ADENLAB_NORMAL_ADENA_FEE_AMOUNT;
 	public static long ADENLAB_SPECIAL_RESEARCH_FEE;
@@ -56,10 +57,42 @@ public class AdenLaboratoryConfig
 		final ConfigReader config = new ConfigReader(ADENLAB_CONFIG_FILE);
 		ADENLAB_ENABLED = config.getBoolean("AdenLabEnabled", true);
 		
+		// Boss unlock fee options (e.g. Frintezza = Aden Essence x2).
+		final String[] bossUnlockFeeType = config.getString("BossUnlockItemFeeList", "98136,2").split(";");
+		ADENLAB_BOSS_UNLOCK_FEE_CACHE = new HashMap<>(bossUnlockFeeType.length);
+		int adenLabCounter = 0;
+		for (String feeType : bossUnlockFeeType)
+		{
+			if (!feeType.isEmpty())
+			{
+				try
+				{
+					final String[] tempString = feeType.split(",", 2);
+					if (tempString.length < 2)
+					{
+						LOGGER.warning("AdenLabProgress: Incorrect boss unlock fee format `" + feeType + "`. Skipping.");
+						continue;
+					}
+					
+					final int itemId = Integer.parseInt(tempString[0].trim().replace("_", ""));
+					final long amount = Long.parseLong(tempString[1].trim().replace("_", ""));
+					ADENLAB_BOSS_UNLOCK_FEE_CACHE.put(adenLabCounter++, new Object[]
+					{
+						itemId,
+						amount
+					});
+				}
+				catch (NumberFormatException e)
+				{
+					LOGGER.warning("AdenLabProgress: Invalid boss unlock fee structure `" + feeType + "`. Skipping.");
+				}
+			}
+		}
+		
 		// Normal stages have Aden's Exploration Report (all 3 types) + Adena fees.
 		final String[] normalFeeType = config.getString("NormalItemFeeList", "101588,1;101567,1;101572,1").split(";"); // [IDX1,AMOUNT1;IDX2,AMOUNT2]
 		ADENLAB_NORMAL_ROLL_FEE_TYPE_CACHE = new HashMap<>(normalFeeType.length);
-		int adenLabCounter = 0;
+		adenLabCounter = 0;
 		for (String feeType : normalFeeType)
 		{
 			if (!feeType.isEmpty())
