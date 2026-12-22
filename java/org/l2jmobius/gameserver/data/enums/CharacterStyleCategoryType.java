@@ -31,7 +31,9 @@ public enum CharacterStyleCategoryType
 	APPEARANCE_WEAPON(0),
 	KILL_EFFECT(1),
 	CHAT_BACKGROUND(2),
-	APPEARANCE_ARMOR(3);
+	APPEARANCE_ARMOR(3),
+	HEAD_ACCESSORY(4),
+	ORNAMENT(5);
 	
 	public final int _categoryId;
 	

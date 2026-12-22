@@ -53,6 +53,7 @@ public class CharacterStylesData implements IXmlReader
 	
 	private final ConcurrentMap<Integer, Integer> _cachedWeaponMap = new ConcurrentHashMap<>();
 	private final ConcurrentMap<Integer, SkillHolder> _cachedKillEffectMap = new ConcurrentHashMap<>();
+	private final ConcurrentMap<Integer, SkillHolder> _cachedOrnamentMap = new ConcurrentHashMap<>();
 	private final ConcurrentMap<Integer, Integer> _cachedArmorMap = new ConcurrentHashMap<>();
 	
 	/**
@@ -186,6 +187,7 @@ public class CharacterStylesData implements IXmlReader
 						break;
 					}
 					case KILL_EFFECT:
+					case ORNAMENT:
 					{
 						holder = new CharacterStyleDataHolder(styleId, name, new SkillHolder(skillId, skillLevel), activateCost, deactivateCost);
 						break;
@@ -238,6 +240,7 @@ public class CharacterStylesData implements IXmlReader
 		_cachedWeaponMap.clear();
 		_cachedArmorMap.clear();
 		_cachedKillEffectMap.clear();
+		_cachedOrnamentMap.clear();
 		
 		for (Entry<CharacterStyleCategoryType, List<CharacterStyleDataHolder>> entry : STYLES.entrySet())
 		{
@@ -263,6 +266,14 @@ public class CharacterStylesData implements IXmlReader
 					if (skillHolder != null)
 					{
 						_cachedKillEffectMap.put(holder.getStyleId(), skillHolder);
+					}
+				}
+				else if (type == CharacterStyleCategoryType.ORNAMENT)
+				{
+					final SkillHolder skillHolder = holder.getSkillHolder();
+					if (skillHolder != null)
+					{
+						_cachedOrnamentMap.put(holder.getStyleId(), skillHolder);
 					}
 				}
 			}
@@ -313,6 +324,16 @@ public class CharacterStylesData implements IXmlReader
 	public SkillHolder getKillEffectStyleByStyleId(int styleId)
 	{
 		return _cachedKillEffectMap.get(styleId);
+	}
+	
+	/**
+	 * Retrieves the ornament skill associated with a specific style ID.
+	 * @param styleId The unique identifier for the ornament style.
+	 * @return The {@code SkillHolder} corresponding to the provided {@code styleId}, or {@code null} if not found.
+	 */
+	public SkillHolder getOrnamentSkillByStyleId(int styleId)
+	{
+		return _cachedOrnamentMap.get(styleId);
 	}
 	
 	/**

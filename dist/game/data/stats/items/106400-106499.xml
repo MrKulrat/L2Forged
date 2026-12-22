@@ -1014,7 +1014,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">80</stat>
 		</stats>
@@ -1041,7 +1041,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">75</stat>
 		</stats>
@@ -1068,7 +1068,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">240</stat>
 		</stats>
@@ -1095,7 +1095,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">210</stat>
 		</stats>
@@ -1122,7 +1122,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">80</stat>
 		</stats>
@@ -1149,7 +1149,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">75</stat>
 		</stats>
@@ -1176,7 +1176,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">240</stat>
 		</stats>
@@ -1203,7 +1203,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">210</stat>
 		</stats>
@@ -1230,7 +1230,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">80</stat>
 		</stats>
@@ -1257,7 +1257,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">75</stat>
 		</stats>
@@ -1284,7 +1284,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">240</stat>
 		</stats>
@@ -1311,7 +1311,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
-		<set name="is_stackable" val="true" />
+		<set name="is_stackable" val="false" />
 		<stats>
 			<stat type="pDef">210</stat>
 		</stats>

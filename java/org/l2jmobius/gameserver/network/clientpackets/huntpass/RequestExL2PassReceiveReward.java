@@ -38,7 +38,6 @@ import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
-import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoInit;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoMain;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassReceiveReward;
 
@@ -152,7 +151,6 @@ public class RequestExL2PassReceiveReward extends ClientPacket
 			
 			player.sendPacket(new ExL2PassReceiveReward(claimedAny, huntPass.getRewardStatusMask()));
 			player.sendPacket(new ExL2PassInfoMain(player));
-			player.sendPacket(new ExL2PassInfoInit(player));
 		}
 		finally
 		{

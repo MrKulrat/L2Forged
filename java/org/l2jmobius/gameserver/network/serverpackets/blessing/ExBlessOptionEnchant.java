@@ -51,7 +51,6 @@ public class ExBlessOptionEnchant extends ServerPacket
 	public void writeImpl(GameClient client, WriteBuffer buffer)
 	{
 		ServerPackets.EX_BLESS_OPTION_ENCHANT.writeId(this, buffer);
-		buffer.writeInt(_scroll);
-		buffer.writeInt(_result);
+		buffer.writeByte(_result);
 	}
 }

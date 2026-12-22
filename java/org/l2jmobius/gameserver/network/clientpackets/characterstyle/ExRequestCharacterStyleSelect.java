@@ -27,6 +27,8 @@ import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.entity.itemcontainer.Inventory;
+import org.l2jmobius.gameserver.mechanics.skill.Skill;
+import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.ExUserInfoEquipSlot;
@@ -81,6 +83,7 @@ public class ExRequestCharacterStyleSelect extends ClientPacket
 			}
 		}
 		
+		final int previousStyleId = player.getCharacterStyles().getActiveId(category);
 		player.getCharacterStyles().setActive(category, _styleId);
 		player.sendPacket(ExCharacterStyleSelect.STATIC_PACKET);
 		
@@ -99,6 +102,43 @@ public class ExRequestCharacterStyleSelect extends ClientPacket
 		{
 			player.sendPacket(new ExUserInfoEquipSlot(player));
 			player.broadcastUserInfo();
+		}
+		else if (category == CharacterStyleCategoryType.ORNAMENT)
+		{
+			boolean skillChanged = false;
+			if (previousStyleId > 0)
+			{
+				final SkillHolder previousSkillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(previousStyleId);
+				if (previousSkillHolder != null)
+				{
+					final Skill previousSkill = previousSkillHolder.getSkill();
+					if (previousSkill != null)
+					{
+						player.removeSkill(previousSkill, false);
+						skillChanged = true;
+					}
+				}
+			}
+			
+			if (_styleId > 0)
+			{
+				final SkillHolder newSkillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(_styleId);
+				if (newSkillHolder != null)
+				{
+					final Skill newSkill = newSkillHolder.getSkill();
+					if (newSkill != null)
+					{
+						player.addSkill(newSkill, false);
+						skillChanged = true;
+					}
+				}
+			}
+			
+			if (skillChanged)
+			{
+				player.sendSkillList();
+				player.broadcastUserInfo();
+			}
 		}
 	}
 }

@@ -31,6 +31,8 @@ import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.holders.player.CharacterStyles;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
+import org.l2jmobius.gameserver.mechanics.skill.Skill;
+import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
@@ -108,6 +110,19 @@ public class ExRequestCharacterStyleUnregister extends ClientPacket
 		if (activeStyleId == _styleId)
 		{
 			characterStyles.setActive(category, 0);
+			if (category == CharacterStyleCategoryType.ORNAMENT)
+			{
+				final SkillHolder skillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(_styleId);
+				if (skillHolder != null)
+				{
+					final Skill skill = skillHolder.getSkill();
+					if (skill != null)
+					{
+						player.removeSkill(skill, false);
+						player.sendSkillList();
+					}
+				}
+			}
 		}
 		
 		// 6. Remove item from collection.

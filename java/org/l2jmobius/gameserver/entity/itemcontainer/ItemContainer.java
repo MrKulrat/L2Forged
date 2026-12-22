@@ -39,7 +39,6 @@ import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.managers.ItemManager;
 import org.l2jmobius.gameserver.mechanics.variables.ItemVariables;
 import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
-import org.l2jmobius.gameserver.network.serverpackets.ShortcutInit;
 
 /**
  * Represents a generic container that can hold {@code Item} instances.<br>
@@ -566,12 +565,6 @@ public abstract class ItemContainer
 				refreshWeight();
 				
 				item.stopAllTasks();
-			}
-			
-			// Tempfix for black shortcut icon when consumed item count reaches 0.
-			if (item.getCount() < 1)
-			{
-				actor.sendPacket(new ShortcutInit(actor));
 			}
 		}
 		

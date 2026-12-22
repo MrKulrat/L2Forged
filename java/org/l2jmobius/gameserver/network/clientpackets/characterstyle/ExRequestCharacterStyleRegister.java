@@ -87,11 +87,23 @@ public class ExRequestCharacterStyleRegister extends ClientPacket
 			return;
 		}
 		
-		// 2. Find matching price.
+		// 2. Resolve cost item ID (in Protocol 591, Ornaments send costItemId=0 and the item's objectId in costItemSId).
+		int resolvedCostItemId = _costItemId;
+		Item costItem = null;
+		if ((resolvedCostItemId == 0) && (_costItemSId > 0))
+		{
+			costItem = player.getInventory().getItemByObjectId(_costItemSId);
+			if (costItem != null)
+			{
+				resolvedCostItemId = costItem.getId();
+			}
+		}
+		
+		// Find matching price.
 		ItemHolder selectedCost = null;
 		for (ItemHolder price : style.getActivateCosts())
 		{
-			if (price.getId() == _costItemId)
+			if (price.getId() == resolvedCostItemId)
 			{
 				selectedCost = price;
 				break;
@@ -99,17 +111,20 @@ public class ExRequestCharacterStyleRegister extends ClientPacket
 		}
 		
 		// 3. Check costItemId - new 542.
-		if ((selectedCost == null) || (player.getInventory().getInventoryItemCount(_costItemId, -1) < selectedCost.getCount()))
+		if ((selectedCost == null) || (player.getInventory().getInventoryItemCount(resolvedCostItemId, -1) < selectedCost.getCount()))
 		{
 			player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
 			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
 			return;
 		}
 		
-		Item costItem = player.getInventory().getItemByItemId(_costItemId);
+		if (costItem == null)
+		{
+			costItem = player.getInventory().getItemByItemId(resolvedCostItemId);
+		}
 		
 		// 4. Consume items.
-		if (player.getInventory().destroyItemByItemId(ItemProcessType.DESTROY, _costItemId, selectedCost.getCount(), player, null) == null)
+		if (player.getInventory().destroyItemByItemId(ItemProcessType.DESTROY, resolvedCostItemId, selectedCost.getCount(), player, null) == null)
 		{
 			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
 			return;

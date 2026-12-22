@@ -164,7 +164,6 @@ public class Shortcuts
 			if ((shortcut.getType() == ShortcutType.ITEM) && (shortcut.getId() == objectId))
 			{
 				deleteShortcut(shortcut.getSlot(), shortcut.getPage());
-				break;
 			}
 		}
 	}

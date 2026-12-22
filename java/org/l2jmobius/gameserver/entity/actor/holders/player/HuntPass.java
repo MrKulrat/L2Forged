@@ -37,7 +37,6 @@ import org.l2jmobius.gameserver.data.xml.HuntPassData;
 import org.l2jmobius.gameserver.data.xml.HuntPassData.HuntPassRewardEntry;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.network.SystemMessageId;
-import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoInit;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoMain;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassNotiRewardAcquirable;
 
@@ -343,13 +342,12 @@ public class HuntPass
 	}
 	
 	/**
-	 * Sends {@code ExL2PassInfoInit} and {@code ExL2PassInfoMain} to refresh the online client's HuntPass UI.
+	 * Sends {@code ExL2PassInfoMain} to refresh the online client's HuntPass UI without re-triggering {@code ExL2PassInfoInit} (which duplicates Buy Codex rows in L2PassWnd).
 	 */
 	public void sendSyncPackets()
 	{
 		if ((_user != null) && _user.isOnline())
 		{
-			_user.sendPacket(new ExL2PassInfoInit(_user));
 			_user.sendPacket(new ExL2PassInfoMain(_user));
 		}
 	}
@@ -445,7 +443,6 @@ public class HuntPass
 			if ((_user != null) && _user.isOnline())
 			{
 				_user.sendPacket(ExL2PassNotiRewardAcquirable.STATIC_PACKET);
-				_user.sendPacket(new ExL2PassInfoInit(_user));
 			}
 		}
 		

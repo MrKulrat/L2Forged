@@ -38,6 +38,7 @@ import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.enums.player.DailyMissionStatus;
 import org.l2jmobius.gameserver.entity.actor.holders.player.DailyMissionDataHolder;
 import org.l2jmobius.gameserver.entity.actor.holders.player.DailyMissionPlayerEntry;
+import org.l2jmobius.gameserver.entity.actor.holders.player.HuntPass;
 import org.l2jmobius.gameserver.entity.actor.holders.player.MissionLevelDataHolder;
 import org.l2jmobius.gameserver.entity.clan.Clan;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
@@ -185,6 +186,15 @@ public abstract class AbstractDailyMissionHandler extends ListenersContainer
 			entry.setLastCompleted(System.currentTimeMillis());
 			entry.setRecentlyCompleted(true);
 			storePlayerEntry(entry);
+			
+			if (_holder.dailyReset())
+			{
+				final HuntPass huntPass = player.getHuntPass();
+				if (huntPass != null)
+				{
+					huntPass.addDailyMissionPoints();
+				}
+			}
 			
 			return true;
 		}

@@ -30,6 +30,7 @@ import java.util.concurrent.ScheduledFuture;
 import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.gameserver.ai.AttackableAI;
 import org.l2jmobius.gameserver.cache.HtmCache;
+import org.l2jmobius.gameserver.config.HuntPassConfig;
 import org.l2jmobius.gameserver.data.holders.TimedHuntingZoneHolder;
 import org.l2jmobius.gameserver.data.xml.ClassListData;
 import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
@@ -39,6 +40,7 @@ import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.enums.creature.Race;
 import org.l2jmobius.gameserver.entity.actor.holders.creature.EffectList;
+import org.l2jmobius.gameserver.entity.actor.holders.player.HuntPass;
 import org.l2jmobius.gameserver.entity.instancezone.Instance;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.managers.InstanceManager;
@@ -422,6 +424,17 @@ public class TimedHunting extends InstanceScript
 		else if (instance.getTemplateId() == 229 /* Transcendent Instance Zone */) // Spawn manager.
 		{
 			addSpawn(getRandom(34120, 34126), MANAGER_SPAWN_LOCATION, false, 0, false, instance.getId());
+		}
+		
+		if (firstEnter && HuntPassConfig.HUNT_PASS_TRANSCENDENT_INSTANCE_IDS.contains(instance.getTemplateId()))
+		{
+			final HuntPass huntPass = player.getHuntPass();
+			final String awardedKey = "HuntPassTranscendentAwarded_" + player.getObjectId();
+			if ((huntPass != null) && !instance.getParameters().getBoolean(awardedKey, false))
+			{
+				instance.setParameter(awardedKey, true);
+				huntPass.addTranscendentInstancePoints();
+			}
 		}
 	}
 	

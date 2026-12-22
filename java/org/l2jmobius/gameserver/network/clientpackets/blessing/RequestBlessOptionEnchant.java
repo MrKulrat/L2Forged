@@ -20,7 +20,6 @@
  */
 package org.l2jmobius.gameserver.network.clientpackets.blessing;
 
-import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.commons.util.Rnd;
 import org.l2jmobius.gameserver.config.GeneralConfig;
 import org.l2jmobius.gameserver.config.PlayerConfig;
@@ -38,7 +37,6 @@ import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.MagicSkillUse;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
 import org.l2jmobius.gameserver.network.serverpackets.blessing.ExBlessOptionEnchant;
-import org.l2jmobius.gameserver.network.serverpackets.blessing.ExOpenBlessOptionScroll;
 import org.l2jmobius.gameserver.network.serverpackets.enchant.EnchantResult;
 
 /**
@@ -107,14 +105,9 @@ public class RequestBlessOptionEnchant extends ClientPacket
 			return;
 		}
 		
-		// First validation check - also over enchant check.
 		if (item.isBlessed())
 		{
-			ThreadPool.schedule(() ->
-			{
-				player.sendPacket(new ExBlessOptionEnchant(0, EnchantResult.SUCCESS));
-				player.sendPacket(new ExOpenBlessOptionScroll(scroll.getId()));
-			}, 3000);
+			player.sendPacket(new ExBlessOptionEnchant(0, EnchantResult.ERROR));
 			request.setProcessing(false);
 			player.sendItemList();
 			player.broadcastUserInfo();
@@ -148,7 +141,7 @@ public class RequestBlessOptionEnchant extends ClientPacket
 			// Increase enchant level only if scroll's base template has chance, some armors can success over +20 but they shouldn't have increased.
 			item.setBlessed(true);
 			item.updateDatabase();
-			player.sendPacket(new ExBlessOptionEnchant(targetScroll.getId(), EnchantResult.SUCCESS));
+			player.sendPacket(new ExBlessOptionEnchant(targetScroll.getId(), 1));
 			
 			// Announce the success.
 			final int enchantLevel = item.getEnchantLevel();

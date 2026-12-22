@@ -75,6 +75,7 @@ public class HuntPassConfig
 	public static int HUNT_PASS_POINTS_TRAINING_ZONE;
 	public static int HUNT_PASS_POINTS_DAILY_MISSION;
 	public static final Set<Integer> HUNT_PASS_TRANSCENDENT_INSTANCE_IDS = new HashSet<>();
+	public static int HUNT_PASS_TRAINING_ZONE_INSTANCE_ID;
 	
 	/**
 	 * Loads the hunt pass configuration from the file.<br>
@@ -147,6 +148,8 @@ public class HuntPassConfig
 				}
 			}
 		}
+		
+		HUNT_PASS_TRAINING_ZONE_INSTANCE_ID = config.getInt("TrainingZoneInstanceId", 228);
 	}
 	
 	/**

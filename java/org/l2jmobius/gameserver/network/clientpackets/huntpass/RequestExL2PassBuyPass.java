@@ -29,7 +29,6 @@ import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassBuyPass;
-import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoInit;
 import org.l2jmobius.gameserver.network.serverpackets.huntpass.ExL2PassInfoMain;
 
 /**
@@ -100,6 +99,5 @@ public class RequestExL2PassBuyPass extends ClientPacket
 		
 		player.sendPacket(new ExL2PassBuyPass(true, huntPass.isPlus(), huntPass.isPremium()));
 		player.sendPacket(new ExL2PassInfoMain(player));
-		player.sendPacket(new ExL2PassInfoInit(player));
 	}
 }

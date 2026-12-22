@@ -22,12 +22,14 @@ package instances.TrainingZone;
 
 import java.util.Arrays;
 
+import org.l2jmobius.gameserver.config.HuntPassConfig;
 import org.l2jmobius.gameserver.data.holders.TimedHuntingZoneHolder;
 import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
 import org.l2jmobius.gameserver.entity.Location;
 import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
+import org.l2jmobius.gameserver.entity.actor.holders.player.HuntPass;
 import org.l2jmobius.gameserver.entity.instancezone.Instance;
 import org.l2jmobius.gameserver.mechanics.script.InstanceScript;
 import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
@@ -329,6 +331,17 @@ public class TrainingZone extends InstanceScript
 	{
 		TRAINING_TIME_BUFF.getSkill().applyEffects(player, player);
 		player.sendPacket(new ExSendUIEvent(player, false, false, (int) (instance.getRemainingTime() / 1000), 0, NpcStringId.TIME_LEFT));
+		
+		if (instance.getTemplateId() == HuntPassConfig.HUNT_PASS_TRAINING_ZONE_INSTANCE_ID)
+		{
+			final HuntPass huntPass = player.getHuntPass();
+			final String awardedKey = "HuntPassTrainingAwarded_" + player.getObjectId();
+			if ((huntPass != null) && !instance.getParameters().getBoolean(awardedKey, false))
+			{
+				instance.setParameter(awardedKey, true);
+				huntPass.addTrainingZonePoints();
+			}
+		}
 	}
 	
 	/**

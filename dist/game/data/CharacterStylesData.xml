@@ -1299,4 +1299,11 @@
 			</activatableItems>
 		</style>
 	</category>
+	<category id="5" type="ORNAMENT" swapCostId="57" swapCostCount="1">
+		<style styleId="12345" name="Spirit Power Blade" skillId="59920" skillLevel="1">
+			<activateCost>
+				<item id="72657" count="1" /> <!-- Spirit Power Blade - Sealed -->
+			</activateCost>
+		</style>
+	</category>
 </list>

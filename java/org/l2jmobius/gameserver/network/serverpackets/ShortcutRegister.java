@@ -90,6 +90,7 @@ public class ShortcutRegister extends ServerPacket
 					buffer.writeInt(0);
 					buffer.writeInt(0);
 					buffer.writeInt(0);
+					buffer.writeInt(0);
 				}
 				
 				break;

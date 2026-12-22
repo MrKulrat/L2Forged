@@ -43,10 +43,12 @@ import org.l2jmobius.gameserver.config.custom.PremiumSystemConfig;
 import org.l2jmobius.gameserver.config.custom.ScreenWelcomeMessageConfig;
 import org.l2jmobius.gameserver.config.custom.WeddingConfig;
 import org.l2jmobius.gameserver.data.enums.CategoryType;
+import org.l2jmobius.gameserver.data.enums.CharacterStyleCategoryType;
 import org.l2jmobius.gameserver.data.sql.AnnouncementsTable;
 import org.l2jmobius.gameserver.data.sql.OfflineTraderTable;
 import org.l2jmobius.gameserver.data.xml.AdminData;
 import org.l2jmobius.gameserver.data.xml.BeautyShopData;
+import org.l2jmobius.gameserver.data.xml.CharacterStylesData;
 import org.l2jmobius.gameserver.data.xml.ClanHallData;
 import org.l2jmobius.gameserver.data.xml.EnchantItemGroupsData;
 import org.l2jmobius.gameserver.data.xml.MableGameData;
@@ -97,6 +99,8 @@ import org.l2jmobius.gameserver.mechanics.siege.Fort;
 import org.l2jmobius.gameserver.mechanics.siege.FortSiege;
 import org.l2jmobius.gameserver.mechanics.siege.Siege;
 import org.l2jmobius.gameserver.mechanics.skill.AbnormalVisualEffect;
+import org.l2jmobius.gameserver.mechanics.skill.Skill;
+import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
 import org.l2jmobius.gameserver.mechanics.variables.AccountVariables;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.ConnectionState;
@@ -423,6 +427,21 @@ public class EnterWorld extends ClientPacket
 			AdenLaboratoryManager.restorePlayerData(player);
 			AdenLaboratoryManager.checkPlayerSkills(player);
 			AdenLaboratoryManager.calculateAdenLabCombatPower(player);
+		}
+		
+		// Restore active Character Style Ornament skill.
+		final int activeOrnamentId = player.getCharacterStyles().getActiveId(CharacterStyleCategoryType.ORNAMENT);
+		if (activeOrnamentId > 0)
+		{
+			final SkillHolder ornamentSkillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(activeOrnamentId);
+			if (ornamentSkillHolder != null)
+			{
+				final Skill ornamentSkill = ornamentSkillHolder.getSkill();
+				if (ornamentSkill != null)
+				{
+					player.addSkill(ornamentSkill, false);
+				}
+			}
 		}
 		
 		// Send Skill list
@@ -818,7 +837,6 @@ public class EnterWorld extends ClientPacket
 		
 		if (HuntPassConfig.ENABLE_HUNT_PASS)
 		{
-			player.sendPacket(new ExL2PassInfoInit(player));
 			player.sendPacket(new ExL2PassInfoMain(player));
 			if ((player.getHuntPass() != null) && player.getHuntPass().rewardAlert())
 			{
@@ -826,7 +844,8 @@ public class EnterWorld extends ClientPacket
 			}
 			player.sendPacket(new HuntPassSayhasSupportInfo(player));
 			
-			// Resend after client SideBar.HandleOnGameStart() (EV_GameStart) finishes resetting icon visibility.
+			// Send ExL2PassInfoInit only once after SideBar.HandleOnGameStart() (EV_GameStart) finishes resetting icon visibility;
+			// sending it more than once causes L2PassWnd.InsertPassBuyWndRecords() to duplicate Buy Codex rows.
 			ThreadPool.schedule(() ->
 			{
 				if (player.isOnlineInt() == 1)
