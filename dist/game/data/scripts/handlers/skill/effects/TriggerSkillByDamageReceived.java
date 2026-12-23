@@ -141,7 +141,7 @@ public class TriggerSkillByDamageReceived extends AbstractEffect
 			return;
 		}
 		
-		if (!attacker.getInstanceType().toString().equals(_attackerType))
+		if (!attacker.getInstanceType().isType(_attackerType))
 		{
 			return;
 		}

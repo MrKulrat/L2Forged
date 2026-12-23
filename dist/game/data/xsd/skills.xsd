@@ -501,7 +501,7 @@
 															<xs:element name="skillIds">
 																<xs:complexType>
 																	<xs:sequence>
-																		<xs:element maxOccurs="unbounded" name="item" type="xs:unsignedShort" />
+																		<xs:element maxOccurs="unbounded" name="item" type="xs:unsignedInt" />
 																	</xs:sequence>
 																</xs:complexType>
 															</xs:element>
@@ -3136,6 +3136,9 @@
 															<xs:element name="closeDistance" type="xs:unsignedShort" />
 															<xs:element name="rangeDistance" type="xs:unsignedShort" />
 															<xs:element name="summonOnTarget" type="xs:boolean" />
+															<xs:element name="useCurrentHp" type="xs:boolean" />
+															<xs:element name="useCasterMaxHp" type="xs:boolean" />
+															<xs:element name="removed" type="xs:boolean" />
 															<xs:element name="skillDelay" type="xs:unsignedShort" />
 															<xs:element name="MAGIC_CRITICAL_DAMAGE" type="xs:unsignedByte" />
 															<xs:element name="MAGIC_CRITICAL_RATE" type="xs:unsignedByte" />
@@ -3388,7 +3391,7 @@
 															<xs:element name="skillIds">
 																<xs:complexType>
 																	<xs:sequence>
-																		<xs:element maxOccurs="unbounded" name="item" type="xs:unsignedShort" />
+																		<xs:element maxOccurs="unbounded" name="item" type="xs:unsignedInt" />
 																	</xs:sequence>
 																</xs:complexType>
 															</xs:element>
@@ -3544,6 +3547,8 @@
 															<xs:element name="isSummonSpawn" type="xs:boolean" />
 															<xs:element name="singleInstance" type="xs:boolean" />
 															<xs:element name="summonOnTarget" type="xs:boolean" />
+															<xs:element name="useCurrentHp" type="xs:boolean" />
+															<xs:element name="useCasterMaxHp" type="xs:boolean" />
 														</xs:choice>
 													</xs:sequence>
 													<xs:attribute name="name" type="xs:string" use="required" />

@@ -6181,12 +6181,39 @@
 			<value level="1">icon.accessory_necklace_of_perion_i04</value>
 			<value level="2">icon.accessory_necklace_of_perion_i05</value>
 		</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>SUPPRESSION</abnormalType>
+		<activateRate>80</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
+		<castRange>700</castRange>
 		<effectPoint>-500</effectPoint>
+		<effectRange>1100</effectRange>
 		<hitTime>1000</hitTime>
 		<isDebuff>true</isDebuff>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<lvlBonusRate>30</lvlBonusRate>
+		<magicCriticalRate>5</magicCriticalRate>
 		<reuseDelay>60000</reuseDelay>
+		<trait>SUPPRESSION</trait>
+		<effects>
+			<effect name="StaticPhysicalAttackSpeed">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="StaticMagicalAttackSpeed">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="StaticSpeed">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="50688" toLevel="9" name="Kelbim Doll - Enhanced">
 		<!-- Level 1: DEX +1. WIT +1. CON +1. MEN +1. P. Def. +1000. M. Def. +1000. All Critical Damage +10. Knockback/ Knockdown Atk. Rate +3%. Imprisonment Atk. Rate +3%. Suppression Atk. Rate +3%. <font color="FF0000">Note!</font>. Effects of two identical dolls do not stack; the higher-level doll takes precedence. -->

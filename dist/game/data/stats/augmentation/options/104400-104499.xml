@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="104400" name="option_id_104400">
+		<!-- Received M. Skill Critical Damage -250 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-250</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104401" name="option_id_104401">
+		<!-- Received M. Skill Critical Damage -260 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-260</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104402" name="option_id_104402">
+		<!-- Received M. Skill Critical Damage -270 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-270</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104403" name="option_id_104403">
+		<!-- Received M. Skill Critical Damage -280 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-280</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104404" name="option_id_104404">
+		<!-- Received M. Skill Critical Damage -290 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-290</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104405" name="option_id_104405">
+		<!-- Received M. Skill Critical Damage -300 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104406" name="option_id_104406">
+		<!-- Received M. Skill Critical Damage -350 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-350</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104407" name="option_id_104407">
+		<!-- Received Skill Critical Damage -50 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-50</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104408" name="option_id_104408">
+		<!-- Received Skill Critical Damage -55 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-55</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-55</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104409" name="option_id_104409">
+		<!-- Received Skill Critical Damage -60 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-60</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-60</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104410" name="option_id_104410">
+		<!-- Received Skill Critical Damage -65 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-65</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-65</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104411" name="option_id_104411">
+		<!-- Received Skill Critical Damage -70 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-70</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104412" name="option_id_104412">
+		<!-- Received Skill Critical Damage -77 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-77</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-77</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104413" name="option_id_104413">
+		<!-- Received Skill Critical Damage -84 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-84</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-84</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104414" name="option_id_104414">
+		<!-- Received Skill Critical Damage -91 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-91</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-91</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104415" name="option_id_104415">
+		<!-- Received Skill Critical Damage -98 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-98</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-98</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104416" name="option_id_104416">
+		<!-- Received Skill Critical Damage -105 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-105</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-105</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104417" name="option_id_104417">
+		<!-- Received Skill Critical Damage -112 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-112</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-112</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104418" name="option_id_104418">
+		<!-- Received Skill Critical Damage -119 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-119</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-119</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104419" name="option_id_104419">
+		<!-- Received Skill Critical Damage -126 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-126</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-126</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104420" name="option_id_104420">
+		<!-- Received Skill Critical Damage -133 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-133</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-133</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104421" name="option_id_104421">
+		<!-- Received Skill Critical Damage -140 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-140</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-140</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104422" name="option_id_104422">
+		<!-- Received Skill Critical Damage -147 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-147</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-147</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104423" name="option_id_104423">
+		<!-- Received Skill Critical Damage -154 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-154</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-154</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104424" name="option_id_104424">
+		<!-- Received Skill Critical Damage -161 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-161</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-161</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104425" name="option_id_104425">
+		<!-- Received Skill Critical Damage -168 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-168</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-168</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104426" name="option_id_104426">
+		<!-- Received Skill Critical Damage -175 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-175</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-175</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104427" name="option_id_104427">
+		<!-- Received Skill Critical Damage -182 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-182</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-182</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104428" name="option_id_104428">
+		<!-- Received Skill Critical Damage -190 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-190</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-190</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104429" name="option_id_104429">
+		<!-- Received Skill Critical Damage -198 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-198</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-198</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104430" name="option_id_104430">
+		<!-- Received Skill Critical Damage -206 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-206</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-206</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104431" name="option_id_104431">
+		<!-- Received Skill Critical Damage -214 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-214</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-214</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104432" name="option_id_104432">
+		<!-- Received Skill Critical Damage -220 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-220</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-220</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104433" name="option_id_104433">
+		<!-- Received Skill Critical Damage -230 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-230</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-230</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104434" name="option_id_104434">
+		<!-- Received Skill Critical Damage -240 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-240</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-240</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104435" name="option_id_104435">
+		<!-- Received Skill Critical Damage -250 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-250</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104436" name="option_id_104436">
+		<!-- Received Skill Critical Damage -260 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-260</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-260</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104437" name="option_id_104437">
+		<!-- Received Skill Critical Damage -270 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-270</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-270</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104438" name="option_id_104438">
+		<!-- Received Skill Critical Damage -280 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-280</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-280</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104439" name="option_id_104439">
+		<!-- Received Skill Critical Damage -290 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-290</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-290</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104440" name="option_id_104440">
+		<!-- Received Skill Critical Damage -300 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104441" name="option_id_104441">
+		<!-- Received Skill Critical Damage -350 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-350</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-350</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104442" name="option_id_104442">
+		<!-- Damage reduction -50 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104443" name="option_id_104443">
+		<!-- Damage reduction -100 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104444" name="option_id_104444">
+		<!-- Damage decrease -200 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104445" name="option_id_104445">
+		<!-- Damage decrease -300 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104446" name="option_id_104446">
+		<!-- Damage decrease -400 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>400</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104447" name="option_id_104447">
+		<!-- Damage decrease -500 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104448" name="option_id_104448">
+		<!-- Damage reduction -600 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>600</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104449" name="option_id_104449">
+		<!-- Damage reduction -700 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>700</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104450" name="option_id_104450">
+		<!-- Damage reduction -800 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>800</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104451" name="option_id_104451">
+		<!-- Damage reduction -1000 -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104452" name="option_id_104452">
+		<!-- Damage reduction for multiattack skills (2+ hits) +1% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>1</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104453" name="option_id_104453">
+		<!-- Damage reduction for multiattack skills (2+ hits) +2% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>2</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104454" name="option_id_104454">
+		<!-- Damage reduction for multiattack skills (2+ hits) +3% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>3</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104455" name="option_id_104455">
+		<!-- Damage reduction for multiattack skills (2+ hits) +4% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>4</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104456" name="option_id_104456">
+		<!-- Damage reduction for multiattack skills (2+ hits) +5% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>5</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104457" name="option_id_104457">
+		<!-- Damage reduction for multiattack skills (2+ hits) +6% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>6</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104458" name="option_id_104458">
+		<!-- Damage reduction for multiattack skills (2+ hits) +7% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>7</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104459" name="option_id_104459">
+		<!-- Damage reduction for multiattack skills (2+ hits) +8% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>8</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104460" name="option_id_104460">
+		<!-- Damage reduction for multiattack skills (2+ hits) +9% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>9</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104461" name="option_id_104461">
+		<!-- Damage reduction for multiattack skills (2+ hits) +10% -->
+		<effects>
+			<effect name="MultiHitDefence">
+				<amount>10</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104462" name="option_id_104462">
+		<!-- Damage Reflection Resistance +1% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>1</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104463" name="option_id_104463">
+		<!-- Damage Reflection Resistance +2% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>2</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104464" name="option_id_104464">
+		<!-- Damage Reflection Resistance +3% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>3</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104465" name="option_id_104465">
+		<!-- Damage Reflection Resistance +4% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>4</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104466" name="option_id_104466">
+		<!-- Damage Reflection Resistance +5% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>5</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104467" name="option_id_104467">
+		<!-- Damage Reflection Resistance +6% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>6</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104468" name="option_id_104468">
+		<!-- Damage Reflection Resistance +7% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>7</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104469" name="option_id_104469">
+		<!-- Damage Reflection Resistance +8% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>8</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104470" name="option_id_104470">
+		<!-- Damage Reflection Resistance +9% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>9</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104471" name="option_id_104471">
+		<!-- Damage Reflection Resistance +10% -->
+		<effects>
+			<effect name="DamageShieldResist">
+				<amount>10</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104472" name="option_id_104472">
+		<!-- Damage Reflection +1% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>1</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104473" name="option_id_104473">
+		<!-- Damage Reflection +1.4% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>1.4</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104474" name="option_id_104474">
+		<!-- Damage Reflection +1.8% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>1.8</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104475" name="option_id_104475">
+		<!-- Damage Reflection +2.2% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>2.2</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104476" name="option_id_104476">
+		<!-- Damage Reflection +2.6% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>2.6</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104477" name="option_id_104477">
+		<!-- Damage Reflection +3% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>3</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104478" name="option_id_104478">
+		<!-- Damage Reflection +3.5% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>3.5</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104479" name="option_id_104479">
+		<!-- Damage Reflection +4% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>4</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104480" name="option_id_104480">
+		<!-- Damage Reflection +4.5% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>4.5</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104481" name="option_id_104481">
+		<!-- Damage Reflection +5% -->
+		<effects>
+			<effect name="DamageShield">
+				<amount>5</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104482" name="option_id_104482">
+		<!-- AoE Skill Damage +1% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>1</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104483" name="option_id_104483">
+		<!-- AoE Skill Damage +1.4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>1.4</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104484" name="option_id_104484">
+		<!-- AoE Skill Damage +1.8% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>1.8</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104485" name="option_id_104485">
+		<!-- AoE Skill Damage +2.2% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>2.2</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104486" name="option_id_104486">
+		<!-- AoE Skill Damage +2.6% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>2.6</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104487" name="option_id_104487">
+		<!-- AoE Skill Damage +3% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>3</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104488" name="option_id_104488">
+		<!-- AoE Skill Damage +3.5% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>3.5</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104489" name="option_id_104489">
+		<!-- AoE Skill Damage +4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>4</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104490" name="option_id_104490">
+		<!-- AoE Skill Damage +4.5% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>4.5</amount>
+			</effect>
+		</effects>
+	</option>
+	<option id="104491" name="option_id_104491">
+		<!-- AoE Skill Damage +5% -->
+		<effects>
+			<effect name="AreaOfEffectDamageModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
+	</option>
+</list>

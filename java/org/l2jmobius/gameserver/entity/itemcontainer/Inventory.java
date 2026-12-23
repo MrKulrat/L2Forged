@@ -1772,7 +1772,10 @@ public abstract class Inventory extends ItemContainer
 					listener.notifyUnequiped(slot, old, this);
 				}
 				
-				old.updateDatabase();
+				if (!_isRestoring)
+				{
+					old.updateDatabase();
+				}
 				
 				// Remove agathion skills.
 				if ((slot >= PAPERDOLL_AGATHION1) && (slot <= PAPERDOLL_AGATHION5) && isPlayer)
@@ -1794,7 +1797,7 @@ public abstract class Inventory extends ItemContainer
 							update = true;
 						}
 						
-						if (update)
+						if (update && !_isRestoring)
 						{
 							player.sendSkillList();
 						}
@@ -1815,7 +1818,10 @@ public abstract class Inventory extends ItemContainer
 				
 				// Put item to equip location.
 				item.setItemLocation(getEquipLocation(), slot);
-				item.setLastChange(Item.MODIFIED);
+				if (!_isRestoring)
+				{
+					item.setLastChange(Item.MODIFIED);
+				}
 				
 				// Notify all paperdoll listener in order to equip item in slot.
 				_wearedMask |= item.getTemplate().getItemMask();
@@ -1829,7 +1835,10 @@ public abstract class Inventory extends ItemContainer
 					listener.notifyEquiped(slot, item, this);
 				}
 				
-				item.updateDatabase();
+				if (!_isRestoring)
+				{
+					item.updateDatabase();
+				}
 				
 				// Add agathion skills.
 				if ((slot >= PAPERDOLL_AGATHION1) && (slot <= PAPERDOLL_AGATHION5) && isPlayer)
@@ -1864,7 +1873,7 @@ public abstract class Inventory extends ItemContainer
 							update = true;
 						}
 						
-						if (update)
+						if (update && !_isRestoring)
 						{
 							player.sendSkillList();
 						}
@@ -2402,48 +2411,70 @@ public abstract class Inventory extends ItemContainer
 	 * It handles stackable items by merging quantities where applicable.<br>
 	 * The weight of the container is updated after the restoration process.
 	 */
+	private boolean _isRestoring;
+	
 	@Override
 	public void restore()
 	{
+		final String baseLoc = getBaseLocation().name();
+		final String equipLoc = getEquipLocation().name();
+		final List<Item> restoredItems = new ArrayList<>();
+		final Map<Integer, Item> itemsById = new HashMap<>();
 		try (Connection con = DatabaseFactory.getConnection();
 			PreparedStatement ps = con.prepareStatement("SELECT * FROM items WHERE owner_id=? AND (loc=? OR loc=?) ORDER BY loc_data"))
 		{
 			ps.setInt(1, getOwnerId());
-			ps.setString(2, getBaseLocation().name());
-			ps.setString(3, getEquipLocation().name());
+			ps.setString(2, baseLoc);
+			ps.setString(3, equipLoc);
 			try (ResultSet rs = ps.executeQuery())
 			{
 				while (rs.next())
 				{
 					try
 					{
-						final Item item = new Item(rs);
-						if (getOwner().isPlayer())
-						{
-							final Player player = getOwner().asPlayer();
-							if (!player.isGM() && !player.isHero() && item.isHeroItem())
-							{
-								item.setItemLocation(ItemLocation.INVENTORY);
-							}
-						}
-						
-						World.addObject(item);
-						
-						// If stackable item is found in inventory just add to current quantity.
-						if (item.isStackable() && (getItemByItemId(item.getId()) != null))
-						{
-							addItem(ItemProcessType.RESTORE, item, getOwner().asPlayer(), null);
-						}
-						else
-						{
-							addItem(item);
-						}
+						final Item item = new Item(rs, false);
+						restoredItems.add(item);
+						itemsById.put(item.getObjectId(), item);
 					}
 					catch (Exception e)
 					{
 						LOGGER.warning("Could not restore item " + rs.getInt("item_id") + " for " + getOwner());
 					}
 				}
+			}
+			
+			batchRestoreExtras(con, itemsById, baseLoc, equipLoc);
+			
+			_isRestoring = true;
+			try
+			{
+				for (Item item : restoredItems)
+				{
+					if (getOwner().isPlayer())
+					{
+						final Player player = getOwner().asPlayer();
+						if (!player.isGM() && !player.isHero() && item.isHeroItem())
+						{
+							item.setItemLocation(ItemLocation.INVENTORY);
+						}
+					}
+					
+					World.addObject(item);
+					
+					// If stackable item is found in inventory just add to current quantity.
+					if (item.isStackable() && (getItemByItemId(item.getId()) != null))
+					{
+						addItem(ItemProcessType.RESTORE, item, getOwner().asPlayer(), null);
+					}
+					else
+					{
+						addItem(item);
+					}
+				}
+			}
+			finally
+			{
+				_isRestoring = false;
 			}
 			
 			refreshWeight();

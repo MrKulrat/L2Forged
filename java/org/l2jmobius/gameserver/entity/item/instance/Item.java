@@ -271,6 +271,18 @@ public class Item extends WorldObject
 	 */
 	public Item(ResultSet rs) throws SQLException
 	{
+		this(rs, true);
+	}
+	
+	/**
+	 * Creates a new {@code Item} instance from a database {@code ResultSet}.<br>
+	 * When {@code restoreExtras} is {@code false}, skips per-item queries for attributes, special abilities, and variables so callers can batch-load them.
+	 * @param rs The {@code ResultSet} containing the item row.
+	 * @param restoreExtras Whether to immediately execute per-item queries for extras.
+	 * @throws SQLException If a database access error occurs.
+	 */
+	public Item(ResultSet rs, boolean restoreExtras) throws SQLException
+	{
 		this(rs.getInt("object_id"), ItemData.getInstance().getTemplate(rs.getInt("item_id")));
 		_count = rs.getLong("count");
 		_ownerId = rs.getInt("owner_id");
@@ -287,14 +299,49 @@ public class Item extends WorldObject
 		_existsInDb = true;
 		_storedInDb = true;
 		
-		if (isEquipable())
+		if (restoreExtras)
 		{
-			restoreAttributes();
-			restoreSpecialAbilities();
+			if (isEquipable())
+			{
+				restoreAttributes();
+				restoreSpecialAbilities();
+			}
+			
+			_isBlessed = getVariables().getBoolean(ItemVariables.BLESSED, false);
+			_damaged = getVariables().getBoolean(ItemVariables.DAMAGED, false);
+			updateEnchantAppearance();
 		}
-		
-		_isBlessed = getVariables().getBoolean(ItemVariables.BLESSED, false);
-		_damaged = getVariables().getBoolean(ItemVariables.DAMAGED, false);
+	}
+	
+	/**
+	 * Assigns a preloaded augmentation loaded in batch from the database.
+	 * @param augmentation The augmentation instance.
+	 */
+	public void setAugmentationFromDb(AugmentationInstance augmentation)
+	{
+		_augmentation = augmentation;
+	}
+	
+	/**
+	 * Applies a preloaded elemental attribute loaded in batch from the database.
+	 * @param holder The attribute holder.
+	 */
+	public void applyAttributeFromDb(AttributeHolder holder)
+	{
+		applyAttribute(holder);
+	}
+	
+	/**
+	 * Completes item initialization after batch-loading extras from the database.
+	 * @param vars The preloaded {@code ItemVariables}, or {@code null} if this item had no rows.
+	 */
+	public void finishBatchRestore(ItemVariables vars)
+	{
+		final ItemVariables attached = vars != null ? vars : new ItemVariables(getObjectId(), false);
+		attached.markClean();
+		addScript(attached);
+		_isBlessed = attached.getBoolean(ItemVariables.BLESSED, false);
+		_damaged = attached.getBoolean(ItemVariables.DAMAGED, false);
 		updateEnchantAppearance();
 	}
 	

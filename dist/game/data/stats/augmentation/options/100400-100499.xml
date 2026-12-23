@@ -2,302 +2,862 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
 	<option id="100400" name="option_id_100400">
 		<!-- P. Accuracy +3.6 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>3.6</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100401" name="option_id_100401">
 		<!-- P. Accuracy +3.7 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>3.7</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100402" name="option_id_100402">
 		<!-- P. Accuracy +3.8 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>3.8</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100403" name="option_id_100403">
 		<!-- P. Accuracy +3.9 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>3.9</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100404" name="option_id_100404">
 		<!-- P. Accuracy +4.0 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>4.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100405" name="option_id_100405">
 		<!-- P. Accuracy +4.1 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>4.1</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100406" name="option_id_100406">
 		<!-- P. Accuracy +4.2 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>4.2</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100407" name="option_id_100407">
 		<!-- P. Accuracy +4.3 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>4.3</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100408" name="option_id_100408">
 		<!-- P. Accuracy +4.4 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>4.4</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100409" name="option_id_100409">
 		<!-- P. Accuracy +4.5 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>4.5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100410" name="option_id_100410">
 		<!-- P. Accuracy +5.0 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>5.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100411" name="option_id_100411">
 		<!-- P. Accuracy +6.0 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>6.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100412" name="option_id_100412">
 		<!-- P. Accuracy +7.0 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>7.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100413" name="option_id_100413">
 		<!-- P. Accuracy +8.0 -->
+		<effects>
+			<effect name="Accuracy">
+				<amount>8.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100414" name="option_id_100414">
 		<!-- M. Accuracy +3.0 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100415" name="option_id_100415">
 		<!-- M. Accuracy +3.1 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.1</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100416" name="option_id_100416">
 		<!-- M. Accuracy +2.2 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>2.2</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100417" name="option_id_100417">
 		<!-- M. Accuracy +3.3 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.3</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100418" name="option_id_100418">
 		<!-- M. Accuracy +3.4 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.4</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100419" name="option_id_100419">
 		<!-- M. Accuracy +3.5 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100420" name="option_id_100420">
 		<!-- M. Accuracy +3.6 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.6</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100421" name="option_id_100421">
 		<!-- M. Accuracy +3.7 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.7</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100422" name="option_id_100422">
 		<!-- M. Accuracy +3.8 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.8</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100423" name="option_id_100423">
 		<!-- M. Accuracy +3.9 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>3.9</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100424" name="option_id_100424">
 		<!-- M. Accuracy +4.0 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>4.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100425" name="option_id_100425">
 		<!-- M. Accuracy +4.1 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>4.1</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100426" name="option_id_100426">
 		<!-- M. Accuracy +4.2 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>4.2</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100427" name="option_id_100427">
 		<!-- M. Accuracy +4.3 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>4.3</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100428" name="option_id_100428">
 		<!-- M. Accuracy +4.4 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>4.4</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100429" name="option_id_100429">
 		<!-- M. Accuracy +4.5 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>4.5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100430" name="option_id_100430">
 		<!-- M. Accuracy +5.0 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>5.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100431" name="option_id_100431">
 		<!-- M. Accuracy +6.0 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>6.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100432" name="option_id_100432">
 		<!-- M. Accuracy +7.0 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>7.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100433" name="option_id_100433">
 		<!-- M. Accuracy +8.0 -->
+		<effects>
+			<effect name="MagicAccuracy">
+				<amount>8.0</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100434" name="option_id_100434">
 		<!-- Hold Resistance +3% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>3</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100435" name="option_id_100435">
 		<!-- Hold Resistance +3.2% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>3.2</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100436" name="option_id_100436">
 		<!-- Hold Resistance +3.4% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>3.4</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100437" name="option_id_100437">
 		<!-- Hold Resistance +3.6% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>3.6</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100438" name="option_id_100438">
 		<!-- Hold Resistance +3.9% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>3.9</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100439" name="option_id_100439">
 		<!-- Hold Resistance +4.2% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>4.2</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100440" name="option_id_100440">
 		<!-- Hold Resistance +4.5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>4.5</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100441" name="option_id_100441">
 		<!-- Hold Resistance +4.8% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>4.8</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100442" name="option_id_100442">
 		<!-- Hold Resistance +5.1% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>5.1</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100443" name="option_id_100443">
 		<!-- Hold Resistance +5.4% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>5.4</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100444" name="option_id_100444">
 		<!-- Hold Resistance +5.7% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>5.7</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100445" name="option_id_100445">
 		<!-- Hold Resistance +6% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>6</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100446" name="option_id_100446">
 		<!-- Hold Resistance +6.5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>6.5</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100447" name="option_id_100447">
 		<!-- Hold Resistance +7% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>7</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100448" name="option_id_100448">
 		<!-- Hold Resistance +7.5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>7.5</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100449" name="option_id_100449">
 		<!-- Hold Resistance +8% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>8</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100450" name="option_id_100450">
 		<!-- Hold Resistance +9% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>9</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100451" name="option_id_100451">
 		<!-- Hold Resistance +10% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>10</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100452" name="option_id_100452">
 		<!-- Hold Resistance +11% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>11</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100453" name="option_id_100453">
 		<!-- Hold Resistance +12% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<HOLD>12</HOLD>
+			</effect>
+		</effects>
 	</option>
 	<option id="100454" name="option_id_100454">
 		<!-- Fear Resistance +3% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>3</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100455" name="option_id_100455">
 		<!-- Fear Resistance +3.2% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>3.2</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100456" name="option_id_100456">
 		<!-- Fear Resistance +3.4% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>3.4</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100457" name="option_id_100457">
 		<!-- Fear Resistance +3.6% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>3.6</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100458" name="option_id_100458">
 		<!-- Fear Resistance +3.9% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>3.9</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100459" name="option_id_100459">
 		<!-- Fear Resistance +4.2% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>4.2</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100460" name="option_id_100460">
 		<!-- Fear Resistance +4.5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>4.5</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100461" name="option_id_100461">
 		<!-- Fear Resistance +4.8% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>4.8</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100462" name="option_id_100462">
 		<!-- Fear Resistance +5.1% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>5.1</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100463" name="option_id_100463">
 		<!-- Fear Resistance +5.4% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>5.4</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100464" name="option_id_100464">
 		<!-- Fear Resistance +5.7% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>5.7</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100465" name="option_id_100465">
 		<!-- Fear Resistance +6% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>6</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100466" name="option_id_100466">
 		<!-- Fear Resistance +6.5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>6.5</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100467" name="option_id_100467">
 		<!-- Fear Resistance +7% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>7</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100468" name="option_id_100468">
 		<!-- Fear Resistance +7.5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>7.5</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100469" name="option_id_100469">
 		<!-- Fear Resistance +8% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>8</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100470" name="option_id_100470">
 		<!-- Fear Resistance +9% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>9</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100471" name="option_id_100471">
 		<!-- Fear Resistance +10% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>10</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100472" name="option_id_100472">
 		<!-- Fear Resistance +11% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>11</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100473" name="option_id_100473">
 		<!-- Fear Resistance +12% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<FEAR>12</FEAR>
+			</effect>
+		</effects>
 	</option>
 	<option id="100474" name="option_id_100474">
 		<!-- STR +1 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>STR</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100475" name="option_id_100475">
 		<!-- STR +2 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>2</amount>
+				<stat>STR</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100476" name="option_id_100476">
 		<!-- STR +3 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>3</amount>
+				<stat>STR</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100477" name="option_id_100477">
 		<!-- DEX +1 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>DEX</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100478" name="option_id_100478">
 		<!-- DEX +2 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>2</amount>
+				<stat>DEX</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100479" name="option_id_100479">
 		<!-- DEX +3 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>3</amount>
+				<stat>DEX</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100480" name="option_id_100480">
 		<!-- CON +1 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>CON</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100481" name="option_id_100481">
 		<!-- CON +2 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>2</amount>
+				<stat>CON</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100482" name="option_id_100482">
 		<!-- CON +3 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>3</amount>
+				<stat>CON</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100483" name="option_id_100483">
 		<!-- INT +1 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>INT</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100484" name="option_id_100484">
 		<!-- INT +2 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>2</amount>
+				<stat>INT</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100485" name="option_id_100485">
 		<!-- INT +3 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>3</amount>
+				<stat>INT</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100486" name="option_id_100486">
 		<!-- WIT +1 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>WIT</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100487" name="option_id_100487">
 		<!-- WIT +2 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>2</amount>
+				<stat>WIT</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100488" name="option_id_100488">
 		<!-- WIT +3 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>3</amount>
+				<stat>WIT</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100489" name="option_id_100489">
 		<!-- MEN +1 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>MEN</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100490" name="option_id_100490">
 		<!-- MEN +2 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>2</amount>
+				<stat>MEN</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100491" name="option_id_100491">
 		<!-- MEN +3 -->
+		<effects>
+			<effect name="StatUp">
+				<amount>3</amount>
+				<stat>MEN</stat>
+			</effect>
+		</effects>
 	</option>
 	<option id="100492" name="option_id_100492">
 		<!-- Max HP +70 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100493" name="option_id_100493">
 		<!-- Max HP +75 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>75</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100494" name="option_id_100494">
 		<!-- Max HP +80 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100495" name="option_id_100495">
 		<!-- Max HP +85 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>85</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100496" name="option_id_100496">
 		<!-- Max HP +90 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100497" name="option_id_100497">
 		<!-- Max HP +95 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>95</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100498" name="option_id_100498">
 		<!-- Max HP +100 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="100499" name="option_id_100499">
 		<!-- Max HP +110 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>110</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 </list>

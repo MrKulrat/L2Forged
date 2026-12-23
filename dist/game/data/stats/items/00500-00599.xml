@@ -13,6 +13,7 @@
 		<set name="commissionItemType" val="HELMET" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">51</stat>
 		</stats>
@@ -47,6 +48,7 @@
 		<set name="enchant_enabled" val="true" />
 		<set name="commissionItemType" val="HELMET" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -64,6 +66,7 @@
 		<set name="commissionItemType" val="HELMET" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">54</stat>
 		</stats>
@@ -81,6 +84,7 @@
 		<set name="enchant_enabled" val="true" />
 		<set name="commissionItemType" val="HELMET" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -99,6 +103,7 @@
 		<set name="isAppearanceable" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">24</stat>
 		</stats>

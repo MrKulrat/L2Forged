@@ -2,180 +2,593 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
 	<option id="102900" name="option_id_102900">
 		<!-- M. Skill Cooldown -2.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102901" name="option_id_102901">
 		<!-- M. Skill Cooldown -2.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102902" name="option_id_102902">
 		<!-- M. Skill Cooldown -3% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102903" name="option_id_102903">
 		<!-- M. Skill Cooldown -3.2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102904" name="option_id_102904">
 		<!-- M. Skill Cooldown -3.4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102905" name="option_id_102905">
 		<!-- M. Skill Cooldown -3.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102906" name="option_id_102906">
 		<!-- M. Skill Cooldown -3.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102907" name="option_id_102907">
 		<!-- M. Skill Cooldown -4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102908" name="option_id_102908">
 		<!-- M. Skill Cooldown -5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102909" name="option_id_102909">
 		<!-- M. Skill Cooldown -0.5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102910" name="option_id_102910">
 		<!-- M. Skill Cooldown -0.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102911" name="option_id_102911">
 		<!-- M. Skill Cooldown -0.7% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.7</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102912" name="option_id_102912">
 		<!-- M. Skill Cooldown -0.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102913" name="option_id_102913">
 		<!-- M. Skill Cooldown -0.9% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.9</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102914" name="option_id_102914">
 		<!-- M. Skill Cooldown -1% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102915" name="option_id_102915">
 		<!-- M. Skill Cooldown -1.1% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.1</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102916" name="option_id_102916">
 		<!-- M. Skill Cooldown -1.2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102917" name="option_id_102917">
 		<!-- M. Skill Cooldown -1.3% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.3</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102918" name="option_id_102918">
 		<!-- M. Skill Cooldown -1.4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102919" name="option_id_102919">
 		<!-- M. Skill Cooldown -1.5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102920" name="option_id_102920">
 		<!-- M. Skill Cooldown -1.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102921" name="option_id_102921">
 		<!-- M. Skill Cooldown -2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102922" name="option_id_102922">
 		<!-- M. Skill Cooldown -2.2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102923" name="option_id_102923">
 		<!-- M. Skill Cooldown -2.4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102924" name="option_id_102924">
 		<!-- M. Skill Cooldown -2.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102925" name="option_id_102925">
 		<!-- M. Skill Cooldown -2.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102926" name="option_id_102926">
 		<!-- M. Skill Cooldown -3% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102927" name="option_id_102927">
 		<!-- M. Skill Cooldown -3.2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102928" name="option_id_102928">
 		<!-- M. Skill Cooldown -3.4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102929" name="option_id_102929">
 		<!-- M. Skill Cooldown -3.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102930" name="option_id_102930">
 		<!-- M. Skill Cooldown -3.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102931" name="option_id_102931">
 		<!-- M. Skill Cooldown -4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102932" name="option_id_102932">
 		<!-- M. Skill Cooldown -4.5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-4.5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102933" name="option_id_102933">
 		<!-- M. Skill Cooldown -5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102934" name="option_id_102934">
 		<!-- M. Skill Cooldown -0.5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102935" name="option_id_102935">
 		<!-- M. Skill Cooldown -0.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102936" name="option_id_102936">
 		<!-- M. Skill Cooldown -0.7% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.7</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102937" name="option_id_102937">
 		<!-- M. Skill Cooldown -0.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102938" name="option_id_102938">
 		<!-- M. Skill Cooldown -0.9% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-0.9</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102939" name="option_id_102939">
 		<!-- M. Skill Cooldown -1% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102940" name="option_id_102940">
 		<!-- M. Skill Cooldown -1.1% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.1</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102941" name="option_id_102941">
 		<!-- M. Skill Cooldown -1.2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102942" name="option_id_102942">
 		<!-- M. Skill Cooldown -1.3% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.3</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102943" name="option_id_102943">
 		<!-- M. Skill Cooldown -1.4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102944" name="option_id_102944">
 		<!-- M. Skill Cooldown -1.5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102945" name="option_id_102945">
 		<!-- M. Skill Cooldown -1.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-1.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102946" name="option_id_102946">
 		<!-- M. Skill Cooldown -2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102947" name="option_id_102947">
 		<!-- M. Skill Cooldown -2.2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102948" name="option_id_102948">
 		<!-- M. Skill Cooldown -2.4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102949" name="option_id_102949">
 		<!-- M. Skill Cooldown -2.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102950" name="option_id_102950">
 		<!-- M. Skill Cooldown -2.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-2.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102951" name="option_id_102951">
 		<!-- M. Skill Cooldown -3% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102952" name="option_id_102952">
 		<!-- M. Skill Cooldown -3.2% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.2</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102953" name="option_id_102953">
 		<!-- M. Skill Cooldown -3.4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102954" name="option_id_102954">
 		<!-- M. Skill Cooldown -3.6% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.6</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102955" name="option_id_102955">
 		<!-- M. Skill Cooldown -3.8% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-3.8</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102956" name="option_id_102956">
 		<!-- M. Skill Cooldown -4% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-4</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102957" name="option_id_102957">
 		<!-- M. Skill Cooldown -4.5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-4.5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102958" name="option_id_102958">
 		<!-- M. Skill Cooldown -5% -->
+		<effects>
+			<effect name="Reuse">
+				<amount>-5</amount>
+				<mode>PER</mode>
+				<magicType>1</magicType>
+			</effect>
+		</effects>
 	</option>
 	<option id="102959" name="option_id_102959">
 		<!-- AoE Skill Damage +15 -->

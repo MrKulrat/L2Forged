@@ -826,8 +826,18 @@ public class AdenLaboratoryManager
 			}
 		}
 		
+		final List<Integer> unlockedBossList = new ArrayList<>(effectiveBossList.size());
+		final AdenLabProgress adenLab = player.getAdenLabProgress();
+		for (int bossId : effectiveBossList)
+		{
+			if (adenLab.getUnlockedPage((byte) bossId) > 0)
+			{
+				unlockedBossList.add(bossId);
+			}
+		}
+		
 		player.removeRequest(AdenLabRequest.class);
-		player.sendPacket(new ExAdenLabBossList(effectiveBossList, player));
+		player.sendPacket(new ExAdenLabBossList(unlockedBossList, player));
 	}
 	
 	/**

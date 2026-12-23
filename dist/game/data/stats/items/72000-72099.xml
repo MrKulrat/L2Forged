@@ -911,7 +911,7 @@
 			<stat type="pDef">14</stat>
 		</stats>
 		<skills>
-			<skill id="50459" level="9" /> <!-- +8 Blessed Dragon Belt -->
+			<skill id="54082" level="18" /> <!-- +8 Blessed Dragon Belt -->
 		</skills>
 	</item>
 	<item id="72097" name="Devoted Hero's Shield" additionalName="1-day" type="Armor">

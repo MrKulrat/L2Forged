@@ -199,7 +199,7 @@ public class RequestItemEnsoul extends ClientPacket
 			
 			if (!stone.getOptions().contains(itemOption.getSoulCrystalOption()))
 			{
-				PacketLogger.warning("Player: " + player + " attempting to ensoul item option that stone doesn't contains!");
+				PacketLogger.warning("Player: " + player + " attempting to ensoul item option that stone doesn't contains! (item: " + item + ", stoneId: " + stone.getId() + ", optionId: " + itemOption.getSoulCrystalOption() + ", type: " + itemOption.getType() + ", pos: " + itemOption.getPosition() + ")");
 				continue;
 			}
 			

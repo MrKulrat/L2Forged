@@ -687,6 +687,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">58</stat>
@@ -704,6 +705,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">39</stat>
@@ -721,6 +723,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">39</stat>
@@ -740,6 +743,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">239</stat>
@@ -759,6 +763,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">179</stat>
@@ -776,6 +781,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">39</stat>
@@ -793,6 +799,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">39</stat>
@@ -811,6 +818,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">60</stat>
@@ -830,6 +838,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">37</stat>
@@ -848,6 +857,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">32</stat>
@@ -865,6 +875,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<stats>
 			<stat type="pDef">32</stat>

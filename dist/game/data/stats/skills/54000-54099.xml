@@ -3755,175 +3755,252 @@
 		<!-- Weight Limit +1000, DEX +1, WIT +1. -->
 		<operateType>P</operateType>
 	</skill>
-	<skill id="54082" toLevel="11" name="Dragon Belt">
-		<!-- Level 1: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. DEX +1. WIT +1. Weight limit +1000 -->
-		<!-- Level 2: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. DEX +1. WIT +1. CON +1. MEN +1. Weight limit +2000 -->
-		<!-- Level 3: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +1. INT +1. DEX +1. WIT +1. CON +1. MEN +1. Weight limit +3000 -->
-		<!-- Level 4: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +2. INT +2. DEX +2. WIT +2. CON +2. MEN +2. Weight limit +4000 -->
-		<!-- Level 5: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +3. INT +3. DEX +3. WIT +3. CON +3. MEN +3. Weight limit +5000. Max HP +100. Max MP +50. Max CP +30 -->
-		<!-- Level 6: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +3. INT +3. DEX +3. WIT +3. CON +4. MEN +4. Weight limit +6000. Max HP +150. Max MP +100. Max CP +30. HP Recovery Potions' Effect +31. MP Recovery Potions' Effect +32. P. Def. +33. M. Def. +34 -->
-		<!-- Level 7: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +3. INT +3. DEX +4. WIT +4. CON +4. MEN +4. Weight limit +7000. Max HP +200. Max MP +150. Max CP +30. HP Recovery Potions' Effect +31. MP Recovery Potions' Effect +32. P. Def. +33. M. Def. +34 -->
-		<!-- Level 8: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +4. INT +4. DEX +4. WIT +4. CON +4. MEN +4. Weight limit +8000. Max HP +300. Max MP +200. Max CP +40. HP Recovery Potions' Effect +41. MP Recovery Potions' Effect +42. P. Def. +43. M. Def. +44. Atk. Spd. +45. Basic Critical Rate +46. M. Skill Critical Rate +47 -->
-		<!-- Level 9: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +4. INT +4. DEX +4. WIT +4. CON +5. MEN +5. Weight limit +9000. Max HP +400. Max MP +250. Max CP +40. HP Recovery Potions' Effect +41. MP Recovery Potions' Effect +42. P. Def. +43. M. Def. +44. Atk. Spd. +45. Basic Critical Rate +46. M. Skill Critical Rate +47. Received Healing +48. Received damage +49 -->
-		<!-- Level 10: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +4. INT +4. DEX +5. WIT +5. CON +5. MEN +5. Weight limit +10,000. Max HP +600. Max MP +300. Max CP +40. HP Recovery Potions' Effect +41. MP Recovery Potions' Effect +42. P. Def. +43. M. Def. +44. Atk. Spd. +45. Basic Critical Rate +46. M. Skill Critical Rate +47. Received Healing +48. Received damage +49 -->
-		<!-- Level 11: Imbued with dragon power. <<font color="00FF00">Base effect</font>>. STR +5. INT +5. DEX +5. WIT +5. CON +5. MEN +5. Weight limit +12,000. Max HP +1000. Max MP +500. Max CP +50. HP Recovery Potions' Effect +51. MP Recovery Potions' Effect +52. P. Def. +53. M. Def. +54. Atk. Spd. +55. Basic Critical Rate +56. M. Skill Critical Rate +57. Received Healing +58. Received damage +59 -->
+	<skill id="54082" toLevel="22" name="Dragon Belt">
+		<!-- Odd levels (1,3..21): +0..+10 Dragon Belt | Even levels (2,4..22): +0..+10 Blessed Dragon Belt -->
 		<icon>icon.r2_belt_i01</icon>
 		<operateType>P</operateType>
 		<effects>
 			<effect name="WeightLimit">
 				<amount>
 					<value level="1">1000</value>
-					<value level="2">2000</value>
-					<value level="3">3000</value>
-					<value level="4">4000</value>
-					<value level="5">5000</value>
-					<value level="6">6000</value>
-					<value level="7">7000</value>
-					<value level="8">8000</value>
-					<value level="9">9000</value>
-					<value level="10">10000</value>
-					<value level="11">12000</value>
+					<value level="2">1000</value>
+					<value level="3">2000</value>
+					<value level="4">2000</value>
+					<value level="5">3000</value>
+					<value level="6">3000</value>
+					<value level="7">4000</value>
+					<value level="8">4000</value>
+					<value level="9">5000</value>
+					<value level="10">5000</value>
+					<value level="11">6000</value>
+					<value level="12">6000</value>
+					<value level="13">7000</value>
+					<value level="14">7000</value>
+					<value level="15">8000</value>
+					<value level="16">8000</value>
+					<value level="17">9000</value>
+					<value level="18">9000</value>
+					<value level="19">10000</value>
+					<value level="20">10000</value>
+					<value level="21">12000</value>
+					<value level="22">12000</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="EnlargeSlot">
+			<effect name="EnlargeSlot" fromLevel="3" toLevel="22">
 				<amount>
-					<value level="2">2</value>
-					<value level="3">4</value>
-					<value level="4">6</value>
-					<value level="5">6</value>
-					<value level="6">6</value>
+					<value level="3">2</value>
+					<value level="4">2</value>
+					<value level="5">4</value>
+					<value level="6">4</value>
 					<value level="7">6</value>
-					<value level="8">8</value>
-					<value level="9">8</value>
-					<value level="10">10</value>
-					<value level="11">12</value>
+					<value level="8">6</value>
+					<value level="9">6</value>
+					<value level="10">6</value>
+					<value level="11">6</value>
+					<value level="12">6</value>
+					<value level="13">6</value>
+					<value level="14">6</value>
+					<value level="15">8</value>
+					<value level="16">8</value>
+					<value level="17">8</value>
+					<value level="18">8</value>
+					<value level="19">10</value>
+					<value level="20">10</value>
+					<value level="21">12</value>
+					<value level="22">12</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="MaxHp">
+			<effect name="MaxHp" fromLevel="9" toLevel="22">
 				<amount>
-					<value level="5">100</value>
-					<value level="6">150</value>
-					<value level="7">200</value>
-					<value level="8">300</value>
-					<value level="9">400</value>
-					<value level="10">600</value>
-					<value level="11">1000</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="MaxMp">
-				<amount>
-					<value level="5">50</value>
-					<value level="6">100</value>
-					<value level="7">150</value>
-					<value level="8">200</value>
-					<value level="9">250</value>
-					<value level="10">300</value>
-					<value level="11">500</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="MaxCp">
-				<amount>
-					<value level="5">100</value>
-					<value level="6">200</value>
-					<value level="7">300</value>
-					<value level="8">500</value>
-					<value level="9">700</value>
-					<value level="10">1000</value>
-					<value level="11">1500</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="AdditionalPotionCp">
-				<amount>
-					<value level="6">80</value>
-					<value level="7">100</value>
-					<value level="8">120</value>
-					<value level="9">150</value>
-					<value level="10">200</value>
-					<value level="11">300</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="AdditionalPotionHp">
-				<amount>
-					<value level="6">80</value>
-					<value level="7">100</value>
-					<value level="8">120</value>
-					<value level="9">150</value>
-					<value level="10">200</value>
-					<value level="11">300</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="AdditionalPotionMp">
-				<amount>
-					<value level="6">80</value>
-					<value level="7">100</value>
-					<value level="8">120</value>
-					<value level="9">150</value>
-					<value level="10">200</value>
-					<value level="11">300</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="PhysicalDefence">
-				<amount>
-					<value level="6">30</value>
-					<value level="7">40</value>
-					<value level="8">50</value>
-					<value level="9">80</value>
+					<value level="9">100</value>
 					<value level="10">100</value>
-					<value level="11">100</value>
+					<value level="11">150</value>
+					<value level="12">150</value>
+					<value level="13">200</value>
+					<value level="14">200</value>
+					<value level="15">300</value>
+					<value level="16">300</value>
+					<value level="17">400</value>
+					<value level="18">400</value>
+					<value level="19">600</value>
+					<value level="20">600</value>
+					<value level="21">1000</value>
+					<value level="22">1500</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="MagicalDefence">
+			<effect name="MaxMp" fromLevel="9" toLevel="22">
 				<amount>
-					<value level="6">20</value>
-					<value level="7">30</value>
-					<value level="8">40</value>
 					<value level="9">50</value>
-					<value level="10">80</value>
-					<value level="11">120</value>
-				</amount>
-				<mode>DIFF</mode>
-			</effect>
-			<effect name="PhysicalAttackSpeed">
-				<amount>
-					<value level="8">20</value>
-					<value level="9">30</value>
 					<value level="10">50</value>
 					<value level="11">100</value>
+					<value level="12">100</value>
+					<value level="13">150</value>
+					<value level="14">150</value>
+					<value level="15">200</value>
+					<value level="16">200</value>
+					<value level="17">250</value>
+					<value level="18">250</value>
+					<value level="19">300</value>
+					<value level="20">300</value>
+					<value level="21">500</value>
+					<value level="22">800</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="CriticalRate">
+			<effect name="MaxCp" fromLevel="9" toLevel="22">
 				<amount>
-					<value level="8">10</value>
-					<value level="9">20</value>
-					<value level="10">30</value>
-					<value level="11">50</value>
+					<value level="9">100</value>
+					<value level="10">100</value>
+					<value level="11">200</value>
+					<value level="12">200</value>
+					<value level="13">300</value>
+					<value level="14">300</value>
+					<value level="15">500</value>
+					<value level="16">500</value>
+					<value level="17">700</value>
+					<value level="18">700</value>
+					<value level="19">1000</value>
+					<value level="20">1000</value>
+					<value level="21">1500</value>
+					<value level="22">1500</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="MagicCriticalRate">
+			<effect name="AdditionalPotionCp" fromLevel="11" toLevel="22">
 				<amount>
-					<value level="8">10</value>
-					<value level="9">20</value>
-					<value level="10">30</value>
-					<value level="11">50</value>
+					<value level="11">80</value>
+					<value level="12">80</value>
+					<value level="13">100</value>
+					<value level="14">100</value>
+					<value level="15">120</value>
+					<value level="16">120</value>
+					<value level="17">150</value>
+					<value level="18">150</value>
+					<value level="19">200</value>
+					<value level="20">200</value>
+					<value level="21">300</value>
+					<value level="22">300</value>
 				</amount>
 				<mode>DIFF</mode>
 			</effect>
-			<effect name="HealEffect">
+			<effect name="AdditionalPotionHp" fromLevel="11" toLevel="22">
 				<amount>
-					<value level="9">5</value>
-					<value level="10">10</value>
+					<value level="11">80</value>
+					<value level="12">80</value>
+					<value level="13">100</value>
+					<value level="14">100</value>
+					<value level="15">120</value>
+					<value level="16">120</value>
+					<value level="17">150</value>
+					<value level="18">150</value>
+					<value level="19">200</value>
+					<value level="20">200</value>
+					<value level="21">300</value>
+					<value level="22">400</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="AdditionalPotionMp" fromLevel="11" toLevel="22">
+				<amount>
+					<value level="11">80</value>
+					<value level="12">80</value>
+					<value level="13">100</value>
+					<value level="14">100</value>
+					<value level="15">120</value>
+					<value level="16">120</value>
+					<value level="17">150</value>
+					<value level="18">150</value>
+					<value level="19">200</value>
+					<value level="20">200</value>
+					<value level="21">300</value>
+					<value level="22">120</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence" fromLevel="11" toLevel="22">
+				<amount>
+					<value level="11">30</value>
+					<value level="12">30</value>
+					<value level="13">40</value>
+					<value level="14">40</value>
+					<value level="15">50</value>
+					<value level="16">50</value>
+					<value level="17">80</value>
+					<value level="18">80</value>
+					<value level="19">100</value>
+					<value level="20">100</value>
+					<value level="21">100</value>
+					<value level="22">300</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence" fromLevel="11" toLevel="22">
+				<amount>
 					<value level="11">20</value>
+					<value level="12">20</value>
+					<value level="13">30</value>
+					<value level="14">30</value>
+					<value level="15">40</value>
+					<value level="16">40</value>
+					<value level="17">50</value>
+					<value level="18">50</value>
+					<value level="19">80</value>
+					<value level="20">80</value>
+					<value level="21">120</value>
+					<value level="22">300</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed" fromLevel="15" toLevel="22">
+				<amount>
+					<value level="15">20</value>
+					<value level="16">20</value>
+					<value level="17">30</value>
+					<value level="18">30</value>
+					<value level="19">50</value>
+					<value level="20">50</value>
+					<value level="21">100</value>
+					<value level="22">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="CriticalRate" fromLevel="15" toLevel="22">
+				<amount>
+					<value level="15">10</value>
+					<value level="16">10</value>
+					<value level="17">20</value>
+					<value level="18">20</value>
+					<value level="19">30</value>
+					<value level="20">30</value>
+					<value level="21">50</value>
+					<value level="22">70</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicCriticalRate" fromLevel="15" toLevel="22">
+				<amount>
+					<value level="15">10</value>
+					<value level="16">10</value>
+					<value level="17">20</value>
+					<value level="18">20</value>
+					<value level="19">30</value>
+					<value level="20">30</value>
+					<value level="21">50</value>
+					<value level="22">70</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="HealEffect" fromLevel="17" toLevel="22">
+				<amount>
+					<value level="17">5</value>
+					<value level="18">5</value>
+					<value level="19">10</value>
+					<value level="20">10</value>
+					<value level="21">20</value>
+					<value level="22">20</value>
 				</amount>
 				<mode>PER</mode>
 			</effect>
@@ -3932,14 +4009,25 @@
 					<value level="1">1</value>
 					<value level="2">1</value>
 					<value level="3">1</value>
-					<value level="4">2</value>
-					<value level="5">3</value>
-					<value level="6">3</value>
-					<value level="7">4</value>
-					<value level="8">4</value>
-					<value level="9">4</value>
-					<value level="10">5</value>
-					<value level="11">5</value>
+					<value level="4">1</value>
+					<value level="5">1</value>
+					<value level="6">1</value>
+					<value level="7">2</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">3</value>
+					<value level="11">3</value>
+					<value level="12">3</value>
+					<value level="13">4</value>
+					<value level="14">4</value>
+					<value level="15">4</value>
+					<value level="16">4</value>
+					<value level="17">4</value>
+					<value level="18">4</value>
+					<value level="19">5</value>
+					<value level="20">5</value>
+					<value level="21">5</value>
+					<value level="22">6</value>
 				</amount>
 				<stat>DEX</stat>
 			</effect>
@@ -3948,74 +4036,197 @@
 					<value level="1">1</value>
 					<value level="2">1</value>
 					<value level="3">1</value>
-					<value level="4">2</value>
-					<value level="5">3</value>
-					<value level="6">3</value>
-					<value level="7">4</value>
-					<value level="8">4</value>
-					<value level="9">4</value>
-					<value level="10">5</value>
-					<value level="11">5</value>
+					<value level="4">1</value>
+					<value level="5">1</value>
+					<value level="6">1</value>
+					<value level="7">2</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">3</value>
+					<value level="11">3</value>
+					<value level="12">3</value>
+					<value level="13">4</value>
+					<value level="14">4</value>
+					<value level="15">4</value>
+					<value level="16">4</value>
+					<value level="17">4</value>
+					<value level="18">4</value>
+					<value level="19">5</value>
+					<value level="20">5</value>
+					<value level="21">5</value>
+					<value level="22">6</value>
 				</amount>
 				<stat>WIT</stat>
 			</effect>
-			<effect name="StatUp">
+			<effect name="StatUp" fromLevel="3" toLevel="22">
 				<amount>
-					<value level="2">1</value>
 					<value level="3">1</value>
-					<value level="4">2</value>
-					<value level="5">3</value>
-					<value level="6">3</value>
-					<value level="7">4</value>
-					<value level="8">4</value>
-					<value level="9">4</value>
-					<value level="10">5</value>
-					<value level="11">5</value>
+					<value level="4">1</value>
+					<value level="5">1</value>
+					<value level="6">1</value>
+					<value level="7">2</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">3</value>
+					<value level="11">3</value>
+					<value level="12">4</value>
+					<value level="13">4</value>
+					<value level="14">4</value>
+					<value level="15">4</value>
+					<value level="16">4</value>
+					<value level="17">4</value>
+					<value level="18">5</value>
+					<value level="19">5</value>
+					<value level="20">5</value>
+					<value level="21">5</value>
+					<value level="22">6</value>
 				</amount>
 				<stat>CON</stat>
 			</effect>
-			<effect name="StatUp">
+			<effect name="StatUp" fromLevel="3" toLevel="22">
 				<amount>
-					<value level="2">1</value>
 					<value level="3">1</value>
-					<value level="4">2</value>
-					<value level="5">3</value>
-					<value level="6">4</value>
-					<value level="7">4</value>
-					<value level="8">4</value>
-					<value level="9">5</value>
-					<value level="10">5</value>
-					<value level="11">5</value>
+					<value level="4">1</value>
+					<value level="5">1</value>
+					<value level="6">1</value>
+					<value level="7">2</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">3</value>
+					<value level="11">4</value>
+					<value level="12">4</value>
+					<value level="13">4</value>
+					<value level="14">4</value>
+					<value level="15">4</value>
+					<value level="16">4</value>
+					<value level="17">5</value>
+					<value level="18">5</value>
+					<value level="19">5</value>
+					<value level="20">5</value>
+					<value level="21">5</value>
+					<value level="22">6</value>
 				</amount>
 				<stat>MEN</stat>
 			</effect>
-			<effect name="StatUp">
+			<effect name="StatUp" fromLevel="5" toLevel="22">
 				<amount>
-					<value level="3">1</value>
-					<value level="4">2</value>
-					<value level="5">3</value>
-					<value level="6">3</value>
-					<value level="7">3</value>
-					<value level="8">4</value>
-					<value level="9">4</value>
-					<value level="10">4</value>
-					<value level="11">5</value>
+					<value level="5">1</value>
+					<value level="6">1</value>
+					<value level="7">2</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">3</value>
+					<value level="11">3</value>
+					<value level="12">3</value>
+					<value level="13">3</value>
+					<value level="14">3</value>
+					<value level="15">4</value>
+					<value level="16">4</value>
+					<value level="17">4</value>
+					<value level="18">4</value>
+					<value level="19">4</value>
+					<value level="20">4</value>
+					<value level="21">5</value>
+					<value level="22">6</value>
 				</amount>
 				<stat>STR</stat>
 			</effect>
-			<effect name="StatUp">
+			<effect name="StatUp" fromLevel="5" toLevel="22">
 				<amount>
-					<value level="3">1</value>
-					<value level="4">2</value>
-					<value level="5">3</value>
-					<value level="6">3</value>
-					<value level="7">3</value>
-					<value level="8">4</value>
-					<value level="9">4</value>
-					<value level="10">4</value>
-					<value level="11">5</value>
+					<value level="5">1</value>
+					<value level="6">1</value>
+					<value level="7">2</value>
+					<value level="8">2</value>
+					<value level="9">3</value>
+					<value level="10">3</value>
+					<value level="11">3</value>
+					<value level="12">3</value>
+					<value level="13">3</value>
+					<value level="14">3</value>
+					<value level="15">4</value>
+					<value level="16">4</value>
+					<value level="17">4</value>
+					<value level="18">4</value>
+					<value level="19">4</value>
+					<value level="20">4</value>
+					<value level="21">5</value>
+					<value level="22">6</value>
 				</amount>
 				<stat>INT</stat>
+			</effect>
+			<effect name="MagicalAttackSpeed" fromLevel="22" toLevel="22">
+				<amount>
+					<value level="22">200</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DamageByAttack" fromLevel="22" toLevel="22">
+				<amount>
+					<value level="22">-12</value>
+				</amount>
+				<type>PK</type>
+			</effect>
+			<effect name="DamageByAttack" fromLevel="22" toLevel="22">
+				<amount>
+					<value level="22">-12</value>
+				</amount>
+				<type>ENEMY_ALL</type>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="10" toLevel="10">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>1</chance>
+				<skillId>50460</skillId>
+				<skillLevel>1</skillLevel>
+				<targetType>SELF</targetType>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="12" toLevel="12">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>2</chance>
+				<skillId>50460</skillId>
+				<skillLevel>2</skillLevel>
+				<targetType>SELF</targetType>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="14" toLevel="14">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>2</chance>
+				<skillId>50460</skillId>
+				<skillLevel>3</skillLevel>
+				<targetType>SELF</targetType>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="16" toLevel="16">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>3</chance>
+				<skillId>50460</skillId>
+				<skillLevel>4</skillLevel>
+				<targetType>SELF</targetType>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="18" toLevel="18">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>3</chance>
+				<skillId>50460</skillId>
+				<skillLevel>5</skillLevel>
+				<targetType>SELF</targetType>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="20" toLevel="20">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>4</chance>
+				<skillId>50460</skillId>
+				<skillLevel>6</skillLevel>
+				<targetType>SELF</targetType>
+			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="22" toLevel="22">
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>4</chance>
+				<skillId>50460</skillId>
+				<skillLevel>7</skillLevel>
+				<targetType>SELF</targetType>
 			</effect>
 		</effects>
 	</skill>

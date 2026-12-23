@@ -994,6 +994,7 @@
 		<set name="material" val="LEATHER" />
 		<set name="weight" val="1070" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />

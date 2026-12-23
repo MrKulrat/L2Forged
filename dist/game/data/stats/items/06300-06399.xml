@@ -1277,6 +1277,7 @@
 		<set name="price" val="4793000" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">83</stat>
 		</stats>
@@ -1336,6 +1337,7 @@
 		<set name="price" val="4793000" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">83</stat>
 		</stats>
@@ -1396,6 +1398,7 @@
 		<set name="price" val="4793000" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">83</stat>
 		</stats>

@@ -1097,16 +1097,16 @@
 		</stats>
 		<skills>
 			<skill id="54082" level="1" /> <!-- Dragon Belt -->
-			<skill id="54082" level="2" type="ON_ENCHANT" type_value="1" /> <!-- +1 Dragon Belt -->
-			<skill id="54082" level="3" type="ON_ENCHANT" type_value="2" /> <!-- +2 Dragon Belt -->
-			<skill id="54082" level="4" type="ON_ENCHANT" type_value="3" /> <!-- +3 Dragon Belt -->
-			<skill id="54082" level="5" type="ON_ENCHANT" type_value="4" /> <!-- +4 Dragon Belt -->
-			<skill id="54082" level="6" type="ON_ENCHANT" type_value="5" /> <!-- +5 Dragon Belt -->
-			<skill id="54082" level="7" type="ON_ENCHANT" type_value="6" /> <!-- +6 Dragon Belt -->
-			<skill id="54082" level="8" type="ON_ENCHANT" type_value="7" /> <!-- +7 Dragon Belt -->
-			<skill id="54082" level="9" type="ON_ENCHANT" type_value="8" /> <!-- +8 Dragon Belt -->
-			<skill id="54082" level="10" type="ON_ENCHANT" type_value="9" /> <!-- +9 Dragon Belt -->
-			<skill id="54082" level="11" type="ON_ENCHANT" type_value="10" /> <!-- +10 Dragon Belt -->
+			<skill id="54082" level="3" type="ON_ENCHANT" type_value="1" /> <!-- +1 Dragon Belt -->
+			<skill id="54082" level="5" type="ON_ENCHANT" type_value="2" /> <!-- +2 Dragon Belt -->
+			<skill id="54082" level="7" type="ON_ENCHANT" type_value="3" /> <!-- +3 Dragon Belt -->
+			<skill id="54082" level="9" type="ON_ENCHANT" type_value="4" /> <!-- +4 Dragon Belt -->
+			<skill id="54082" level="11" type="ON_ENCHANT" type_value="5" /> <!-- +5 Dragon Belt -->
+			<skill id="54082" level="13" type="ON_ENCHANT" type_value="6" /> <!-- +6 Dragon Belt -->
+			<skill id="54082" level="15" type="ON_ENCHANT" type_value="7" /> <!-- +7 Dragon Belt -->
+			<skill id="54082" level="17" type="ON_ENCHANT" type_value="8" /> <!-- +8 Dragon Belt -->
+			<skill id="54082" level="19" type="ON_ENCHANT" type_value="9" /> <!-- +9 Dragon Belt -->
+			<skill id="54082" level="21" type="ON_ENCHANT" type_value="10" /> <!-- +10 Dragon Belt -->
 		</skills>
 	</item>
 	<item id="91863" name="Scroll: Enchant Dragon Belt" additionalName="Sealed" type="EtcItem">

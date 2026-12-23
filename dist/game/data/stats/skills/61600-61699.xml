@@ -124,26 +124,51 @@
 		<!-- Sword (two-handed) damage bonus +75% -->
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="AttackTrait">
+				<SWORD_TWO_HANDED>75</SWORD_TWO_HANDED>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="61620" toLevel="1" name="Damage Bonus - Sword (Two-handed)">
 		<!-- Sword (two-handed) damage bonus +80% -->
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="AttackTrait">
+				<SWORD_TWO_HANDED>80</SWORD_TWO_HANDED>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="61621" toLevel="1" name="Damage Bonus - Sword (Two-handed)">
 		<!-- Sword (two-handed) damage bonus +85% -->
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="AttackTrait">
+				<SWORD_TWO_HANDED>85</SWORD_TWO_HANDED>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="61622" toLevel="1" name="Damage Bonus - Sword (Two-handed)">
 		<!-- Sword (two-handed) damage bonus +95% -->
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="AttackTrait">
+				<SWORD_TWO_HANDED>95</SWORD_TWO_HANDED>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="61623" toLevel="1" name="Damage Bonus - Sword (Two-handed)">
 		<!-- Sword (two-handed) damage bonus +100% -->
 		<icon>icon.skill3080</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="AttackTrait">
+				<SWORD_TWO_HANDED>100</SWORD_TWO_HANDED>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="61624" toLevel="1" name="Damage Bonus - Magic Sword (One-handed)">
 		<!-- Magic sword (one-handed) damage bonus +75% -->

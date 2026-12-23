@@ -143,161 +143,479 @@
 	</option>
 	<option id="99047" name="option_id_99047">
 		<!-- P. Atk. +30 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99048" name="option_id_99048">
 		<!-- P. Atk. +35 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>35</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99049" name="option_id_99049">
 		<!-- P. Atk. +40 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>40</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99050" name="option_id_99050">
 		<!-- P. Atk. +45 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>45</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99051" name="option_id_99051">
 		<!-- P. Atk. +50 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99052" name="option_id_99052">
 		<!-- P. Atk. +55 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>55</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99053" name="option_id_99053">
 		<!-- P. Atk. +60 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>60</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99054" name="option_id_99054">
 		<!-- P. Atk. +70 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99055" name="option_id_99055">
 		<!-- P. Atk. +80 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99056" name="option_id_99056">
 		<!-- P. Atk. +90 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99057" name="option_id_99057">
 		<!-- P. Atk. +100 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99058" name="option_id_99058">
 		<!-- P. Atk. +120 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99059" name="option_id_99059">
 		<!-- P. Atk. +140 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>140</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99060" name="option_id_99060">
 		<!-- P. Atk. +160 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>160</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99061" name="option_id_99061">
 		<!-- P. Atk. +180 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>180</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99062" name="option_id_99062">
 		<!-- P. Atk. +200 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99063" name="option_id_99063">
 		<!-- P. Atk. +220 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>220</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99064" name="option_id_99064">
 		<!-- P. Atk. +240 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>240</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99065" name="option_id_99065">
 		<!-- P. Atk. +260 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>260</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99066" name="option_id_99066">
 		<!-- P. Atk. +280 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>280</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99067" name="option_id_99067">
 		<!-- P. Atk. +300 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99068" name="option_id_99068">
 		<!-- P. Atk. +320 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>320</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99069" name="option_id_99069">
 		<!-- P. Atk. +360 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>360</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99070" name="option_id_99070">
 		<!-- P. Atk. +420 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>420</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99071" name="option_id_99071">
 		<!-- P. Atk. +500 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99072" name="option_id_99072">
 		<!-- M. Atk. +30 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99073" name="option_id_99073">
 		<!-- M. Atk. +35 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>35</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99074" name="option_id_99074">
 		<!-- M. Atk. +40 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>40</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99075" name="option_id_99075">
 		<!-- M. Atk. +45 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>45</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99076" name="option_id_99076">
 		<!-- M. Atk. +50 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99077" name="option_id_99077">
 		<!-- M. Atk. +55 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>55</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99078" name="option_id_99078">
 		<!-- M. Atk. +60 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>60</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99079" name="option_id_99079">
 		<!-- M. Atk. +70 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99080" name="option_id_99080">
 		<!-- M. Atk. +80 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99081" name="option_id_99081">
 		<!-- M. Atk. +90 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99082" name="option_id_99082">
 		<!-- M. Atk. +100 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99083" name="option_id_99083">
 		<!-- M. Atk. +120 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99084" name="option_id_99084">
 		<!-- M. Atk. +140 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>140</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99085" name="option_id_99085">
 		<!-- M. Atk. +160 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>160</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99086" name="option_id_99086">
 		<!-- M. Atk. +180 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>180</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99087" name="option_id_99087">
 		<!-- M. Atk. +200 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99088" name="option_id_99088">
 		<!-- M. Atk. +220 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>220</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99089" name="option_id_99089">
 		<!-- M. Atk. +240 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>240</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99090" name="option_id_99090">
 		<!-- M. Atk. +260 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>260</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99091" name="option_id_99091">
 		<!-- M. Atk. +280 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>280</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99092" name="option_id_99092">
 		<!-- M. Atk. +300 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99093" name="option_id_99093">
 		<!-- M. Atk. +320 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>320</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99094" name="option_id_99094">
 		<!-- M. Atk. +360 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>360</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99095" name="option_id_99095">
 		<!-- M. Atk. +420 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>420</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99096" name="option_id_99096">
 		<!-- M. Atk. +500 -->
+		<effects>
+			<effect name="MagicalAttack">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99097" name="option_id_99097">
 		<!-- P. Def. +30 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99098" name="option_id_99098">
 		<!-- P. Def. +35 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>35</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99099" name="option_id_99099">
 		<!-- P. Def. +40 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>40</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 </list>

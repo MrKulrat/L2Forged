@@ -1429,6 +1429,7 @@
 		<set name="material" val="LEATHER" />
 		<set name="weight" val="560" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
@@ -1463,6 +1464,7 @@
 		<set name="material" val="LEATHER" />
 		<set name="weight" val="540" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
@@ -1478,12 +1480,12 @@
 			<skill id="51497" level="4" type="ON_ENCHANT" type_value="3" /> <!-- +3 Celestial Armor - Gauntlets -->
 			<skill id="51497" level="5" type="ON_ENCHANT" type_value="4" /> <!-- +4 Celestial Armor - Gauntlets -->
 			<skill id="51497" level="6" type="ON_ENCHANT" type_value="5" /> <!-- +5 Celestial Armor - Gauntlets -->
-			<skill id="80008" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Helmet -->
+			<skill id="80026" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Gloves -->
 			<skill id="80027" level="1" type="ON_BLESSING" type_value="1" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
 			<skill id="80028" level="1" type="ON_BLESSING" type_value="2" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
-			<skill id="49624" level="1" type="ON_BLESSING" type_value="3" /> <!-- Blue Dragon's Defense -->
-			<skill id="80012" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
-			<skill id="80013" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
+			<skill id="80029" level="1" type="ON_BLESSING" type_value="3" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
+			<skill id="80030" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
+			<skill id="80031" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
 		</skills>
 	</item>
 	<item id="106385" name="Celestial Armor - Boots" type="Armor">
@@ -1497,6 +1499,7 @@
 		<set name="material" val="LEATHER" />
 		<set name="weight" val="1070" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
@@ -1512,12 +1515,12 @@
 			<skill id="51499" level="4" type="ON_ENCHANT" type_value="3" /> <!-- +3 Celestial Armor - Boots -->
 			<skill id="51499" level="5" type="ON_ENCHANT" type_value="4" /> <!-- +4 Celestial Armor - Boots -->
 			<skill id="51499" level="6" type="ON_ENCHANT" type_value="5" /> <!-- +5 Celestial Armor - Boots -->
-			<skill id="80008" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Helmet -->
+			<skill id="80032" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Boots -->
 			<skill id="80033" level="1" type="ON_BLESSING" type_value="1" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
-			<skill id="80027" level="1" type="ON_BLESSING" type_value="2" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
+			<skill id="80034" level="1" type="ON_BLESSING" type_value="2" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
 			<skill id="80035" level="1" type="ON_BLESSING" type_value="3" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
-			<skill id="80012" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
-			<skill id="80013" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
+			<skill id="80036" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
+			<skill id="80037" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
 		</skills>
 	</item>
 	<item id="106386" name="Celestial Armor - Helmet" additionalName="Sealed" type="Armor">
@@ -1531,6 +1534,7 @@
 		<set name="material" val="LEATHER" />
 		<set name="weight" val="560" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
@@ -1566,6 +1570,7 @@
 		<set name="material" val="LEATHER" />
 		<set name="weight" val="540" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
@@ -1582,12 +1587,12 @@
 			<skill id="51497" level="4" type="ON_ENCHANT" type_value="3" /> <!-- +3 Celestial Armor - Gauntlets -->
 			<skill id="51497" level="5" type="ON_ENCHANT" type_value="4" /> <!-- +4 Celestial Armor - Gauntlets -->
 			<skill id="51497" level="6" type="ON_ENCHANT" type_value="5" /> <!-- +5 Celestial Armor - Gauntlets -->
-			<skill id="80008" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Helmet -->
+			<skill id="80026" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Gloves -->
 			<skill id="80027" level="1" type="ON_BLESSING" type_value="1" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
 			<skill id="80028" level="1" type="ON_BLESSING" type_value="2" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
-			<skill id="49624" level="1" type="ON_BLESSING" type_value="3" /> <!-- Blue Dragon's Defense -->
-			<skill id="80012" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
-			<skill id="80013" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
+			<skill id="80029" level="1" type="ON_BLESSING" type_value="3" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
+			<skill id="80030" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
+			<skill id="80031" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
 		</skills>
 	</item>
 	<item id="106388" name="Celestial Armor - Boots" additionalName="Sealed" type="Armor">
@@ -1601,6 +1606,7 @@
 		<set name="material" val="LEATHER" />
 		<set name="weight" val="1070" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
@@ -1617,12 +1623,12 @@
 			<skill id="51499" level="4" type="ON_ENCHANT" type_value="3" /> <!-- +3 Celestial Armor - Boots -->
 			<skill id="51499" level="5" type="ON_ENCHANT" type_value="4" /> <!-- +4 Celestial Armor - Boots -->
 			<skill id="51499" level="6" type="ON_ENCHANT" type_value="5" /> <!-- +5 Celestial Armor - Boots -->
-			<skill id="80008" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Helmet -->
+			<skill id="80032" level="1" type="ON_BLESSING" /> <!-- Celestial Armor - Blessing Effect: Boots -->
 			<skill id="80033" level="1" type="ON_BLESSING" type_value="1" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
-			<skill id="80027" level="1" type="ON_BLESSING" type_value="2" /> <!-- Celestial Armor - Blessing Effect: Enchanted Gauntlets -->
+			<skill id="80034" level="1" type="ON_BLESSING" type_value="2" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
 			<skill id="80035" level="1" type="ON_BLESSING" type_value="3" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
-			<skill id="80012" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
-			<skill id="80013" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Helmet -->
+			<skill id="80036" level="1" type="ON_BLESSING" type_value="4" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
+			<skill id="80037" level="1" type="ON_BLESSING" type_value="5" /> <!-- Celestial Armor - Blessing Effect: Enchanted Boots -->
 		</skills>
 	</item>
 	<item id="106389" name="Celestial Armor - Upper" type="Armor">
@@ -1636,6 +1642,7 @@
 		<set name="material" val="CRYSTAL" />
 		<set name="weight" val="4580" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
@@ -1670,6 +1677,7 @@
 		<set name="material" val="CRYSTAL" />
 		<set name="weight" val="1880" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
@@ -1704,6 +1712,7 @@
 		<set name="material" val="CRYSTAL" />
 		<set name="weight" val="4580" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
@@ -1739,6 +1748,7 @@
 		<set name="material" val="CRYSTAL" />
 		<set name="weight" val="1880" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
@@ -1774,6 +1784,7 @@
 		<set name="material" val="CRYSTAL" />
 		<set name="weight" val="7700" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />
@@ -1801,6 +1812,7 @@
 		<set name="material" val="CRYSTAL" />
 		<set name="weight" val="7700" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />
@@ -1828,6 +1840,7 @@
 		<set name="material" val="CRYSTAL" />
 		<set name="weight" val="7700" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<set name="enchant_enabled" val="true" />
 		<set name="enchant_enabled" val="true" />
 		<set name="is_dropable" val="false" />

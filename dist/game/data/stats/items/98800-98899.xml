@@ -1217,6 +1217,7 @@
 		<set name="enchant_enabled" val="true" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">88</stat>
 		</stats>
@@ -1241,6 +1242,7 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">200</stat>
 		</stats>
@@ -1265,6 +1267,7 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">175</stat>
 		</stats>
@@ -1287,6 +1290,7 @@
 		<set name="enchant_enabled" val="true" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">65</stat>
 		</stats>
@@ -1309,6 +1313,7 @@
 		<set name="enchant_enabled" val="true" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">59</stat>
 		</stats>

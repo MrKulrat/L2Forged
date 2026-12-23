@@ -1490,7 +1490,7 @@
 		<!-- A talisman imbued with Baium's power. <Enchant scroll>. Scroll: Enchant Talisman of Baium can be used on any enchant value. Enchant Scroll can be used starting from +4. Transcendent Upgrade Stone can be used starting from +4. Max enchant value: +10. <font color=ff6666>Note!</font>. Required level: 60+. Effects of two or more talismans with the same name do not stack -->
 		<set name="icon" val="icon.baium_talisman_new" />
 		<set name="default_action" val="EQUIP" />
-		<set name="bodypart" val="talisman" />
+		<set name="bodypart" val="deco1" />
 		<set name="immediate_effect" val="true" />
 		<set name="material" val="GOLD" />
 		<set name="weight" val="120" />
@@ -1501,8 +1501,6 @@
 			<player level="60" />
 		</conditions>
 		<skills>
-			<skill id="35020" level="1" type="ON_EQUIP" /> <!-- Not used - Talisman of Baium -->
-			<skill id="35021" level="1" type="ON_UNEQUIP" /> <!-- Not used - Talisman of Baium - Removal -->
 			<skill id="50191" level="1" /> <!-- Talisman of Baium -->
 			<skill id="50191" level="2" type="ON_ENCHANT" type_value="1" /> <!-- +1 Talisman of Baium -->
 			<skill id="50191" level="3" type="ON_ENCHANT" type_value="2" /> <!-- +2 Talisman of Baium -->

@@ -39,6 +39,8 @@
 													<xs:element type="xs:float" name="IMPRISON" minOccurs="0" />
 													<xs:element type="xs:float" name="PULL" minOccurs="0" />
 													<xs:element type="xs:float" name="PARALYZE" minOccurs="0" />
+													<xs:element type="xs:float" name="FEAR" minOccurs="0" />
+													<xs:element type="xs:float" name="SILENCE" minOccurs="0" />
 												</xs:sequence>
 												<xs:attribute name="name" type="xs:string" />
 											</xs:complexType>

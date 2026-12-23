@@ -1,115 +1,529 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
 	<option id="99700" name="option_id_99700">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -120\nAcquired XP/ SP +4% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -120 / Acquired XP/ SP +4% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>4</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>4</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99701" name="option_id_99701">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -160\nAcquired XP/ SP +5% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -160 / Acquired XP/ SP +5% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>160</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99702" name="option_id_99702">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -200\nAcquired XP/ SP +7% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -200 / Acquired XP/ SP +7% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>7</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>7</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99703" name="option_id_99703">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -250\nAcquired XP/ SP +9% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -250 / Acquired XP/ SP +9% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>9</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>9</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99704" name="option_id_99704">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -300\nAcquired XP/ SP +11% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -300 / Acquired XP/ SP +11% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>11</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>11</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99705" name="option_id_99705">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -400\nAcquired XP/ SP +13% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -400 / Acquired XP/ SP +13% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>400</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>13</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>13</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99706" name="option_id_99706">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -500\nAcquired XP/ SP +20% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -500 / Acquired XP/ SP +20% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>20</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99707" name="option_id_99707">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +3%\nAcquired XP/ SP +1% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +3% / Acquired XP/ SP +1% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>3</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>1</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>1</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99708" name="option_id_99708">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +4%\nAcquired XP/ SP +2% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +4% / Acquired XP/ SP +2% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>4</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>2</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>2</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99709" name="option_id_99709">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +5%\nAcquired XP/ SP +3% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +5% / Acquired XP/ SP +3% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>5</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>3</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>3</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99710" name="option_id_99710">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +6%\nAcquired XP/ SP +4% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +6% / Acquired XP/ SP +4% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>6</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>4</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>4</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99711" name="option_id_99711">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +7%\nAcquired XP/ SP +5% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +7% / Acquired XP/ SP +5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>7</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99712" name="option_id_99712">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +8%\nAcquired XP/ SP +7% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +8% / Acquired XP/ SP +7% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>8</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>7</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>7</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99713" name="option_id_99713">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +9%\nAcquired XP/ SP +9% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +9% / Acquired XP/ SP +9% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>9</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>9</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>9</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99714" name="option_id_99714">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +10%\nAcquired XP/ SP +11% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +10% / Acquired XP/ SP +11% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>10</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>11</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>11</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99715" name="option_id_99715">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +12%\nAcquired XP/ SP +13% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +12% / Acquired XP/ SP +13% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>12</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>13</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>13</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99716" name="option_id_99716">
-		<!-- <Arcane Knockback/ Knockdown Resistance>\nKnockback/ Knockdown Resistance +15%\nAcquired XP/ SP +20% -->
+		<!-- <Arcane Knockback/ Knockdown Resistance> / Knockback/ Knockdown Resistance +15% / Acquired XP/ SP +20% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<KNOCKBACK>15</KNOCKBACK>
+			</effect>
+			<effect name="ExpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>20</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99717" name="option_id_99717">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +3%\nAcquired XP/ SP +1% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +3% / Acquired XP/ SP +1% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>3</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>1</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>1</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99718" name="option_id_99718">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +4%\nAcquired XP/ SP +2% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +4% / Acquired XP/ SP +2% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>4</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>2</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>2</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99719" name="option_id_99719">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +5%\nAcquired XP/ SP +3% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +5% / Acquired XP/ SP +3% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>5</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>3</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>3</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99720" name="option_id_99720">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +6%\nAcquired XP/ SP +4% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +6% / Acquired XP/ SP +4% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>6</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>4</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>4</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99721" name="option_id_99721">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +7%\nAcquired XP/ SP +5% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +7% / Acquired XP/ SP +5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>7</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99722" name="option_id_99722">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +8%\nAcquired XP/ SP +7% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +8% / Acquired XP/ SP +7% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>8</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>7</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>7</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99723" name="option_id_99723">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +9%\nAcquired XP/ SP +9% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +9% / Acquired XP/ SP +9% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>9</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>9</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>9</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99724" name="option_id_99724">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +10%\nAcquired XP/ SP +11% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +10% / Acquired XP/ SP +11% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>10</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>11</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>11</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99725" name="option_id_99725">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +12%\nAcquired XP/ SP +13% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +12% / Acquired XP/ SP +13% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>12</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>13</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>13</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99726" name="option_id_99726">
-		<!-- <Arcane Silence Resistance>\nSilence Resistance +15%\nAcquired XP/ SP +20% -->
+		<!-- <Arcane Silence Resistance> / Silence Resistance +15% / Acquired XP/ SP +20% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SILENCE>15</SILENCE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>20</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99727" name="option_id_99727">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +3%\nAcquired XP/ SP +1% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +3% / Acquired XP/ SP +1% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>3</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>1</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>1</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99728" name="option_id_99728">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +4%\nAcquired XP/ SP +2% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +4% / Acquired XP/ SP +2% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>4</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>2</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>2</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99729" name="option_id_99729">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +5%\nAcquired XP/ SP +3% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +5% / Acquired XP/ SP +3% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>5</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>3</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>3</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99730" name="option_id_99730">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +6%\nAcquired XP/ SP +4% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +6% / Acquired XP/ SP +4% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>6</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>4</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>4</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99731" name="option_id_99731">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +7%\nAcquired XP/ SP +5% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +7% / Acquired XP/ SP +5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>7</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99732" name="option_id_99732">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +8%\nAcquired XP/ SP +7% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +8% / Acquired XP/ SP +7% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>8</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>7</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>7</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99733" name="option_id_99733">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +9%\nAcquired XP/ SP +9% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +9% / Acquired XP/ SP +9% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>9</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>9</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>9</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99734" name="option_id_99734">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +10%\nAcquired XP/ SP +11% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +10% / Acquired XP/ SP +11% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>10</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>11</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>11</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99735" name="option_id_99735">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +12%\nAcquired XP/ SP +13% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +12% / Acquired XP/ SP +13% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>12</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>13</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>13</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99736" name="option_id_99736">
-		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +15%\nAcquired XP/ SP +20% -->
+		<!-- <Arcane Paralysis Resistance> / Paralysis Resistance +15% / Acquired XP/ SP +20% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<PARALYZE>15</PARALYZE>
+			</effect>
+			<effect name="ExpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>20</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99737" name="option_id_99737">
 		<!-- Test enchant rate +0.1% -->

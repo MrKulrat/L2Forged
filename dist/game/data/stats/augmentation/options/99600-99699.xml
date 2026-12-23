@@ -2,174 +2,579 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
 	<option id="99600" name="option_id_99600">
 		<!-- Received Skill Critical Damage -168 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-168</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-168</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99601" name="option_id_99601">
 		<!-- Received Skill Critical Damage -175 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-175</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-175</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99602" name="option_id_99602">
 		<!-- Received Skill Critical Damage -182 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-182</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-182</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99603" name="option_id_99603">
 		<!-- Received Skill Critical Damage -190 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-190</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-190</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99604" name="option_id_99604">
 		<!-- Received Skill Critical Damage -198 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-198</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-198</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99605" name="option_id_99605">
 		<!-- Received Skill Critical Damage -206 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-206</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-206</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99606" name="option_id_99606">
 		<!-- Received Skill Critical Damage -214 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-214</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-214</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99607" name="option_id_99607">
 		<!-- Received Skill Critical Damage -220 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-220</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-220</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99608" name="option_id_99608">
 		<!-- Received Skill Critical Damage -230 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-230</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-230</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99609" name="option_id_99609">
 		<!-- Received Skill Critical Damage -240 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-240</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-240</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99610" name="option_id_99610">
 		<!-- Received Skill Critical Damage -250 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-250</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-250</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99611" name="option_id_99611">
 		<!-- Received Skill Critical Damage -260 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-260</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-260</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99612" name="option_id_99612">
 		<!-- Received Skill Critical Damage -270 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-270</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-270</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99613" name="option_id_99613">
 		<!-- Received Skill Critical Damage -280 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-280</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-280</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99614" name="option_id_99614">
 		<!-- Received Skill Critical Damage -290 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-290</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-290</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99615" name="option_id_99615">
 		<!-- Received Skill Critical Damage -300 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99616" name="option_id_99616">
 		<!-- Received Skill Critical Damage -350 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-350</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-350</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99617" name="option_id_99617">
 		<!-- Received AoE Skill Damage -1% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99618" name="option_id_99618">
 		<!-- Received AoE Skill Damage -1.2% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>1.2</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99619" name="option_id_99619">
 		<!-- Received AoE Skill Damage -1.4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>1.4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99620" name="option_id_99620">
 		<!-- Received AoE Skill Damage -1.6% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>1.6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99621" name="option_id_99621">
 		<!-- Received AoE Skill Damage -1.8% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>1.8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99622" name="option_id_99622">
 		<!-- Received AoE Skill Damage -2% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>2</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99623" name="option_id_99623">
 		<!-- Received AoE Skill Damage -2.2% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>2.2</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99624" name="option_id_99624">
 		<!-- Received AoE Skill Damage -2.4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>2.4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99625" name="option_id_99625">
 		<!-- Received AoE Skill Damage -2.6% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>2.6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99626" name="option_id_99626">
 		<!-- Received AoE Skill Damage -2.8% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>2.8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99627" name="option_id_99627">
 		<!-- Received AoE Skill Damage -3.1% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>3.1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99628" name="option_id_99628">
 		<!-- Received AoE Skill Damage -3.4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>3.4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99629" name="option_id_99629">
 		<!-- Received AoE Skill Damage -3.7% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>3.7</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99630" name="option_id_99630">
 		<!-- Received AoE Skill Damage -4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99631" name="option_id_99631">
 		<!-- Received AoE Skill Damage -4.3% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>4.3</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99632" name="option_id_99632">
 		<!-- Received AoE Skill Damage -4.6% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>4.6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99633" name="option_id_99633">
 		<!-- Received AoE Skill Damage -4.9% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>4.9</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99634" name="option_id_99634">
 		<!-- Received AoE Skill Damage -5.2% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>5.2</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99635" name="option_id_99635">
 		<!-- Received AoE Skill Damage -5.5% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>5.5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99636" name="option_id_99636">
 		<!-- Received AoE Skill Damage -5.8% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>5.8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99637" name="option_id_99637">
 		<!-- Received AoE Skill Damage -6.1% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>6.1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99638" name="option_id_99638">
 		<!-- Received AoE Skill Damage -6.4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>6.4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99639" name="option_id_99639">
 		<!-- Received AoE Skill Damage -6.7% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>6.7</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99640" name="option_id_99640">
 		<!-- Received AoE Skill Damage -7% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>7</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99641" name="option_id_99641">
 		<!-- Received AoE Skill Damage -7.2% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>7.2</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99642" name="option_id_99642">
 		<!-- Received AoE Skill Damage -7.4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>7.4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99643" name="option_id_99643">
 		<!-- Received AoE Skill Damage -7.6% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>7.6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99644" name="option_id_99644">
 		<!-- Received AoE Skill Damage -7.8% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>7.8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99645" name="option_id_99645">
 		<!-- Received AoE Skill Damage -8% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99646" name="option_id_99646">
 		<!-- Received AoE Skill Damage -8.2% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>8.2</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99647" name="option_id_99647">
 		<!-- Received AoE Skill Damage -8.4% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>8.4</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99648" name="option_id_99648">
 		<!-- Received AoE Skill Damage -8.6% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>8.6</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99649" name="option_id_99649">
 		<!-- Received AoE Skill Damage -8.8% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>8.8</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99650" name="option_id_99650">
 		<!-- Received AoE Skill Damage -9% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>9</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99651" name="option_id_99651">
 		<!-- Received AoE Skill Damage -10% -->
+		<effects>
+			<effect name="AreaOfEffectDamageDefence">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="99652" name="option_id_99652">
 		<!-- Armor enchant rate +0.08% -->
+		<effects>
+			<effect name="EnchantRate">
+				<amount>0.08</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99653" name="option_id_99653">
 		<!-- Armor enchant rate +0.15% -->
+		<effects>
+			<effect name="EnchantRate">
+				<amount>0.15</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99654" name="option_id_99654">
 		<!-- Armor enchant rate +0.25% -->
+		<effects>
+			<effect name="EnchantRate">
+				<amount>0.25</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99655" name="option_id_99655">
 		<!-- Armor enchant rate +0.35% -->
+		<effects>
+			<effect name="EnchantRate">
+				<amount>0.35</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99656" name="option_id_99656">
 		<!-- Armor enchant rate +0.5% -->
+		<effects>
+			<effect name="EnchantRate">
+				<amount>0.5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99657" name="option_id_99657">
 		<!-- <Arcane Damage Reduction>\nDamage reduction -10\nAcquired XP/ SP +1% -->
@@ -292,12 +697,48 @@
 		<!-- <Arcane Paralysis Resistance>\nParalysis Resistance +11%\nAcquired XP/ SP +20% -->
 	</option>
 	<option id="99697" name="option_id_99697">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -20\nAcquired XP/ SP +1% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -20 / Acquired XP/ SP +1% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>1</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>1</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99698" name="option_id_99698">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -40\nAcquired XP/ SP +2% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -40 / Acquired XP/ SP +2% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>40</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>2</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>2</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="99699" name="option_id_99699">
-		<!-- <Arcane Damage Reduction>\nDamage reduction -80\nAcquired XP/ SP +3% -->
+		<!-- <Arcane Damage Reduction> / Damage reduction -80 / Acquired XP/ SP +3% -->
+		<effects>
+			<effect name="ReduceDamage">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>3</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>3</amount>
+			</effect>
+		</effects>
 	</option>
 </list>

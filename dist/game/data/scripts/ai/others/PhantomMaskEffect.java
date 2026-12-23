@@ -45,7 +45,7 @@ public class PhantomMaskEffect extends Script
 	
 	/** Phantom Mask item IDs */
 	private static final int PHANTOM_MASK = 100545; // Phantom Mask
-	private static final int BLESSED_PHANTOM_MASK = 100545; // Blessed Phantom Mask
+	private static final int BLESSED_PHANTOM_MASK = 102673; // Blessed Phantom Mask
 	
 	/** Mask enchant level -> Ghost Knight NPC ID */
 	private static final Map<Integer, Integer> MASK_LEVEL_TO_NPC = new HashMap<>();

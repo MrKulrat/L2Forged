@@ -1273,7 +1273,7 @@
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="Mp">
-				<amount>6000</amount>
+				<amount>1000</amount>
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="Cp">
@@ -1283,16 +1283,50 @@
 		</effects>
 	</skill>
 	<skill id="81752" toLevel="1" name="Arcane Speed">
-		<!-- Atk. Spd. +100. Casting Spd. +150. Speed +10 -->
 		<icon>icon.etc_wit_symbol_i01</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<effectPoint>100</effectPoint>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="PhysicalAttackSpeed">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="81753" toLevel="1" name="Arcane Barrier">
-		<!-- The barrier's HP: 4000. Disappears upon reaching 0 HP. -->
 		<icon>icon.etc_wit_symbol_i01</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<abnormalType>BARRIER</abnormalType>
+		<abnormalVisualEffect>ABSORB_SHIELD</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<effectPoint>100</effectPoint>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="AbsorbDamage">
+				<damage>4000</damage>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="81754" toLevel="1" name="Arcane Immunity">
 		<!-- Immunity to debuffs and anomaly states. -->
@@ -1314,24 +1348,72 @@
 		</effects>
 	</skill>
 	<skill id="81755" toLevel="1" name="Arcane Protection">
-		<!-- P. Def. +3000. M. Def. +2100 -->
 		<icon>icon.etc_wit_symbol_i01</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>10</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<effectPoint>100</effectPoint>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>60000</reuseDelay>
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>3000</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>2100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="81756" toLevel="1" name="Arcane Paralysis">
-		<!-- Body becomes numb and unable to move. -->
 		<icon>icon.etc_wit_symbol_i01</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY_ONLY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>PARALYZE</abnormalType>
+		<abnormalVisualEffect>PARALYZE</abnormalVisualEffect>
+		<activateRate>40</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<effectPoint>-400</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicLevel>97</magicLevel>
+		<reuseDelay>60000</reuseDelay>
 		<trait>PARALYZE</trait>
+		<effects>
+			<effect name="BlockActions">
+				<allowedSkills>10279;10517;11264;11093;1904;1912;13314;13542;30010;30018;30516;461;35016;35045</allowedSkills>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="81757" toLevel="1" name="Arcane Silence">
-		<!-- All skills are blocked. -->
 		<icon>icon.etc_wit_symbol_i01</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>ENEMY_ONLY</targetType>
+		<abnormalLevel>1</abnormalLevel>
+		<abnormalTime>3</abnormalTime>
+		<abnormalType>SILENCE</abnormalType>
+		<abnormalVisualEffect>SILENCE</abnormalVisualEffect>
+		<activateRate>40</activateRate>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>MAGIC</basicProperty>
 		<effectPoint>-400</effectPoint>
+		<isDebuff>true</isDebuff>
+		<isMagic>1</isMagic>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<magicLevel>97</magicLevel>
+		<reuseDelay>60000</reuseDelay>
 		<trait>DERANGEMENT</trait>
+		<effects>
+			<effect name="Mute" />
+		</effects>
 	</skill>
 	<skill id="81761" toLevel="1" name="M. Damage Resistance">
 		<icon>icon.skill3080</icon>

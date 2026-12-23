@@ -945,6 +945,7 @@
 		<set name="weight" val="590" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">62</stat>
 		</stats>
@@ -960,6 +961,7 @@
 		<set name="weight" val="590" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">62</stat>
 		</stats>
@@ -975,6 +977,7 @@
 		<set name="weight" val="590" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">62</stat>
 		</stats>
@@ -990,6 +993,7 @@
 		<set name="weight" val="590" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">62</stat>
 		</stats>
@@ -1005,6 +1009,7 @@
 		<set name="weight" val="590" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">62</stat>
 		</stats>
@@ -1020,6 +1025,7 @@
 		<set name="weight" val="590" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">62</stat>
 		</stats>
@@ -1035,6 +1041,7 @@
 		<set name="weight" val="580" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">66</stat>
 		</stats>
@@ -1050,6 +1057,7 @@
 		<set name="weight" val="580" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">66</stat>
 		</stats>
@@ -1065,6 +1073,7 @@
 		<set name="weight" val="580" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">66</stat>
 		</stats>
@@ -1080,6 +1089,7 @@
 		<set name="weight" val="580" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">66</stat>
 		</stats>
@@ -1095,6 +1105,7 @@
 		<set name="weight" val="580" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">66</stat>
 		</stats>
@@ -1110,6 +1121,7 @@
 		<set name="weight" val="580" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">66</stat>
 		</stats>
@@ -1126,6 +1138,7 @@
 		<set name="weight" val="570" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -1155,6 +1168,7 @@
 		<set name="weight" val="570" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -1184,6 +1198,7 @@
 		<set name="weight" val="570" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -1213,6 +1228,7 @@
 		<set name="weight" val="570" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -1242,6 +1258,7 @@
 		<set name="weight" val="570" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -1271,6 +1288,7 @@
 		<set name="weight" val="570" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">69</stat>
 		</stats>
@@ -1300,6 +1318,7 @@
 		<set name="weight" val="560" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">73</stat>
 		</stats>
@@ -1329,6 +1348,7 @@
 		<set name="weight" val="560" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">73</stat>
 		</stats>
@@ -1358,6 +1378,7 @@
 		<set name="weight" val="560" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">73</stat>
 		</stats>
@@ -1387,6 +1408,7 @@
 		<set name="weight" val="550" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">73</stat>
 		</stats>
@@ -1416,6 +1438,7 @@
 		<set name="weight" val="550" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">73</stat>
 		</stats>
@@ -1445,6 +1468,7 @@
 		<set name="weight" val="550" />
 		<set name="enchant_enabled" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">73</stat>
 		</stats>

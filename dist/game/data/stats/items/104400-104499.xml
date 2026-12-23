@@ -357,6 +357,7 @@
 			<skill id="54018" level="1" type="ON_UNEQUIP" /> <!-- Unsummon Agathion -->
 			<skill id="50951" level="1" /> <!-- Unsummon Agathion - Cancel -->
 			<skill id="50952" level="1" /> <!-- Unsummon Agathion -->
+			<skill id="50325" level="12" /> <!-- Light Spirit King Rumiel -->
 			<skill id="50325" level="13" type="ON_ENCHANT" type_value="1" /> <!-- +1 Light Spirit King Rumiel -->
 			<skill id="50325" level="14" type="ON_ENCHANT" type_value="2" /> <!-- +2 Light Spirit King Rumiel -->
 			<skill id="50325" level="15" type="ON_ENCHANT" type_value="3" /> <!-- +3 Light Spirit King Rumiel -->

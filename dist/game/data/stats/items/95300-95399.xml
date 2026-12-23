@@ -983,13 +983,13 @@
 			<stat type="mDef">107</stat>
 		</stats>
 		<skills>
+			<skill id="50450" level="1" /> <!-- Frintezza's Necklace -->
 			<skill id="50450" level="2" type="ON_ENCHANT" type_value="1" /> <!-- +1 Frintezza's Necklace -->
 			<skill id="50450" level="3" type="ON_ENCHANT" type_value="2" /> <!-- +2 Frintezza's Necklace -->
 			<skill id="50450" level="4" type="ON_ENCHANT" type_value="3" /> <!-- +3 Frintezza's Necklace -->
 			<skill id="50450" level="5" type="ON_ENCHANT" type_value="4" /> <!-- +4 Frintezza's Necklace -->
 			<skill id="50450" level="6" type="ON_ENCHANT" type_value="5" /> <!-- +5 Frintezza's Necklace -->
 			<skill id="50450" level="7" type="ON_ENCHANT" type_value="6" /> <!-- +6 Frintezza's Necklace -->
-			<skill id="50427" level="1" /> <!-- Frintezza's Necklace -->
 		</skills>
 	</item>
 	<item id="95334" name="Package: Breastplate of Protection" additionalName="Sealed" type="EtcItem">

@@ -561,8 +561,7 @@ public class UserInfo extends AbstractComponentPacket<UserInfoType>
 		
 		if (containsMask(UserInfoType.ELIXIR_USED)) // 286
 		{
-			buffer.writeShort(4);
-			buffer.writeShort(_variables.getInt(PlayerVariables.ELIXIRS_AVAILABLE, 0)); // count
+			buffer.writeInt(_variables.getInt(PlayerVariables.ELIXIRS_AVAILABLE, 0)); // 591 - count
 		}
 		
 		if (containsMask(UserInfoType.VANGUARD_MOUNT)) // 362

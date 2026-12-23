@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
+	<option id="104200" name="option_id_104200">
+		<!-- P. Def. +90 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104201" name="option_id_104201">
+		<!-- P. Def. +100 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104202" name="option_id_104202">
+		<!-- P. Def. +110 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>110</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104203" name="option_id_104203">
+		<!-- P. Def. +120 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104204" name="option_id_104204">
+		<!-- P. Def. +130 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>130</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104205" name="option_id_104205">
+		<!-- P. Def. +140 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>140</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104206" name="option_id_104206">
+		<!-- P. Def. +150 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104207" name="option_id_104207">
+		<!-- P. Def. +180 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>180</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104208" name="option_id_104208">
+		<!-- P. Def. +210 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>210</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104209" name="option_id_104209">
+		<!-- P. Def. +240 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>240</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104210" name="option_id_104210">
+		<!-- P. Def. +270 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>270</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104211" name="option_id_104211">
+		<!-- P. Def. +300 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104212" name="option_id_104212">
+		<!-- P. Def. +330 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>330</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104213" name="option_id_104213">
+		<!-- P. Def. +360 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>360</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104214" name="option_id_104214">
+		<!-- P. Def. +390 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>390</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104215" name="option_id_104215">
+		<!-- P. Def. +420 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>420</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104216" name="option_id_104216">
+		<!-- P. Def. +460 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>460</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104217" name="option_id_104217">
+		<!-- P. Def. +500 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104218" name="option_id_104218">
+		<!-- P. Def. +540 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>540</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104219" name="option_id_104219">
+		<!-- P. Def. +580 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>580</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104220" name="option_id_104220">
+		<!-- P. Def. +620 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>620</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104221" name="option_id_104221">
+		<!-- P. Def. +660 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>660</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104222" name="option_id_104222">
+		<!-- P. Def. +700 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>700</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104223" name="option_id_104223">
+		<!-- P. Def. +740 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>740</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104224" name="option_id_104224">
+		<!-- P. Def. +780 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>780</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104225" name="option_id_104225">
+		<!-- P. Def. +800 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>800</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104226" name="option_id_104226">
+		<!-- P. Def. +820 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>820</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104227" name="option_id_104227">
+		<!-- P. Def. +840 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>840</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104228" name="option_id_104228">
+		<!-- P. Def. +860 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>860</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104229" name="option_id_104229">
+		<!-- P. Def. +880 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>880</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104230" name="option_id_104230">
+		<!-- P. Def. +900 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>900</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104231" name="option_id_104231">
+		<!-- P. Def. +1000 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104232" name="option_id_104232">
+		<!-- M. Def. +50 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104233" name="option_id_104233">
+		<!-- M. Def. +70 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104234" name="option_id_104234">
+		<!-- M. Def. +80 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104235" name="option_id_104235">
+		<!-- M. Def. +90 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104236" name="option_id_104236">
+		<!-- M. Def. +100 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104237" name="option_id_104237">
+		<!-- M. Def. +110 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>110</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104238" name="option_id_104238">
+		<!-- M. Def. +120 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104239" name="option_id_104239">
+		<!-- M. Def. +130 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>130</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104240" name="option_id_104240">
+		<!-- M. Def. +140 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>140</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104241" name="option_id_104241">
+		<!-- M. Def. +150 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104242" name="option_id_104242">
+		<!-- M. Def. +180 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>180</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104243" name="option_id_104243">
+		<!-- M. Def. +210 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>210</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104244" name="option_id_104244">
+		<!-- M. Def. +240 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>240</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104245" name="option_id_104245">
+		<!-- M. Def. +270 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>270</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104246" name="option_id_104246">
+		<!-- M. Def. +300 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104247" name="option_id_104247">
+		<!-- M. Def. +330 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>330</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104248" name="option_id_104248">
+		<!-- M. Def. +360 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>360</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104249" name="option_id_104249">
+		<!-- M. Def. +390 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>390</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104250" name="option_id_104250">
+		<!-- M. Def. +420 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>420</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104251" name="option_id_104251">
+		<!-- M. Def. +460 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>460</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104252" name="option_id_104252">
+		<!-- M. Def. +500 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104253" name="option_id_104253">
+		<!-- M. Def. +540 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>540</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104254" name="option_id_104254">
+		<!-- M. Def. +580 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>580</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104255" name="option_id_104255">
+		<!-- M. Def. +620 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>620</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104256" name="option_id_104256">
+		<!-- M. Def. +660 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>660</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104257" name="option_id_104257">
+		<!-- M. Def. +700 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>700</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104258" name="option_id_104258">
+		<!-- M. Def. +740 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>740</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104259" name="option_id_104259">
+		<!-- M. Def. +780 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>780</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104260" name="option_id_104260">
+		<!-- M. Def. +800 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>800</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104261" name="option_id_104261">
+		<!-- M. Def. +820 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>820</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104262" name="option_id_104262">
+		<!-- M. Def. +840 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>840</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104263" name="option_id_104263">
+		<!-- M. Def. +860 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>860</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104264" name="option_id_104264">
+		<!-- M. Def. +880 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>880</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104265" name="option_id_104265">
+		<!-- M. Def. +900 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>900</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104266" name="option_id_104266">
+		<!-- M. Def. +1000 -->
+		<effects>
+			<effect name="MagicalDefence">
+				<amount>1000</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104267" name="option_id_104267">
+		<!-- P. Def. +50 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104268" name="option_id_104268">
+		<!-- P. Def. +70 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104269" name="option_id_104269">
+		<!-- P. Def. +80 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104270" name="option_id_104270">
+		<!-- P. Def. +90 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104271" name="option_id_104271">
+		<!-- P. Def. +100 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104272" name="option_id_104272">
+		<!-- P. Def. +110 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>110</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104273" name="option_id_104273">
+		<!-- P. Def. +120 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104274" name="option_id_104274">
+		<!-- P. Def. +130 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>130</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104275" name="option_id_104275">
+		<!-- P. Def. +140 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>140</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104276" name="option_id_104276">
+		<!-- P. Def. +150 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104277" name="option_id_104277">
+		<!-- P. Def. +180 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>180</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104278" name="option_id_104278">
+		<!-- P. Def. +210 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>210</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104279" name="option_id_104279">
+		<!-- P. Def. +240 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>240</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104280" name="option_id_104280">
+		<!-- P. Def. +270 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>270</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104281" name="option_id_104281">
+		<!-- P. Def. +300 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104282" name="option_id_104282">
+		<!-- P. Def. +330 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>330</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104283" name="option_id_104283">
+		<!-- P. Def. +360 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>360</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104284" name="option_id_104284">
+		<!-- P. Def. +390 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>390</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104285" name="option_id_104285">
+		<!-- P. Def. +420 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>420</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104286" name="option_id_104286">
+		<!-- P. Def. +460 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>460</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104287" name="option_id_104287">
+		<!-- P. Def. +500 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104288" name="option_id_104288">
+		<!-- P. Def. +540 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>540</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104289" name="option_id_104289">
+		<!-- P. Def. +580 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>580</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104290" name="option_id_104290">
+		<!-- P. Def. +620 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>620</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104291" name="option_id_104291">
+		<!-- P. Def. +660 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>660</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104292" name="option_id_104292">
+		<!-- P. Def. +700 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>700</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104293" name="option_id_104293">
+		<!-- P. Def. +740 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>740</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104294" name="option_id_104294">
+		<!-- P. Def. +780 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>780</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104295" name="option_id_104295">
+		<!-- P. Def. +800 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>800</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104296" name="option_id_104296">
+		<!-- P. Def. +820 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>820</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104297" name="option_id_104297">
+		<!-- P. Def. +840 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>840</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104298" name="option_id_104298">
+		<!-- P. Def. +860 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>860</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+	<option id="104299" name="option_id_104299">
+		<!-- P. Def. +880 -->
+		<effects>
+			<effect name="PhysicalDefence">
+				<amount>880</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
+	</option>
+</list>

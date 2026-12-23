@@ -73,8 +73,44 @@ public class ItemVariables extends AbstractVariables
 	 */
 	public ItemVariables(int objectId)
 	{
+		this(objectId, true);
+	}
+	
+	/**
+	 * Creates a new {@code ItemVariables} instance for a specific object.<br>
+	 * When {@code restore} is {@code false}, skips the database query so values can be populated in batch.
+	 * @param objectId The unique identifier of the item.
+	 * @param restore Whether to load existing variables from the database immediately.
+	 */
+	public ItemVariables(int objectId, boolean restore)
+	{
 		_objectId = objectId;
-		restoreMe();
+		if (restore)
+		{
+			restoreMe();
+		}
+		else
+		{
+			clearChangeTracking();
+		}
+	}
+	
+	/**
+	 * Sets a variable loaded directly from the database without marking the container as dirty.
+	 * @param var The variable name.
+	 * @param val The variable value.
+	 */
+	public void loadFromDb(String var, String val)
+	{
+		set(var, val, false);
+	}
+	
+	/**
+	 * Clears the dirty flag after batch-loading values from the database.
+	 */
+	public void markClean()
+	{
+		compareAndSetChanges(true, false);
 	}
 	
 	/**

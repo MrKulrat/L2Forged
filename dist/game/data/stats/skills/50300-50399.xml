@@ -2642,6 +2642,30 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="TriggerSkillByDamageReceived" fromLevel="12" toLevel="17">
+				<!-- Shining Restoration (Soul Recovery) -->
+				<attackerType>Creature</attackerType>
+				<minDamage>1</minDamage>
+				<chance>
+					<!-- TriggerSkillByDamageReceived reads int; client 1/1.5/2/2.5/3/4 -->
+					<value level="12">1</value>
+					<value level="13">1</value>
+					<value level="14">2</value>
+					<value level="15">2</value>
+					<value level="16">3</value>
+					<value level="17">4</value>
+				</chance>
+				<targetType>SELF</targetType>
+				<skillId>50331</skillId> <!-- Soul Recovery -->
+				<skillLevel>
+					<value level="12">1</value>
+					<value level="13">2</value>
+					<value level="14">3</value>
+					<value level="15">4</value>
+					<value level="16">5</value>
+					<value level="17">6</value>
+				</skillLevel>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="50326" toLevel="1" name="Not used - Summon Agathion Ignis">
@@ -2722,7 +2746,15 @@
 		<operateType>A1</operateType>
 		<targetType>SELF</targetType>
 		<effectPoint>1</effectPoint>
-		<reuseDelay>50000</reuseDelay>
+		<isTriggeredSkill>true</isTriggeredSkill>
+		<reuseDelay>
+			<value level="1">50000</value>
+			<value level="2">48000</value>
+			<value level="3">46000</value>
+			<value level="4">44000</value>
+			<value level="5">42000</value>
+			<value level="6">40000</value>
+		</reuseDelay>
 		<effects>
 			<effect name="Heal">
 				<power>

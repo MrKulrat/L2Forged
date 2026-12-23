@@ -35,6 +35,7 @@ import org.l2jmobius.gameserver.entity.itemcontainer.PlayerInventory;
 import org.l2jmobius.gameserver.mechanics.effects.AbstractEffect;
 import org.l2jmobius.gameserver.mechanics.skill.AbnormalType;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
+import org.l2jmobius.gameserver.mechanics.stats.Stat;
 import org.l2jmobius.gameserver.network.serverpackets.ExBreakEquipmentNoti;
 import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
 import org.l2jmobius.gameserver.util.StatSet;
@@ -74,6 +75,11 @@ public class EquipmentBreak extends AbstractEffect
 		}
 		
 		if ((effected == null) || !effected.isPlayer())
+		{
+			return;
+		}
+		
+		if (Rnd.get(100) < effected.getStat().getValue(Stat.UNEQUIP_RESIST, 0))
 		{
 			return;
 		}

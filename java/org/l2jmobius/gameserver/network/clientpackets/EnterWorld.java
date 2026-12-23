@@ -892,15 +892,7 @@ public class EnterWorld extends ClientPacket
 		
 		SiegeManager.getInstance().sendSiegeInfo(player);
 		
-		// Activate all agathions when available.
-		for (int slot = Inventory.PAPERDOLL_AGATHION1; slot <= Inventory.PAPERDOLL_AGATHION5; slot++)
-		{
-			final Item agathionItem = player.getInventory().unEquipItemInSlot(slot);
-			if (agathionItem != null)
-			{
-				player.getInventory().equipItemAndRecord(agathionItem);
-			}
-		}
+		// Agathion skills are already applied by PlayerInventory.applyItemSkills() during onPlayerEnter().
 		
 		// Old ammunition check.
 		final Item leftHandItem = player.getInventory().getPaperdollItem(Inventory.PAPERDOLL_LHAND);

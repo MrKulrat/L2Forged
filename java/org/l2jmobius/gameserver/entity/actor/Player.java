@@ -9048,12 +9048,10 @@ public class Player extends Playable
 		// Restore Relics.
 		final RelicList relicList = player.getRelicList();
 		relicList.restore();
-		player.sendPacket(new ExRelicsList(player)); // Update confirmed relic list relics count.
 		
 		// Restore Relic collections.
 		relicList.restoreCollections();
 		relicList.restoreCollectionBonuses();
-		player.sendPacket(new ExRelicsCollectionInfo(player));
 		
 		// Load Premium Item List.
 		player.getPremiumItemList().restore();

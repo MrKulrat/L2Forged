@@ -8060,4 +8060,25 @@
 		<reward id="99953" count="1" type="ON_SUCCESS" /> <!-- Package: Gran Kain's Pendant - Sealed -->
 		<reward id="94262" count="1" type="ON_FAILURE" /> <!-- Package: Einhasad's Pendant Lv. 5 - Sealed -->
 	</item>
+	<!-- Fafurion's Belt (Sealed) -->
+	<item one="94621" enchantOne="10" two="94621" enchantTwo="10" commission="300000000" chance="25" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / +10 Blessed Dragon Belt - Sealed -->
+		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
+		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
+	</item>
+	<item one="94621" enchantOne="10" two="98039" commission="20000" chance="0.1" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone -->
+		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
+		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
+	</item>
+	<item one="94621" enchantOne="10" two="98040" commission="20000" chance="0.1" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone - Sealed -->
+		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
+		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
+	</item>
+	<item one="94621" enchantOne="10" two="100602" commission="20000" chance="0.1" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / Transcendent Upgrade Stone (Time-limited) - Sealed -->
+		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
+		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
+	</item>
+	<item one="94621" enchantOne="10" two="91862" enchantTwo="10" commission="300000000" chance="10" announce="true"> <!-- +10 Blessed Dragon Belt - Sealed / +10 Dragon Belt - Sealed -->
+		<reward id="107068" count="1" type="ON_SUCCESS" /> <!-- Fafurion's Belt - Sealed -->
+		<reward id="94621" count="1" enchant="10" type="ON_FAILURE" /> <!-- +10 Blessed Dragon Belt - Sealed -->
+	</item>
 </list>

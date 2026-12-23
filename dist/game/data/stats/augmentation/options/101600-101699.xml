@@ -2,302 +2,1131 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
 	<option id="101600" name="option_id_101600">
 		<!-- Received P. Skill Critical Damage -238 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-238</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101601" name="option_id_101601">
 		<!-- Received P. Skill Critical Damage -267 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-267</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101602" name="option_id_101602">
 		<!-- Received P. Skill Critical Damage -300 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101603" name="option_id_101603">
 		<!-- Received M. Skill Critical Damage -70 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101604" name="option_id_101604">
 		<!-- Received M. Skill Critical Damage -74 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-74</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101605" name="option_id_101605">
 		<!-- Received M. Skill Critical Damage -79 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-79</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101606" name="option_id_101606">
 		<!-- Received M. Skill Critical Damage -84 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-84</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101607" name="option_id_101607">
 		<!-- Received M. Skill Critical Damage -89 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-89</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101608" name="option_id_101608">
 		<!-- Received M. Skill Critical Damage -94 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-94</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101609" name="option_id_101609">
 		<!-- Received M. Skill Critical Damage -100 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101610" name="option_id_101610">
 		<!-- Received M. Skill Critical Damage -106 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-106</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101611" name="option_id_101611">
 		<!-- Received M. Skill Critical Damage -112 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-112</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101612" name="option_id_101612">
 		<!-- Received M. Skill Critical Damage -119 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-119</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101613" name="option_id_101613">
 		<!-- Received M. Skill Critical Damage -126 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-126</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101614" name="option_id_101614">
 		<!-- Received M. Skill Critical Damage -133 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-133</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101615" name="option_id_101615">
 		<!-- Received M. Skill Critical Damage -141 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-141</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101616" name="option_id_101616">
 		<!-- Received M. Skill Critical Damage -150 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101617" name="option_id_101617">
 		<!-- Received M. Skill Critical Damage -168 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-168</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101618" name="option_id_101618">
 		<!-- Received M. Skill Critical Damage -189 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-189</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101619" name="option_id_101619">
 		<!-- Received M. Skill Critical Damage -212 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-212</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101620" name="option_id_101620">
 		<!-- Received M. Skill Critical Damage -238 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-238</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101621" name="option_id_101621">
 		<!-- Received M. Skill Critical Damage -267 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-267</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101622" name="option_id_101622">
 		<!-- Received M. Skill Critical Damage -300 -->
+		<effects>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101623" name="option_id_101623">
 		<!-- Received Skill Critical Damage -70 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-70</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101624" name="option_id_101624">
 		<!-- Received Skill Critical Damage -74 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-74</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-74</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101625" name="option_id_101625">
 		<!-- Received Skill Critical Damage -79 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-79</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-79</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101626" name="option_id_101626">
 		<!-- Received Skill Critical Damage -84 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-84</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-84</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101627" name="option_id_101627">
 		<!-- Received Skill Critical Damage -89 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-89</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-89</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101628" name="option_id_101628">
 		<!-- Received Skill Critical Damage -94 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-94</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-94</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101629" name="option_id_101629">
 		<!-- Received Skill Critical Damage -100 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101630" name="option_id_101630">
 		<!-- Received Skill Critical Damage -106 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-106</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-106</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101631" name="option_id_101631">
 		<!-- Received Skill Critical Damage -112 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-112</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-112</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101632" name="option_id_101632">
 		<!-- Received Skill Critical Damage -119 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-119</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-119</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101633" name="option_id_101633">
 		<!-- Received Skill Critical Damage -126 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-126</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-126</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101634" name="option_id_101634">
 		<!-- Received Skill Critical Damage -133 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-133</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-133</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101635" name="option_id_101635">
 		<!-- Received Skill Critical Damage -141 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-141</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-141</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101636" name="option_id_101636">
 		<!-- Received Skill Critical Damage -150 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-150</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101637" name="option_id_101637">
 		<!-- Received Skill Critical Damage -168 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-168</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-168</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101638" name="option_id_101638">
 		<!-- Received Skill Critical Damage -189 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-189</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-189</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101639" name="option_id_101639">
 		<!-- Received Skill Critical Damage -212 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-212</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-212</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101640" name="option_id_101640">
 		<!-- Received Skill Critical Damage -238 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-238</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-238</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101641" name="option_id_101641">
 		<!-- Received Skill Critical Damage -267 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-267</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-267</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101642" name="option_id_101642">
 		<!-- Received Skill Critical Damage -300 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101643" name="option_id_101643">
 		<!-- Acquired XP/ SP +5%, HP/ MP Recovery Rate +2 -->
+		<effects>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="HpRegen">
+				<amount>2</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MpRegen">
+				<amount>2</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101644" name="option_id_101644">
 		<!-- PvE damage bonus +3%, acquired XP/ SP +5% -->
+		<effects>
+			<effect name="PveDamageBonus">
+				<amount>3</amount>
+			</effect>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="101645" name="option_id_101645">
 		<!-- Received PvP damage -3%, P./ M. Def. +300, P./ M. Atk. +300, acquired XP/ SP +5% -->
+		<effects>
+			<effect name="PvpDamageDecrease">
+				<amount>3</amount>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="101646" name="option_id_101646">
 		<!-- P. Atk. +5, M. Atk. +5 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101647" name="option_id_101647">
 		<!-- P. Atk. +10, M. Atk. +10 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101648" name="option_id_101648">
 		<!-- P. Atk. +20, M. Atk. +20 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101649" name="option_id_101649">
 		<!-- P. Atk. +30, M. Atk. +30 -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101650" name="option_id_101650">
 		<!-- Acquired XP/ SP +5%, HP/ MP Recovery Rate +2, PvE damage bonus +1% -->
+		<effects>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="HpRegen">
+				<amount>2</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MpRegen">
+				<amount>2</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>1</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="101651" name="option_id_101651">
 		<!-- Acquired XP/ SP +5%, PvE damage bonus +3%, P./ M. Atk. +100 -->
+		<effects>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>3</amount>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101652" name="option_id_101652">
 		<!-- Acquired XP/ SP +10%, received PvP damage -3%, P./ M. Def. +400, P./ M. Atk. +300 -->
+		<effects>
+			<effect name="ExpModify">
+				<amount>10</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>10</amount>
+			</effect>
+			<effect name="PvpDamageDecrease">
+				<amount>3</amount>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>400</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>400</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101653" name="option_id_101653">
 		<!-- P./ M. Atk. +100, PvE damage bonus +1%, acquired XP/ SP +5% -->
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>1</amount>
+			</effect>
+			<effect name="ExpModify">
+				<amount>5</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>5</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="101654" name="option_id_101654">
 		<!-- Skill Critical Rate +3%, Skill Critical Damage +3%, PvE damage bonus +3%, acquired XP/ SP +10% -->
+		<effects>
+			<effect name="PhysicalSkillCriticalRate">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalRate">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PhysicalSkillCriticalDamage">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicCriticalDamage">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveDamageBonus">
+				<amount>3</amount>
+			</effect>
+			<effect name="ExpModify">
+				<amount>10</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>10</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="101655" name="option_id_101655">
 		<!-- Suppression Resistance +2%, Dagger Resistance +1.5% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SUPPRESSION>2</SUPPRESSION>
+			</effect>
+			<effect name="DefenceTrait">
+				<DAGGER>1.5</DAGGER>
+			</effect>
+		</effects>
 	</option>
 	<option id="101656" name="option_id_101656">
 		<!-- Received Skill Critical Rate -1%, received Skill Critical Damage -1% -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalRate">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>1</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101657" name="option_id_101657">
 		<!-- Max HP +100 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101658" name="option_id_101658">
 		<!-- Suppression Resistance +2%, Dagger Resistance +1% -->
+		<effects>
+			<effect name="DefenceTrait">
+				<SUPPRESSION>2</SUPPRESSION>
+			</effect>
+			<effect name="DefenceTrait">
+				<DAGGER>1</DAGGER>
+			</effect>
+		</effects>
 	</option>
 	<option id="101659" name="option_id_101659">
 		<!-- Max HP +30 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101660" name="option_id_101660">
 		<!-- Max HP +35 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>35</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101661" name="option_id_101661">
 		<!-- Max HP +40 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>40</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101662" name="option_id_101662">
 		<!-- Max HP +45 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>45</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101663" name="option_id_101663">
 		<!-- Max HP +50 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101664" name="option_id_101664">
 		<!-- Max HP +55 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>55</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101665" name="option_id_101665">
 		<!-- Max HP +60 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>60</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101666" name="option_id_101666">
 		<!-- Max HP +65 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>65</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101667" name="option_id_101667">
 		<!-- Max HP +70 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101668" name="option_id_101668">
 		<!-- Max HP +75 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>75</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101669" name="option_id_101669">
 		<!-- Max HP +80 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101670" name="option_id_101670">
 		<!-- Max HP +85 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>85</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101671" name="option_id_101671">
 		<!-- Max HP +90 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101672" name="option_id_101672">
 		<!-- Max HP +95 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>95</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101673" name="option_id_101673">
 		<!-- Max HP +100 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101674" name="option_id_101674">
 		<!-- Max HP +120 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101675" name="option_id_101675">
 		<!-- Max HP +130 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>130</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101676" name="option_id_101676">
 		<!-- Max HP +140 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>140</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101677" name="option_id_101677">
 		<!-- Max HP +150 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101678" name="option_id_101678">
 		<!-- Max HP +200 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101679" name="option_id_101679">
 		<!-- Max HP +250 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>250</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101680" name="option_id_101680">
 		<!-- Max HP +300 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101681" name="option_id_101681">
 		<!-- Max HP +350 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>350</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101682" name="option_id_101682">
 		<!-- Max HP +400 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>400</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101683" name="option_id_101683">
 		<!-- Max HP +500 -->
+		<effects>
+			<effect name="MaxHp">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101684" name="option_id_101684">
 		<!-- Max MP +30 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101685" name="option_id_101685">
 		<!-- Max MP +35 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>35</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101686" name="option_id_101686">
 		<!-- Max MP +40 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>40</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101687" name="option_id_101687">
 		<!-- Max MP +45 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>45</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101688" name="option_id_101688">
 		<!-- Max MP +50 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101689" name="option_id_101689">
 		<!-- Max MP +55 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>55</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101690" name="option_id_101690">
 		<!-- Max MP +60 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>60</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101691" name="option_id_101691">
 		<!-- Max MP +65 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>65</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101692" name="option_id_101692">
 		<!-- Max MP +70 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101693" name="option_id_101693">
 		<!-- Max MP +75 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>75</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101694" name="option_id_101694">
 		<!-- Max MP +80 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101695" name="option_id_101695">
 		<!-- Max MP +85 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>85</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101696" name="option_id_101696">
 		<!-- Max MP +90 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101697" name="option_id_101697">
 		<!-- Max MP +95 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>95</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101698" name="option_id_101698">
 		<!-- Max MP +100 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="101699" name="option_id_101699">
 		<!-- Max MP +120 -->
+		<effects>
+			<effect name="MaxMp">
+				<amount>120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 </list>

@@ -36,6 +36,7 @@ public class Hp extends AbstractEffect
 {
 	private final int _amount;
 	private final StatModifierType _mode;
+	private final boolean _useCurrentHp;
 	
 	/**
 	 * Creates a new {@code Hp} effect using the provided parameters.<br>
@@ -46,6 +47,7 @@ public class Hp extends AbstractEffect
 	{
 		_amount = params.getInt("amount", 0);
 		_mode = params.getEnum("mode", StatModifierType.class, StatModifierType.DIFF);
+		_useCurrentHp = params.getBoolean("useCurrentHp", false);
 	}
 	
 	/**
@@ -95,7 +97,8 @@ public class Hp extends AbstractEffect
 			}
 			case PER:
 			{
-				amount = Math.min((effected.getMaxHp() * basicAmount) / 100, Math.max(0, effected.getMaxRecoverableHp() - effected.getCurrentHp()));
+				final double baseHp = _useCurrentHp ? effected.getCurrentHp() : effected.getMaxHp();
+				amount = Math.min((baseHp * basicAmount) / 100, Math.max(0, effected.getMaxRecoverableHp() - effected.getCurrentHp()));
 				break;
 			}
 		}

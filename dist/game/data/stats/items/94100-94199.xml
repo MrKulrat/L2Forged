@@ -303,14 +303,13 @@
 		<set name="is_tradable" val="false" />
 		<set name="is_dropable" val="false" />
 		<set name="is_sellable" val="false" />
-		<set name="bodypart" val="talisman" />
+		<set name="bodypart" val="deco1" />
 		<set name="enchant_enabled" val="true" />
+		<set name="enchant_limit" val="10" />
 		<conditions msgId="113" addName="1">
 			<player level="60" />
 		</conditions>
 		<skills>
-			<skill id="35020" level="1" type="ON_EQUIP" /> <!-- Not used - Talisman of Baium -->
-			<skill id="35021" level="1" type="ON_UNEQUIP" /> <!-- Not used - Talisman of Baium - Removal -->
 			<skill id="50191" level="1" /> <!-- Talisman of Baium -->
 			<skill id="50191" level="2" type="ON_ENCHANT" type_value="1" /> <!-- +1 Talisman of Baium -->
 			<skill id="50191" level="3" type="ON_ENCHANT" type_value="2" /> <!-- +2 Talisman of Baium -->

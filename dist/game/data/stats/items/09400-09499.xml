@@ -15,6 +15,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">159</stat>
 		</stats>
@@ -52,6 +53,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">134</stat>
 		</stats>
@@ -89,6 +91,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">119</stat>
 		</stats>
@@ -126,6 +129,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">101</stat>
 		</stats>
@@ -163,6 +167,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">79</stat>
 			<stat type="maxMp">480</stat>
@@ -201,6 +206,7 @@
 		<set name="is_dropable" val="false" />
 		<set name="is_freightable" val="true" />
 		<set name="ensoulNormalSlots" val="1" />
+		<set name="ensoulSpecialSlots" val="1" />
 		<stats>
 			<stat type="pDef">68</stat>
 			<stat type="maxMp">305</stat>

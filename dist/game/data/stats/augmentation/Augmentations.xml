@@ -20445,710 +20445,706 @@
 			</optionGroup>
 		</augmentation>
 		<!-- Blessed Augmenting Stone: Special Equipment -->
-		<augmentation mineralId="97789" itemGroup="34">
+		<augmentation mineralId="97789" itemGroup="34"> <!-- Blessed Augmenting Stone: Special Equipment - Sealed / Cloaks (Legion Cloak, Cloak of Protection, etc.) -->
 			<optionGroup order="0">
-				<optionCategory chance="20">
-					<option id="95149" chance="11" />
-					<option id="95150" chance="10.7" />
-					<optionRange from="95151" to="95153" chance="10" />
-					<optionRange from="95154" to="95155" chance="7" />
-					<option id="95156" chance="6" />
-					<optionRange from="95157" to="95159" chance="5" />
-					<optionRange from="95160" to="95162" chance="3" />
-					<option id="95163" chance="1.3" />
-					<optionRange from="95164" to="95165" chance="1" />
-					<option id="95166" chance="0.8" />
-					<optionRange from="95167" to="95168" chance="0.1" />
+				<optionCategory chance="10"> <!-- P. Atk. +30 ~ +500 -->
+					<optionRange from="99047" to="99051" chance="10" />
+					<optionRange from="99052" to="99059" chance="5" />
+					<optionRange from="99060" to="99061" chance="2" />
+					<optionRange from="99062" to="99065" chance="1" />
+					<optionRange from="99066" to="99067" chance="0.5" />
+					<option id="99068" chance="0.4" />
+					<option id="99069" chance="0.3" />
+					<option id="99070" chance="0.2" />
+					<option id="99071" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="20">
-					<option id="95169" chance="11" />
-					<option id="95170" chance="10.7" />
-					<optionRange from="95171" to="95173" chance="10" />
-					<optionRange from="95174" to="95175" chance="7" />
-					<option id="95176" chance="6" />
-					<optionRange from="95177" to="95179" chance="5" />
-					<optionRange from="95180" to="95182" chance="3" />
-					<option id="95183" chance="1.3" />
-					<optionRange from="95184" to="95185" chance="1" />
-					<option id="95186" chance="0.8" />
-					<optionRange from="95187" to="95188" chance="0.1" />
+				<optionCategory chance="10"> <!-- M. Atk. +30 ~ +500 -->
+					<optionRange from="99072" to="99076" chance="10" />
+					<optionRange from="99077" to="99084" chance="5" />
+					<optionRange from="99085" to="99086" chance="2" />
+					<optionRange from="99087" to="99090" chance="1" />
+					<optionRange from="99091" to="99092" chance="0.5" />
+					<option id="99093" chance="0.4" />
+					<option id="99094" chance="0.3" />
+					<option id="99095" chance="0.2" />
+					<option id="99096" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95189" chance="11" />
-					<option id="95190" chance="10.7" />
-					<optionRange from="95191" to="95193" chance="10" />
-					<optionRange from="95194" to="95195" chance="7" />
-					<option id="95196" chance="6" />
-					<optionRange from="95197" to="95199" chance="5" />
-					<optionRange from="95200" to="95202" chance="3" />
-					<option id="95203" chance="1.3" />
-					<optionRange from="95204" to="95205" chance="1" />
-					<option id="95206" chance="0.8" />
-					<optionRange from="95207" to="95208" chance="0.1" />
+				<optionCategory chance="15"> <!-- P. Def. +30 ~ +500 -->
+					<optionRange from="99097" to="99101" chance="10" />
+					<optionRange from="99102" to="99109" chance="5" />
+					<optionRange from="99110" to="99111" chance="2" />
+					<optionRange from="99112" to="99115" chance="1" />
+					<optionRange from="99116" to="99117" chance="0.5" />
+					<option id="99118" chance="0.4" />
+					<option id="99119" chance="0.3" />
+					<option id="99120" chance="0.2" />
+					<option id="99121" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95209" chance="11" />
-					<option id="95210" chance="10.7" />
-					<optionRange from="95211" to="95213" chance="10" />
-					<optionRange from="95214" to="95215" chance="7" />
-					<option id="95216" chance="6" />
-					<optionRange from="95217" to="95219" chance="5" />
-					<optionRange from="95220" to="95222" chance="3" />
-					<option id="95223" chance="1.3" />
-					<optionRange from="95224" to="95225" chance="1" />
-					<option id="95226" chance="0.8" />
-					<optionRange from="95227" to="95228" chance="0.1" />
+				<optionCategory chance="15"> <!-- M. Def. +30 ~ +500 -->
+					<optionRange from="99122" to="99126" chance="10" />
+					<optionRange from="99127" to="99134" chance="5" />
+					<optionRange from="99135" to="99136" chance="2" />
+					<optionRange from="99137" to="99140" chance="1" />
+					<optionRange from="99141" to="99142" chance="0.5" />
+					<option id="99143" chance="0.4" />
+					<option id="99144" chance="0.3" />
+					<option id="99145" chance="0.2" />
+					<option id="99146" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95229" chance="11" />
-					<option id="95230" chance="10.7" />
-					<optionRange from="95231" to="95233" chance="10" />
-					<optionRange from="95234" to="95235" chance="7" />
-					<option id="95236" chance="6" />
-					<optionRange from="95237" to="95239" chance="5" />
-					<optionRange from="95240" to="95242" chance="3" />
-					<option id="95243" chance="1.3" />
-					<optionRange from="95244" to="95245" chance="1" />
-					<option id="95246" chance="0.8" />
-					<optionRange from="95247" to="95248" chance="0.1" />
+				<optionCategory chance="25"> <!-- Max HP +30 ~ +500 -->
+					<optionRange from="99147" to="99151" chance="10" />
+					<optionRange from="99152" to="99159" chance="5" />
+					<optionRange from="99160" to="99161" chance="2" />
+					<optionRange from="99162" to="99165" chance="1" />
+					<optionRange from="99166" to="99167" chance="0.5" />
+					<option id="99168" chance="0.4" />
+					<option id="99169" chance="0.3" />
+					<option id="99170" chance="0.2" />
+					<option id="99171" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95389" to="95393" chance="15" />
-					<option id="95394" chance="14.5" />
-					<option id="95395" chance="8" />
-					<optionRange from="95396" to="95397" chance="1" />
-					<option id="95398" chance="0.5" />
-				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95399" to="95403" chance="15" />
-					<option id="95404" chance="14.5" />
-					<option id="95405" chance="8" />
-					<optionRange from="95406" to="95407" chance="1" />
-					<option id="95408" chance="0.5" />
+				<optionCategory chance="25"> <!-- Max MP +30 ~ +500 -->
+					<optionRange from="99172" to="99176" chance="10" />
+					<optionRange from="99177" to="99184" chance="5" />
+					<optionRange from="99185" to="99186" chance="2" />
+					<optionRange from="99187" to="99190" chance="1" />
+					<optionRange from="99191" to="99192" chance="0.5" />
+					<option id="99193" chance="0.4" />
+					<option id="99194" chance="0.3" />
+					<option id="99195" chance="0.2" />
+					<option id="99196" chance="0.1" />
 				</optionCategory>
 			</optionGroup>
 			<optionGroup order="1">
-				<optionCategory chance="22">
-					<option id="95249" chance="11" />
-					<option id="95250" chance="10.7" />
-					<optionRange from="95251" to="95253" chance="10" />
-					<optionRange from="95254" to="95255" chance="7" />
-					<option id="95256" chance="6" />
-					<optionRange from="95257" to="95259" chance="5" />
-					<optionRange from="95260" to="95262" chance="3" />
-					<option id="95263" chance="1.3" />
-					<optionRange from="95264" to="95265" chance="1" />
-					<option id="95266" chance="0.8" />
-					<optionRange from="95267" to="95268" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received P. Skill Critical Damage -15 ~ -250 -->
+					<optionRange from="99197" to="99201" chance="10" />
+					<optionRange from="99202" to="99209" chance="5" />
+					<optionRange from="99210" to="99211" chance="2" />
+					<optionRange from="99212" to="99215" chance="1" />
+					<optionRange from="99216" to="99217" chance="0.5" />
+					<option id="99218" chance="0.4" />
+					<option id="99219" chance="0.3" />
+					<option id="99220" chance="0.2" />
+					<option id="99221" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95269" chance="11" />
-					<option id="95270" chance="10.7" />
-					<optionRange from="95271" to="95273" chance="10" />
-					<optionRange from="95274" to="95275" chance="7" />
-					<option id="95276" chance="6" />
-					<optionRange from="95277" to="95279" chance="5" />
-					<optionRange from="95280" to="95282" chance="3" />
-					<option id="95283" chance="1.3" />
-					<optionRange from="95284" to="95285" chance="1" />
-					<option id="95286" chance="0.8" />
-					<optionRange from="95287" to="95288" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received M. Skill Critical Damage -15 ~ -250 -->
+					<optionRange from="99222" to="99226" chance="10" />
+					<optionRange from="99227" to="99234" chance="5" />
+					<optionRange from="99235" to="99236" chance="2" />
+					<optionRange from="99237" to="99240" chance="1" />
+					<optionRange from="99241" to="99242" chance="0.5" />
+					<option id="99243" chance="0.4" />
+					<option id="99244" chance="0.3" />
+					<option id="99245" chance="0.2" />
+					<option id="99246" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95289" chance="11" />
-					<option id="95290" chance="10.7" />
-					<optionRange from="95291" to="95293" chance="10" />
-					<optionRange from="95294" to="95295" chance="7" />
-					<option id="95296" chance="6" />
-					<optionRange from="95297" to="95299" chance="5" />
-					<optionRange from="95300" to="95302" chance="3" />
-					<option id="95303" chance="1.3" />
-					<optionRange from="95304" to="95305" chance="1" />
-					<option id="95306" chance="0.8" />
-					<optionRange from="95307" to="95308" chance="0.1" />
+				<optionCategory chance="10"> <!-- Received Skill Critical Damage -15 ~ -250 -->
+					<optionRange from="99247" to="99251" chance="10" />
+					<optionRange from="99252" to="99259" chance="5" />
+					<optionRange from="99260" to="99261" chance="2" />
+					<optionRange from="99262" to="99265" chance="1" />
+					<optionRange from="99266" to="99267" chance="0.5" />
+					<option id="99268" chance="0.4" />
+					<option id="99269" chance="0.3" />
+					<option id="99270" chance="0.2" />
+					<option id="99271" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95309" chance="11" />
-					<option id="95310" chance="10.7" />
-					<optionRange from="95311" to="95313" chance="10" />
-					<optionRange from="95314" to="95315" chance="7" />
-					<option id="95316" chance="6" />
-					<optionRange from="95317" to="95319" chance="5" />
-					<optionRange from="95320" to="95322" chance="3" />
-					<option id="95323" chance="1.3" />
-					<optionRange from="95324" to="95325" chance="1" />
-					<option id="95326" chance="0.8" />
-					<optionRange from="95327" to="95328" chance="0.1" />
+				<optionCategory chance="37.5"> <!-- Received AoE Skill Damage -1% ~ -7% -->
+					<optionRange from="99272" to="99276" chance="10" />
+					<optionRange from="99277" to="99284" chance="5" />
+					<optionRange from="99285" to="99286" chance="2" />
+					<optionRange from="99287" to="99290" chance="1" />
+					<optionRange from="99291" to="99292" chance="0.5" />
+					<option id="99293" chance="0.4" />
+					<option id="99294" chance="0.3" />
+					<option id="99295" chance="0.2" />
+					<option id="99296" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95329" chance="11" />
-					<option id="95330" chance="10.7" />
-					<optionRange from="95331" to="95333" chance="10" />
-					<optionRange from="95334" to="95335" chance="7" />
-					<option id="95336" chance="6" />
-					<optionRange from="95337" to="95339" chance="5" />
-					<optionRange from="95340" to="95342" chance="3" />
-					<option id="95343" chance="1.3" />
-					<optionRange from="95344" to="95345" chance="1" />
-					<option id="95346" chance="0.8" />
-					<optionRange from="95347" to="95348" chance="0.1" />
-				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95349" chance="11" />
-					<option id="95350" chance="10.7" />
-					<optionRange from="95351" to="95353" chance="10" />
-					<optionRange from="95354" to="95355" chance="7" />
-					<option id="95356" chance="6" />
-					<optionRange from="95357" to="95359" chance="5" />
-					<optionRange from="95360" to="95362" chance="3" />
-					<option id="95363" chance="1.3" />
-					<optionRange from="95364" to="95365" chance="1" />
-					<option id="95366" chance="0.8" />
-					<optionRange from="95367" to="95368" chance="0.1" />
-				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95369" chance="11" />
-					<option id="95370" chance="10.7" />
-					<optionRange from="95371" to="95373" chance="10" />
-					<optionRange from="95374" to="95375" chance="7" />
-					<option id="95376" chance="6" />
-					<optionRange from="95377" to="95379" chance="5" />
-					<optionRange from="95380" to="95382" chance="3" />
-					<option id="95383" chance="1.3" />
-					<optionRange from="95384" to="95385" chance="1" />
-					<option id="95386" chance="0.8" />
-					<optionRange from="95387" to="95388" chance="0.1" />
+				<optionCategory chance="0.5"> <!-- Armor enchant rate +0.08% ~ +0.5% -->
+					<option id="99297" chance="80" />
+					<option id="99298" chance="10" />
+					<option id="99299" chance="9" />
+					<option id="99300" chance="0.8" />
+					<option id="99301" chance="0.2" />
 				</optionCategory>
 			</optionGroup>
 		</augmentation>
 		<!-- Blessed Augmenting Stone: Special Equipment -->
-		<augmentation mineralId="97789" itemGroup="35">
+		<augmentation mineralId="97789" itemGroup="35"> <!-- Blessed Augmenting Stone: Special Equipment - Sealed / Heavenly Cloak -->
 			<optionGroup order="0">
-				<optionCategory chance="20">
-					<option id="95149" chance="11" />
-					<option id="95150" chance="10.7" />
-					<optionRange from="95151" to="95153" chance="10" />
-					<optionRange from="95154" to="95155" chance="7" />
-					<option id="95156" chance="6" />
-					<optionRange from="95157" to="95159" chance="5" />
-					<optionRange from="95160" to="95162" chance="3" />
-					<option id="95163" chance="1.3" />
-					<optionRange from="95164" to="95165" chance="1" />
-					<option id="95166" chance="0.8" />
-					<optionRange from="95167" to="95168" chance="0.1" />
+				<optionCategory chance="10"> <!-- P. Atk. +50 ~ +1000 -->
+					<option id="99302" chance="11" />
+					<optionRange from="99303" to="99306" chance="10" />
+					<optionRange from="99307" to="99312" chance="5" />
+					<option id="99313" chance="4" />
+					<optionRange from="99314" to="99316" chance="2" />
+					<optionRange from="99317" to="99321" chance="1" />
+					<option id="99322" chance="1.2" />
+					<option id="99323" chance="1" />
+					<optionRange from="99324" to="99325" chance="0.5" />
+					<option id="99326" chance="0.15" />
+					<optionRange from="99327" to="99331" chance="0.1" />
+					<option id="99332" chance="0.05" />
+					<option id="99333" chance="0.04" />
+					<option id="99334" chance="0.03" />
+					<option id="99335" chance="0.02" />
+					<option id="99336" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="20">
-					<option id="95169" chance="11" />
-					<option id="95170" chance="10.7" />
-					<optionRange from="95171" to="95173" chance="10" />
-					<optionRange from="95174" to="95175" chance="7" />
-					<option id="95176" chance="6" />
-					<optionRange from="95177" to="95179" chance="5" />
-					<optionRange from="95180" to="95182" chance="3" />
-					<option id="95183" chance="1.3" />
-					<optionRange from="95184" to="95185" chance="1" />
-					<option id="95186" chance="0.8" />
-					<optionRange from="95187" to="95188" chance="0.1" />
+				<optionCategory chance="10"> <!-- M. Atk. +50 ~ +1000 -->
+					<option id="99337" chance="11" />
+					<optionRange from="99338" to="99341" chance="10" />
+					<optionRange from="99342" to="99347" chance="5" />
+					<option id="99348" chance="4" />
+					<optionRange from="99349" to="99351" chance="2" />
+					<optionRange from="99352" to="99356" chance="1" />
+					<option id="99357" chance="1.2" />
+					<option id="99358" chance="1" />
+					<optionRange from="99359" to="99360" chance="0.5" />
+					<option id="99361" chance="0.15" />
+					<optionRange from="99362" to="99366" chance="0.1" />
+					<option id="99367" chance="0.05" />
+					<option id="99368" chance="0.04" />
+					<option id="99369" chance="0.03" />
+					<option id="99370" chance="0.02" />
+					<option id="99371" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95189" chance="11" />
-					<option id="95190" chance="10.7" />
-					<optionRange from="95191" to="95193" chance="10" />
-					<optionRange from="95194" to="95195" chance="7" />
-					<option id="95196" chance="6" />
-					<optionRange from="95197" to="95199" chance="5" />
-					<optionRange from="95200" to="95202" chance="3" />
-					<option id="95203" chance="1.3" />
-					<optionRange from="95204" to="95205" chance="1" />
-					<option id="95206" chance="0.8" />
-					<optionRange from="95207" to="95208" chance="0.1" />
+				<optionCategory chance="15"> <!-- P. Def. +50 ~ +1000 -->
+					<option id="99372" chance="11" />
+					<optionRange from="99373" to="99376" chance="10" />
+					<optionRange from="99377" to="99382" chance="5" />
+					<option id="99383" chance="4" />
+					<optionRange from="99384" to="99386" chance="2" />
+					<optionRange from="99387" to="99391" chance="1" />
+					<option id="99392" chance="1.2" />
+					<option id="99393" chance="1" />
+					<optionRange from="99394" to="99395" chance="0.5" />
+					<option id="99396" chance="0.15" />
+					<optionRange from="99397" to="99401" chance="0.1" />
+					<option id="99402" chance="0.05" />
+					<option id="99403" chance="0.04" />
+					<option id="99404" chance="0.03" />
+					<option id="99405" chance="0.02" />
+					<option id="99406" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95209" chance="11" />
-					<option id="95210" chance="10.7" />
-					<optionRange from="95211" to="95213" chance="10" />
-					<optionRange from="95214" to="95215" chance="7" />
-					<option id="95216" chance="6" />
-					<optionRange from="95217" to="95219" chance="5" />
-					<optionRange from="95220" to="95222" chance="3" />
-					<option id="95223" chance="1.3" />
-					<optionRange from="95224" to="95225" chance="1" />
-					<option id="95226" chance="0.8" />
-					<optionRange from="95227" to="95228" chance="0.1" />
+				<optionCategory chance="15"> <!-- M. Def. +50 ~ +1000 -->
+					<option id="99407" chance="11" />
+					<optionRange from="99408" to="99411" chance="10" />
+					<optionRange from="99412" to="99417" chance="5" />
+					<option id="99418" chance="4" />
+					<optionRange from="99419" to="99421" chance="2" />
+					<optionRange from="99422" to="99426" chance="1" />
+					<option id="99427" chance="1.2" />
+					<option id="99428" chance="1" />
+					<optionRange from="99429" to="99430" chance="0.5" />
+					<option id="99431" chance="0.15" />
+					<optionRange from="99432" to="99436" chance="0.1" />
+					<option id="99437" chance="0.05" />
+					<option id="99438" chance="0.04" />
+					<option id="99439" chance="0.03" />
+					<option id="99440" chance="0.02" />
+					<option id="99441" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95229" chance="11" />
-					<option id="95230" chance="10.7" />
-					<optionRange from="95231" to="95233" chance="10" />
-					<optionRange from="95234" to="95235" chance="7" />
-					<option id="95236" chance="6" />
-					<optionRange from="95237" to="95239" chance="5" />
-					<optionRange from="95240" to="95242" chance="3" />
-					<option id="95243" chance="1.3" />
-					<optionRange from="95244" to="95245" chance="1" />
-					<option id="95246" chance="0.8" />
-					<optionRange from="95247" to="95248" chance="0.1" />
+				<optionCategory chance="25"> <!-- Max HP +50 ~ +1000 -->
+					<option id="99442" chance="11" />
+					<optionRange from="99443" to="99446" chance="10" />
+					<optionRange from="99447" to="99452" chance="5" />
+					<option id="99453" chance="4" />
+					<optionRange from="99454" to="99456" chance="2" />
+					<optionRange from="99457" to="99461" chance="1" />
+					<option id="99462" chance="1.2" />
+					<option id="99463" chance="1" />
+					<optionRange from="99464" to="99465" chance="0.5" />
+					<option id="99466" chance="0.15" />
+					<optionRange from="99467" to="99471" chance="0.1" />
+					<option id="99472" chance="0.05" />
+					<option id="99473" chance="0.04" />
+					<option id="99474" chance="0.03" />
+					<option id="99475" chance="0.02" />
+					<option id="99476" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95389" to="95393" chance="15" />
-					<option id="95394" chance="14.5" />
-					<option id="95395" chance="8" />
-					<optionRange from="95396" to="95397" chance="1" />
-					<option id="95398" chance="0.5" />
-				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95399" to="95403" chance="15" />
-					<option id="95404" chance="14.5" />
-					<option id="95405" chance="8" />
-					<optionRange from="95406" to="95407" chance="1" />
-					<option id="95408" chance="0.5" />
+				<optionCategory chance="25"> <!-- Max MP +50 ~ +1000 -->
+					<option id="99477" chance="11" />
+					<optionRange from="99478" to="99481" chance="10" />
+					<optionRange from="99482" to="99487" chance="5" />
+					<option id="99488" chance="4" />
+					<optionRange from="99489" to="99491" chance="2" />
+					<optionRange from="99492" to="99496" chance="1" />
+					<option id="99497" chance="1.2" />
+					<option id="99498" chance="1" />
+					<optionRange from="99499" to="99500" chance="0.5" />
+					<option id="99501" chance="0.15" />
+					<optionRange from="99502" to="99506" chance="0.1" />
+					<option id="99507" chance="0.05" />
+					<option id="99508" chance="0.04" />
+					<option id="99509" chance="0.03" />
+					<option id="99510" chance="0.02" />
+					<option id="99511" chance="0.01" />
 				</optionCategory>
 			</optionGroup>
 			<optionGroup order="1">
-				<optionCategory chance="22">
-					<option id="95249" chance="11" />
-					<option id="95250" chance="10.7" />
-					<optionRange from="95251" to="95253" chance="10" />
-					<optionRange from="95254" to="95255" chance="7" />
-					<option id="95256" chance="6" />
-					<optionRange from="95257" to="95259" chance="5" />
-					<optionRange from="95260" to="95262" chance="3" />
-					<option id="95263" chance="1.3" />
-					<optionRange from="95264" to="95265" chance="1" />
-					<option id="95266" chance="0.8" />
-					<optionRange from="95267" to="95268" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received P. Skill Critical Damage -50 ~ -350 -->
+					<option id="99512" chance="11" />
+					<optionRange from="99513" to="99516" chance="10" />
+					<optionRange from="99517" to="99522" chance="5" />
+					<option id="99523" chance="4" />
+					<optionRange from="99524" to="99526" chance="2" />
+					<optionRange from="99527" to="99531" chance="1" />
+					<option id="99532" chance="1.2" />
+					<option id="99533" chance="1" />
+					<optionRange from="99534" to="99535" chance="0.5" />
+					<option id="99536" chance="0.15" />
+					<optionRange from="99537" to="99541" chance="0.1" />
+					<option id="99542" chance="0.05" />
+					<option id="99543" chance="0.04" />
+					<option id="99544" chance="0.03" />
+					<option id="99545" chance="0.02" />
+					<option id="99546" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95269" chance="11" />
-					<option id="95270" chance="10.7" />
-					<optionRange from="95271" to="95273" chance="10" />
-					<optionRange from="95274" to="95275" chance="7" />
-					<option id="95276" chance="6" />
-					<optionRange from="95277" to="95279" chance="5" />
-					<optionRange from="95280" to="95282" chance="3" />
-					<option id="95283" chance="1.3" />
-					<optionRange from="95284" to="95285" chance="1" />
-					<option id="95286" chance="0.8" />
-					<optionRange from="95287" to="95288" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received M. Skill Critical Damage -50 ~ -350 -->
+					<option id="99547" chance="11" />
+					<optionRange from="99548" to="99551" chance="10" />
+					<optionRange from="99552" to="99557" chance="5" />
+					<option id="99558" chance="4" />
+					<optionRange from="99559" to="99561" chance="2" />
+					<optionRange from="99562" to="99566" chance="1" />
+					<option id="99567" chance="1.2" />
+					<option id="99568" chance="1" />
+					<optionRange from="99569" to="99570" chance="0.5" />
+					<option id="99571" chance="0.15" />
+					<optionRange from="99572" to="99576" chance="0.1" />
+					<option id="99577" chance="0.05" />
+					<option id="99578" chance="0.04" />
+					<option id="99579" chance="0.03" />
+					<option id="99580" chance="0.02" />
+					<option id="99581" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95289" chance="11" />
-					<option id="95290" chance="10.7" />
-					<optionRange from="95291" to="95293" chance="10" />
-					<optionRange from="95294" to="95295" chance="7" />
-					<option id="95296" chance="6" />
-					<optionRange from="95297" to="95299" chance="5" />
-					<optionRange from="95300" to="95302" chance="3" />
-					<option id="95303" chance="1.3" />
-					<optionRange from="95304" to="95305" chance="1" />
-					<option id="95306" chance="0.8" />
-					<optionRange from="95307" to="95308" chance="0.1" />
+				<optionCategory chance="10"> <!-- Received Skill Critical Damage -50 ~ -350 -->
+					<option id="99582" chance="11" />
+					<optionRange from="99583" to="99586" chance="10" />
+					<optionRange from="99587" to="99592" chance="5" />
+					<option id="99593" chance="4" />
+					<optionRange from="99594" to="99596" chance="2" />
+					<optionRange from="99597" to="99601" chance="1" />
+					<option id="99602" chance="1.2" />
+					<option id="99603" chance="1" />
+					<optionRange from="99604" to="99605" chance="0.5" />
+					<option id="99606" chance="0.15" />
+					<optionRange from="99607" to="99611" chance="0.1" />
+					<option id="99612" chance="0.05" />
+					<option id="99613" chance="0.04" />
+					<option id="99614" chance="0.03" />
+					<option id="99615" chance="0.02" />
+					<option id="99616" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95309" chance="11" />
-					<option id="95310" chance="10.7" />
-					<optionRange from="95311" to="95313" chance="10" />
-					<optionRange from="95314" to="95315" chance="7" />
-					<option id="95316" chance="6" />
-					<optionRange from="95317" to="95319" chance="5" />
-					<optionRange from="95320" to="95322" chance="3" />
-					<option id="95323" chance="1.3" />
-					<optionRange from="95324" to="95325" chance="1" />
-					<option id="95326" chance="0.8" />
-					<optionRange from="95327" to="95328" chance="0.1" />
+				<optionCategory chance="37.5"> <!-- Received AoE Skill Damage -1% ~ -10% -->
+					<option id="99617" chance="11" />
+					<optionRange from="99618" to="99621" chance="10" />
+					<optionRange from="99622" to="99627" chance="5" />
+					<option id="99628" chance="4" />
+					<optionRange from="99629" to="99631" chance="2" />
+					<optionRange from="99632" to="99636" chance="1" />
+					<option id="99637" chance="1.2" />
+					<option id="99638" chance="1" />
+					<optionRange from="99639" to="99640" chance="0.5" />
+					<option id="99641" chance="0.15" />
+					<optionRange from="99642" to="99646" chance="0.1" />
+					<option id="99647" chance="0.05" />
+					<option id="99648" chance="0.04" />
+					<option id="99649" chance="0.03" />
+					<option id="99650" chance="0.02" />
+					<option id="99651" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95329" chance="11" />
-					<option id="95330" chance="10.7" />
-					<optionRange from="95331" to="95333" chance="10" />
-					<optionRange from="95334" to="95335" chance="7" />
-					<option id="95336" chance="6" />
-					<optionRange from="95337" to="95339" chance="5" />
-					<optionRange from="95340" to="95342" chance="3" />
-					<option id="95343" chance="1.3" />
-					<optionRange from="95344" to="95345" chance="1" />
-					<option id="95346" chance="0.8" />
-					<optionRange from="95347" to="95348" chance="0.1" />
+				<optionCategory chance="0.5"> <!-- Armor enchant rate +0.08% ~ +0.5% -->
+					<option id="99652" chance="80" />
+					<option id="99653" chance="10" />
+					<option id="99654" chance="9" />
+					<option id="99655" chance="0.8" />
+					<option id="99656" chance="0.2" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95349" chance="11" />
-					<option id="95350" chance="10.7" />
-					<optionRange from="95351" to="95353" chance="10" />
-					<optionRange from="95354" to="95355" chance="7" />
-					<option id="95356" chance="6" />
-					<optionRange from="95357" to="95359" chance="5" />
-					<optionRange from="95360" to="95362" chance="3" />
-					<option id="95363" chance="1.3" />
-					<optionRange from="95364" to="95365" chance="1" />
-					<option id="95366" chance="0.8" />
-					<optionRange from="95367" to="95368" chance="0.1" />
+			</optionGroup>
+			<optionGroup order="2">
+				<optionCategory chance="1.25"> <!-- Arcane Damage Reduction -20 ~ -500 + XP/SP +1% ~ +20% -->
+					<optionRange from="99697" to="99699" chance="20" />
+					<optionRange from="99700" to="99702" chance="10" />
+					<option id="99703" chance="5" />
+					<option id="99704" chance="3" />
+					<option id="99705" chance="1.5" />
+					<option id="99706" chance="0.5" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95369" chance="11" />
-					<option id="95370" chance="10.7" />
-					<optionRange from="95371" to="95373" chance="10" />
-					<optionRange from="95374" to="95375" chance="7" />
-					<option id="95376" chance="6" />
-					<optionRange from="95377" to="95379" chance="5" />
-					<optionRange from="95380" to="95382" chance="3" />
-					<option id="95383" chance="1.3" />
-					<optionRange from="95384" to="95385" chance="1" />
-					<option id="95386" chance="0.8" />
-					<optionRange from="95387" to="95388" chance="0.1" />
+				<optionCategory chance="1.25"> <!-- Arcane Knockback/Knockdown Resistance +3% ~ +15% + XP/SP +1% ~ +20% -->
+					<optionRange from="99707" to="99709" chance="20" />
+					<optionRange from="99710" to="99712" chance="10" />
+					<option id="99713" chance="5" />
+					<option id="99714" chance="3" />
+					<option id="99715" chance="1.5" />
+					<option id="99716" chance="0.5" />
+				</optionCategory>
+				<optionCategory chance="1.25"> <!-- Arcane Silence Resistance +3% ~ +15% + XP/SP +1% ~ +20% -->
+					<optionRange from="99717" to="99719" chance="20" />
+					<optionRange from="99720" to="99722" chance="10" />
+					<option id="99723" chance="5" />
+					<option id="99724" chance="3" />
+					<option id="99725" chance="1.5" />
+					<option id="99726" chance="0.5" />
+				</optionCategory>
+				<optionCategory chance="1.25"> <!-- Arcane Paralysis Resistance +3% ~ +15% + XP/SP +1% ~ +20% -->
+					<optionRange from="99727" to="99729" chance="20" />
+					<optionRange from="99730" to="99732" chance="10" />
+					<option id="99733" chance="5" />
+					<option id="99734" chance="3" />
+					<option id="99735" chance="1.5" />
+					<option id="99736" chance="0.5" />
 				</optionCategory>
 			</optionGroup>
 		</augmentation>
 		<!-- Blessed Augmenting Stone: Special Equipment - Sealed -->
-		<augmentation mineralId="97790" itemGroup="34">
+		<augmentation mineralId="97790" itemGroup="34"> <!-- Blessed Augmenting Stone: Special Equipment - Sealed / Cloaks (Legion Cloak, Cloak of Protection, etc.) -->
 			<optionGroup order="0">
-				<optionCategory chance="20">
-					<option id="95149" chance="11" />
-					<option id="95150" chance="10.7" />
-					<optionRange from="95151" to="95153" chance="10" />
-					<optionRange from="95154" to="95155" chance="7" />
-					<option id="95156" chance="6" />
-					<optionRange from="95157" to="95159" chance="5" />
-					<optionRange from="95160" to="95162" chance="3" />
-					<option id="95163" chance="1.3" />
-					<optionRange from="95164" to="95165" chance="1" />
-					<option id="95166" chance="0.8" />
-					<optionRange from="95167" to="95168" chance="0.1" />
+				<optionCategory chance="10"> <!-- P. Atk. +30 ~ +500 -->
+					<optionRange from="99047" to="99051" chance="10" />
+					<optionRange from="99052" to="99059" chance="5" />
+					<optionRange from="99060" to="99061" chance="2" />
+					<optionRange from="99062" to="99065" chance="1" />
+					<optionRange from="99066" to="99067" chance="0.5" />
+					<option id="99068" chance="0.4" />
+					<option id="99069" chance="0.3" />
+					<option id="99070" chance="0.2" />
+					<option id="99071" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="20">
-					<option id="95169" chance="11" />
-					<option id="95170" chance="10.7" />
-					<optionRange from="95171" to="95173" chance="10" />
-					<optionRange from="95174" to="95175" chance="7" />
-					<option id="95176" chance="6" />
-					<optionRange from="95177" to="95179" chance="5" />
-					<optionRange from="95180" to="95182" chance="3" />
-					<option id="95183" chance="1.3" />
-					<optionRange from="95184" to="95185" chance="1" />
-					<option id="95186" chance="0.8" />
-					<optionRange from="95187" to="95188" chance="0.1" />
+				<optionCategory chance="10"> <!-- M. Atk. +30 ~ +500 -->
+					<optionRange from="99072" to="99076" chance="10" />
+					<optionRange from="99077" to="99084" chance="5" />
+					<optionRange from="99085" to="99086" chance="2" />
+					<optionRange from="99087" to="99090" chance="1" />
+					<optionRange from="99091" to="99092" chance="0.5" />
+					<option id="99093" chance="0.4" />
+					<option id="99094" chance="0.3" />
+					<option id="99095" chance="0.2" />
+					<option id="99096" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95189" chance="11" />
-					<option id="95190" chance="10.7" />
-					<optionRange from="95191" to="95193" chance="10" />
-					<optionRange from="95194" to="95195" chance="7" />
-					<option id="95196" chance="6" />
-					<optionRange from="95197" to="95199" chance="5" />
-					<optionRange from="95200" to="95202" chance="3" />
-					<option id="95203" chance="1.3" />
-					<optionRange from="95204" to="95205" chance="1" />
-					<option id="95206" chance="0.8" />
-					<optionRange from="95207" to="95208" chance="0.1" />
+				<optionCategory chance="15"> <!-- P. Def. +30 ~ +500 -->
+					<optionRange from="99097" to="99101" chance="10" />
+					<optionRange from="99102" to="99109" chance="5" />
+					<optionRange from="99110" to="99111" chance="2" />
+					<optionRange from="99112" to="99115" chance="1" />
+					<optionRange from="99116" to="99117" chance="0.5" />
+					<option id="99118" chance="0.4" />
+					<option id="99119" chance="0.3" />
+					<option id="99120" chance="0.2" />
+					<option id="99121" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95209" chance="11" />
-					<option id="95210" chance="10.7" />
-					<optionRange from="95211" to="95213" chance="10" />
-					<optionRange from="95214" to="95215" chance="7" />
-					<option id="95216" chance="6" />
-					<optionRange from="95217" to="95219" chance="5" />
-					<optionRange from="95220" to="95222" chance="3" />
-					<option id="95223" chance="1.3" />
-					<optionRange from="95224" to="95225" chance="1" />
-					<option id="95226" chance="0.8" />
-					<optionRange from="95227" to="95228" chance="0.1" />
+				<optionCategory chance="15"> <!-- M. Def. +30 ~ +500 -->
+					<optionRange from="99122" to="99126" chance="10" />
+					<optionRange from="99127" to="99134" chance="5" />
+					<optionRange from="99135" to="99136" chance="2" />
+					<optionRange from="99137" to="99140" chance="1" />
+					<optionRange from="99141" to="99142" chance="0.5" />
+					<option id="99143" chance="0.4" />
+					<option id="99144" chance="0.3" />
+					<option id="99145" chance="0.2" />
+					<option id="99146" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95229" chance="11" />
-					<option id="95230" chance="10.7" />
-					<optionRange from="95231" to="95233" chance="10" />
-					<optionRange from="95234" to="95235" chance="7" />
-					<option id="95236" chance="6" />
-					<optionRange from="95237" to="95239" chance="5" />
-					<optionRange from="95240" to="95242" chance="3" />
-					<option id="95243" chance="1.3" />
-					<optionRange from="95244" to="95245" chance="1" />
-					<option id="95246" chance="0.8" />
-					<optionRange from="95247" to="95248" chance="0.1" />
+				<optionCategory chance="25"> <!-- Max HP +30 ~ +500 -->
+					<optionRange from="99147" to="99151" chance="10" />
+					<optionRange from="99152" to="99159" chance="5" />
+					<optionRange from="99160" to="99161" chance="2" />
+					<optionRange from="99162" to="99165" chance="1" />
+					<optionRange from="99166" to="99167" chance="0.5" />
+					<option id="99168" chance="0.4" />
+					<option id="99169" chance="0.3" />
+					<option id="99170" chance="0.2" />
+					<option id="99171" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95389" to="95393" chance="15" />
-					<option id="95394" chance="14.5" />
-					<option id="95395" chance="8" />
-					<optionRange from="95396" to="95397" chance="1" />
-					<option id="95398" chance="0.5" />
-				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95399" to="95403" chance="15" />
-					<option id="95404" chance="14.5" />
-					<option id="95405" chance="8" />
-					<optionRange from="95406" to="95407" chance="1" />
-					<option id="95408" chance="0.5" />
+				<optionCategory chance="25"> <!-- Max MP +30 ~ +500 -->
+					<optionRange from="99172" to="99176" chance="10" />
+					<optionRange from="99177" to="99184" chance="5" />
+					<optionRange from="99185" to="99186" chance="2" />
+					<optionRange from="99187" to="99190" chance="1" />
+					<optionRange from="99191" to="99192" chance="0.5" />
+					<option id="99193" chance="0.4" />
+					<option id="99194" chance="0.3" />
+					<option id="99195" chance="0.2" />
+					<option id="99196" chance="0.1" />
 				</optionCategory>
 			</optionGroup>
 			<optionGroup order="1">
-				<optionCategory chance="22">
-					<option id="95249" chance="11" />
-					<option id="95250" chance="10.7" />
-					<optionRange from="95251" to="95253" chance="10" />
-					<optionRange from="95254" to="95255" chance="7" />
-					<option id="95256" chance="6" />
-					<optionRange from="95257" to="95259" chance="5" />
-					<optionRange from="95260" to="95262" chance="3" />
-					<option id="95263" chance="1.3" />
-					<optionRange from="95264" to="95265" chance="1" />
-					<option id="95266" chance="0.8" />
-					<optionRange from="95267" to="95268" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received P. Skill Critical Damage -15 ~ -250 -->
+					<optionRange from="99197" to="99201" chance="10" />
+					<optionRange from="99202" to="99209" chance="5" />
+					<optionRange from="99210" to="99211" chance="2" />
+					<optionRange from="99212" to="99215" chance="1" />
+					<optionRange from="99216" to="99217" chance="0.5" />
+					<option id="99218" chance="0.4" />
+					<option id="99219" chance="0.3" />
+					<option id="99220" chance="0.2" />
+					<option id="99221" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95269" chance="11" />
-					<option id="95270" chance="10.7" />
-					<optionRange from="95271" to="95273" chance="10" />
-					<optionRange from="95274" to="95275" chance="7" />
-					<option id="95276" chance="6" />
-					<optionRange from="95277" to="95279" chance="5" />
-					<optionRange from="95280" to="95282" chance="3" />
-					<option id="95283" chance="1.3" />
-					<optionRange from="95284" to="95285" chance="1" />
-					<option id="95286" chance="0.8" />
-					<optionRange from="95287" to="95288" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received M. Skill Critical Damage -15 ~ -250 -->
+					<optionRange from="99222" to="99226" chance="10" />
+					<optionRange from="99227" to="99234" chance="5" />
+					<optionRange from="99235" to="99236" chance="2" />
+					<optionRange from="99237" to="99240" chance="1" />
+					<optionRange from="99241" to="99242" chance="0.5" />
+					<option id="99243" chance="0.4" />
+					<option id="99244" chance="0.3" />
+					<option id="99245" chance="0.2" />
+					<option id="99246" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95289" chance="11" />
-					<option id="95290" chance="10.7" />
-					<optionRange from="95291" to="95293" chance="10" />
-					<optionRange from="95294" to="95295" chance="7" />
-					<option id="95296" chance="6" />
-					<optionRange from="95297" to="95299" chance="5" />
-					<optionRange from="95300" to="95302" chance="3" />
-					<option id="95303" chance="1.3" />
-					<optionRange from="95304" to="95305" chance="1" />
-					<option id="95306" chance="0.8" />
-					<optionRange from="95307" to="95308" chance="0.1" />
+				<optionCategory chance="10"> <!-- Received Skill Critical Damage -15 ~ -250 -->
+					<optionRange from="99247" to="99251" chance="10" />
+					<optionRange from="99252" to="99259" chance="5" />
+					<optionRange from="99260" to="99261" chance="2" />
+					<optionRange from="99262" to="99265" chance="1" />
+					<optionRange from="99266" to="99267" chance="0.5" />
+					<option id="99268" chance="0.4" />
+					<option id="99269" chance="0.3" />
+					<option id="99270" chance="0.2" />
+					<option id="99271" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95309" chance="11" />
-					<option id="95310" chance="10.7" />
-					<optionRange from="95311" to="95313" chance="10" />
-					<optionRange from="95314" to="95315" chance="7" />
-					<option id="95316" chance="6" />
-					<optionRange from="95317" to="95319" chance="5" />
-					<optionRange from="95320" to="95322" chance="3" />
-					<option id="95323" chance="1.3" />
-					<optionRange from="95324" to="95325" chance="1" />
-					<option id="95326" chance="0.8" />
-					<optionRange from="95327" to="95328" chance="0.1" />
+				<optionCategory chance="37.5"> <!-- Received AoE Skill Damage -1% ~ -7% -->
+					<optionRange from="99272" to="99276" chance="10" />
+					<optionRange from="99277" to="99284" chance="5" />
+					<optionRange from="99285" to="99286" chance="2" />
+					<optionRange from="99287" to="99290" chance="1" />
+					<optionRange from="99291" to="99292" chance="0.5" />
+					<option id="99293" chance="0.4" />
+					<option id="99294" chance="0.3" />
+					<option id="99295" chance="0.2" />
+					<option id="99296" chance="0.1" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95329" chance="11" />
-					<option id="95330" chance="10.7" />
-					<optionRange from="95331" to="95333" chance="10" />
-					<optionRange from="95334" to="95335" chance="7" />
-					<option id="95336" chance="6" />
-					<optionRange from="95337" to="95339" chance="5" />
-					<optionRange from="95340" to="95342" chance="3" />
-					<option id="95343" chance="1.3" />
-					<optionRange from="95344" to="95345" chance="1" />
-					<option id="95346" chance="0.8" />
-					<optionRange from="95347" to="95348" chance="0.1" />
-				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95349" chance="11" />
-					<option id="95350" chance="10.7" />
-					<optionRange from="95351" to="95353" chance="10" />
-					<optionRange from="95354" to="95355" chance="7" />
-					<option id="95356" chance="6" />
-					<optionRange from="95357" to="95359" chance="5" />
-					<optionRange from="95360" to="95362" chance="3" />
-					<option id="95363" chance="1.3" />
-					<optionRange from="95364" to="95365" chance="1" />
-					<option id="95366" chance="0.8" />
-					<optionRange from="95367" to="95368" chance="0.1" />
-				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95369" chance="11" />
-					<option id="95370" chance="10.7" />
-					<optionRange from="95371" to="95373" chance="10" />
-					<optionRange from="95374" to="95375" chance="7" />
-					<option id="95376" chance="6" />
-					<optionRange from="95377" to="95379" chance="5" />
-					<optionRange from="95380" to="95382" chance="3" />
-					<option id="95383" chance="1.3" />
-					<optionRange from="95384" to="95385" chance="1" />
-					<option id="95386" chance="0.8" />
-					<optionRange from="95387" to="95388" chance="0.1" />
+				<optionCategory chance="0.5"> <!-- Armor enchant rate +0.08% ~ +0.5% -->
+					<option id="99297" chance="80" />
+					<option id="99298" chance="10" />
+					<option id="99299" chance="9" />
+					<option id="99300" chance="0.8" />
+					<option id="99301" chance="0.2" />
 				</optionCategory>
 			</optionGroup>
 		</augmentation>
 		<!-- Blessed Augmenting Stone: Special Equipment - Sealed -->
-		<augmentation mineralId="97790" itemGroup="35">
+		<augmentation mineralId="97790" itemGroup="35"> <!-- Blessed Augmenting Stone: Special Equipment - Sealed / Heavenly Cloak -->
 			<optionGroup order="0">
-				<optionCategory chance="20">
-					<option id="95149" chance="11" />
-					<option id="95150" chance="10.7" />
-					<optionRange from="95151" to="95153" chance="10" />
-					<optionRange from="95154" to="95155" chance="7" />
-					<option id="95156" chance="6" />
-					<optionRange from="95157" to="95159" chance="5" />
-					<optionRange from="95160" to="95162" chance="3" />
-					<option id="95163" chance="1.3" />
-					<optionRange from="95164" to="95165" chance="1" />
-					<option id="95166" chance="0.8" />
-					<optionRange from="95167" to="95168" chance="0.1" />
+				<optionCategory chance="10"> <!-- P. Atk. +50 ~ +1000 -->
+					<option id="99302" chance="11" />
+					<optionRange from="99303" to="99306" chance="10" />
+					<optionRange from="99307" to="99312" chance="5" />
+					<option id="99313" chance="4" />
+					<optionRange from="99314" to="99316" chance="2" />
+					<optionRange from="99317" to="99321" chance="1" />
+					<option id="99322" chance="1.2" />
+					<option id="99323" chance="1" />
+					<optionRange from="99324" to="99325" chance="0.5" />
+					<option id="99326" chance="0.15" />
+					<optionRange from="99327" to="99331" chance="0.1" />
+					<option id="99332" chance="0.05" />
+					<option id="99333" chance="0.04" />
+					<option id="99334" chance="0.03" />
+					<option id="99335" chance="0.02" />
+					<option id="99336" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="20">
-					<option id="95169" chance="11" />
-					<option id="95170" chance="10.7" />
-					<optionRange from="95171" to="95173" chance="10" />
-					<optionRange from="95174" to="95175" chance="7" />
-					<option id="95176" chance="6" />
-					<optionRange from="95177" to="95179" chance="5" />
-					<optionRange from="95180" to="95182" chance="3" />
-					<option id="95183" chance="1.3" />
-					<optionRange from="95184" to="95185" chance="1" />
-					<option id="95186" chance="0.8" />
-					<optionRange from="95187" to="95188" chance="0.1" />
+				<optionCategory chance="10"> <!-- M. Atk. +50 ~ +1000 -->
+					<option id="99337" chance="11" />
+					<optionRange from="99338" to="99341" chance="10" />
+					<optionRange from="99342" to="99347" chance="5" />
+					<option id="99348" chance="4" />
+					<optionRange from="99349" to="99351" chance="2" />
+					<optionRange from="99352" to="99356" chance="1" />
+					<option id="99357" chance="1.2" />
+					<option id="99358" chance="1" />
+					<optionRange from="99359" to="99360" chance="0.5" />
+					<option id="99361" chance="0.15" />
+					<optionRange from="99362" to="99366" chance="0.1" />
+					<option id="99367" chance="0.05" />
+					<option id="99368" chance="0.04" />
+					<option id="99369" chance="0.03" />
+					<option id="99370" chance="0.02" />
+					<option id="99371" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95189" chance="11" />
-					<option id="95190" chance="10.7" />
-					<optionRange from="95191" to="95193" chance="10" />
-					<optionRange from="95194" to="95195" chance="7" />
-					<option id="95196" chance="6" />
-					<optionRange from="95197" to="95199" chance="5" />
-					<optionRange from="95200" to="95202" chance="3" />
-					<option id="95203" chance="1.3" />
-					<optionRange from="95204" to="95205" chance="1" />
-					<option id="95206" chance="0.8" />
-					<optionRange from="95207" to="95208" chance="0.1" />
+				<optionCategory chance="15"> <!-- P. Def. +50 ~ +1000 -->
+					<option id="99372" chance="11" />
+					<optionRange from="99373" to="99376" chance="10" />
+					<optionRange from="99377" to="99382" chance="5" />
+					<option id="99383" chance="4" />
+					<optionRange from="99384" to="99386" chance="2" />
+					<optionRange from="99387" to="99391" chance="1" />
+					<option id="99392" chance="1.2" />
+					<option id="99393" chance="1" />
+					<optionRange from="99394" to="99395" chance="0.5" />
+					<option id="99396" chance="0.15" />
+					<optionRange from="99397" to="99401" chance="0.1" />
+					<option id="99402" chance="0.05" />
+					<option id="99403" chance="0.04" />
+					<option id="99404" chance="0.03" />
+					<option id="99405" chance="0.02" />
+					<option id="99406" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="18">
-					<option id="95209" chance="11" />
-					<option id="95210" chance="10.7" />
-					<optionRange from="95211" to="95213" chance="10" />
-					<optionRange from="95214" to="95215" chance="7" />
-					<option id="95216" chance="6" />
-					<optionRange from="95217" to="95219" chance="5" />
-					<optionRange from="95220" to="95222" chance="3" />
-					<option id="95223" chance="1.3" />
-					<optionRange from="95224" to="95225" chance="1" />
-					<option id="95226" chance="0.8" />
-					<optionRange from="95227" to="95228" chance="0.1" />
+				<optionCategory chance="15"> <!-- M. Def. +50 ~ +1000 -->
+					<option id="99407" chance="11" />
+					<optionRange from="99408" to="99411" chance="10" />
+					<optionRange from="99412" to="99417" chance="5" />
+					<option id="99418" chance="4" />
+					<optionRange from="99419" to="99421" chance="2" />
+					<optionRange from="99422" to="99426" chance="1" />
+					<option id="99427" chance="1.2" />
+					<option id="99428" chance="1" />
+					<optionRange from="99429" to="99430" chance="0.5" />
+					<option id="99431" chance="0.15" />
+					<optionRange from="99432" to="99436" chance="0.1" />
+					<option id="99437" chance="0.05" />
+					<option id="99438" chance="0.04" />
+					<option id="99439" chance="0.03" />
+					<option id="99440" chance="0.02" />
+					<option id="99441" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95229" chance="11" />
-					<option id="95230" chance="10.7" />
-					<optionRange from="95231" to="95233" chance="10" />
-					<optionRange from="95234" to="95235" chance="7" />
-					<option id="95236" chance="6" />
-					<optionRange from="95237" to="95239" chance="5" />
-					<optionRange from="95240" to="95242" chance="3" />
-					<option id="95243" chance="1.3" />
-					<optionRange from="95244" to="95245" chance="1" />
-					<option id="95246" chance="0.8" />
-					<optionRange from="95247" to="95248" chance="0.1" />
+				<optionCategory chance="25"> <!-- Max HP +50 ~ +1000 -->
+					<option id="99442" chance="11" />
+					<optionRange from="99443" to="99446" chance="10" />
+					<optionRange from="99447" to="99452" chance="5" />
+					<option id="99453" chance="4" />
+					<optionRange from="99454" to="99456" chance="2" />
+					<optionRange from="99457" to="99461" chance="1" />
+					<option id="99462" chance="1.2" />
+					<option id="99463" chance="1" />
+					<optionRange from="99464" to="99465" chance="0.5" />
+					<option id="99466" chance="0.15" />
+					<optionRange from="99467" to="99471" chance="0.1" />
+					<option id="99472" chance="0.05" />
+					<option id="99473" chance="0.04" />
+					<option id="99474" chance="0.03" />
+					<option id="99475" chance="0.02" />
+					<option id="99476" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95389" to="95393" chance="15" />
-					<option id="95394" chance="14.5" />
-					<option id="95395" chance="8" />
-					<optionRange from="95396" to="95397" chance="1" />
-					<option id="95398" chance="0.5" />
-				</optionCategory>
-				<optionCategory chance="1">
-					<optionRange from="95399" to="95403" chance="15" />
-					<option id="95404" chance="14.5" />
-					<option id="95405" chance="8" />
-					<optionRange from="95406" to="95407" chance="1" />
-					<option id="95408" chance="0.5" />
+				<optionCategory chance="25"> <!-- Max MP +50 ~ +1000 -->
+					<option id="99477" chance="11" />
+					<optionRange from="99478" to="99481" chance="10" />
+					<optionRange from="99482" to="99487" chance="5" />
+					<option id="99488" chance="4" />
+					<optionRange from="99489" to="99491" chance="2" />
+					<optionRange from="99492" to="99496" chance="1" />
+					<option id="99497" chance="1.2" />
+					<option id="99498" chance="1" />
+					<optionRange from="99499" to="99500" chance="0.5" />
+					<option id="99501" chance="0.15" />
+					<optionRange from="99502" to="99506" chance="0.1" />
+					<option id="99507" chance="0.05" />
+					<option id="99508" chance="0.04" />
+					<option id="99509" chance="0.03" />
+					<option id="99510" chance="0.02" />
+					<option id="99511" chance="0.01" />
 				</optionCategory>
 			</optionGroup>
 			<optionGroup order="1">
-				<optionCategory chance="22">
-					<option id="95249" chance="11" />
-					<option id="95250" chance="10.7" />
-					<optionRange from="95251" to="95253" chance="10" />
-					<optionRange from="95254" to="95255" chance="7" />
-					<option id="95256" chance="6" />
-					<optionRange from="95257" to="95259" chance="5" />
-					<optionRange from="95260" to="95262" chance="3" />
-					<option id="95263" chance="1.3" />
-					<optionRange from="95264" to="95265" chance="1" />
-					<option id="95266" chance="0.8" />
-					<optionRange from="95267" to="95268" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received P. Skill Critical Damage -50 ~ -350 -->
+					<option id="99512" chance="11" />
+					<optionRange from="99513" to="99516" chance="10" />
+					<optionRange from="99517" to="99522" chance="5" />
+					<option id="99523" chance="4" />
+					<optionRange from="99524" to="99526" chance="2" />
+					<optionRange from="99527" to="99531" chance="1" />
+					<option id="99532" chance="1.2" />
+					<option id="99533" chance="1" />
+					<optionRange from="99534" to="99535" chance="0.5" />
+					<option id="99536" chance="0.15" />
+					<optionRange from="99537" to="99541" chance="0.1" />
+					<option id="99542" chance="0.05" />
+					<option id="99543" chance="0.04" />
+					<option id="99544" chance="0.03" />
+					<option id="99545" chance="0.02" />
+					<option id="99546" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95269" chance="11" />
-					<option id="95270" chance="10.7" />
-					<optionRange from="95271" to="95273" chance="10" />
-					<optionRange from="95274" to="95275" chance="7" />
-					<option id="95276" chance="6" />
-					<optionRange from="95277" to="95279" chance="5" />
-					<optionRange from="95280" to="95282" chance="3" />
-					<option id="95283" chance="1.3" />
-					<optionRange from="95284" to="95285" chance="1" />
-					<option id="95286" chance="0.8" />
-					<optionRange from="95287" to="95288" chance="0.1" />
+				<optionCategory chance="26"> <!-- Received M. Skill Critical Damage -50 ~ -350 -->
+					<option id="99547" chance="11" />
+					<optionRange from="99548" to="99551" chance="10" />
+					<optionRange from="99552" to="99557" chance="5" />
+					<option id="99558" chance="4" />
+					<optionRange from="99559" to="99561" chance="2" />
+					<optionRange from="99562" to="99566" chance="1" />
+					<option id="99567" chance="1.2" />
+					<option id="99568" chance="1" />
+					<optionRange from="99569" to="99570" chance="0.5" />
+					<option id="99571" chance="0.15" />
+					<optionRange from="99572" to="99576" chance="0.1" />
+					<option id="99577" chance="0.05" />
+					<option id="99578" chance="0.04" />
+					<option id="99579" chance="0.03" />
+					<option id="99580" chance="0.02" />
+					<option id="99581" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95289" chance="11" />
-					<option id="95290" chance="10.7" />
-					<optionRange from="95291" to="95293" chance="10" />
-					<optionRange from="95294" to="95295" chance="7" />
-					<option id="95296" chance="6" />
-					<optionRange from="95297" to="95299" chance="5" />
-					<optionRange from="95300" to="95302" chance="3" />
-					<option id="95303" chance="1.3" />
-					<optionRange from="95304" to="95305" chance="1" />
-					<option id="95306" chance="0.8" />
-					<optionRange from="95307" to="95308" chance="0.1" />
+				<optionCategory chance="10"> <!-- Received Skill Critical Damage -50 ~ -350 -->
+					<option id="99582" chance="11" />
+					<optionRange from="99583" to="99586" chance="10" />
+					<optionRange from="99587" to="99592" chance="5" />
+					<option id="99593" chance="4" />
+					<optionRange from="99594" to="99596" chance="2" />
+					<optionRange from="99597" to="99601" chance="1" />
+					<option id="99602" chance="1.2" />
+					<option id="99603" chance="1" />
+					<optionRange from="99604" to="99605" chance="0.5" />
+					<option id="99606" chance="0.15" />
+					<optionRange from="99607" to="99611" chance="0.1" />
+					<option id="99612" chance="0.05" />
+					<option id="99613" chance="0.04" />
+					<option id="99614" chance="0.03" />
+					<option id="99615" chance="0.02" />
+					<option id="99616" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="22">
-					<option id="95309" chance="11" />
-					<option id="95310" chance="10.7" />
-					<optionRange from="95311" to="95313" chance="10" />
-					<optionRange from="95314" to="95315" chance="7" />
-					<option id="95316" chance="6" />
-					<optionRange from="95317" to="95319" chance="5" />
-					<optionRange from="95320" to="95322" chance="3" />
-					<option id="95323" chance="1.3" />
-					<optionRange from="95324" to="95325" chance="1" />
-					<option id="95326" chance="0.8" />
-					<optionRange from="95327" to="95328" chance="0.1" />
+				<optionCategory chance="37.5"> <!-- Received AoE Skill Damage -1% ~ -10% -->
+					<option id="99617" chance="11" />
+					<optionRange from="99618" to="99621" chance="10" />
+					<optionRange from="99622" to="99627" chance="5" />
+					<option id="99628" chance="4" />
+					<optionRange from="99629" to="99631" chance="2" />
+					<optionRange from="99632" to="99636" chance="1" />
+					<option id="99637" chance="1.2" />
+					<option id="99638" chance="1" />
+					<optionRange from="99639" to="99640" chance="0.5" />
+					<option id="99641" chance="0.15" />
+					<optionRange from="99642" to="99646" chance="0.1" />
+					<option id="99647" chance="0.05" />
+					<option id="99648" chance="0.04" />
+					<option id="99649" chance="0.03" />
+					<option id="99650" chance="0.02" />
+					<option id="99651" chance="0.01" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95329" chance="11" />
-					<option id="95330" chance="10.7" />
-					<optionRange from="95331" to="95333" chance="10" />
-					<optionRange from="95334" to="95335" chance="7" />
-					<option id="95336" chance="6" />
-					<optionRange from="95337" to="95339" chance="5" />
-					<optionRange from="95340" to="95342" chance="3" />
-					<option id="95343" chance="1.3" />
-					<optionRange from="95344" to="95345" chance="1" />
-					<option id="95346" chance="0.8" />
-					<optionRange from="95347" to="95348" chance="0.1" />
+				<optionCategory chance="0.5"> <!-- Armor enchant rate +0.08% ~ +0.5% -->
+					<option id="99652" chance="80" />
+					<option id="99653" chance="10" />
+					<option id="99654" chance="9" />
+					<option id="99655" chance="0.8" />
+					<option id="99656" chance="0.2" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95349" chance="11" />
-					<option id="95350" chance="10.7" />
-					<optionRange from="95351" to="95353" chance="10" />
-					<optionRange from="95354" to="95355" chance="7" />
-					<option id="95356" chance="6" />
-					<optionRange from="95357" to="95359" chance="5" />
-					<optionRange from="95360" to="95362" chance="3" />
-					<option id="95363" chance="1.3" />
-					<optionRange from="95364" to="95365" chance="1" />
-					<option id="95366" chance="0.8" />
-					<optionRange from="95367" to="95368" chance="0.1" />
+			</optionGroup>
+			<optionGroup order="2">
+				<optionCategory chance="1.25"> <!-- Arcane Damage Reduction -20 ~ -500 + XP/SP +1% ~ +20% -->
+					<optionRange from="99697" to="99699" chance="20" />
+					<optionRange from="99700" to="99702" chance="10" />
+					<option id="99703" chance="5" />
+					<option id="99704" chance="3" />
+					<option id="99705" chance="1.5" />
+					<option id="99706" chance="0.5" />
 				</optionCategory>
-				<optionCategory chance="4">
-					<option id="95369" chance="11" />
-					<option id="95370" chance="10.7" />
-					<optionRange from="95371" to="95373" chance="10" />
-					<optionRange from="95374" to="95375" chance="7" />
-					<option id="95376" chance="6" />
-					<optionRange from="95377" to="95379" chance="5" />
-					<optionRange from="95380" to="95382" chance="3" />
-					<option id="95383" chance="1.3" />
-					<optionRange from="95384" to="95385" chance="1" />
-					<option id="95386" chance="0.8" />
-					<optionRange from="95387" to="95388" chance="0.1" />
+				<optionCategory chance="1.25"> <!-- Arcane Knockback/Knockdown Resistance +3% ~ +15% + XP/SP +1% ~ +20% -->
+					<optionRange from="99707" to="99709" chance="20" />
+					<optionRange from="99710" to="99712" chance="10" />
+					<option id="99713" chance="5" />
+					<option id="99714" chance="3" />
+					<option id="99715" chance="1.5" />
+					<option id="99716" chance="0.5" />
+				</optionCategory>
+				<optionCategory chance="1.25"> <!-- Arcane Silence Resistance +3% ~ +15% + XP/SP +1% ~ +20% -->
+					<optionRange from="99717" to="99719" chance="20" />
+					<optionRange from="99720" to="99722" chance="10" />
+					<option id="99723" chance="5" />
+					<option id="99724" chance="3" />
+					<option id="99725" chance="1.5" />
+					<option id="99726" chance="0.5" />
+				</optionCategory>
+				<optionCategory chance="1.25"> <!-- Arcane Paralysis Resistance +3% ~ +15% + XP/SP +1% ~ +20% -->
+					<optionRange from="99727" to="99729" chance="20" />
+					<optionRange from="99730" to="99732" chance="10" />
+					<option id="99733" chance="5" />
+					<option id="99734" chance="3" />
+					<option id="99735" chance="1.5" />
+					<option id="99736" chance="0.5" />
 				</optionCategory>
 			</optionGroup>
 		</augmentation>
@@ -23742,6 +23738,428 @@
 				</optionCategory>
 			</optionGroup>
 		</augmentation>
+		<augmentation mineralId="97789" itemGroup="44"> <!-- Blessed Augmenting Stone: Special Equipment - Sealed / Fafurion's Belt -->
+			<optionGroup order="0">
+				<optionCategory chance="25"> <!-- P. Atk. +50 ~ +1000 -->
+					<option id="104127" chance="11" />
+					<optionRange from="104128" to="104131" chance="10" />
+					<optionRange from="104132" to="104137" chance="5" />
+					<option id="104138" chance="4" />
+					<optionRange from="104139" to="104141" chance="2" />
+					<optionRange from="104142" to="104148" chance="1" />
+					<option id="104149" chance="0.7" />
+					<option id="104150" chance="0.5" />
+					<option id="104151" chance="0.15" />
+					<optionRange from="104152" to="104156" chance="0.1" />
+					<option id="104157" chance="0.05" />
+					<option id="104158" chance="0.04" />
+					<option id="104159" chance="0.03" />
+					<option id="104160" chance="0.02" />
+					<option id="104161" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="25"> <!-- M. Atk. +50 ~ +1000 -->
+					<option id="104162" chance="11" />
+					<optionRange from="104163" to="104166" chance="10" />
+					<optionRange from="104167" to="104172" chance="5" />
+					<option id="104173" chance="4" />
+					<optionRange from="104174" to="104176" chance="2" />
+					<optionRange from="104177" to="104183" chance="1" />
+					<option id="104184" chance="0.7" />
+					<option id="104185" chance="0.5" />
+					<option id="104186" chance="0.15" />
+					<optionRange from="104187" to="104191" chance="0.1" />
+					<option id="104192" chance="0.05" />
+					<option id="104193" chance="0.04" />
+					<option id="104194" chance="0.03" />
+					<option id="104195" chance="0.02" />
+					<option id="104196" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="25"> <!-- P. Def. +50 ~ +1000 -->
+					<option id="104197" chance="11" />
+					<optionRange from="104198" to="104201" chance="10" />
+					<optionRange from="104202" to="104207" chance="5" />
+					<option id="104208" chance="4" />
+					<optionRange from="104209" to="104211" chance="2" />
+					<optionRange from="104212" to="104218" chance="1" />
+					<option id="104219" chance="0.7" />
+					<option id="104220" chance="0.5" />
+					<option id="104221" chance="0.15" />
+					<optionRange from="104222" to="104226" chance="0.1" />
+					<option id="104227" chance="0.05" />
+					<option id="104228" chance="0.04" />
+					<option id="104229" chance="0.03" />
+					<option id="104230" chance="0.02" />
+					<option id="104231" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="25"> <!-- M. Def. +50 ~ +1000 -->
+					<option id="104232" chance="11" />
+					<optionRange from="104233" to="104236" chance="10" />
+					<optionRange from="104237" to="104242" chance="5" />
+					<option id="104243" chance="4" />
+					<optionRange from="104244" to="104246" chance="2" />
+					<optionRange from="104247" to="104253" chance="1" />
+					<option id="104254" chance="0.7" />
+					<option id="104255" chance="0.5" />
+					<option id="104256" chance="0.15" />
+					<optionRange from="104257" to="104261" chance="0.1" />
+					<option id="104262" chance="0.05" />
+					<option id="104263" chance="0.04" />
+					<option id="104264" chance="0.03" />
+					<option id="104265" chance="0.02" />
+					<option id="104266" chance="0.01" />
+				</optionCategory>
+			</optionGroup>
+			<optionGroup order="1">
+				<optionCategory chance="40"> <!-- P. Def. +50 ~ +1000 -->
+					<option id="104267" chance="11" />
+					<optionRange from="104268" to="104271" chance="10" />
+					<optionRange from="104272" to="104277" chance="5" />
+					<option id="104278" chance="4" />
+					<optionRange from="104279" to="104281" chance="2" />
+					<optionRange from="104282" to="104288" chance="1" />
+					<option id="104289" chance="0.7" />
+					<option id="104290" chance="0.5" />
+					<option id="104291" chance="0.15" />
+					<optionRange from="104292" to="104296" chance="0.1" />
+					<option id="104297" chance="0.05" />
+					<option id="104298" chance="0.04" />
+					<option id="104299" chance="0.03" />
+					<option id="104300" chance="0.02" />
+					<option id="104301" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="40"> <!-- M. Def. +50 ~ +1000 -->
+					<option id="104302" chance="11" />
+					<optionRange from="104303" to="104306" chance="10" />
+					<optionRange from="104307" to="104312" chance="5" />
+					<option id="104313" chance="4" />
+					<optionRange from="104314" to="104316" chance="2" />
+					<optionRange from="104317" to="104323" chance="1" />
+					<option id="104324" chance="0.7" />
+					<option id="104325" chance="0.5" />
+					<option id="104326" chance="0.15" />
+					<optionRange from="104327" to="104331" chance="0.1" />
+					<option id="104332" chance="0.05" />
+					<option id="104333" chance="0.04" />
+					<option id="104334" chance="0.03" />
+					<option id="104335" chance="0.02" />
+					<option id="104336" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="8"> <!-- Received P. Skill Critical Damage -50 ~ -350 -->
+					<option id="104337" chance="11" />
+					<optionRange from="104338" to="104341" chance="10" />
+					<optionRange from="104342" to="104347" chance="5" />
+					<option id="104348" chance="4" />
+					<optionRange from="104349" to="104351" chance="2" />
+					<optionRange from="104352" to="104358" chance="1" />
+					<option id="104359" chance="0.7" />
+					<option id="104360" chance="0.5" />
+					<option id="104361" chance="0.15" />
+					<optionRange from="104362" to="104366" chance="0.1" />
+					<option id="104367" chance="0.05" />
+					<option id="104368" chance="0.04" />
+					<option id="104369" chance="0.03" />
+					<option id="104370" chance="0.02" />
+					<option id="104371" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="8"> <!-- Received M. Skill Critical Damage -50 ~ -350 -->
+					<option id="104372" chance="11" />
+					<optionRange from="104373" to="104376" chance="10" />
+					<optionRange from="104377" to="104382" chance="5" />
+					<option id="104383" chance="4" />
+					<optionRange from="104384" to="104386" chance="2" />
+					<optionRange from="104387" to="104393" chance="1" />
+					<option id="104394" chance="0.7" />
+					<option id="104395" chance="0.5" />
+					<option id="104396" chance="0.15" />
+					<optionRange from="104397" to="104401" chance="0.1" />
+					<option id="104402" chance="0.05" />
+					<option id="104403" chance="0.04" />
+					<option id="104404" chance="0.03" />
+					<option id="104405" chance="0.02" />
+					<option id="104406" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="4"> <!-- Received Skill Critical Damage -50 ~ -350 -->
+					<option id="104407" chance="11" />
+					<optionRange from="104408" to="104411" chance="10" />
+					<optionRange from="104412" to="104417" chance="5" />
+					<option id="104418" chance="4" />
+					<optionRange from="104419" to="104421" chance="2" />
+					<optionRange from="104422" to="104428" chance="1" />
+					<option id="104429" chance="0.7" />
+					<option id="104430" chance="0.5" />
+					<option id="104431" chance="0.15" />
+					<optionRange from="104432" to="104436" chance="0.1" />
+					<option id="104437" chance="0.05" />
+					<option id="104438" chance="0.04" />
+					<option id="104439" chance="0.03" />
+					<option id="104440" chance="0.02" />
+					<option id="104441" chance="0.01" />
+				</optionCategory>
+			</optionGroup>
+			<optionGroup order="2">
+				<optionCategory chance="0.5"> <!-- Damage reduction/decrease -50 ~ -1000 -->
+					<option id="104442" chance="40" />
+					<option id="104443" chance="35" />
+					<option id="104444" chance="10" />
+					<optionRange from="104445" to="104446" chance="5" />
+					<optionRange from="104447" to="104448" chance="2" />
+					<option id="104449" chance="0.8" />
+					<option id="104450" chance="0.18" />
+					<option id="104451" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- Damage reduction for multiattack skills (2+ hits) +1% ~ +10% -->
+					<option id="104452" chance="40" />
+					<option id="104453" chance="35" />
+					<option id="104454" chance="10" />
+					<optionRange from="104455" to="104456" chance="5" />
+					<optionRange from="104457" to="104458" chance="2" />
+					<option id="104459" chance="0.8" />
+					<option id="104460" chance="0.18" />
+					<option id="104461" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- Damage Reflection Resistance +1% ~ +10% -->
+					<option id="104462" chance="40" />
+					<option id="104463" chance="35" />
+					<option id="104464" chance="10" />
+					<optionRange from="104465" to="104466" chance="5" />
+					<optionRange from="104467" to="104468" chance="2" />
+					<option id="104469" chance="0.8" />
+					<option id="104470" chance="0.18" />
+					<option id="104471" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- Damage Reflection +1% ~ +5% -->
+					<option id="104472" chance="40" />
+					<option id="104473" chance="35" />
+					<option id="104474" chance="10" />
+					<optionRange from="104475" to="104476" chance="5" />
+					<optionRange from="104477" to="104478" chance="2" />
+					<option id="104479" chance="0.8" />
+					<option id="104480" chance="0.18" />
+					<option id="104481" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- AoE Skill Damage +1% ~ +5% -->
+					<option id="104482" chance="40" />
+					<option id="104483" chance="35" />
+					<option id="104484" chance="10" />
+					<optionRange from="104485" to="104486" chance="5" />
+					<optionRange from="104487" to="104488" chance="2" />
+					<option id="104489" chance="0.8" />
+					<option id="104490" chance="0.18" />
+					<option id="104491" chance="0.02" />
+				</optionCategory>
+			</optionGroup>
+		</augmentation>
+		<augmentation mineralId="97790" itemGroup="44"> <!-- Blessed Augmenting Stone: Special Equipment - Sealed / Fafurion's Belt -->
+			<optionGroup order="0">
+				<optionCategory chance="25"> <!-- P. Atk. +50 ~ +1000 -->
+					<option id="104127" chance="11" />
+					<optionRange from="104128" to="104131" chance="10" />
+					<optionRange from="104132" to="104137" chance="5" />
+					<option id="104138" chance="4" />
+					<optionRange from="104139" to="104141" chance="2" />
+					<optionRange from="104142" to="104148" chance="1" />
+					<option id="104149" chance="0.7" />
+					<option id="104150" chance="0.5" />
+					<option id="104151" chance="0.15" />
+					<optionRange from="104152" to="104156" chance="0.1" />
+					<option id="104157" chance="0.05" />
+					<option id="104158" chance="0.04" />
+					<option id="104159" chance="0.03" />
+					<option id="104160" chance="0.02" />
+					<option id="104161" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="25"> <!-- M. Atk. +50 ~ +1000 -->
+					<option id="104162" chance="11" />
+					<optionRange from="104163" to="104166" chance="10" />
+					<optionRange from="104167" to="104172" chance="5" />
+					<option id="104173" chance="4" />
+					<optionRange from="104174" to="104176" chance="2" />
+					<optionRange from="104177" to="104183" chance="1" />
+					<option id="104184" chance="0.7" />
+					<option id="104185" chance="0.5" />
+					<option id="104186" chance="0.15" />
+					<optionRange from="104187" to="104191" chance="0.1" />
+					<option id="104192" chance="0.05" />
+					<option id="104193" chance="0.04" />
+					<option id="104194" chance="0.03" />
+					<option id="104195" chance="0.02" />
+					<option id="104196" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="25"> <!-- P. Def. +50 ~ +1000 -->
+					<option id="104197" chance="11" />
+					<optionRange from="104198" to="104201" chance="10" />
+					<optionRange from="104202" to="104207" chance="5" />
+					<option id="104208" chance="4" />
+					<optionRange from="104209" to="104211" chance="2" />
+					<optionRange from="104212" to="104218" chance="1" />
+					<option id="104219" chance="0.7" />
+					<option id="104220" chance="0.5" />
+					<option id="104221" chance="0.15" />
+					<optionRange from="104222" to="104226" chance="0.1" />
+					<option id="104227" chance="0.05" />
+					<option id="104228" chance="0.04" />
+					<option id="104229" chance="0.03" />
+					<option id="104230" chance="0.02" />
+					<option id="104231" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="25"> <!-- M. Def. +50 ~ +1000 -->
+					<option id="104232" chance="11" />
+					<optionRange from="104233" to="104236" chance="10" />
+					<optionRange from="104237" to="104242" chance="5" />
+					<option id="104243" chance="4" />
+					<optionRange from="104244" to="104246" chance="2" />
+					<optionRange from="104247" to="104253" chance="1" />
+					<option id="104254" chance="0.7" />
+					<option id="104255" chance="0.5" />
+					<option id="104256" chance="0.15" />
+					<optionRange from="104257" to="104261" chance="0.1" />
+					<option id="104262" chance="0.05" />
+					<option id="104263" chance="0.04" />
+					<option id="104264" chance="0.03" />
+					<option id="104265" chance="0.02" />
+					<option id="104266" chance="0.01" />
+				</optionCategory>
+			</optionGroup>
+			<optionGroup order="1">
+				<optionCategory chance="40"> <!-- P. Def. +50 ~ +1000 -->
+					<option id="104267" chance="11" />
+					<optionRange from="104268" to="104271" chance="10" />
+					<optionRange from="104272" to="104277" chance="5" />
+					<option id="104278" chance="4" />
+					<optionRange from="104279" to="104281" chance="2" />
+					<optionRange from="104282" to="104288" chance="1" />
+					<option id="104289" chance="0.7" />
+					<option id="104290" chance="0.5" />
+					<option id="104291" chance="0.15" />
+					<optionRange from="104292" to="104296" chance="0.1" />
+					<option id="104297" chance="0.05" />
+					<option id="104298" chance="0.04" />
+					<option id="104299" chance="0.03" />
+					<option id="104300" chance="0.02" />
+					<option id="104301" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="40"> <!-- M. Def. +50 ~ +1000 -->
+					<option id="104302" chance="11" />
+					<optionRange from="104303" to="104306" chance="10" />
+					<optionRange from="104307" to="104312" chance="5" />
+					<option id="104313" chance="4" />
+					<optionRange from="104314" to="104316" chance="2" />
+					<optionRange from="104317" to="104323" chance="1" />
+					<option id="104324" chance="0.7" />
+					<option id="104325" chance="0.5" />
+					<option id="104326" chance="0.15" />
+					<optionRange from="104327" to="104331" chance="0.1" />
+					<option id="104332" chance="0.05" />
+					<option id="104333" chance="0.04" />
+					<option id="104334" chance="0.03" />
+					<option id="104335" chance="0.02" />
+					<option id="104336" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="8"> <!-- Received P. Skill Critical Damage -50 ~ -350 -->
+					<option id="104337" chance="11" />
+					<optionRange from="104338" to="104341" chance="10" />
+					<optionRange from="104342" to="104347" chance="5" />
+					<option id="104348" chance="4" />
+					<optionRange from="104349" to="104351" chance="2" />
+					<optionRange from="104352" to="104358" chance="1" />
+					<option id="104359" chance="0.7" />
+					<option id="104360" chance="0.5" />
+					<option id="104361" chance="0.15" />
+					<optionRange from="104362" to="104366" chance="0.1" />
+					<option id="104367" chance="0.05" />
+					<option id="104368" chance="0.04" />
+					<option id="104369" chance="0.03" />
+					<option id="104370" chance="0.02" />
+					<option id="104371" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="8"> <!-- Received M. Skill Critical Damage -50 ~ -350 -->
+					<option id="104372" chance="11" />
+					<optionRange from="104373" to="104376" chance="10" />
+					<optionRange from="104377" to="104382" chance="5" />
+					<option id="104383" chance="4" />
+					<optionRange from="104384" to="104386" chance="2" />
+					<optionRange from="104387" to="104393" chance="1" />
+					<option id="104394" chance="0.7" />
+					<option id="104395" chance="0.5" />
+					<option id="104396" chance="0.15" />
+					<optionRange from="104397" to="104401" chance="0.1" />
+					<option id="104402" chance="0.05" />
+					<option id="104403" chance="0.04" />
+					<option id="104404" chance="0.03" />
+					<option id="104405" chance="0.02" />
+					<option id="104406" chance="0.01" />
+				</optionCategory>
+				<optionCategory chance="4"> <!-- Received Skill Critical Damage -50 ~ -350 -->
+					<option id="104407" chance="11" />
+					<optionRange from="104408" to="104411" chance="10" />
+					<optionRange from="104412" to="104417" chance="5" />
+					<option id="104418" chance="4" />
+					<optionRange from="104419" to="104421" chance="2" />
+					<optionRange from="104422" to="104428" chance="1" />
+					<option id="104429" chance="0.7" />
+					<option id="104430" chance="0.5" />
+					<option id="104431" chance="0.15" />
+					<optionRange from="104432" to="104436" chance="0.1" />
+					<option id="104437" chance="0.05" />
+					<option id="104438" chance="0.04" />
+					<option id="104439" chance="0.03" />
+					<option id="104440" chance="0.02" />
+					<option id="104441" chance="0.01" />
+				</optionCategory>
+			</optionGroup>
+			<optionGroup order="2">
+				<optionCategory chance="0.5"> <!-- Damage reduction/decrease -50 ~ -1000 -->
+					<option id="104442" chance="40" />
+					<option id="104443" chance="35" />
+					<option id="104444" chance="10" />
+					<optionRange from="104445" to="104446" chance="5" />
+					<optionRange from="104447" to="104448" chance="2" />
+					<option id="104449" chance="0.8" />
+					<option id="104450" chance="0.18" />
+					<option id="104451" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- Damage reduction for multiattack skills (2+ hits) +1% ~ +10% -->
+					<option id="104452" chance="40" />
+					<option id="104453" chance="35" />
+					<option id="104454" chance="10" />
+					<optionRange from="104455" to="104456" chance="5" />
+					<optionRange from="104457" to="104458" chance="2" />
+					<option id="104459" chance="0.8" />
+					<option id="104460" chance="0.18" />
+					<option id="104461" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- Damage Reflection Resistance +1% ~ +10% -->
+					<option id="104462" chance="40" />
+					<option id="104463" chance="35" />
+					<option id="104464" chance="10" />
+					<optionRange from="104465" to="104466" chance="5" />
+					<optionRange from="104467" to="104468" chance="2" />
+					<option id="104469" chance="0.8" />
+					<option id="104470" chance="0.18" />
+					<option id="104471" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- Damage Reflection +1% ~ +5% -->
+					<option id="104472" chance="40" />
+					<option id="104473" chance="35" />
+					<option id="104474" chance="10" />
+					<optionRange from="104475" to="104476" chance="5" />
+					<optionRange from="104477" to="104478" chance="2" />
+					<option id="104479" chance="0.8" />
+					<option id="104480" chance="0.18" />
+					<option id="104481" chance="0.02" />
+				</optionCategory>
+				<optionCategory chance="0.5"> <!-- AoE Skill Damage +1% ~ +5% -->
+					<option id="104482" chance="40" />
+					<option id="104483" chance="35" />
+					<option id="104484" chance="10" />
+					<optionRange from="104485" to="104486" chance="5" />
+					<optionRange from="104487" to="104488" chance="2" />
+					<option id="104489" chance="0.8" />
+					<option id="104490" chance="0.18" />
+					<option id="104491" chance="0.02" />
+				</optionCategory>
+			</optionGroup>
+		</augmentation>
 	</augmentations>
 
 	<!-- XXX ITEM GROUPS -->
@@ -25432,6 +25850,7 @@
 			<item id="94166" /> <!-- Circlet of Hero - Sealed -->
 			<item id="95637" /> <!-- Clan Circlet - Sealed -->
 			<item id="98205" /> <!-- Blessed Circlet of Hero - Sealed -->
+			<item id="96177" />
 		</itemGroup>
 		<itemGroup id="9">
 			<item id="90837" /> <!-- White Uniform Hat <STR +1, INT +1> -->
@@ -25529,12 +25948,15 @@
 		<itemGroup id="26">
 			<item id="91862" /> <!-- Dragon Belt - Sealed -->
 			<item id="94621" /> <!-- Blessed Dragon Belt - Sealed -->
+			<item id="91788" />
+			<item id="96173" />
 		</itemGroup>
 		<itemGroup id="27">
 			<item id="97259" /> <!-- Piercing Mask - Sealed -->
 			<item id="100545" /> <!-- Phantom Mask - Sealed -->
 			<item id="102672" /> <!-- Blessed Piercing Mask - Sealed -->
 			<item id="102673" /> <!-- Blessed Phantom Mask - Sealed -->
+			<item id="70391" />
 		</itemGroup>
 		<itemGroup id="28">
 			<item id="98931" /> <!-- Hunter's Earring - Sealed -->
@@ -25560,6 +25982,7 @@
 			<item id="93301" /> <!-- Cloak of Protection - Sealed -->
 			<item id="95636" /> <!-- Clan Cloak - Sealed -->
 			<item id="96089" /> <!-- Aden Cloak - Sealed -->
+			<item id="96174" />
 		</itemGroup>
 		<itemGroup id="35">
 			<item id="97452" /> <!-- Heavenly Cloak -->
@@ -25576,6 +25999,10 @@
 		<itemGroup id="38">
 			<item id="105399" /> <!-- Valakas' Ring -->
 			<item id="105400" /> <!-- Valakas' Ring - Sealed -->
+		</itemGroup>
+		<itemGroup id="44">
+			<item id="107067" /> <!-- Fafurion's Belt -->
+			<item id="107068" /> <!-- Fafurion's Belt - Sealed -->
 		</itemGroup>
 	</itemGroups>
 
@@ -25949,6 +26376,10 @@
 		<fee itemGroup="38" adenaFee="2000000" cancelFee="100000">
 			<mineral id="97442" /> <!-- Blessed Augmenting Stone: Accessory -->
 			<mineral id="97447" /> <!-- Blessed Augmenting Stone: Accessory - Sealed -->
+		</fee>
+		<fee itemGroup="44" adenaFee="5000000" cancelFee="100000">
+			<mineral id="97789" />
+			<mineral id="97790" /> <!-- Blessed Augmenting Stone: Special Equipment - Sealed -->
 		</fee>
 	</fees>
 </list>

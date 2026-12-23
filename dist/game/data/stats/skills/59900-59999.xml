@@ -942,6 +942,7 @@
 		<!-- When Spirit Power Blade is triggered, summons a sword that slices air and pierces the enemy's body. Your every step leaves a trace due to the blade's powerful aura. -->
 		<icon>BranchIcon.Icon.l2pass_s1_sword_ave</icon>
 		<operateType>P</operateType>
+		<abnormalVisualEffect>L2PASS_S1_SPIRIT_POWER_BLADE</abnormalVisualEffect>
 	</skill>
 	<skill id="59921" toLevel="1" name="Groll's Gift">
 		<icon>icon.skill0000</icon>

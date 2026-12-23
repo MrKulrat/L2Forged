@@ -35,6 +35,7 @@ import org.l2jmobius.gameserver.util.StatSet;
 public class HealPercent extends AbstractEffect
 {
 	private final double _power;
+	private final boolean _useCasterMaxHp;
 	
 	/**
 	 * Creates a new {@code HealPercent} effect.<br>
@@ -45,6 +46,7 @@ public class HealPercent extends AbstractEffect
 	public HealPercent(StatSet params)
 	{
 		_power = params.getDouble("power", 0);
+		_useCasterMaxHp = params.getBoolean("useCasterMaxHp", false);
 		
 		if (params.contains("amount"))
 		{
@@ -96,7 +98,7 @@ public class HealPercent extends AbstractEffect
 		final double power = _power;
 		final boolean full = (power == 100.0);
 		
-		final long maxHp = effected.getMaxHp();
+		final long maxHp = _useCasterMaxHp ? effector.getMaxHp() : effected.getMaxHp();
 		amount = full ? maxHp : (maxHp * power) / 100.0;
 		if ((item != null) && (item.isPotion() || item.isElixir()))
 		{

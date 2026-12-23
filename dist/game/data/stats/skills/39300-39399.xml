@@ -941,7 +941,7 @@
 				<targetType>TARGET</targetType>
 				<allowedSkills>true</allowedSkills>
 				<allowNormalAttack>true</allowNormalAttack>
-				<skillId>81756</skillId> <!-- Arcane Paralysis -->
+				<skillId>81757</skillId> <!-- Arcane Paralysis -->
 				<skillLevel>1</skillLevel>
 			</effect>
 		</effects>

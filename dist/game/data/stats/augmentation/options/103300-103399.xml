@@ -2,302 +2,843 @@
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/optionsData.xsd">
 	<option id="103300" name="option_id_103300">
 		<!-- HP Recovery Potions' Effect +53 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>53</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103301" name="option_id_103301">
 		<!-- HP Recovery Potions' Effect +56 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>56</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103302" name="option_id_103302">
 		<!-- HP Recovery Potions' Effect +59 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>59</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103303" name="option_id_103303">
 		<!-- HP Recovery Potions' Effect +62 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>62</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103304" name="option_id_103304">
 		<!-- HP Recovery Potions' Effect +65 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>65</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103305" name="option_id_103305">
 		<!-- HP Recovery Potions' Effect +70 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>70</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103306" name="option_id_103306">
 		<!-- HP Recovery Potions' Effect +75 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>75</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103307" name="option_id_103307">
 		<!-- HP Recovery Potions' Effect +80 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>80</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103308" name="option_id_103308">
 		<!-- HP Recovery Potions' Effect +100 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>100</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103309" name="option_id_103309">
 		<!-- HP Recovery Potions' Effect +15 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>15</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103310" name="option_id_103310">
 		<!-- HP Recovery Potions' Effect +18 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>18</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103311" name="option_id_103311">
 		<!-- HP Recovery Potions' Effect +21 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>21</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103312" name="option_id_103312">
 		<!-- HP Recovery Potions' Effect +24 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>24</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103313" name="option_id_103313">
 		<!-- HP Recovery Potions' Effect +27 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>27</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103314" name="option_id_103314">
 		<!-- HP Recovery Potions' Effect +30 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>30</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103315" name="option_id_103315">
 		<!-- HP Recovery Potions' Effect +33 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>33</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103316" name="option_id_103316">
 		<!-- HP Recovery Potions' Effect +36 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>36</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103317" name="option_id_103317">
 		<!-- HP Recovery Potions' Effect +39 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>39</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103318" name="option_id_103318">
 		<!-- HP Recovery Potions' Effect +42 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>42</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103319" name="option_id_103319">
 		<!-- HP Recovery Potions' Effect +45 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>45</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103320" name="option_id_103320">
 		<!-- HP Recovery Potions' Effect +48 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>48</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103321" name="option_id_103321">
 		<!-- HP Recovery Potions' Effect +51 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>51</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103322" name="option_id_103322">
 		<!-- HP Recovery Potions' Effect +54 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>54</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103323" name="option_id_103323">
 		<!-- HP Recovery Potions' Effect +57 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>57</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103324" name="option_id_103324">
 		<!-- HP Recovery Potions' Effect +60 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>60</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103325" name="option_id_103325">
 		<!-- HP Recovery Potions' Effect +63 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>63</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103326" name="option_id_103326">
 		<!-- HP Recovery Potions' Effect +66 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>66</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103327" name="option_id_103327">
 		<!-- HP Recovery Potions' Effect +69 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>69</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103328" name="option_id_103328">
 		<!-- HP Recovery Potions' Effect +72 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>72</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103329" name="option_id_103329">
 		<!-- HP Recovery Potions' Effect +75 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>75</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103330" name="option_id_103330">
 		<!-- HP Recovery Potions' Effect +78 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>78</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103331" name="option_id_103331">
 		<!-- HP Recovery Potions' Effect +81 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>81</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103332" name="option_id_103332">
 		<!-- HP Recovery Potions' Effect +84 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>84</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103333" name="option_id_103333">
 		<!-- HP Recovery Potions' Effect +100 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>100</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103334" name="option_id_103334">
 		<!-- HP Recovery Potions' Effect +15 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>15</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103335" name="option_id_103335">
 		<!-- HP Recovery Potions' Effect +18 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>18</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103336" name="option_id_103336">
 		<!-- HP Recovery Potions' Effect +21 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>21</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103337" name="option_id_103337">
 		<!-- HP Recovery Potions' Effect +24 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>24</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103338" name="option_id_103338">
 		<!-- HP Recovery Potions' Effect +27 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>27</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103339" name="option_id_103339">
 		<!-- HP Recovery Potions' Effect +30 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>30</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103340" name="option_id_103340">
 		<!-- HP Recovery Potions' Effect +33 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>33</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103341" name="option_id_103341">
 		<!-- HP Recovery Potions' Effect +36 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>36</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103342" name="option_id_103342">
 		<!-- HP Recovery Potions' Effect +39 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>39</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103343" name="option_id_103343">
 		<!-- HP Recovery Potions' Effect +42 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>42</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103344" name="option_id_103344">
 		<!-- HP Recovery Potions' Effect +45 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>45</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103345" name="option_id_103345">
 		<!-- HP Recovery Potions' Effect +48 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>48</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103346" name="option_id_103346">
 		<!-- HP Recovery Potions' Effect +51 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>51</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103347" name="option_id_103347">
 		<!-- HP Recovery Potions' Effect +54 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>54</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103348" name="option_id_103348">
 		<!-- HP Recovery Potions' Effect +57 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>57</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103349" name="option_id_103349">
 		<!-- HP Recovery Potions' Effect +60 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>60</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103350" name="option_id_103350">
 		<!-- HP Recovery Potions' Effect +63 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>63</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103351" name="option_id_103351">
 		<!-- HP Recovery Potions' Effect +66 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>66</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103352" name="option_id_103352">
 		<!-- HP Recovery Potions' Effect +69 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>69</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103353" name="option_id_103353">
 		<!-- HP Recovery Potions' Effect +72 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>72</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103354" name="option_id_103354">
 		<!-- HP Recovery Potions' Effect +75 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>75</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103355" name="option_id_103355">
 		<!-- HP Recovery Potions' Effect +78 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>78</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103356" name="option_id_103356">
 		<!-- HP Recovery Potions' Effect +81 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>81</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103357" name="option_id_103357">
 		<!-- HP Recovery Potions' Effect +84 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>84</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103358" name="option_id_103358">
 		<!-- HP Recovery Potions' Effect +100 -->
+		<effects>
+			<effect name="AdditionalPotionHp">
+				<amount>100</amount>
+			</effect>
+		</effects>
 	</option>
 	<option id="103359" name="option_id_103359">
 		<!-- Received P. Skill Critical Damage -10 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-10</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103360" name="option_id_103360">
 		<!-- Received P. Skill Critical Damage -14 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-14</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103361" name="option_id_103361">
 		<!-- Received P. Skill Critical Damage -18 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-18</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103362" name="option_id_103362">
 		<!-- Received P. Skill Critical Damage -22 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-22</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103363" name="option_id_103363">
 		<!-- Received P. Skill Critical Damage -26 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-26</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103364" name="option_id_103364">
 		<!-- Received P. Skill Critical Damage -30 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103365" name="option_id_103365">
 		<!-- Received P. Skill Critical Damage -34 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-34</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103366" name="option_id_103366">
 		<!-- Received P. Skill Critical Damage -38 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-38</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103367" name="option_id_103367">
 		<!-- Received P. Skill Critical Damage -42 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-42</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103368" name="option_id_103368">
 		<!-- Received P. Skill Critical Damage -46 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-46</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103369" name="option_id_103369">
 		<!-- Received P. Skill Critical Damage -50 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103370" name="option_id_103370">
 		<!-- Received P. Skill Critical Damage -54 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-54</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103371" name="option_id_103371">
 		<!-- Received P. Skill Critical Damage -58 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-58</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103372" name="option_id_103372">
 		<!-- Received P. Skill Critical Damage -62 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-62</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103373" name="option_id_103373">
 		<!-- Received P. Skill Critical Damage -66 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-66</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103374" name="option_id_103374">
 		<!-- Received P. Skill Critical Damage -70 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103375" name="option_id_103375">
 		<!-- Received P. Skill Critical Damage -74 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-74</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103376" name="option_id_103376">
 		<!-- Received P. Skill Critical Damage -78 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-78</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103377" name="option_id_103377">
 		<!-- Received P. Skill Critical Damage -82 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-82</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103378" name="option_id_103378">
 		<!-- Received P. Skill Critical Damage -86 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-86</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103379" name="option_id_103379">
 		<!-- Received P. Skill Critical Damage -90 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-90</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103380" name="option_id_103380">
 		<!-- Received P. Skill Critical Damage -100 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103381" name="option_id_103381">
 		<!-- Received P. Skill Critical Damage -120 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-120</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103382" name="option_id_103382">
 		<!-- Received P. Skill Critical Damage -150 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-150</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103383" name="option_id_103383">
 		<!-- Received P. Skill Critical Damage -250 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-250</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103384" name="option_id_103384">
 		<!-- Received P. Skill Critical Damage -50 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-50</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103385" name="option_id_103385">
 		<!-- Received P. Skill Critical Damage -52 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-52</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103386" name="option_id_103386">
 		<!-- Received P. Skill Critical Damage -54 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-54</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103387" name="option_id_103387">
 		<!-- Received P. Skill Critical Damage -56 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-56</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103388" name="option_id_103388">
 		<!-- Received P. Skill Critical Damage -58 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-58</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103389" name="option_id_103389">
 		<!-- Received P. Skill Critical Damage -60 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-60</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103390" name="option_id_103390">
 		<!-- Received P. Skill Critical Damage -62 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-62</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103391" name="option_id_103391">
 		<!-- Received P. Skill Critical Damage -64 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-64</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103392" name="option_id_103392">
 		<!-- Received P. Skill Critical Damage -66 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-66</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103393" name="option_id_103393">
 		<!-- Received P. Skill Critical Damage -68 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-68</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103394" name="option_id_103394">
 		<!-- Received P. Skill Critical Damage -70 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-70</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103395" name="option_id_103395">
 		<!-- Received P. Skill Critical Damage -72 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-72</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103396" name="option_id_103396">
 		<!-- Received P. Skill Critical Damage -74 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-74</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103397" name="option_id_103397">
 		<!-- Received P. Skill Critical Damage -76 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-76</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103398" name="option_id_103398">
 		<!-- Received P. Skill Critical Damage -78 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-78</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 	<option id="103399" name="option_id_103399">
 		<!-- Received P. Skill Critical Damage -80 -->
+		<effects>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-80</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</option>
 </list>

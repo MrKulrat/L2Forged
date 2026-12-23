@@ -65,61 +65,83 @@
 	</skill>
 	<skill id="80011" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Helmet">
 		<!-- Received fixed damage -5% -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SHOCK>2</SHOCK>
+			<effect name="RealDamageResist">
+				<amount>5</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80012" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Helmet">
 		<!-- Acquired XP/ SP +60% (+10%) -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SHOCK>2</SHOCK>
+			<effect name="ExpModify">
+				<amount>60</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>60</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80013" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Helmet">
 		<!-- Acquired XP/ SP +70% (+10%) -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SHOCK>2</SHOCK>
+			<effect name="ExpModify">
+				<amount>70</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>70</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80014" toLevel="1" name="Celestial Armor - Blessing Effect: Upper Armor">
 		<!-- Received Skill Critical Damage -100. Combat power 1 -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_base</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SHOCK>2</SHOCK>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80015" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Upper Armor">
 		<!-- Received Skill Critical Rate -5% -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SHOCK>2</SHOCK>
+			<effect name="DefencePhysicalSkillCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80016" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Upper Armor">
 		<!-- Received Skill Critical Damage -100 -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SHOCK>2</SHOCK>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -127,6 +149,11 @@
 		<!-- The enemy's Skill Power -5% -->
 		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
+		<effects>
+			<effect name="EnemySkillPower">
+				<amount>-5</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="80018" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Upper Armor">
 		<!-- Acquired XP/ SP +10% -->
@@ -171,61 +198,80 @@
 	</skill>
 	<skill id="80021" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Lower Armor">
 		<!-- Received Skill Critical Rate -5% -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<PARALYZE>2</PARALYZE>
+			<effect name="DefencePhysicalSkillCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate">
+				<amount>5</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80022" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Lower Armor">
 		<!-- Received Skill Critical Damage -100 -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<PARALYZE>2</PARALYZE>
+			<effect name="DefencePhysicalSkillCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage">
+				<amount>-100</amount>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80023" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Lower Armor">
 		<!-- The enemy's Skill Power -5% -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<PARALYZE>2</PARALYZE>
+			<effect name="EnemySkillPower">
+				<amount>-5</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80024" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Lower Armor">
 		<!-- Acquired XP/ SP +10% -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<PARALYZE>2</PARALYZE>
+			<effect name="ExpModify">
+				<amount>10</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>10</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80025" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Lower Armor">
 		<!-- Acquired XP/ SP +20% (+10%) -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<PARALYZE>2</PARALYZE>
+			<effect name="ExpModify">
+				<amount>20</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>20</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80026" toLevel="1" name="Celestial Armor - Blessing Effect: Gloves">
 		<!-- Acquired XP/ SP +50%. Combat power 1 -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_base</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<PARALYZE>2</PARALYZE>
+			<effect name="ExpModify">
+				<amount>50</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>50</amount>
 			</effect>
 		</effects>
 	</skill>
@@ -250,8 +296,11 @@
 		<operateType>P</operateType>
 		<effects>
 			<effect name="ResistAbnormalByCategory">
-				<amount>4</amount>
+				<amount>-4</amount>
 				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="DefenceTrait">
+				<ANOMALY>4</ANOMALY>
 			</effect>
 		</effects>
 	</skill>
@@ -285,61 +334,85 @@
 	</skill>
 	<skill id="80031" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Gauntlets">
 		<!-- Acquired XP/ SP +70% (+10%) -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SLEEP>2</SLEEP>
+			<effect name="ExpModify">
+				<amount>70</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>70</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80032" toLevel="1" name="Celestial Armor - Blessing Effect: Boots">
 		<!-- Acquired XP/ SP +50%. Combat power 1 -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_base</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SLEEP>2</SLEEP>
+			<effect name="ExpModify">
+				<amount>50</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>50</amount>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80033" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Boots">
 		<!-- PvE damage +2% -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SLEEP>2</SLEEP>
+			<effect name="PvePhysicalAttackDamageBonus">
+				<amount>2</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus">
+				<amount>2</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PveMagicalSkillDamageBonus">
+				<amount>2</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80034" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Boots">
 		<!-- P. Def. +500, M. Def. +500 -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SLEEP>2</SLEEP>
+			<effect name="PhysicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>500</amount>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80035" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Boots">
 		<!-- HP Recovery Potions' Effect +100 -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SLEEP>2</SLEEP>
+			<effect name="AdditionalPotionHp">
+				<amount>100</amount>
+				<mode>DIFF</mode>
 			</effect>
 		</effects>
 	</skill>
 	<skill id="80036" toLevel="1" name="Celestial Armor - Blessing Effect: Enchanted Boots">
 		<!-- Acquired XP/ SP +60% (+10%) -->
-		<icon>icon.skill3080</icon>
+		<icon>icon.bless_effect_enchant</icon>
 		<operateType>P</operateType>
 		<effects>
-			<effect name="AttackTrait">
-				<SLEEP>2</SLEEP>
+			<effect name="ExpModify">
+				<amount>60</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>60</amount>
 			</effect>
 		</effects>
 	</skill>

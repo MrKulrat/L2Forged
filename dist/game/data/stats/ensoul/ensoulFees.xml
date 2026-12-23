@@ -1,494 +1,2059 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/ensoulFees.xsd">
-	<!-- Aden Soul Crystals Weapon 95783 -> 95802 -->
-	<fee stoneId="95783"> <!-- Aden's Soul Crystal Lv. 1 - Weapon -->
-		<first itemId="57" count="11000" /> <!-- Adena -->
-		<secondary itemId="57" count="22000" /> <!-- Adena -->
-		<reNormal itemId="57" count="22000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="22000" /> <!-- Adena -->
-		<remove itemId="57" count="11000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95784"> <!-- Aden's Soul Crystal Lv. 2 - Weapon -->
-		<first itemId="57" count="22000" /> <!-- Adena -->
-		<secondary itemId="57" count="44000" /> <!-- Adena -->
-		<reNormal itemId="57" count="44000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="44000" /> <!-- Adena -->
-		<remove itemId="57" count="33000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95785"> <!-- Aden's Soul Crystal Lv. 3 - Weapon -->
-		<first itemId="57" count="55000" /> <!-- Adena -->
-		<secondary itemId="57" count="110000" /> <!-- Adena -->
-		<reNormal itemId="57" count="110000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="110000" /> <!-- Adena -->
-		<remove itemId="57" count="66000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95786"> <!-- Aden's Soul Crystal Lv. 4 - Weapon -->
-		<first itemId="57" count="77000" /> <!-- Adena -->
-		<secondary itemId="57" count="165000" /> <!-- Adena -->
-		<reNormal itemId="57" count="165000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="165000" /> <!-- Adena -->
-		<remove itemId="57" count="165000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95787"> <!-- Aden's Soul Crystal Lv. 5 - Weapon -->
-		<first itemId="57" count="110000" /> <!-- Adena -->
-		<secondary itemId="57" count="220000" /> <!-- Adena -->
-		<reNormal itemId="57" count="220000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="220000" /> <!-- Adena -->
-		<remove itemId="57" count="330000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95788"> <!-- Aden's Soul Crystal Lv. 6 - Weapon -->
-		<first itemId="57" count="154000" /> <!-- Adena -->
-		<secondary itemId="57" count="319000" /> <!-- Adena -->
-		<reNormal itemId="57" count="319000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="319000" /> <!-- Adena -->
-		<remove itemId="57" count="451000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95789"> <!-- Aden's Soul Crystal Lv. 7 - Weapon -->
-		<first itemId="57" count="176000" /> <!-- Adena -->
-		<secondary itemId="57" count="341000" /> <!-- Adena -->
-		<reNormal itemId="57" count="341000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="341000" /> <!-- Adena -->
-		<remove itemId="57" count="561000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95790"> <!-- Aden's Soul Crystal Lv. 8 - Weapon -->
-		<first itemId="57" count="198000" /> <!-- Adena -->
-		<secondary itemId="57" count="396000" /> <!-- Adena -->
-		<reNormal itemId="57" count="396000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="396000" /> <!-- Adena -->
-		<remove itemId="57" count="704000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95791"> <!-- Aden's Soul Crystal Lv. 9 - Weapon -->
-		<first itemId="57" count="264000" /> <!-- Adena -->
-		<secondary itemId="57" count="528000" /> <!-- Adena -->
-		<reNormal itemId="57" count="528000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="528000" /> <!-- Adena -->
-		<remove itemId="57" count="825000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95792"> <!-- Aden's Soul Crystal Lv. 10 - Weapon -->
-		<first itemId="57" count="341000" /> <!-- Adena -->
-		<secondary itemId="57" count="682000" /> <!-- Adena -->
-		<reNormal itemId="57" count="682000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="682000" /> <!-- Adena -->
-		<remove itemId="57" count="1100000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95793"> <!-- Aden's Soul Crystal Lv. 11 - Weapon -->
-		<first itemId="57" count="330000" /> <!-- Adena -->
-		<secondary itemId="57" count="825000" /> <!-- Adena -->
-		<reNormal itemId="57" count="825000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="825000" /> <!-- Adena -->
-		<remove itemId="57" count="1485000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95794"> <!-- Aden's Soul Crystal Lv. 12 - Weapon -->
-		<first itemId="57" count="495000" /> <!-- Adena -->
-		<secondary itemId="57" count="825000" /> <!-- Adena -->
-		<reNormal itemId="57" count="825000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="825000" /> <!-- Adena -->
-		<remove itemId="57" count="1980000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95795"> <!-- Aden's Soul Crystal Lv. 13 - Weapon -->
-		<first itemId="57" count="495000" /> <!-- Adena -->
-		<secondary itemId="57" count="990000" /> <!-- Adena -->
-		<reNormal itemId="57" count="990000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="990000" /> <!-- Adena -->
-		<remove itemId="57" count="2475000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95796"> <!-- Aden's Soul Crystal Lv. 14 - Weapon -->
-		<first itemId="57" count="660000" /> <!-- Adena -->
-		<secondary itemId="57" count="1155000" /> <!-- Adena -->
-		<reNormal itemId="57" count="1155000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="1155000" /> <!-- Adena -->
-		<remove itemId="57" count="2805000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95797"> <!-- Aden's Soul Crystal Lv. 15 - Weapon -->
-		<first itemId="57" count="660000" /> <!-- Adena -->
-		<secondary itemId="57" count="1320000" /> <!-- Adena -->
-		<reNormal itemId="57" count="1320000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="1320000" /> <!-- Adena -->
-		<remove itemId="57" count="3465000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95798"> <!-- Aden's Soul Crystal Lv. 16 - Weapon -->
-		<first itemId="57" count="825000" /> <!-- Adena -->
-		<secondary itemId="57" count="1815000" /> <!-- Adena -->
-		<reNormal itemId="57" count="1815000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="1815000" /> <!-- Adena -->
-		<remove itemId="57" count="4290000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95799"> <!-- Aden's Soul Crystal Lv. 17 - Weapon -->
-		<first itemId="57" count="1155000" /> <!-- Adena -->
-		<secondary itemId="57" count="2145000" /> <!-- Adena -->
-		<reNormal itemId="57" count="2145000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="2145000" /> <!-- Adena -->
-		<remove itemId="57" count="5445000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95800"> <!-- Aden's Soul Crystal Lv. 18 - Weapon -->
-		<first itemId="57" count="1485000" /> <!-- Adena -->
-		<secondary itemId="57" count="3135000" /> <!-- Adena -->
-		<reNormal itemId="57" count="3135000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="3135000" /> <!-- Adena -->
-		<remove itemId="57" count="6600000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95801"> <!-- Aden's Soul Crystal Lv. 19 - Weapon -->
-		<first itemId="57" count="1815000" /> <!-- Adena -->
-		<secondary itemId="57" count="3465000" /> <!-- Adena -->
-		<reNormal itemId="57" count="3465000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="3465000" /> <!-- Adena -->
-		<remove itemId="57" count="8085000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95802"> <!-- Aden's Soul Crystal Lv. 20 - Weapon -->
-		<first itemId="57" count="2475000" /> <!-- Adena -->
-		<secondary itemId="57" count="4950000" /> <!-- Adena -->
-		<reNormal itemId="57" count="4950000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="4950000" /> <!-- Adena -->
-		<remove itemId="57" count="21120000" /> <!-- Adena -->
-	</fee>
+  <fee stoneId="90534">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90535">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90536">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90537">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90538">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90539">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90540">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90541">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90542">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90543">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90544">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90545">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90546">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90547">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90548">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90549">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90550">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90551">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90552">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90553">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="90554">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90555">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90556">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90557">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90558">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90559">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90560">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90561">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90562">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90563">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90564">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90565">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90566">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90567">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90568">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90569">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90570">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90571">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90572">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90573">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="90574">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90575">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90576">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90577">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90578">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90579">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90580">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90581">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90582">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90583">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90584">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90585">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90586">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90587">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90588">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90589">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90590">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90591">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90592">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90593">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="90594">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90595">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90596">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90597">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90598">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90599">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90600">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90601">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90602">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90603">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90604">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90605">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90606">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90607">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90608">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90609">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90610">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90611">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90612">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90613">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="90614">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90615">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90616">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90617">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90618">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90619">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90620">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90621">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90622">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90623">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90624">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90625">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90626">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90627">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90628">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90629">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90630">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90631">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90632">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90633">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="90634">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90635">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90636">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90637">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90638">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90639">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90640">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90641">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90642">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90643">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90644">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90645">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90646">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90647">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90648">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90649">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90650">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90651">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90652">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90653">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="90654">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90655">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90656">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90657">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90658">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90659">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90660">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90661">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90662">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90663">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90664">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90665">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90666">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90667">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90668">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90669">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90670">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90671">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90672">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90673">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="90674">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="1" />
+    <secondary itemId="2132" count="2" />
+    <reNormal itemId="2132" count="2" />
+    <reSecondary itemId="2132" count="2" />
+    <remove itemId="2132" count="1" />
+  </fee>
+  <fee stoneId="90675">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="2" />
+    <secondary itemId="2132" count="4" />
+    <reNormal itemId="2132" count="4" />
+    <reSecondary itemId="2132" count="4" />
+    <remove itemId="2132" count="3" />
+  </fee>
+  <fee stoneId="90676">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="5" />
+    <secondary itemId="2132" count="10" />
+    <reNormal itemId="2132" count="10" />
+    <reSecondary itemId="2132" count="10" />
+    <remove itemId="2132" count="6" />
+  </fee>
+  <fee stoneId="90677">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="7" />
+    <secondary itemId="2132" count="15" />
+    <reNormal itemId="2132" count="15" />
+    <reSecondary itemId="2132" count="15" />
+    <remove itemId="2132" count="15" />
+  </fee>
+  <fee stoneId="90678">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="10" />
+    <secondary itemId="2132" count="20" />
+    <reNormal itemId="2132" count="20" />
+    <reSecondary itemId="2132" count="20" />
+    <remove itemId="2132" count="30" />
+  </fee>
+  <fee stoneId="90679">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="14" />
+    <secondary itemId="2132" count="29" />
+    <reNormal itemId="2132" count="29" />
+    <reSecondary itemId="2132" count="29" />
+    <remove itemId="2132" count="41" />
+  </fee>
+  <fee stoneId="90680">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="16" />
+    <secondary itemId="2132" count="31" />
+    <reNormal itemId="2132" count="31" />
+    <reSecondary itemId="2132" count="31" />
+    <remove itemId="2132" count="51" />
+  </fee>
+  <fee stoneId="90681">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="18" />
+    <secondary itemId="2132" count="36" />
+    <reNormal itemId="2132" count="36" />
+    <reSecondary itemId="2132" count="36" />
+    <remove itemId="2132" count="64" />
+  </fee>
+  <fee stoneId="90682">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="24" />
+    <secondary itemId="2132" count="48" />
+    <reNormal itemId="2132" count="48" />
+    <reSecondary itemId="2132" count="48" />
+    <remove itemId="2132" count="75" />
+  </fee>
+  <fee stoneId="90683">
+    <!-- slot_type=1 -->
+    <first itemId="2132" count="31" />
+    <secondary itemId="2132" count="62" />
+    <reNormal itemId="2132" count="62" />
+    <reSecondary itemId="2132" count="62" />
+    <remove itemId="2132" count="100" />
+  </fee>
+  <fee stoneId="90684">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="2" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="9" />
+  </fee>
+  <fee stoneId="90685">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="5" />
+    <reNormal itemId="2133" count="5" />
+    <reSecondary itemId="2133" count="5" />
+    <remove itemId="2133" count="12" />
+  </fee>
+  <fee stoneId="90686">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="3" />
+    <secondary itemId="2133" count="6" />
+    <reNormal itemId="2133" count="6" />
+    <reSecondary itemId="2133" count="6" />
+    <remove itemId="2133" count="15" />
+  </fee>
+  <fee stoneId="90687">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="7" />
+    <reNormal itemId="2133" count="7" />
+    <reSecondary itemId="2133" count="7" />
+    <remove itemId="2133" count="17" />
+  </fee>
+  <fee stoneId="90688">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="4" />
+    <secondary itemId="2133" count="8" />
+    <reNormal itemId="2133" count="8" />
+    <reSecondary itemId="2133" count="8" />
+    <remove itemId="2133" count="21" />
+  </fee>
+  <fee stoneId="90689">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="5" />
+    <secondary itemId="2133" count="11" />
+    <reNormal itemId="2133" count="11" />
+    <reSecondary itemId="2133" count="11" />
+    <remove itemId="2133" count="26" />
+  </fee>
+  <fee stoneId="90690">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="7" />
+    <secondary itemId="2133" count="13" />
+    <reNormal itemId="2133" count="13" />
+    <reSecondary itemId="2133" count="13" />
+    <remove itemId="2133" count="33" />
+  </fee>
+  <fee stoneId="90691">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="9" />
+    <secondary itemId="2133" count="19" />
+    <reNormal itemId="2133" count="19" />
+    <reSecondary itemId="2133" count="19" />
+    <remove itemId="2133" count="40" />
+  </fee>
+  <fee stoneId="90692">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="11" />
+    <secondary itemId="2133" count="21" />
+    <reNormal itemId="2133" count="21" />
+    <reSecondary itemId="2133" count="21" />
+    <remove itemId="2133" count="49" />
+  </fee>
+  <fee stoneId="90693">
+    <!-- slot_type=1 -->
+    <first itemId="2133" count="15" />
+    <secondary itemId="2133" count="30" />
+    <reNormal itemId="2133" count="30" />
+    <reSecondary itemId="2133" count="30" />
+    <remove itemId="2133" count="128" />
+  </fee>
+  <fee stoneId="91163">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="2" />
+    <reThird itemId="2132" count="2" />
+    <remove itemId="2132" count="40" />
+  </fee>
+  <fee stoneId="91164">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="5" />
+    <reThird itemId="2132" count="5" />
+    <remove itemId="2132" count="80" />
+  </fee>
+  <fee stoneId="91165">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="12" />
+    <reThird itemId="2132" count="12" />
+    <remove itemId="2132" count="140" />
+  </fee>
+  <fee stoneId="91166">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="16" />
+    <reThird itemId="2132" count="16" />
+    <remove itemId="2132" count="210" />
+  </fee>
+  <fee stoneId="91167">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="25" />
+    <reThird itemId="2132" count="25" />
+    <remove itemId="2132" count="380" />
+  </fee>
+  <fee stoneId="91168">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="33" />
+    <reThird itemId="2132" count="33" />
+    <remove itemId="2132" count="530" />
+  </fee>
+  <fee stoneId="91169">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="37" />
+    <reThird itemId="2132" count="37" />
+    <remove itemId="2132" count="600" />
+  </fee>
+  <fee stoneId="91170">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="45" />
+    <reThird itemId="2132" count="45" />
+    <remove itemId="2132" count="710" />
+  </fee>
+  <fee stoneId="91171">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="59" />
+    <reThird itemId="2132" count="59" />
+    <remove itemId="2132" count="980" />
+  </fee>
+  <fee stoneId="91172">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="121" />
+    <reThird itemId="2132" count="120" />
+    <remove itemId="2132" count="1210" />
+  </fee>
+  <fee stoneId="91173">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="2" />
+    <reThird itemId="2132" count="2" />
+    <remove itemId="2132" count="40" />
+  </fee>
+  <fee stoneId="91174">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="5" />
+    <reThird itemId="2132" count="5" />
+    <remove itemId="2132" count="80" />
+  </fee>
+  <fee stoneId="91175">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="12" />
+    <reThird itemId="2132" count="12" />
+    <remove itemId="2132" count="140" />
+  </fee>
+  <fee stoneId="91176">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="16" />
+    <reThird itemId="2132" count="16" />
+    <remove itemId="2132" count="210" />
+  </fee>
+  <fee stoneId="91177">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="25" />
+    <reThird itemId="2132" count="25" />
+    <remove itemId="2132" count="380" />
+  </fee>
+  <fee stoneId="91178">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="33" />
+    <reThird itemId="2132" count="33" />
+    <remove itemId="2132" count="530" />
+  </fee>
+  <fee stoneId="91179">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="37" />
+    <reThird itemId="2132" count="37" />
+    <remove itemId="2132" count="600" />
+  </fee>
+  <fee stoneId="91180">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="45" />
+    <reThird itemId="2132" count="45" />
+    <remove itemId="2132" count="710" />
+  </fee>
+  <fee stoneId="91181">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="59" />
+    <reThird itemId="2132" count="59" />
+    <remove itemId="2132" count="980" />
+  </fee>
+  <fee stoneId="91182">
+    <!-- slot_type=2 -->
+    <third itemId="2132" count="121" />
+    <reThird itemId="2132" count="120" />
+    <remove itemId="2132" count="1210" />
+  </fee>
+  <fee stoneId="92920">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="9" />
+    <reThird itemId="2133" count="9" />
+    <remove itemId="2133" count="89" />
+  </fee>
+  <fee stoneId="92921">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="10" />
+    <reThird itemId="2133" count="10" />
+    <remove itemId="2133" count="100" />
+  </fee>
+  <fee stoneId="92922">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="12" />
+    <reThird itemId="2133" count="12" />
+    <remove itemId="2133" count="119" />
+  </fee>
+  <fee stoneId="92923">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="14" />
+    <reThird itemId="2133" count="14" />
+    <remove itemId="2133" count="137" />
+  </fee>
+  <fee stoneId="92924">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="16" />
+    <reThird itemId="2133" count="16" />
+    <remove itemId="2133" count="161" />
+  </fee>
+  <fee stoneId="92925">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="9" />
+    <reThird itemId="2133" count="9" />
+    <remove itemId="2133" count="89" />
+  </fee>
+  <fee stoneId="92926">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="10" />
+    <reThird itemId="2133" count="10" />
+    <remove itemId="2133" count="100" />
+  </fee>
+  <fee stoneId="92927">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="12" />
+    <reThird itemId="2133" count="12" />
+    <remove itemId="2133" count="119" />
+  </fee>
+  <fee stoneId="92928">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="14" />
+    <reThird itemId="2133" count="14" />
+    <remove itemId="2133" count="137" />
+  </fee>
+  <fee stoneId="92929">
+    <!-- slot_type=2 -->
+    <third itemId="2133" count="16" />
+    <reThird itemId="2133" count="16" />
+    <remove itemId="2133" count="161" />
+  </fee>
+  <fee stoneId="95783">
+    <!-- slot_type=1 -->
+    <first itemId="57" count="11000" />
+    <secondary itemId="57" count="22000" />
+    <reNormal itemId="57" count="22000" />
+	<reSecondary itemId="57" count="22000" />
+    <remove itemId="57" count="11000" />
+  </fee>
+  <fee stoneId="95784">
+    <!-- slot_type=1 -->
+    <first itemId="57" count="22000" />
+    <secondary itemId="57" count="44000" />
+    <reNormal itemId="57" count="44000" />
+	<reSecondary itemId="57" count="44000" />
+    <remove itemId="57" count="33000" />
+  </fee>
+  <fee stoneId="95785">
+    <!-- slot_type=1 -->
+    <first itemId="57" count="55000" />
+    <secondary itemId="57" count="110000" />
+    <reNormal itemId="57" count="110000" />
+	<reSecondary itemId="57" count="110000" />
+    <remove itemId="57" count="66000" />
+  </fee>
+  <fee stoneId="95786">
+    <!-- slot_type=1 -->
+    <first itemId="57" count="77000" />
+    <secondary itemId="57" count="165000" />
+    <reNormal itemId="57" count="165000" />
+	<reSecondary itemId="57" count="165000" />
+    <remove itemId="57" count="165000" />
+  </fee>
+  <fee stoneId="95787">
 
-	<!-- Hardin Soul Crystals Weapon 95803 -> 95822 -->
-	<fee stoneId="95803"> <!-- Hardin's Soul Crystal Lv. 1 Rare -->
-		<third itemId="2132" count="2" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="2" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="440000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95804"> <!-- Hardin's Soul Crystal Lv. 2 Rare -->
-		<third itemId="2132" count="5" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="5" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="880000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95805"> <!-- Hardin's Soul Crystal Lv. 3 Rare -->
-		<third itemId="2132" count="12" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="12" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="1540000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95806"> <!-- Hardin's Soul Crystal Lv. 4 Rare -->
-		<third itemId="2132" count="16" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="16" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="2310000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95807"> <!-- Hardin's Soul Crystal Lv. 5 Rare -->
-		<third itemId="2132" count="25" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="25" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="4180000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95808"> <!-- Hardin's Soul Crystal Lv. 6 Rare -->
-		<third itemId="2132" count="33" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="33" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="5830000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95809"> <!-- Hardin's Soul Crystal Lv. 7 Rare -->
-		<third itemId="2132" count="37" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="37" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="6600000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95810"> <!-- Hardin's Soul Crystal Lv. 8 Rare -->
-		<third itemId="2132" count="45" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="25" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="7810000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95811"> <!-- Hardin's Soul Crystal Lv. 9 Rare -->
-		<third itemId="2132" count="59" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="59" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="10780000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95812"> <!-- Hardin's Soul Crystal Lv. 10 Rare -->
-		<third itemId="2132" count="121" /> <!-- B-grade Gemstone -->
-		<reThird itemId="2132" count="121" /> <!-- B-grade Gemstone -->
-		<remove itemId="57" count="13310000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95813"> <!-- Hardin's Soul Crystal Lv. 11 Rare -->
-		<third itemId="2133" count="9" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="9" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="14685000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95814"> <!-- Hardin's Soul Crystal Lv. 12 Rare -->
-		<third itemId="2133" count="10" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="10" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="16500000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95815"> <!-- Hardin's Soul Crystal Lv. 13 Rare -->
-		<third itemId="2133" count="12" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="12" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="19635000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95816"> <!-- Hardin's Soul Crystal Lv. 14 Rare -->
-		<third itemId="2133" count="14" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="14" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="22605000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95817"> <!-- Hardin's Soul Crystal Lv. 15 Rare -->
-		<third itemId="2133" count="16" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="16" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="26565000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95818"> <!-- Hardin's Soul Crystal Lv. 16 Rare -->
-		<third itemId="2133" count="19" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="19" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="30195000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95819"> <!-- Hardin's Soul Crystal Lv. 17 Rare -->
-		<third itemId="2133" count="21" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="21" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="34485000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95820"> <!-- Hardin's Soul Crystal Lv. 18 Rare -->
-		<third itemId="2133" count="22" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="22" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="36630000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95821"> <!-- Hardin's Soul Crystal Lv. 19 Rare -->
-		<third itemId="2133" count="24" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="24" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="39930000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="95822"> <!-- Hardin's Soul Crystal Lv. 20 Rare -->
-		<third itemId="2133" count="65" /> <!-- A-grade Gemstone -->
-		<reThird itemId="2133" count="65" /> <!-- A-grade Gemstone -->
-		<remove itemId="57" count="108075000" /> <!-- Adena -->
-	</fee>
+    <!-- slot_type=1 -->
+    <first itemId="57" count="110000" />
+    <secondary itemId="57" count="220000" />
+    <reNormal itemId="57" count="220000" />
+	<reSecondary itemId="57" count="220000" />
+    <remove itemId="57" count="330000" />
+  </fee>
+  <fee stoneId="95788">
 
-	<!-- Aden Soul Crystals Armor 96901 -> 96920 -->
-	<fee stoneId="96901"> <!-- Aden's Soul Crystal Lv. 1 - Armor -->
-		<first itemId="57" count="11000" /> <!-- Adena -->
-		<secondary itemId="57" count="22000" /> <!-- Adena -->
-		<reNormal itemId="57" count="22000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="22000" /> <!-- Adena -->
-		<remove itemId="57" count="11000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96902"> <!-- Aden's Soul Crystal Lv. 2 - Armor -->
-		<first itemId="57" count="22000" /> <!-- Adena -->
-		<secondary itemId="57" count="44000" /> <!-- Adena -->
-		<reNormal itemId="57" count="44000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="44000" /> <!-- Adena -->
-		<remove itemId="57" count="33000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96903"> <!-- Aden's Soul Crystal Lv. 3 - Armor -->
-		<first itemId="57" count="55000" /> <!-- Adena -->
-		<secondary itemId="57" count="110000" /> <!-- Adena -->
-		<reNormal itemId="57" count="110000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="110000" /> <!-- Adena -->
-		<remove itemId="57" count="66000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96904"> <!-- Aden's Soul Crystal Lv. 4 - Armor -->
-		<first itemId="57" count="77000" /> <!-- Adena -->
-		<secondary itemId="57" count="165000" /> <!-- Adena -->
-		<reNormal itemId="57" count="165000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="165000" /> <!-- Adena -->
-		<remove itemId="57" count="165000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96905"> <!-- Aden's Soul Crystal Lv. 5 - Armor -->
-		<first itemId="57" count="110000" /> <!-- Adena -->
-		<secondary itemId="57" count="220000" /> <!-- Adena -->
-		<reNormal itemId="57" count="220000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="220000" /> <!-- Adena -->
-		<remove itemId="57" count="330000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96906"> <!-- Aden's Soul Crystal Lv. 6 - Armor -->
-		<first itemId="57" count="154000" /> <!-- Adena -->
-		<secondary itemId="57" count="319000" /> <!-- Adena -->
-		<reNormal itemId="57" count="319000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="319000" /> <!-- Adena -->
-		<remove itemId="57" count="451000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96907"> <!-- Aden's Soul Crystal Lv. 7 - Armor -->
-		<first itemId="57" count="176000" /> <!-- Adena -->
-		<secondary itemId="57" count="341000" /> <!-- Adena -->
-		<reNormal itemId="57" count="341000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="341000" /> <!-- Adena -->
-		<remove itemId="57" count="561000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96908"> <!-- Aden's Soul Crystal Lv. 8 - Armor -->
-		<first itemId="57" count="198000" /> <!-- Adena -->
-		<secondary itemId="57" count="396000" /> <!-- Adena -->
-		<reNormal itemId="57" count="396000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="396000" /> <!-- Adena -->
-		<remove itemId="57" count="704000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96909"> <!-- Aden's Soul Crystal Lv. 9 - Armor -->
-		<first itemId="57" count="264000" /> <!-- Adena -->
-		<secondary itemId="57" count="528000" /> <!-- Adena -->
-		<reNormal itemId="57" count="528000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="528000" /> <!-- Adena -->
-		<remove itemId="57" count="825000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96910"> <!-- Aden's Soul Crystal Lv. 10 - Armor -->
-		<first itemId="57" count="341000" /> <!-- Adena -->
-		<secondary itemId="57" count="682000" /> <!-- Adena -->
-		<reNormal itemId="57" count="682000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="682000" /> <!-- Adena -->
-		<remove itemId="57" count="1100000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96911"> <!-- Aden's Soul Crystal Lv. 11 - Armor -->
-		<first itemId="57" count="330000" /> <!-- Adena -->
-		<secondary itemId="57" count="825000" /> <!-- Adena -->
-		<reNormal itemId="57" count="825000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="825000" /> <!-- Adena -->
-		<remove itemId="57" count="1485000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96912"> <!-- Aden's Soul Crystal Lv. 12 - Armor -->
-		<first itemId="57" count="495000" /> <!-- Adena -->
-		<secondary itemId="57" count="825000" /> <!-- Adena -->
-		<reNormal itemId="57" count="825000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="825000" /> <!-- Adena -->
-		<remove itemId="57" count="1980000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96913"> <!-- Aden's Soul Crystal Lv. 13 - Armor -->
-		<first itemId="57" count="495000" /> <!-- Adena -->
-		<secondary itemId="57" count="990000" /> <!-- Adena -->
-		<reNormal itemId="57" count="990000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="990000" /> <!-- Adena -->
-		<remove itemId="57" count="2475000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96914"> <!-- Aden's Soul Crystal Lv. 14 - Armor -->
-		<first itemId="57" count="660000" /> <!-- Adena -->
-		<secondary itemId="57" count="1155000" /> <!-- Adena -->
-		<reNormal itemId="57" count="1155000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="1155000" /> <!-- Adena -->
-		<remove itemId="57" count="2805000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96915"> <!-- Aden's Soul Crystal Lv. 15 - Armor -->
-		<first itemId="57" count="660000" /> <!-- Adena -->
-		<secondary itemId="57" count="1320000" /> <!-- Adena -->
-		<reNormal itemId="57" count="1320000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="1320000" /> <!-- Adena -->
-		<remove itemId="57" count="3465000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96916"> <!-- Aden's Soul Crystal Lv. 16 - Armor -->
-		<first itemId="57" count="825000" /> <!-- Adena -->
-		<secondary itemId="57" count="1815000" /> <!-- Adena -->
-		<reNormal itemId="57" count="1815000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="1815000" /> <!-- Adena -->
-		<remove itemId="57" count="4290000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96917"> <!-- Aden's Soul Crystal Lv. 17 - Armor -->
-		<first itemId="57" count="1155000" /> <!-- Adena -->
-		<secondary itemId="57" count="2145000" /> <!-- Adena -->
-		<reNormal itemId="57" count="2145000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="2145000" /> <!-- Adena -->
-		<remove itemId="57" count="5445000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96918"> <!-- Aden's Soul Crystal Lv. 18 - Armor -->
-		<first itemId="57" count="1485000" /> <!-- Adena -->
-		<secondary itemId="57" count="3135000" /> <!-- Adena -->
-		<reNormal itemId="57" count="3135000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="3135000" /> <!-- Adena -->
-		<remove itemId="57" count="6600000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96919"> <!-- Aden's Soul Crystal Lv. 19 - Armor -->
-		<first itemId="57" count="1815000" /> <!-- Adena -->
-		<secondary itemId="57" count="3465000" /> <!-- Adena -->
-		<reNormal itemId="57" count="3465000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="3465000" /> <!-- Adena -->
-		<remove itemId="57" count="8085000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="96920"> <!-- Aden's Soul Crystal Lv. 20 - Armor -->
-		<first itemId="57" count="2475000" /> <!-- Adena -->
-		<secondary itemId="57" count="4950000" /> <!-- Adena -->
-		<reNormal itemId="57" count="4950000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="4950000" /> <!-- Adena -->
-		<remove itemId="57" count="21120000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100194"> <!-- Aden's Transcendent Soul Crystal Lv. 1 - Weapon -->
-		<first itemId="57" count="8250000" /> <!-- Adena -->
-		<secondary itemId="57" count="16500000" /> <!-- Adena -->
-		<reNormal itemId="57" count="16500000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="16500000" /> <!-- Adena -->
-		<remove itemId="57" count="49500000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100195"> <!-- Aden's Transcendent Soul Crystal Lv. 2 - Weapon -->
-		<first itemId="57" count="16500000" /> <!-- Adena -->
-		<secondary itemId="57" count="33000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="33000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="33000000" /> <!-- Adena -->
-		<remove itemId="57" count="99000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100196"> <!-- Aden's Transcendent Soul Crystal Lv. 3 - Weapon -->
-		<first itemId="57" count="24750000" /> <!-- Adena -->
-		<secondary itemId="57" count="49500000" /> <!-- Adena -->
-		<reNormal itemId="57" count="49500000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="49500000" /> <!-- Adena -->
-		<remove itemId="57" count="148500000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100197"> <!-- Aden's Transcendent Soul Crystal Lv. 4 - Weapon -->
-		<first itemId="57" count="33000000" /> <!-- Adena -->
-		<secondary itemId="57" count="66000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="66000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="66000000" /> <!-- Adena -->
-		<remove itemId="57" count="198000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100198"> <!-- Aden's Transcendent Soul Crystal Lv. 5 - Weapon -->
-		<first itemId="57" count="49500000" /> <!-- Adena -->
-		<secondary itemId="57" count="99000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="99000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="99000000" /> <!-- Adena -->
-		<remove itemId="57" count="297000000" /> <!-- Adena -->
-	</fee>
+    <!-- slot_type=1 -->
+    <first itemId="57" count="154000" />
+    <secondary itemId="57" count="319000" />
+    <reNormal itemId="57" count="319000" />
+	<reSecondary itemId="57" count="319000" />
+    <remove itemId="57" count="451000" />
+  </fee>
+  <fee stoneId="95789">
 
-	<fee stoneId="100199"> <!-- Aden's Transcendent Soul Crystal Lv. 1 - Armor -->
-		<first itemId="57" count="8250000" /> <!-- Adena -->
-		<secondary itemId="57" count="16500000" /> <!-- Adena -->
-		<reNormal itemId="57" count="16500000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="16500000" /> <!-- Adena -->
-		<remove itemId="57" count="49500000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100200"> <!-- Aden's Transcendent Soul Crystal Lv. 2 - Armor -->
-		<first itemId="57" count="16500000" /> <!-- Adena -->
-		<secondary itemId="57" count="33000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="33000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="33000000" /> <!-- Adena -->
-		<remove itemId="57" count="99000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100201"> <!-- Aden's Transcendent Soul Crystal Lv. 3 - Armor -->
-		<first itemId="57" count="24750000" /> <!-- Adena -->
-		<secondary itemId="57" count="49500000" /> <!-- Adena -->
-		<reNormal itemId="57" count="49500000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="49500000" /> <!-- Adena -->
-		<remove itemId="57" count="148500000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100202"> <!-- Aden's Transcendent Soul Crystal Lv. 4 - Armor -->
-		<first itemId="57" count="33000000" /> <!-- Adena -->
-		<secondary itemId="57" count="66000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="66000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="66000000" /> <!-- Adena -->
-		<remove itemId="57" count="198000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100203"> <!-- Aden's Transcendent Soul Crystal Lv. 5 - Armor -->
-		<first itemId="57" count="49500000" /> <!-- Adena -->
-		<secondary itemId="57" count="99000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="99000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="99000000" /> <!-- Adena -->
-		<remove itemId="57" count="297000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100204"> <!-- Hardin's Transcendent Soul Crystal Lv. 1 -->
-		<first itemId="57" count="16500000" /> <!-- Adena -->
-		<secondary itemId="57" count="16500000" /> <!-- Adena -->
-		<reNormal itemId="57" count="16500000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="16500000" /> <!-- Adena -->
-		<remove itemId="57" count="160875000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100205"> <!-- Hardin's Transcendent Soul Crystal Lv. 2 -->
-		<first itemId="57" count="33000000" /> <!-- Adena -->
-		<secondary itemId="57" count="33000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="33000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="33000000" /> <!-- Adena -->
-		<remove itemId="57" count="330000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100206"> <!-- Hardin's Transcendent Soul Crystal Lv. 3 -->
-		<first itemId="57" count="49500000" /> <!-- Adena -->
-		<secondary itemId="57" count="49500000" /> <!-- Adena -->
-		<reNormal itemId="57" count="49500000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="49500000" /> <!-- Adena -->
-		<remove itemId="57" count="495000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100207"> <!-- Hardin's Transcendent Soul Crystal Lv. 4 -->
-		<first itemId="57" count="66000000" /> <!-- Adena -->
-		<secondary itemId="57" count="66000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="66000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="66000000" /> <!-- Adena -->
-		<remove itemId="57" count="660000000" /> <!-- Adena -->
-	</fee>
-	<fee stoneId="100208"> <!-- Hardin's Transcendent Soul Crystal Lv. 5 -->
-		<first itemId="57" count="99000000" /> <!-- Adena -->
-		<secondary itemId="57" count="99000000" /> <!-- Adena -->
-		<reNormal itemId="57" count="99000000" /> <!-- Adena -->
-		<reSecondary itemId="57" count="99000000" /> <!-- Adena -->
-		<remove itemId="57" count="990000000" /> <!-- Adena -->
-	</fee>
+    <!-- slot_type=1 -->
+    <first itemId="57" count="176000" />
+    <secondary itemId="57" count="341000" />
+    <reNormal itemId="57" count="341000" />
+	<reSecondary itemId="57" count="341000" />
+    <remove itemId="57" count="561000" />
+  </fee>
+  <fee stoneId="95790">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="198000" />
+    <secondary itemId="57" count="396000" />
+    <reNormal itemId="57" count="396000" />
+	<reSecondary itemId="57" count="396000" />
+    <remove itemId="57" count="704000" />
+  </fee>
+  <fee stoneId="95791">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="264000" />
+    <secondary itemId="57" count="528000" />
+    <reNormal itemId="57" count="528000" />
+	<reSecondary itemId="57" count="528000" />
+    <remove itemId="57" count="825000" />
+  </fee>
+  <fee stoneId="95792">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="341000" />
+    <secondary itemId="57" count="682000" />
+    <reNormal itemId="57" count="682000" />
+	<reSecondary itemId="57" count="682000" />
+    <remove itemId="57" count="1100000" />
+  </fee>
+  <fee stoneId="95793">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="330000" />
+    <secondary itemId="57" count="825000" />
+    <reNormal itemId="57" count="825000" />
+	<reSecondary itemId="57" count="825000" />
+    <remove itemId="57" count="1485000" />
+  </fee>
+  <fee stoneId="95794">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="495000" />
+    <secondary itemId="57" count="825000" />
+    <reNormal itemId="57" count="825000" />
+	<reSecondary itemId="57" count="825000" />
+    <remove itemId="57" count="1980000" />
+  </fee>
+  <fee stoneId="95795">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="495000" />
+    <secondary itemId="57" count="990000" />
+    <reNormal itemId="57" count="990000" />
+	<reSecondary itemId="57" count="990000" />
+    <remove itemId="57" count="2475000" />
+  </fee>
+  <fee stoneId="95796">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="660000" />
+    <secondary itemId="57" count="1155000" />
+    <reNormal itemId="57" count="1155000" />
+	<reSecondary itemId="57" count="1155000" />
+    <remove itemId="57" count="2805000" />
+  </fee>
+  <fee stoneId="95797">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="660000" />
+    <secondary itemId="57" count="1320000" />
+    <reNormal itemId="57" count="1320000" />
+	<reSecondary itemId="57" count="1320000" />
+    <remove itemId="57" count="3465000" />
+  </fee>
+  <fee stoneId="95798">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="825000" />
+    <secondary itemId="57" count="1815000" />
+    <reNormal itemId="57" count="1815000" />
+	<reSecondary itemId="57" count="1815000" />
+    <remove itemId="57" count="4290000" />
+  </fee>
+  <fee stoneId="95799">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="1155000" />
+    <secondary itemId="57" count="2145000" />
+    <reNormal itemId="57" count="2145000" />
+	<reSecondary itemId="57" count="2145000" />
+    <remove itemId="57" count="5445000" />
+  </fee>
+  <fee stoneId="95800">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="1485000" />
+    <secondary itemId="57" count="3135000" />
+    <reNormal itemId="57" count="3135000" />
+	<reSecondary itemId="57" count="3135000" />
+    <remove itemId="57" count="6600000" />
+  </fee>
+  <fee stoneId="95801">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="1815000" />
+    <secondary itemId="57" count="3465000" />
+    <reNormal itemId="57" count="3465000" />
+	<reSecondary itemId="57" count="3465000" />
+    <remove itemId="57" count="8085000" />
+  </fee>
+  <fee stoneId="95802">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="2475000" />
+    <secondary itemId="57" count="4950000" />
+    <reNormal itemId="57" count="4950000" />
+	<reSecondary itemId="57" count="4950000" />
+    <remove itemId="57" count="21120000" />
+  </fee>
+  <fee stoneId="100194">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="8250000" />
+    <secondary itemId="57" count="16500000" />
+    <reNormal itemId="57" count="16500000" />
+	<reSecondary itemId="57" count="16500000" />
+    <remove itemId="57" count="49500000" />
+  </fee>
+  <fee stoneId="100195">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="16500000" />
+    <secondary itemId="57" count="33000000" />
+    <reNormal itemId="57" count="33000000" />
+	<reSecondary itemId="57" count="33000000" />
+    <remove itemId="57" count="99000000" />
+  </fee>
+  <fee stoneId="100196">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="24750000" />
+    <secondary itemId="57" count="49500000" />
+    <reNormal itemId="57" count="49500000" />
+	<reSecondary itemId="57" count="49500000" />
+    <remove itemId="57" count="148500000" />
+  </fee>
+  <fee stoneId="100197">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="33000000" />
+    <secondary itemId="57" count="66000000" />
+    <reNormal itemId="57" count="66000000" />
+	<reSecondary itemId="57" count="66000000" />
+    <remove itemId="57" count="198000000" />
+  </fee>
+  <fee stoneId="100198">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="49500000" />
+    <secondary itemId="57" count="99000000" />
+    <reNormal itemId="57" count="99000000" />
+	<reSecondary itemId="57" count="99000000" />
+    <remove itemId="57" count="297000000" />
+  </fee>
+  <fee stoneId="95803">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="22000" />
+    <reThird itemId="57" count="22000" />
+    <remove itemId="57" count="440000" />
+  </fee>
+  <fee stoneId="95804">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="55000" />
+    <reThird itemId="57" count="55000" />
+    <remove itemId="57" count="880000" />
+  </fee>
+  <fee stoneId="95805">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="132000" />
+    <reThird itemId="57" count="132000" />
+    <remove itemId="57" count="1540000" />
+  </fee>
+  <fee stoneId="95806">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="176000" />
+    <reThird itemId="57" count="176000" />
+    <remove itemId="57" count="2310000" />
+  </fee>
+  <fee stoneId="95807">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="275000" />
+    <reThird itemId="57" count="275000" />
+    <remove itemId="57" count="4180000" />
+  </fee>
+  <fee stoneId="95808">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="363000" />
+    <reThird itemId="57" count="363000" />
+    <remove itemId="57" count="5830000" />
+  </fee>
+  <fee stoneId="95809">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="407000" />
+    <reThird itemId="57" count="407000" />
+    <remove itemId="57" count="6600000" />
+  </fee>
+  <fee stoneId="95810">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="495000" />
+    <reThird itemId="57" count="495000" />
+    <remove itemId="57" count="7810000" />
+  </fee>
+  <fee stoneId="95811">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="649000" />
+    <reThird itemId="57" count="649000" />
+    <remove itemId="57" count="10780000" />
+  </fee>
+  <fee stoneId="95812">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="1331000" />
+    <reThird itemId="57" count="1320000" />
+    <remove itemId="57" count="13310000" />
+  </fee>
+  <fee stoneId="95813">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="1485000" />
+    <reThird itemId="57" count="1485000" />
+    <remove itemId="57" count="14685000" />
+  </fee>
+  <fee stoneId="95814">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="1650000" />
+    <reThird itemId="57" count="1650000" />
+    <remove itemId="57" count="16500000" />
+  </fee>
+  <fee stoneId="95815">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="1980000" />
+    <reThird itemId="57" count="1980000" />
+    <remove itemId="57" count="19635000" />
+  </fee>
+  <fee stoneId="95816">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="2310000" />
+    <reThird itemId="57" count="2310000" />
+    <remove itemId="57" count="22605000" />
+  </fee>
+  <fee stoneId="95817">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="2640000" />
+    <reThird itemId="57" count="2640000" />
+    <remove itemId="57" count="26565000" />
+  </fee>
+  <fee stoneId="95818">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="3135000" />
+    <reThird itemId="57" count="3135000" />
+    <remove itemId="57" count="30195000" />
+  </fee>
+  <fee stoneId="95819">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="3465000" />
+    <reThird itemId="57" count="3465000" />
+    <remove itemId="57" count="34485000" />
+  </fee>
+  <fee stoneId="95820">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="3630000" />
+    <reThird itemId="57" count="3630000" />
+    <remove itemId="57" count="36630000" />
+  </fee>
+  <fee stoneId="95821">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="3960000" />
+    <reThird itemId="57" count="3960000" />
+    <remove itemId="57" count="39930000" />
+  </fee>
+  <fee stoneId="95822">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="10725000" />
+    <reThird itemId="57" count="10725000" />
+    <remove itemId="57" count="108075000" />
+  </fee>
+  <fee stoneId="100204">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="16500000" />
+    <reThird itemId="57" count="16500000" />
+    <remove itemId="57" count="160875000" />
+  </fee>
+  <fee stoneId="100205">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="33000000" />
+    <reThird itemId="57" count="33000000" />
+    <remove itemId="57" count="330000000" />
+  </fee>
+  <fee stoneId="100206">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="49500000" />
+    <reThird itemId="57" count="49500000" />
+    <remove itemId="57" count="495000000" />
+  </fee>
+  <fee stoneId="100207">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="66000000" />
+    <reThird itemId="57" count="66000000" />
+    <remove itemId="57" count="660000000" />
+  </fee>
+  <fee stoneId="100208">
+    <!-- slot_type=2 -->
+    <third itemId="57" count="99000000" />
+    <reThird itemId="57" count="99000000" />
+    <remove itemId="57" count="990000000" />
+  </fee>
+  <fee stoneId="96901">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="11000" />
+    <secondary itemId="57" count="22000" />
+    <reNormal itemId="57" count="22000" />
+	<reSecondary itemId="57" count="22000" />
+    <remove itemId="57" count="11000" />
+  </fee>
+  <fee stoneId="96902">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="22000" />
+    <secondary itemId="57" count="44000" />
+    <reNormal itemId="57" count="44000" />
+	<reSecondary itemId="57" count="44000" />
+    <remove itemId="57" count="33000" />
+  </fee>
+  <fee stoneId="96903">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="55000" />
+    <secondary itemId="57" count="110000" />
+    <reNormal itemId="57" count="110000" />
+	<reSecondary itemId="57" count="110000" />
+    <remove itemId="57" count="66000" />
+  </fee>
+  <fee stoneId="96904">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="77000" />
+    <secondary itemId="57" count="165000" />
+    <reNormal itemId="57" count="165000" />
+	<reSecondary itemId="57" count="165000" />
+    <remove itemId="57" count="165000" />
+  </fee>
+  <fee stoneId="96905">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="110000" />
+    <secondary itemId="57" count="220000" />
+    <reNormal itemId="57" count="220000" />
+	<reSecondary itemId="57" count="220000" />
+    <remove itemId="57" count="330000" />
+  </fee>
+  <fee stoneId="96906">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="154000" />
+    <secondary itemId="57" count="319000" />
+    <reNormal itemId="57" count="319000" />
+	<reSecondary itemId="57" count="319000" />
+    <remove itemId="57" count="451000" />
+  </fee>
+  <fee stoneId="96907">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="176000" />
+    <secondary itemId="57" count="341000" />
+    <reNormal itemId="57" count="341000" />
+	<reSecondary itemId="57" count="341000" />
+    <remove itemId="57" count="561000" />
+  </fee>
+  <fee stoneId="96908">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="198000" />
+    <secondary itemId="57" count="396000" />
+    <reNormal itemId="57" count="396000" />
+	<reSecondary itemId="57" count="396000" />
+    <remove itemId="57" count="704000" />
+  </fee>
+  <fee stoneId="96909">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="264000" />
+    <secondary itemId="57" count="528000" />
+    <reNormal itemId="57" count="528000" />
+	<reSecondary itemId="57" count="528000" />
+    <remove itemId="57" count="825000" />
+  </fee>
+  <fee stoneId="96910">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="341000" />
+    <secondary itemId="57" count="682000" />
+    <reNormal itemId="57" count="682000" />
+	<reSecondary itemId="57" count="682000" />
+    <remove itemId="57" count="1100000" />
+  </fee>
+  <fee stoneId="96911">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="330000" />
+    <secondary itemId="57" count="825000" />
+    <reNormal itemId="57" count="825000" />
+	<reSecondary itemId="57" count="825000" />
+    <remove itemId="57" count="1485000" />
+  </fee>
+  <fee stoneId="96912">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="495000" />
+    <secondary itemId="57" count="825000" />
+    <reNormal itemId="57" count="825000" />
+	<reSecondary itemId="57" count="825000" />
+    <remove itemId="57" count="1980000" />
+  </fee>
+  <fee stoneId="96913">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="495000" />
+    <secondary itemId="57" count="990000" />
+    <reNormal itemId="57" count="990000" />
+	<reSecondary itemId="57" count="990000" />
+    <remove itemId="57" count="2475000" />
+  </fee>
+  <fee stoneId="96914">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="660000" />
+    <secondary itemId="57" count="1155000" />
+    <reNormal itemId="57" count="1155000" />
+	<reSecondary itemId="57" count="1155000" />
+    <remove itemId="57" count="2805000" />
+  </fee>
+  <fee stoneId="96915">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="660000" />
+    <secondary itemId="57" count="1320000" />
+    <reNormal itemId="57" count="1320000" />
+	<reSecondary itemId="57" count="1320000" />
+    <remove itemId="57" count="3465000" />
+  </fee>
+  <fee stoneId="96916">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="825000" />
+    <secondary itemId="57" count="1815000" />
+    <reNormal itemId="57" count="1815000" />
+	<reSecondary itemId="57" count="1815000" />
+    <remove itemId="57" count="4290000" />
+  </fee>
+  <fee stoneId="96917">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="1155000" />
+    <secondary itemId="57" count="2145000" />
+    <reNormal itemId="57" count="2145000" />
+	<reSecondary itemId="57" count="2145000" />
+    <remove itemId="57" count="5445000" />
+  </fee>
+  <fee stoneId="96918">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="1485000" />
+    <secondary itemId="57" count="3135000" />
+    <reNormal itemId="57" count="3135000" />
+	<reSecondary itemId="57" count="3135000" />
+    <remove itemId="57" count="6600000" />
+  </fee>
+  <fee stoneId="96919">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="1815000" />
+    <secondary itemId="57" count="3465000" />
+    <reNormal itemId="57" count="3465000" />
+	<reSecondary itemId="57" count="3465000" />
+    <remove itemId="57" count="8085000" />
+  </fee>
+  <fee stoneId="96920">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="2475000" />
+    <secondary itemId="57" count="4950000" />
+    <reNormal itemId="57" count="4950000" />
+	<reSecondary itemId="57" count="4950000" />
+    <remove itemId="57" count="21120000" />
+  </fee>
+  <fee stoneId="100199">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="8250000" />
+    <secondary itemId="57" count="16500000" />
+    <reNormal itemId="57" count="16500000" />
+	<reSecondary itemId="57" count="16500000" />
+    <remove itemId="57" count="49500000" />
+  </fee>
+  <fee stoneId="100200">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="16500000" />
+    <secondary itemId="57" count="33000000" />
+    <reNormal itemId="57" count="33000000" />
+	<reSecondary itemId="57" count="33000000" />
+    <remove itemId="57" count="99000000" />
+  </fee>
+  <fee stoneId="100201">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="24750000" />
+    <secondary itemId="57" count="49500000" />
+    <reNormal itemId="57" count="49500000" />
+	<reSecondary itemId="57" count="49500000" />
+    <remove itemId="57" count="148500000" />
+  </fee>
+  <fee stoneId="100202">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="33000000" />
+    <secondary itemId="57" count="66000000" />
+    <reNormal itemId="57" count="66000000" />
+	<reSecondary itemId="57" count="66000000" />
+    <remove itemId="57" count="198000000" />
+  </fee>
+  <fee stoneId="100203">
+
+    <!-- slot_type=1 -->
+    <first itemId="57" count="49500000" />
+    <secondary itemId="57" count="99000000" />
+    <reNormal itemId="57" count="99000000" />
+	<reSecondary itemId="57" count="99000000" />
+    <remove itemId="57" count="297000000" />
+  </fee>
 </list>

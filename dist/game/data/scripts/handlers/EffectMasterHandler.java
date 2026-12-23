@@ -149,6 +149,8 @@ public class EffectMasterHandler
 		EffectHandler.getInstance().registerHandler("CubicMastery", CubicMastery::new);
 		EffectHandler.getInstance().registerHandler("DamageBlock", DamageBlock::new);
 		EffectHandler.getInstance().registerHandler("DamageBonus", DamageBonus::new);
+		EffectHandler.getInstance().registerHandler("EnemySkillPower", EnemySkillPower::new);
+		EffectHandler.getInstance().registerHandler("StatPercentByStat", StatPercentByStat::new);
 		EffectHandler.getInstance().registerHandler("AccessoryMagicalDefence", AccessoryMagicalDefence::new);
 		EffectHandler.getInstance().registerHandler("AddSkillByEquipment", AddSkillByEquipment::new);
 		EffectHandler.getInstance().registerHandler("ArmorPhysicalDefence", ArmorPhysicalDefence::new);

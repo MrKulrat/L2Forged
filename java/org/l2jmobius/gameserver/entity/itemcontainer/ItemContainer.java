@@ -21,6 +21,8 @@ import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.util.ArrayDeque;
 import java.util.Collection;
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.logging.Level;
@@ -28,15 +30,20 @@ import java.util.logging.Logger;
 
 import org.l2jmobius.commons.database.DatabaseFactory;
 import org.l2jmobius.gameserver.config.GeneralConfig;
+import org.l2jmobius.gameserver.data.xml.EnsoulData;
 import org.l2jmobius.gameserver.data.xml.ItemData;
 import org.l2jmobius.gameserver.entity.World;
 import org.l2jmobius.gameserver.entity.actor.Creature;
 import org.l2jmobius.gameserver.entity.actor.Player;
+import org.l2jmobius.gameserver.entity.actor.enums.creature.AttributeType;
 import org.l2jmobius.gameserver.entity.item.ItemTemplate;
+import org.l2jmobius.gameserver.entity.item.enchant.attribute.AttributeHolder;
 import org.l2jmobius.gameserver.entity.item.enums.ItemLocation;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.managers.ItemManager;
+import org.l2jmobius.gameserver.mechanics.ensoul.EnsoulOption;
+import org.l2jmobius.gameserver.mechanics.options.AugmentationInstance;
 import org.l2jmobius.gameserver.mechanics.variables.ItemVariables;
 import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
 
@@ -741,31 +748,195 @@ public abstract class ItemContainer
 	 * Stackable items are merged into existing quantities.<br>
 	 * Non-stackable items are added as new entries.
 	 */
-	public void restore()
+	/**
+	 * Batch-loads augmentations, elemental attributes, special abilities, and item variables for all restored items using a single connection and 4 JOIN queries keyed by {@code owner_id}.
+	 * @param con The open database connection.
+	 * @param itemsById Map of restored items keyed by object ID.
+	 * @param loc1 Primary {@code items.loc} value.
+	 * @param loc2 Secondary {@code items.loc} value (or {@code null} for a single location).
+	 */
+	protected void batchRestoreExtras(Connection con, Map<Integer, Item> itemsById, String loc1, String loc2)
 	{
-		try (Connection con = DatabaseFactory.getConnection();
-			PreparedStatement ps = con.prepareStatement("SELECT * FROM items WHERE owner_id=? AND (loc=?)"))
+		if (itemsById.isEmpty())
 		{
-			ps.setInt(1, getOwnerId());
-			ps.setString(2, getBaseLocation().name());
+			return;
+		}
+		
+		final int ownerId = getOwnerId();
+		final String locFilter = loc2 != null ? "(i.loc=? OR i.loc=?)" : "i.loc=?";
+		
+		// 1. Augmentations.
+		try (PreparedStatement ps = con.prepareStatement("SELECT a.itemId, a.mineralId, a.option1, a.option2, a.option3 FROM item_augmentations a INNER JOIN items i ON i.object_id = a.itemId WHERE i.owner_id=? AND " + locFilter))
+		{
+			ps.setInt(1, ownerId);
+			ps.setString(2, loc1);
+			if (loc2 != null)
+			{
+				ps.setString(3, loc2);
+			}
+			
 			try (ResultSet rs = ps.executeQuery())
 			{
 				while (rs.next())
 				{
-					final Item item = new Item(rs);
-					World.addObject(item);
-					
-					final Player owner = getOwner() != null ? getOwner().asPlayer() : null;
-					
-					// If stackable item is found in inventory just add to current quantity.
-					if (item.isStackable() && (getItemByItemId(item.getId()) != null))
+					final Item item = itemsById.get(rs.getInt("itemId"));
+					if ((item == null) || !item.isEquipable())
 					{
-						addItem(ItemProcessType.RESTORE, item, owner, null);
+						continue;
 					}
-					else
+					
+					final int mineralId = rs.getInt("mineralId");
+					final int option1 = rs.getInt("option1");
+					final int option2 = rs.getInt("option2");
+					final int option3 = rs.getInt("option3");
+					if ((option1 > 0) || (option2 > 0) || (option3 > 0))
 					{
-						addItem(item);
+						item.setAugmentationFromDb(new AugmentationInstance(mineralId, option1, option2, option3));
 					}
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			LOGGER.log(Level.WARNING, "Could not batch-restore item augmentations for owner " + ownerId, e);
+		}
+		
+		// 2. Elemental attributes.
+		try (PreparedStatement ps = con.prepareStatement("SELECT e.itemId, e.elemType, e.elemValue FROM item_elementals e INNER JOIN items i ON i.object_id = e.itemId WHERE i.owner_id=? AND " + locFilter))
+		{
+			ps.setInt(1, ownerId);
+			ps.setString(2, loc1);
+			if (loc2 != null)
+			{
+				ps.setString(3, loc2);
+			}
+			
+			try (ResultSet rs = ps.executeQuery())
+			{
+				while (rs.next())
+				{
+					final Item item = itemsById.get(rs.getInt("itemId"));
+					if ((item == null) || !item.isEquipable())
+					{
+						continue;
+					}
+					
+					final byte attributeType = rs.getByte(2);
+					final int attributeValue = rs.getInt(3);
+					if ((attributeType != -1) && (attributeValue != -1))
+					{
+						item.applyAttributeFromDb(new AttributeHolder(AttributeType.findByClientId(attributeType), attributeValue));
+					}
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			LOGGER.log(Level.WARNING, "Could not batch-restore item elementals for owner " + ownerId, e);
+		}
+		
+		// 3. Special abilities (ensoul).
+		try (PreparedStatement ps = con.prepareStatement("SELECT s.objectId, s.optionId, s.type, s.position FROM item_special_abilities s INNER JOIN items i ON i.object_id = s.objectId WHERE i.owner_id=? AND " + locFilter + " ORDER BY s.position"))
+		{
+			ps.setInt(1, ownerId);
+			ps.setString(2, loc1);
+			if (loc2 != null)
+			{
+				ps.setString(3, loc2);
+			}
+			
+			try (ResultSet rs = ps.executeQuery())
+			{
+				while (rs.next())
+				{
+					final Item item = itemsById.get(rs.getInt("objectId"));
+					if ((item == null) || !item.isEquipable())
+					{
+						continue;
+					}
+					
+					final EnsoulOption option = EnsoulData.getInstance().getOption(rs.getInt("optionId"));
+					if (option != null)
+					{
+						item.addSpecialAbility(option, rs.getInt("position"), rs.getInt("type"), false);
+					}
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			LOGGER.log(Level.WARNING, "Could not batch-restore item special abilities for owner " + ownerId, e);
+		}
+		
+		// 4. Item variables.
+		final Map<Integer, ItemVariables> varsById = new HashMap<>();
+		try (PreparedStatement ps = con.prepareStatement("SELECT v.id, v.var, v.val FROM item_variables v INNER JOIN items i ON i.object_id = v.id WHERE i.owner_id=? AND " + locFilter))
+		{
+			ps.setInt(1, ownerId);
+			ps.setString(2, loc1);
+			if (loc2 != null)
+			{
+				ps.setString(3, loc2);
+			}
+			
+			try (ResultSet rs = ps.executeQuery())
+			{
+				while (rs.next())
+				{
+					final int itemId = rs.getInt("id");
+					if (!itemsById.containsKey(itemId))
+					{
+						continue;
+					}
+					
+					varsById.computeIfAbsent(itemId, k -> new ItemVariables(k, false)).loadFromDb(rs.getString("var"), rs.getString("val"));
+				}
+			}
+		}
+		catch (Exception e)
+		{
+			LOGGER.log(Level.WARNING, "Could not batch-restore item variables for owner " + ownerId, e);
+		}
+		
+		for (Map.Entry<Integer, Item> entry : itemsById.entrySet())
+		{
+			entry.getValue().finishBatchRestore(varsById.get(entry.getKey()));
+		}
+	}
+	
+	public void restore()
+	{
+		final String baseLoc = getBaseLocation().name();
+		final Map<Integer, Item> itemsById = new HashMap<>();
+		try (Connection con = DatabaseFactory.getConnection();
+			PreparedStatement ps = con.prepareStatement("SELECT * FROM items WHERE owner_id=? AND (loc=?)"))
+		{
+			ps.setInt(1, getOwnerId());
+			ps.setString(2, baseLoc);
+			try (ResultSet rs = ps.executeQuery())
+			{
+				while (rs.next())
+				{
+					final Item item = new Item(rs, false);
+					itemsById.put(item.getObjectId(), item);
+				}
+			}
+			
+			batchRestoreExtras(con, itemsById, baseLoc, null);
+			
+			final Player owner = getOwner() != null ? getOwner().asPlayer() : null;
+			for (Item item : itemsById.values())
+			{
+				World.addObject(item);
+				
+				// If stackable item is found in inventory just add to current quantity.
+				if (item.isStackable() && (getItemByItemId(item.getId()) != null))
+				{
+					addItem(ItemProcessType.RESTORE, item, owner, null);
+				}
+				else
+				{
+					addItem(item);
 				}
 			}
 			
