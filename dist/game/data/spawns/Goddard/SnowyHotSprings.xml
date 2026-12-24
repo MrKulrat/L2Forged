@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="SnowyHotSprings_1">
+		<group>
+			<territories>
+				<territory name="snowy_hs_1" minZ="-1792" maxZ="-1496">
+					<node x="154904" y="-114396" />
+					<node x="156584" y="-115220" />
+					<node x="157688" y="-114036" />
+					<node x="159012" y="-114868" />
+					<node x="159080" y="-113844" />
+					<node x="157596" y="-113064" />
+					<node x="156428" y="-112948" />
+					<node x="155552" y="-112332" />
+					<node x="154264" y="-112268" />
+					<node x="154172" y="-113752" />
+				</territory>
+			</territories>
+			<npc id="23340" count="2" respawnTime="60sec" />
+			<npc id="23341" count="2" respawnTime="60sec" />
+			<npc id="23342" count="2" respawnTime="60sec" />
+			<npc id="23343" count="2" respawnTime="60sec" />
+			<npc id="23344" count="2" respawnTime="60sec" />
+			<npc id="23345" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="SnowyHotSprings_2">
+		<group>
+			<territories>
+				<territory name="snowy_hs_2" minZ="-2848" maxZ="-2376">
+					<node x="153760" y="-110816" />
+					<node x="155792" y="-110832" />
+					<node x="156468" y="-110284" />
+					<node x="156468" y="-109152" />
+					<node x="154576" y="-107076" />
+					<node x="153092" y="-107508" />
+				</territory>
+			</territories>
+			<npc id="23340" count="2" respawnTime="60sec" />
+			<npc id="23341" count="2" respawnTime="60sec" />
+			<npc id="23342" count="2" respawnTime="60sec" />
+			<npc id="23343" count="2" respawnTime="60sec" />
+			<npc id="23344" count="2" respawnTime="60sec" />
+			<npc id="23345" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="SnowyHotSprings_3">
+		<group>
+			<territories>
+				<territory name="snowy_hs_3" minZ="-3104" maxZ="-2512">
+					<node x="154584" y="-106952" />
+					<node x="155300" y="-107552" />
+					<node x="155544" y="-106424" />
+					<node x="154572" y="-105540" />
+					<node x="155100" y="-103904" />
+					<node x="153616" y="-103080" />
+					<node x="151128" y="-103388" />
+					<node x="151496" y="-107464" />
+				</territory>
+			</territories>
+			<npc id="23340" count="2" respawnTime="60sec" />
+			<npc id="23341" count="2" respawnTime="60sec" />
+			<npc id="23342" count="2" respawnTime="60sec" />
+			<npc id="23343" count="2" respawnTime="60sec" />
+			<npc id="23344" count="2" respawnTime="60sec" />
+			<npc id="23345" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="SnowyHotSprings_4">
+		<group>
+			<territories>
+				<territory name="snowy_hs_4" minZ="-2856" maxZ="-2224">
+					<node x="156352" y="-108632" />
+					<node x="158836" y="-108988" />
+					<node x="159972" y="-107356" />
+					<node x="159124" y="-105612" />
+					<node x="157468" y="-104760" />
+					<node x="156928" y="-106276" />
+					<node x="155652" y="-106524" />
+				</territory>
+			</territories>
+			<npc id="23340" count="2" respawnTime="60sec" />
+			<npc id="23341" count="2" respawnTime="60sec" />
+			<npc id="23342" count="2" respawnTime="60sec" />
+			<npc id="23343" count="2" respawnTime="60sec" />
+			<npc id="23344" count="2" respawnTime="60sec" />
+			<npc id="23345" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+</list>

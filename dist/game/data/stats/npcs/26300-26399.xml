@@ -474,4 +474,604 @@
 			<height normal="154.5" />
 		</collision>
 	</npc>
+	<npc id="26312" level="94" type="RaidBoss" name="Vallian" title="Ruined Sanctuary Overlord" element="FIRE">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="34673704.027563" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="360" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="40.0" />
+			<height normal="95.0" />
+		</collision>
+	</npc>
+	<npc id="26313" level="94" type="RaidBoss" name="Vallian" title="Ruined Sanctuary Overlord" element="FIRE">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="87627512.7615888" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="360" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="40.0" />
+			<height normal="95.0" />
+		</collision>
+	</npc>
+	<npc id="26314" level="94" type="RaidBoss" name="Vallian" title="Ruined Sanctuary Overlord" element="FIRE">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="28420855.6338362" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="360" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="40.0" />
+			<height normal="95.0" />
+		</collision>
+	</npc>
+	<npc id="26315" level="94" type="RaidBoss" name="Vallian" title="Ruined Sanctuary Overlord" element="FIRE">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="43342130.0344538" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="360" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48044" level="1" /> <!-- Fire Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="40.0" />
+			<height normal="95.0" />
+		</collision>
+	</npc>
+	<npc id="26316" level="94" type="RaidBoss" name="Giant Grima" title="Dweller of Depths" element="EARTH">
+		<race>BUG</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="261669651.996591" hpRegen="10.2" mp="23928.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="100" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="12" /> <!-- BUG -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="90.0" />
+			<height normal="33.0" />
+		</collision>
+	</npc>
+	<npc id="26317" level="94" type="RaidBoss" name="Structure Scarab" title="Dweller of Depths" element="EARTH">
+		<race>BUG</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="261669651.996591" hpRegen="10.2" mp="23928.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="45" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="12" /> <!-- BUG -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="56.0" />
+			<height normal="97.0" />
+		</collision>
+	</npc>
+	<npc id="26318" level="94" type="RaidBoss" name="Huge Scarab" title="Awakened from Abyss" element="EARTH">
+		<race>BUG</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="327087064.995738" hpRegen="10.2" mp="23928.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="110" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="12" /> <!-- BUG -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="70.0" />
+			<height normal="122.0" />
+		</collision>
+	</npc>
+	<npc id="26319" level="94" type="RaidBoss" name="Sand Worm" title="Awakened from Abyss" element="EARTH">
+		<race>BUG</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="425213184.49446" hpRegen="10.2" mp="23928.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="12" /> <!-- BUG -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="90.0" />
+			<height normal="73.5" />
+		</collision>
+	</npc>
+	<npc id="26320" level="94" type="RaidBoss" name="Teredor" title="Awakened from Abyss" element="EARTH">
+		<race>BUG</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="467734502.943906" hpRegen="10.2" mp="23928.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="100" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="12" /> <!-- BUG -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="120.0" />
+			<height normal="317.0" />
+		</collision>
+	</npc>
+	<npc id="26321" level="94" type="RaidBoss" name="Mithril Golem" title="Dweller of Depths" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="340170547.595568" hpRegen="10.2" mp="23928.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="70" />
+				<run ground="80" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="51.0" />
+			<height normal="99.0" />
+		</collision>
+	</npc>
+	<npc id="26322" level="94" type="RaidBoss" name="Soul Harvester" title="Dweller of Depths" element="EARTH">
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="340170547.595568" hpRegen="10.2" mp="23928.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="70" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- UNDEAD -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="60.0" />
+			<height normal="96.0" />
+		</collision>
+	</npc>
+	<npc id="26323" level="94" type="RaidBoss" name="Brimstone Golem" title="Awakened from Abyss" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="602137551.469427" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="70" />
+				<run ground="80" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="60.0" />
+			<height normal="99.0" />
+		</collision>
+	</npc>
+	<npc id="26324" level="94" type="RaidBoss" name="Soultaker" title="Awakened from Abyss" element="EARTH">
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="662351306.61637" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="220" />
+				<run ground="320" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- UNDEAD -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="87.5" />
+			<height normal="87.8" />
+		</collision>
+	</npc>
+	<npc id="26325" level="94" type="RaidBoss" name="Teracab" title="Awakened from Abyss" element="EARTH">
+		<race>BUG</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="802850068.625903" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="280" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="12" /> <!-- BUG -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="60.0" />
+			<height normal="113.4" />
+		</collision>
+	</npc>
+	<npc id="26326" level="94" type="RaidBoss" name="Ash Golem" title="Dweller of Depths" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="481710041.175542" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="50" />
+				<run ground="150" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="42.5" />
+			<height normal="54.0" />
+		</collision>
+	</npc>
+	<npc id="26327" level="94" type="RaidBoss" name="Work Commandant" title="Broken Hammer" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="481710041.175542" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="18.0" />
+			<height normal="38.0" />
+		</collision>
+	</npc>
+	<npc id="26328" level="94" type="RaidBoss" name="Watcher" title="Broken Hammer" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="481710041.175542" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="60" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="18.0" />
+			<height normal="38.0" />
+		</collision>
+	</npc>
+	<npc id="26329" level="94" type="RaidBoss" name="Giant Crusher" title="Broken Hammer" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="991172924.229509" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="60.0" />
+			<height normal="107.0" />
+		</collision>
+	</npc>
+	<npc id="26330" level="94" type="RaidBoss" name="Sparkling Golem" title="Awakened from Abyss" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="1090290216.65246" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="70" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="75.0" />
+			<height normal="97.5" />
+		</collision>
+	</npc>
+	<npc id="26331" level="94" type="RaidBoss" name="Giant Grinder" title="Broken Hammer" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="792938339.383608" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="50" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="60.0" />
+			<height normal="107.0" />
+		</collision>
+	</npc>
+	<npc id="26332" level="94" type="RaidBoss" name="Punitive Squad Leader" title="Broken Hammer" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="792938339.383608" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="54" />
+				<run ground="240" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="22.0" />
+			<height normal="53.0" />
+		</collision>
+	</npc>
+	<npc id="26333" level="94" type="RaidBoss" name="Foreman" title="Broken Hammer" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="792938339.383608" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="54" />
+				<run ground="240" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="51.0" />
+		</collision>
+	</npc>
+	<npc id="26334" level="94" type="RaidBoss" name="Depth Drill" title="Broken Hammer" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="1238966155.28689" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="35" />
+				<run ground="260" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="62.0" />
+			<height normal="105.0" />
+		</collision>
+	</npc>
+	<npc id="26335" level="94" type="RaidBoss" name="Abyss Conqueror" title="Broken Hammer" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="1362862770.81558" hpRegen="10.2" mp="25848.0" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="35" />
+				<run ground="260" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="62.0" />
+			<height normal="105.0" />
+		</collision>
+	</npc>
 </list>

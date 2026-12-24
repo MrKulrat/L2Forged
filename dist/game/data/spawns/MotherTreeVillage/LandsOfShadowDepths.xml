@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="LandsOfShadowDepths_trees">
+		<group>
+			<npc id="34704" x="10350" y="54400" z="-12680" heading="0" respawnTime="120sec" /> <!-- Growing Mother Tree -->
+			<npc id="34705" x="12800" y="52300" z="-12740" heading="0" respawnTime="120sec" /> <!-- Strong Mother Tree -->
+		</group>
+	</spawn>
+	<spawn name="LandsOfShadowDepths_spot_1">
+		<group>
+			<territories>
+				<territory name="los_depths_1" shape="Cylinder" minZ="-12604" maxZ="-12554" rad="700">
+					<node x="9727" y="54873" />
+				</territory>
+			</territories>
+			<npc id="23395" count="3" respawnTime="60sec" />
+			<npc id="23396" count="3" respawnTime="60sec" />
+			<npc id="23397" count="3" respawnTime="60sec" />
+			<npc id="23398" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="LandsOfShadowDepths_spot_2">
+		<group>
+			<territories>
+				<territory name="los_depths_2" shape="Cylinder" minZ="-12730" maxZ="-12680" rad="700">
+					<node x="10900" y="54200" />
+				</territory>
+			</territories>
+			<npc id="23397" count="3" respawnTime="60sec" />
+			<npc id="23398" count="3" respawnTime="60sec" />
+			<npc id="23401" count="3" respawnTime="60sec" />
+			<npc id="23402" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="LandsOfShadowDepths_spot_3">
+		<group>
+			<territories>
+				<territory name="los_depths_3" shape="Cylinder" minZ="-12760" maxZ="-12710" rad="700">
+					<node x="12200" y="53400" />
+				</territory>
+			</territories>
+			<npc id="23401" count="3" respawnTime="60sec" />
+			<npc id="23402" count="3" respawnTime="60sec" />
+			<npc id="23403" count="3" respawnTime="60sec" />
+			<npc id="23404" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="LandsOfShadowDepths_spot_4">
+		<group>
+			<territories>
+				<territory name="los_depths_4" shape="Cylinder" minZ="-12772" maxZ="-12722" rad="700">
+					<node x="13200" y="51800" />
+				</territory>
+			</territories>
+			<npc id="23403" count="3" respawnTime="60sec" />
+			<npc id="23404" count="3" respawnTime="60sec" />
+			<npc id="23405" count="3" respawnTime="60sec" />
+			<npc id="23406" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="LandsOfShadowDepths_spot_5">
+		<group>
+			<territories>
+				<territory name="los_depths_5" shape="Cylinder" minZ="-12772" maxZ="-12722" rad="700">
+					<node x="11200" y="51600" />
+				</territory>
+			</territories>
+			<npc id="23405" count="3" respawnTime="60sec" />
+			<npc id="23406" count="3" respawnTime="60sec" />
+			<npc id="23395" count="3" respawnTime="60sec" />
+			<npc id="23396" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+</list>

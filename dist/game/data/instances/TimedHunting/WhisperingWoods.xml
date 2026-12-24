@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instance id="1034" name="Whispering Woods" maxWorlds="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/instance.xsd">
+	<!-- Whispering Woods -->
+	<time empty="-1" />
+	<locations>
+		<enter type="FIXED">
+			<location x="104348" y="48601" z="-4488" />
+		</enter>
+		<exit type="ORIGIN" />
+	</locations>
+	<conditions>
+		<condition type="Level">
+			<param name="min" value="80" />
+			<param name="max" value="999" />
+		</condition>
+		<condition type="Reenter" />
+	</conditions>
+	<spawnlist>
+		<group name="WhisperingWoods_Spot_01">
+			<territories>
+				<territory name="ww_spot_01" shape="Cylinder" minZ="-4712" maxZ="-4408" rad="450">
+					<node x="104348" y="49400" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="2" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="2" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_02">
+			<territories>
+				<territory name="ww_spot_02" shape="Cylinder" minZ="-4816" maxZ="-4448" rad="450">
+					<node x="105200" y="49200" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="2" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="2" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_03">
+			<territories>
+				<territory name="ww_spot_03" shape="Cylinder" minZ="-4856" maxZ="-4480" rad="450">
+					<node x="105800" y="48600" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="2" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="2" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_04">
+			<territories>
+				<territory name="ww_spot_04" shape="Cylinder" minZ="-4944" maxZ="-4640" rad="500">
+					<node x="106800" y="49200" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="2" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="2" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_05">
+			<territories>
+				<territory name="ww_spot_05" shape="Cylinder" minZ="-4968" maxZ="-4688" rad="550">
+					<node x="107500" y="51200" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="2" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="2" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_06">
+			<territories>
+				<territory name="ww_spot_06" shape="Cylinder" minZ="-4888" maxZ="-4280" rad="550">
+					<node x="108500" y="53500" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="2" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="2" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_07">
+			<territories>
+				<territory name="ww_spot_07" shape="Cylinder" minZ="-4664" maxZ="-4250" rad="600">
+					<node x="108500" y="56500" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="3" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="3" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_08">
+			<territories>
+				<territory name="ww_spot_08" shape="Cylinder" minZ="-4560" maxZ="-4250" rad="450">
+					<node x="109763" y="57427" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="2" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="2" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+		<group name="WhisperingWoods_Spot_09">
+			<territories>
+				<territory name="ww_spot_09" shape="Cylinder" minZ="-4680" maxZ="-4272" rad="600">
+					<node x="112000" y="55000" />
+				</territory>
+			</territories>
+			<npc id="23230" count="4" respawnTime="30sec" /> <!-- For -->
+			<npc id="23231" count="4" respawnTime="30sec" /> <!-- Fore -->
+			<npc id="23232" count="4" respawnTime="30sec" /> <!-- Fores -->
+			<npc id="23233" count="3" respawnTime="45sec" /> <!-- Fores (Elder) -->
+			<npc id="23234" count="3" respawnTime="45sec" /> <!-- Forest (Elder) -->
+		</group>
+	</spawnlist>
+</instance>

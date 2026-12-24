@@ -2033,4 +2033,176 @@
 			<height normal="15" />
 		</collision>
 	</npc>
+	<npc id="17094" level="92" type="Monster" name="Summon Totem">
+		<race>HUMAN</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4500000.0" hpRegen="10.2" mp="4047.6" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="50" />
+				<run ground="175" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- HUMAN -->
+		</skillList>
+		<collision>
+			<radius normal="49.5" />
+			<height normal="72.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="17095" level="92" type="Monster" name="Curse Totem">
+		<race>HUMAN</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4500000.0" hpRegen="10.2" mp="4047.6" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="175" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- HUMAN -->
+		</skillList>
+		<collision>
+			<radius normal="45.0" />
+			<height normal="82.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="17096" level="70" type="Folk" name="">
+		<race>HUMAN</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="8446.44475689713" hpRegen="10.2" mp="2355.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="500" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- HUMAN -->
+		</skillList>
+		<collision>
+			<radius normal="50.0" />
+			<height normal="202.0" />
+		</collision>
+	</npc>
+	<npc id="17097" level="70" type="Folk" name="Tempest Anchor">
+		<race>HUMAN</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4300.0" hpRegen="10.2" mp="1778.90666666667" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="50" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- HUMAN -->
+		</skillList>
+		<collision>
+			<radius normal="7.5" />
+			<height normal="39.0" />
+		</collision>
+	</npc>
+	<npc id="17098" level="70" type="Folk" name="Teleporting Portal" title="Servers Eva| Antharas| Immortality| Valakas">
+		<race>HUMAN</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="5760.0" hpRegen="10.2" mp="1674.8" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- HUMAN -->
+		</skillList>
+		<collision>
+			<radius normal="5.0" />
+			<height normal="69.0" />
+		</collision>
+	</npc>
+	<npc id="17099" level="70" type="Folk" name="Teleporting Portal" title="Servers Fafurion| Wolf| Lindvior">
+		<race>HUMAN</race>
+		<sex>MALE</sex>
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="5760.0" hpRegen="10.2" mp="1674.8" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="270" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="false" />
+		<skillList>
+			<skill id="4416" level="14" /> <!-- HUMAN -->
+		</skillList>
+		<collision>
+			<radius normal="5.0" />
+			<height normal="69.0" />
+		</collision>
+	</npc>
 </list>

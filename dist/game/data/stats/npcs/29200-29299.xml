@@ -3119,6 +3119,9 @@
 				<group chance="0.3">
 					<item id="98827" min="1" max="1" chance="100" /> <!-- Immortal Ring - Sealed -->
 				</group>
+				<group chance="1">
+					<item id="107069" min="1" max="1" chance="100" /> <!-- Package: Fafurion's Belt -->
+				</group>
 				<group chance="0.1">
 					<item id="103844" min="1" max="1" chance="16.67" /> <!-- Fafurion's Ancient Sword -->
 					<item id="103836" min="1" max="1" chance="16.67" /> <!-- Fafurion's Fists of Water -->
@@ -4237,6 +4240,9 @@
 				</group>
 				<group chance="0.3">
 					<item id="98827" min="1" max="1" chance="100" /> <!-- Immortal Ring - Sealed -->
+				</group>
+				<group chance="1">
+					<item id="107069" min="1" max="1" chance="100" /> <!-- Package: Fafurion's Belt -->
 				</group>
 				<group chance="0.1">
 					<item id="103876" min="1" max="1" chance="16.66" /> <!-- Valakas' Dagger -->

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instance id="1035" name="Mother Tree's Orphanage" maxWorlds="1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/instance.xsd">
+	<!-- Mother Tree's Orphanage -->
+	<time empty="-1" />
+	<locations>
+		<enter type="FIXED">
+			<location x="20501" y="45235" z="-4261" />
+		</enter>
+		<exit type="ORIGIN" />
+	</locations>
+	<conditions>
+		<condition type="Level">
+			<param name="min" value="80" />
+			<param name="max" value="999" />
+		</condition>
+		<condition type="Reenter" />
+	</conditions>
+	<spawnlist>
+		<!-- Area 1 (Entrance, Lv. 81) -->
+		<group name="MotherTreeOrphanage_Spot_01">
+			<territories>
+				<territory name="mto_spot_01" shape="Cylinder" minZ="-4380" maxZ="-4280" rad="320">
+					<node x="20250" y="44750" />
+				</territory>
+			</territories>
+			<npc id="23254" count="4" respawnTime="30sec" /> <!-- Shadow -->
+			<npc id="23255" count="4" respawnTime="30sec" /> <!-- Stormer -->
+			<npc id="23256" count="4" respawnTime="30sec" /> <!-- Detection -->
+			<npc id="23257" count="3" respawnTime="30sec" /> <!-- Steel Wing -->
+			<npc id="23258" count="1" respawnTime="45sec" /> <!-- Blade (Invaders' Leader) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_02">
+			<territories>
+				<territory name="mto_spot_02" shape="Cylinder" minZ="-4010" maxZ="-3900" rad="350">
+					<node x="20500" y="43250" />
+				</territory>
+			</territories>
+			<npc id="23254" count="4" respawnTime="30sec" /> <!-- Shadow -->
+			<npc id="23255" count="4" respawnTime="30sec" /> <!-- Stormer -->
+			<npc id="23256" count="4" respawnTime="30sec" /> <!-- Detection -->
+			<npc id="23257" count="3" respawnTime="30sec" /> <!-- Steel Wing -->
+			<npc id="23258" count="1" respawnTime="45sec" /> <!-- Blade (Invaders' Leader) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_03">
+			<territories>
+				<territory name="mto_spot_03" shape="Cylinder" minZ="-3960" maxZ="-3870" rad="350">
+					<node x="22000" y="43750" />
+				</territory>
+			</territories>
+			<npc id="23254" count="4" respawnTime="30sec" /> <!-- Shadow -->
+			<npc id="23255" count="4" respawnTime="30sec" /> <!-- Stormer -->
+			<npc id="23256" count="4" respawnTime="30sec" /> <!-- Detection -->
+			<npc id="23257" count="3" respawnTime="30sec" /> <!-- Steel Wing -->
+			<npc id="23258" count="1" respawnTime="45sec" /> <!-- Blade (Invaders' Leader) -->
+		</group>
+		<!-- Area 2 (Lv. 85) -->
+		<group name="MotherTreeOrphanage_Spot_04">
+			<territories>
+				<territory name="mto_spot_04" shape="Cylinder" minZ="-4510" maxZ="-4360" rad="380">
+					<node x="19500" y="42250" />
+				</territory>
+			</territories>
+			<npc id="23259" count="4" respawnTime="30sec" /> <!-- Avial's Shadow -->
+			<npc id="23260" count="4" respawnTime="30sec" /> <!-- Avian's Stormer -->
+			<npc id="23261" count="4" respawnTime="30sec" /> <!-- Avian's Watchful Eye -->
+			<npc id="23262" count="3" respawnTime="30sec" /> <!-- Avian's Steel Wing -->
+			<npc id="23263" count="1" respawnTime="45sec" /> <!-- Avian's Blade (Invader Commander) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_05">
+			<territories>
+				<territory name="mto_spot_05" shape="Cylinder" minZ="-4720" maxZ="-4580" rad="400">
+					<node x="16750" y="45000" />
+				</territory>
+			</territories>
+			<npc id="23259" count="4" respawnTime="30sec" /> <!-- Avial's Shadow -->
+			<npc id="23260" count="4" respawnTime="30sec" /> <!-- Avian's Stormer -->
+			<npc id="23261" count="4" respawnTime="30sec" /> <!-- Avian's Watchful Eye -->
+			<npc id="23262" count="3" respawnTime="30sec" /> <!-- Avian's Steel Wing -->
+			<npc id="23263" count="1" respawnTime="45sec" /> <!-- Avian's Blade (Invader Commander) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_06">
+			<territories>
+				<territory name="mto_spot_06" shape="Cylinder" minZ="-4620" maxZ="-4460" rad="400">
+					<node x="19750" y="50000" />
+				</territory>
+			</territories>
+			<npc id="23259" count="4" respawnTime="30sec" /> <!-- Avial's Shadow -->
+			<npc id="23260" count="4" respawnTime="30sec" /> <!-- Avian's Stormer -->
+			<npc id="23261" count="4" respawnTime="30sec" /> <!-- Avian's Watchful Eye -->
+			<npc id="23262" count="3" respawnTime="30sec" /> <!-- Avian's Steel Wing -->
+			<npc id="23263" count="1" respawnTime="45sec" /> <!-- Avian's Blade (Invader Commander) -->
+		</group>
+		<!-- Area 3 (Lv. 88) -->
+		<group name="MotherTreeOrphanage_Spot_07">
+			<territories>
+				<territory name="mto_spot_07" shape="Cylinder" minZ="-4740" maxZ="-4650" rad="450">
+					<node x="15250" y="44750" />
+				</territory>
+			</territories>
+			<npc id="23264" count="4" respawnTime="30sec" /> <!-- Aviaran's Shadow -->
+			<npc id="23265" count="4" respawnTime="30sec" /> <!-- Aviaran's Stormer -->
+			<npc id="23266" count="4" respawnTime="30sec" /> <!-- Aviaran's Watchful Eye -->
+			<npc id="23267" count="3" respawnTime="30sec" /> <!-- Aviaran's Steel Wing -->
+			<npc id="23268" count="1" respawnTime="45sec" /> <!-- Aviaran's Blade (Invaders' Leader) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_08">
+			<territories>
+				<territory name="mto_spot_08" shape="Cylinder" minZ="-4750" maxZ="-4620" rad="450">
+					<node x="13750" y="45500" />
+				</territory>
+			</territories>
+			<npc id="23264" count="4" respawnTime="30sec" /> <!-- Aviaran's Shadow -->
+			<npc id="23265" count="4" respawnTime="30sec" /> <!-- Aviaran's Stormer -->
+			<npc id="23266" count="4" respawnTime="30sec" /> <!-- Aviaran's Watchful Eye -->
+			<npc id="23267" count="3" respawnTime="30sec" /> <!-- Aviaran's Steel Wing -->
+			<npc id="23268" count="1" respawnTime="45sec" /> <!-- Aviaran's Blade (Invaders' Leader) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_09">
+			<territories>
+				<territory name="mto_spot_09" shape="Cylinder" minZ="-4000" maxZ="-3900" rad="450">
+					<node x="19250" y="52000" />
+				</territory>
+			</territories>
+			<npc id="23264" count="4" respawnTime="30sec" /> <!-- Aviaran's Shadow -->
+			<npc id="23265" count="4" respawnTime="30sec" /> <!-- Aviaran's Stormer -->
+			<npc id="23266" count="4" respawnTime="30sec" /> <!-- Aviaran's Watchful Eye -->
+			<npc id="23267" count="3" respawnTime="30sec" /> <!-- Aviaran's Steel Wing -->
+			<npc id="23268" count="1" respawnTime="45sec" /> <!-- Aviaran's Blade (Invaders' Leader) -->
+		</group>
+		<!-- Area 4 (Lv. 92) -->
+		<group name="MotherTreeOrphanage_Spot_10">
+			<territories>
+				<territory name="mto_spot_10" shape="Cylinder" minZ="-4750" maxZ="-4650" rad="450">
+					<node x="13000" y="46750" />
+				</territory>
+			</territories>
+			<npc id="23269" count="4" respawnTime="30sec" /> <!-- Aviar's Shadow -->
+			<npc id="23270" count="4" respawnTime="30sec" /> <!-- Aviar's Stormer -->
+			<npc id="23271" count="4" respawnTime="30sec" /> <!-- Aviar's Watchful Eye -->
+			<npc id="23272" count="3" respawnTime="30sec" /> <!-- Aviar's Steel Wing -->
+			<npc id="23273" count="1" respawnTime="45sec" /> <!-- Aviar's Blade (Invader Commander) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_11">
+			<territories>
+				<territory name="mto_spot_11" shape="Cylinder" minZ="-4420" maxZ="-4240" rad="450">
+					<node x="14000" y="49500" />
+				</territory>
+			</territories>
+			<npc id="23269" count="4" respawnTime="30sec" /> <!-- Aviar's Shadow -->
+			<npc id="23270" count="4" respawnTime="30sec" /> <!-- Aviar's Stormer -->
+			<npc id="23271" count="4" respawnTime="30sec" /> <!-- Aviar's Watchful Eye -->
+			<npc id="23272" count="3" respawnTime="30sec" /> <!-- Aviar's Steel Wing -->
+			<npc id="23273" count="1" respawnTime="45sec" /> <!-- Aviar's Blade (Invader Commander) -->
+		</group>
+		<group name="MotherTreeOrphanage_Spot_12">
+			<territories>
+				<territory name="mto_spot_12" shape="Cylinder" minZ="-4745" maxZ="-4650" rad="450">
+					<node x="12500" y="49000" />
+				</territory>
+			</territories>
+			<npc id="23269" count="4" respawnTime="30sec" /> <!-- Aviar's Shadow -->
+			<npc id="23270" count="4" respawnTime="30sec" /> <!-- Aviar's Stormer -->
+			<npc id="23271" count="4" respawnTime="30sec" /> <!-- Aviar's Watchful Eye -->
+			<npc id="23272" count="3" respawnTime="30sec" /> <!-- Aviar's Steel Wing -->
+			<npc id="23273" count="1" respawnTime="45sec" /> <!-- Aviar's Blade (Invader Commander) -->
+		</group>
+	</spawnlist>
+</instance>

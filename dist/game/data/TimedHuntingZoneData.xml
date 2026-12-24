@@ -120,13 +120,13 @@
 	</zone>
 	<zone id="29" name="Celestial Tower">
 		<enterLocation>147571,55420,-13793</enterLocation>
-		<initialTime>36000</initialTime> <!-- 10 hour -->
-		<resetDelay>36000</resetDelay> <!-- 10 hours -->
+		<initialTime>36000</initialTime> <!-- 10 hours -->
+		<resetDelay>604800</resetDelay> <!-- 7 days -->
 		<maxAddedTime>360000</maxAddedTime> <!-- 100 hours -->
 		<remainRefillTime>43200</remainRefillTime>
 		<refillTimeMax>3600</refillTimeMax>
 		<entryFee>10000</entryFee>
-		<minLevel>90</minLevel>
+		<minLevel>85</minLevel>
 		<maxLevel>999</maxLevel>
 		<weekly>true</weekly>
 		<useWorldPrefix>true</useWorldPrefix>
@@ -166,6 +166,48 @@
 		<minLevel>90</minLevel>
 		<maxLevel>999</maxLevel>
 		<instanceId>1032</instanceId>
+		<soloInstance>false</soloInstance>
+		<weekly>true</weekly>
+		<useWorldPrefix>true</useWorldPrefix>
+	</zone>
+	<zone id="37" name="Whispering Woods">
+		<enterLocation>104348,48601,-4488</enterLocation>
+		<initialTime>3600</initialTime> <!-- 1 hour -->
+		<resetDelay>86400</resetDelay> <!-- 1 day -->
+		<maxAddedTime>10800</maxAddedTime> <!-- 3 hours -->
+		<remainRefillTime>7200</remainRefillTime> <!-- 2 hours -->
+		<refillTimeMax>7200</refillTimeMax>
+		<entryFee>10000</entryFee>
+		<minLevel>80</minLevel>
+		<maxLevel>999</maxLevel>
+		<instanceId>1034</instanceId>
+		<soloInstance>false</soloInstance>
+		<noPvpZone>true</noPvpZone>
+	</zone>
+	<zone id="38" name="Mother Tree's Orphanage">
+		<enterLocation>20501,45235,-4261</enterLocation>
+		<initialTime>3600</initialTime> <!-- 1 hour -->
+		<resetDelay>86400</resetDelay> <!-- 1 day -->
+		<maxAddedTime>10800</maxAddedTime> <!-- 3 hours -->
+		<remainRefillTime>7200</remainRefillTime> <!-- 2 hours -->
+		<refillTimeMax>7200</refillTimeMax>
+		<entryFee>10000</entryFee>
+		<minLevel>80</minLevel>
+		<maxLevel>999</maxLevel>
+		<instanceId>1035</instanceId>
+		<soloInstance>false</soloInstance>
+		<noPvpZone>true</noPvpZone>
+	</zone>
+	<zone id="39" name="Dark Stronghold">
+		<enterLocation>-85120,-185920,424</enterLocation>
+		<initialTime>25200</initialTime> <!-- 7 hours -->
+		<resetDelay>604800</resetDelay> <!-- 7 days -->
+		<maxAddedTime>72000</maxAddedTime> <!-- 20 hours -->
+		<remainRefillTime>46800</remainRefillTime> <!-- 13 hours -->
+		<refillTimeMax>46800</refillTimeMax>
+		<entryFee>50000</entryFee>
+		<minLevel>85</minLevel>
+		<maxLevel>999</maxLevel>
 		<weekly>true</weekly>
 		<useWorldPrefix>true</useWorldPrefix>
 	</zone>
@@ -173,14 +215,16 @@
 		<enterLocation>-49550,17189,-3016</enterLocation>
 		<initialTime>3600</initialTime> <!-- 1 hour -->
 		<resetDelay>86400</resetDelay> <!-- 1 day -->
-		<maxAddedTime>0</maxAddedTime>
+		<maxAddedTime>10800</maxAddedTime> <!-- 3 hours -->
+		<remainRefillTime>7200</remainRefillTime> <!-- 2 hours -->
+		<refillTimeMax>7200</refillTimeMax>
 		<entryFee>100000</entryFee>
 		<minLevel>76</minLevel>
 		<maxLevel>999</maxLevel>
 		<instanceId>228</instanceId>
 	</zone>
 	<zone id="110" name="Transcendent Instance Zone">
-		<enterLocation>-8617,-113990,-10614</enterLocation>
+		<enterLocation>-86177,-113990,-10614</enterLocation>
 		<initialTime>3600</initialTime> <!-- 1 hour -->
 		<resetDelay>86400</resetDelay> <!-- 1 day -->
 		<maxAddedTime>0</maxAddedTime>
@@ -200,8 +244,9 @@
 		<entryFee>0</entryFee>
 		<minLevel>76</minLevel>
 		<maxLevel>99</maxLevel>
-		<instanceId>2039</instanceId>
+		<instanceId>2036</instanceId>
+		<soloInstance>false</soloInstance>
 		<startTime>21:00</startTime>
-		<endTime>21:30</endTime>
+		<endTime>21:05</endTime>
 	</zone>
 </list>

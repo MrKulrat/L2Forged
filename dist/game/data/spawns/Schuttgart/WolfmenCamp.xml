@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="WolfmenCamp_spot_1">
+		<group>
+			<territories>
+				<territory name="wolf_camp_1" shape="Cylinder" minZ="-966" maxZ="-921" rad="900">
+					<node x="117691" y="-160390" />
+				</territory>
+			</territories>
+			<npc id="23137" count="2" respawnTime="60sec" />
+			<npc id="23138" count="2" respawnTime="60sec" />
+			<npc id="23139" count="2" respawnTime="60sec" />
+			<npc id="23140" count="2" respawnTime="60sec" />
+			<npc id="23141" count="2" respawnTime="60sec" />
+			<npc id="23142" count="2" respawnTime="60sec" />
+			<npc id="23143" count="2" respawnTime="60sec" />
+			<npc id="23144" count="2" respawnTime="60sec" />
+			<npc id="23145" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="WolfmenCamp_spot_2">
+		<group>
+			<territories>
+				<territory name="wolf_camp_2" shape="Cylinder" minZ="-1542" maxZ="-1497" rad="260">
+					<node x="116196" y="-155476" />
+				</territory>
+			</territories>
+			<npc id="23137" count="2" respawnTime="60sec" />
+			<npc id="23138" count="2" respawnTime="60sec" />
+			<npc id="23139" count="2" respawnTime="60sec" />
+			<npc id="23140" count="2" respawnTime="60sec" />
+			<npc id="23141" count="2" respawnTime="60sec" />
+			<npc id="23142" count="2" respawnTime="60sec" />
+			<npc id="23143" count="2" respawnTime="60sec" />
+			<npc id="23144" count="2" respawnTime="60sec" />
+			<npc id="23145" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="WolfmenCamp_spot_3">
+		<group>
+			<territories>
+				<territory name="wolf_camp_3" shape="Cylinder" minZ="-1594" maxZ="-1549" rad="260">
+					<node x="120536" y="-159395" />
+				</territory>
+			</territories>
+			<npc id="23137" count="2" respawnTime="60sec" />
+			<npc id="23138" count="2" respawnTime="60sec" />
+			<npc id="23139" count="2" respawnTime="60sec" />
+			<npc id="23140" count="2" respawnTime="60sec" />
+			<npc id="23141" count="2" respawnTime="60sec" />
+			<npc id="23142" count="2" respawnTime="60sec" />
+			<npc id="23143" count="2" respawnTime="60sec" />
+			<npc id="23144" count="2" respawnTime="60sec" />
+			<npc id="23145" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+</list>

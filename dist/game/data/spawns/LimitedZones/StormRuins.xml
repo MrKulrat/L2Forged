@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="StormRuins_npcs">
+		<group>
+			<npc id="34696" x="-147552" y="245072" z="-3464" heading="16384" respawnTime="20sec" /> <!-- Explorer -->
+		</group>
+	</spawn>
+	<spawn name="StormRuins_spot_1">
+		<group>
+			<territories>
+				<territory name="storm_ruins_1" shape="Cylinder" minZ="-3120" maxZ="-3050" rad="240">
+					<node x="-148144" y="235776" />
+				</territory>
+			</territories>
+			<npc id="23335" count="3" respawnTime="60sec" />
+			<npc id="23336" count="3" respawnTime="60sec" />
+			<npc id="23337" count="3" respawnTime="60sec" />
+			<npc id="23338" count="3" respawnTime="60sec" />
+			<npc id="23339" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="StormRuins_spot_2">
+		<group>
+			<territories>
+				<territory name="storm_ruins_2" shape="Cylinder" minZ="-1980" maxZ="-1910" rad="240">
+					<node x="-150368" y="249391" />
+				</territory>
+			</territories>
+			<npc id="23335" count="3" respawnTime="60sec" />
+			<npc id="23336" count="3" respawnTime="60sec" />
+			<npc id="23337" count="3" respawnTime="60sec" />
+			<npc id="23338" count="3" respawnTime="60sec" />
+			<npc id="23339" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="StormRuins_spot_3">
+		<group>
+			<territories>
+				<territory name="storm_ruins_3" shape="Cylinder" minZ="-3020" maxZ="-2940" rad="240">
+					<node x="-142352" y="247056" />
+				</territory>
+			</territories>
+			<npc id="23335" count="3" respawnTime="60sec" />
+			<npc id="23336" count="3" respawnTime="60sec" />
+			<npc id="23337" count="3" respawnTime="60sec" />
+			<npc id="23338" count="3" respawnTime="60sec" />
+			<npc id="23339" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="StormRuins_spot_4">
+		<group>
+			<territories>
+				<territory name="storm_ruins_4" shape="Cylinder" minZ="-3090" maxZ="-3010" rad="240">
+					<node x="-146001" y="236024" />
+				</territory>
+			</territories>
+			<npc id="23335" count="3" respawnTime="60sec" />
+			<npc id="23336" count="3" respawnTime="60sec" />
+			<npc id="23337" count="3" respawnTime="60sec" />
+			<npc id="23338" count="3" respawnTime="60sec" />
+			<npc id="23339" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="StormRuins_spot_5">
+		<group>
+			<territories>
+				<territory name="storm_ruins_5" shape="Cylinder" minZ="-2790" maxZ="-2700" rad="240">
+					<node x="-150608" y="239392" />
+				</territory>
+			</territories>
+			<npc id="23335" count="3" respawnTime="60sec" />
+			<npc id="23336" count="3" respawnTime="60sec" />
+			<npc id="23337" count="3" respawnTime="60sec" />
+			<npc id="23338" count="3" respawnTime="60sec" />
+			<npc id="23339" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+</list>

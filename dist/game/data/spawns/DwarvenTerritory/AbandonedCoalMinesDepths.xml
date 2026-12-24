@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="AbandonedCoalMinesDepths_npcs">
+		<group>
+			<npc id="34706" x="141740" y="-177200" z="345" heading="16384" respawnTime="20sec" /> <!-- Bronn -->
+			<npc id="34707" x="148880" y="-175800" z="-1528" heading="16384" respawnTime="20sec" /> <!-- Mardin -->
+			<npc id="34701" x="147800" y="-175444" z="-1528" heading="0" respawnTime="120sec" /> <!-- Sealed Mineral -->
+			<npc id="34702" x="146100" y="-174900" z="-1528" heading="0" respawnTime="120sec" /> <!-- Sealed Mineral -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_1">
+		<group>
+			<territories>
+				<territory name="coal_depths_1" shape="Cylinder" minZ="-1648" maxZ="-1016" rad="650">
+					<node x="148866" y="-175827" />
+				</territory>
+			</territories>
+			<npc id="23361" count="3" respawnTime="60sec" />
+			<npc id="23362" count="3" respawnTime="60sec" />
+			<npc id="23363" count="3" respawnTime="60sec" />
+			<npc id="23364" count="3" respawnTime="60sec" />
+			<npc id="19795" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_2">
+		<group>
+			<territories>
+				<territory name="coal_depths_2" shape="Cylinder" minZ="-1648" maxZ="-1392" rad="650">
+					<node x="145627" y="-175216" />
+				</territory>
+			</territories>
+			<npc id="23364" count="3" respawnTime="60sec" />
+			<npc id="23365" count="3" respawnTime="60sec" />
+			<npc id="23366" count="3" respawnTime="60sec" />
+			<npc id="23367" count="3" respawnTime="60sec" />
+			<npc id="19796" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_3">
+		<group>
+			<territories>
+				<territory name="coal_depths_3" shape="Cylinder" minZ="-1760" maxZ="-1168" rad="650">
+					<node x="146794" y="-174470" />
+				</territory>
+			</territories>
+			<npc id="23367" count="3" respawnTime="60sec" />
+			<npc id="23368" count="3" respawnTime="60sec" />
+			<npc id="23369" count="3" respawnTime="60sec" />
+			<npc id="23370" count="3" respawnTime="60sec" />
+			<npc id="19795" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_4">
+		<group>
+			<territories>
+				<territory name="coal_depths_4" shape="Cylinder" minZ="-1648" maxZ="-1384" rad="650">
+					<node x="145784" y="-174278" />
+				</territory>
+			</territories>
+			<npc id="23370" count="3" respawnTime="60sec" />
+			<npc id="23371" count="3" respawnTime="60sec" />
+			<npc id="23407" count="3" respawnTime="60sec" />
+			<npc id="23408" count="3" respawnTime="60sec" />
+			<npc id="19796" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_5">
+		<group>
+			<territories>
+				<territory name="coal_depths_5" shape="Cylinder" minZ="-1648" maxZ="-1264" rad="650">
+					<node x="146343" y="-176057" />
+				</territory>
+			</territories>
+			<npc id="23408" count="3" respawnTime="60sec" />
+			<npc id="23409" count="3" respawnTime="60sec" />
+			<npc id="23410" count="3" respawnTime="60sec" />
+			<npc id="23411" count="3" respawnTime="60sec" />
+			<npc id="19795" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_6">
+		<group>
+			<territories>
+				<territory name="coal_depths_6" shape="Cylinder" minZ="-1904" maxZ="-1192" rad="650">
+					<node x="150144" y="-176128" />
+				</territory>
+			</territories>
+			<npc id="23411" count="3" respawnTime="60sec" />
+			<npc id="23412" count="3" respawnTime="60sec" />
+			<npc id="23413" count="3" respawnTime="60sec" />
+			<npc id="23414" count="3" respawnTime="60sec" />
+			<npc id="19796" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_7">
+		<group>
+			<territories>
+				<territory name="coal_depths_7" shape="Cylinder" minZ="-1904" maxZ="-1664" rad="650">
+					<node x="151773" y="-174576" />
+				</territory>
+			</territories>
+			<npc id="23414" count="3" respawnTime="60sec" />
+			<npc id="23415" count="3" respawnTime="60sec" />
+			<npc id="23416" count="3" respawnTime="60sec" />
+			<npc id="23417" count="3" respawnTime="60sec" />
+			<npc id="19795" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+	<spawn name="AbandonedCoalMinesDepths_spot_8">
+		<group>
+			<territories>
+				<territory name="coal_depths_8" shape="Cylinder" minZ="-1776" maxZ="-1408" rad="650">
+					<node x="145565" y="-176323" />
+				</territory>
+			</territories>
+			<npc id="23417" count="3" respawnTime="60sec" />
+			<npc id="23418" count="3" respawnTime="60sec" />
+			<npc id="23419" count="3" respawnTime="60sec" />
+			<npc id="23361" count="3" respawnTime="60sec" />
+			<npc id="19796" count="1" respawnTime="90sec" /> <!-- Redscrew -->
+		</group>
+	</spawn>
+</list>

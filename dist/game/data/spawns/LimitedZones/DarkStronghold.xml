@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="DarkStronghold_spot_1">
+		<group>
+			<territories>
+				<territory name="dark_stronghold_1" shape="Cylinder" minZ="400" maxZ="460" rad="220">
+					<node x="-85120" y="-185920" />
+				</territory>
+			</territories>
+			<npc id="23445" count="2" respawnTime="60sec" />
+			<npc id="23446" count="2" respawnTime="60sec" />
+			<npc id="23447" count="2" respawnTime="60sec" />
+			<npc id="23448" count="2" respawnTime="60sec" />
+			<npc id="23449" count="2" respawnTime="60sec" />
+			<npc id="23455" count="1" respawnTime="300sec" />
+		</group>
+	</spawn>
+	<spawn name="DarkStronghold_spot_2">
+		<group>
+			<territories>
+				<territory name="dark_stronghold_2" shape="Cylinder" minZ="400" maxZ="460" rad="220">
+					<node x="-81915" y="-186890" />
+				</territory>
+			</territories>
+			<npc id="23449" count="2" respawnTime="60sec" />
+			<npc id="23450" count="2" respawnTime="60sec" />
+			<npc id="23451" count="2" respawnTime="60sec" />
+			<npc id="23452" count="2" respawnTime="60sec" />
+			<npc id="23453" count="2" respawnTime="60sec" />
+			<npc id="23456" count="1" respawnTime="300sec" />
+		</group>
+	</spawn>
+	<spawn name="DarkStronghold_spot_3">
+		<group>
+			<territories>
+				<territory name="dark_stronghold_3" shape="Cylinder" minZ="400" maxZ="460" rad="220">
+					<node x="-81565" y="-173594" />
+				</territory>
+			</territories>
+			<npc id="23453" count="2" respawnTime="60sec" />
+			<npc id="23454" count="2" respawnTime="60sec" />
+			<npc id="23459" count="2" respawnTime="60sec" />
+			<npc id="23460" count="2" respawnTime="60sec" />
+			<npc id="23461" count="2" respawnTime="60sec" />
+			<npc id="23457" count="1" respawnTime="300sec" />
+		</group>
+	</spawn>
+	<spawn name="DarkStronghold_spot_4">
+		<group>
+			<territories>
+				<territory name="dark_stronghold_4" shape="Cylinder" minZ="400" maxZ="460" rad="220">
+					<node x="-79072" y="-175936" />
+				</territory>
+			</territories>
+			<npc id="23461" count="2" respawnTime="60sec" />
+			<npc id="23462" count="2" respawnTime="60sec" />
+			<npc id="23463" count="2" respawnTime="60sec" />
+			<npc id="23464" count="2" respawnTime="60sec" />
+			<npc id="23465" count="2" respawnTime="60sec" />
+			<npc id="23458" count="1" respawnTime="300sec" />
+		</group>
+	</spawn>
+	<spawn name="DarkStronghold_spot_5">
+		<group>
+			<territories>
+				<territory name="dark_stronghold_5" shape="Cylinder" minZ="640" maxZ="700" rad="240">
+					<node x="-73768" y="-182515" />
+				</territory>
+			</territories>
+			<npc id="23465" count="2" respawnTime="60sec" />
+			<npc id="23466" count="2" respawnTime="60sec" />
+			<npc id="23467" count="2" respawnTime="60sec" />
+			<npc id="23468" count="2" respawnTime="60sec" />
+			<npc id="23445" count="2" respawnTime="60sec" />
+			<npc id="23469" count="1" respawnTime="300sec" />
+		</group>
+	</spawn>
+</list>

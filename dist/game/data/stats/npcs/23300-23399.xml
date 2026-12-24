@@ -1273,4 +1273,2464 @@
 			</fortune>
 		</dropLists>
 	</npc>
+	<npc id="23340" level="94" type="Monster" name="Baths Rampike" element="WATER">
+		<race>BEAST</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="174057.799220405" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="25" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="3" /> <!-- BEAST -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="42.4" />
+			<height normal="35.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23341" level="94" type="Monster" name="Baths Lacerator" element="WATER">
+		<race>FAIRY</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="174057.799220405" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="45" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="13" /> <!-- FAIRY -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="15.4" />
+			<height normal="47.6" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23342" level="94" type="Monster" name="Baths Centaur Archer" element="WATER">
+		<race>FAIRY</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="174057.799220405" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="25" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="13" /> <!-- FAIRY -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="21.0" />
+			<height normal="37.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23343" level="94" type="Monster" name="Baths Nepenthes" title="Hot Springs Searcher" element="WATER">
+		<race>PLANT</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="174057.799220405" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="48" />
+				<run ground="170" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="5" /> <!-- PLANT -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="30.8" />
+			<height normal="38.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23344" level="94" type="Monster" name="Baths Dwarf Commander" title="Hot Springs Keeper" element="WATER">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="133890.614784927" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="25" />
+				<run ground="230" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="19.5" />
+			<height normal="39.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23345" level="94" type="Monster" name="Baths Dwarf Fighter" element="WATER">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="133890.614784927" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="25" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="16.5" />
+			<height normal="34.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23346" level="92" type="Monster" name="Heretic Soldier" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="445030.533508176" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="8.0" />
+			<height normal="19.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23347" level="92" type="Monster" name="Heretic Guardian" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="445030.533508176" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="10.0" />
+			<height normal="24.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23348" level="92" type="Monster" name="Heretic Priest" title="Blesser" element="WIND">
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="5340366.40209811" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="46" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- UNDEAD -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="26.4" />
+			<height normal="50.6" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23349" level="92" type="Monster" name="Heretic Kasiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4859733.42590928" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23350" level="92" type="Monster" name="Heretic Raphiel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4859733.42590928" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23351" level="92" type="Monster" name="Heretic Sentry" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="1518666.69559665" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23352" level="92" type="Monster" name="Heretic Foreseer" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="1518666.69559665" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23353" level="92" type="Monster" name="Heretic Soldier" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="401671.844354781" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="8.0" />
+			<height normal="19.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23354" level="92" type="Monster" name="Heretic Guardian" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="401671.844354781" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="10.0" />
+			<height normal="24.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23355" level="92" type="Monster" name="Heretic Priest" title="Blesser" element="WIND">
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="3615046.59919303" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="46" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- UNDEAD -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="26.4" />
+			<height normal="50.6" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23356" level="92" type="Monster" name="Heretic Kasiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="3289692.40526566" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23357" level="92" type="Monster" name="Heretic Raphiel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="3289692.40526566" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23358" level="92" type="Monster" name="Heretic Sentry" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="1370705.16886069" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23359" level="92" type="Monster" name="Heretic Foreseer" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="1370705.16886069" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23360" level="94" type="Monster" name="Baths Dwarf Ranger" element="WATER">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="133890.614784927" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="30" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="31.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23361" level="92" type="Monster" name="Black Hammer Artisan" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="62940.032591205" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="100" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="13.2" />
+			<height normal="27.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23362" level="92" type="Monster" name="Black Hammer Collector" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="62940.032591205" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="100" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="13.2" />
+			<height normal="27.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23363" level="92" type="Monster" name="Black Hammer Defender" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="94410.0488868075" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="35" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="14.4" />
+			<height normal="23.4" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23364" level="92" type="Monster" name="Black Hammer Mystic" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="78675.0407390063" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="100" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="10.8" />
+			<height normal="23.4" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23365" level="92" type="Monster" name="Black Hammer Ringleader" title="Mine Defender" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="314700.162956025" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="19.6" />
+			<height normal="34.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23366" level="92" type="Monster" name="Black Hammer Archer" element="EARTH">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="78675.0407390063" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="120" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="13.5" />
+			<height normal="31.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23367" level="92" type="Monster" name="Scope Golem" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="51892.69404" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="50" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="18.0" />
+			<height normal="66.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23368" level="92" type="Monster" name="Steam Golem" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="64865.86755" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="130" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="25.2" />
+			<height normal="42.2" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23369" level="92" type="Monster" name="Armored Golem" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="51892.69404" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="70" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="23.0" />
+			<height normal="32.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23370" level="92" type="Monster" name="Destructive Golem" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="77839.04106" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="18.0" />
+			<height normal="41.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23371" level="92" type="Monster" name="Biting Golem" title="Mine Defender" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="129731.7351" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="25" />
+				<run ground="200" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="30.0" />
+			<height normal="61.8" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23372" level="92" type="Monster" name="" element="EARTH">
+		<race>ETC</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="133890.614784927" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="41" />
+				<run ground="174" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="2" /> <!-- ETC -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="10.0" />
+			<height normal="15.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23373" level="92" type="Monster" name="Heretic Javiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4859733.42590928" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23374" level="92" type="Monster" name="Heretic Uriel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4859733.42590928" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23375" level="92" type="Monster" name="Heretic Javiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="3289692.40526566" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23376" level="92" type="Monster" name="Heretic Uriel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="3289692.40526566" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23377" level="92" type="Monster" name="Heretic Soldier" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="156332.949696" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="8.0" />
+			<height normal="19.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23378" level="92" type="Monster" name="Heretic Guardian" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="156332.949696" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="10.0" />
+			<height normal="24.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23379" level="92" type="Monster" name="Heretic Priest" title="Blesser" element="WIND">
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2344997.60711761" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="46" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- UNDEAD -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="26.4" />
+			<height normal="50.6" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23380" level="92" type="Monster" name="Heretic Kasiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2845263.60642441" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23381" level="92" type="Monster" name="Heretic Raphiel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2845263.60642441" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23382" level="92" type="Monster" name="Heretic Sentry" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="711315.966972057" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23383" level="92" type="Monster" name="Heretic Foreseer" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="711315.966972057" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23384" level="92" type="Monster" name="Heretic Soldier" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="478615.500393276" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="8.0" />
+			<height normal="19.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23385" level="92" type="Monster" name="Heretic Guardian" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="478615.500393276" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="30" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="10.0" />
+			<height normal="24.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23386" level="92" type="Monster" name="Heretic Priest" title="Blesser" element="WIND">
+		<race>UNDEAD</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="4307539.50353949" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="46" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="1" /> <!-- UNDEAD -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="26.4" />
+			<height normal="50.6" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23387" level="92" type="Monster" name="Heretic Kasiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="5226481.26429457" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23388" level="92" type="Monster" name="Heretic Raphiel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="5226481.26429457" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23389" level="92" type="Monster" name="Heretic Sentry" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2177700.52678941" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23390" level="92" type="Monster" name="Heretic Foreseer" element="WIND">
+		<race>HUMANOID</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2177700.52678941" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="40" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="6" /> <!-- HUMANOID -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="24.0" />
+			<height normal="55.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23391" level="92" type="Monster" name="Heretic Javiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2845263.60642441" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23392" level="92" type="Monster" name="Heretic Uriel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="2845263.60642441" hpRegen="10.2" mp="11502.0" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23393" level="92" type="Monster" name="Heretic Javiel" title="Life Binder" element="WIND">
+		<race>GIANT</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="5226481.26429457" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="55" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="11" /> <!-- GIANT -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="36.0" />
+			<height normal="94.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23394" level="92" type="Monster" name="Heretic Uriel" title="Life Binder" element="WIND">
+		<race>DIVINE</race>
+		<sex>MALE</sex>
+		<acquire exp="95000" sp="950" attributeExp="950" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="5226481.26429457" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4165" magical="2843" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="2937" magical="1171" />
+			<speed>
+				<walk ground="60" />
+				<run ground="210" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="8" /> <!-- DIVINE -->
+			<skill id="48046" level="1" /> <!-- Wind Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="28.0" />
+			<height normal="69.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="2760" max="3110" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23395" level="94" type="Monster" name="Spectral Silva" element="EARTH">
+		<race>ANIMAL</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76250.0" hpRegen="10.2" mp="12358.8" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="25" />
+				<run ground="140" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- ANIMAL -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="11.0" />
+			<height normal="19.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23396" level="94" type="Monster" name="Spectral Ales" title="Embraced by Shadows" element="EARTH">
+		<race>ANIMAL</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="114436.4228931" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="50" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- ANIMAL -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="20.0" />
+			<height normal="39.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23397" level="94" type="Monster" name="Spectral Saura" title="Embraced by Shadows" element="EARTH">
+		<race>ANIMAL</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="114436.4228931" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="80" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- ANIMAL -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="18.0" />
+			<height normal="44.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23398" level="94" type="Monster" name="Spectral Cliss" element="EARTH">
+		<race>ANIMAL</race>
+		<sex>MALE</sex>
+		<acquire exp="194088" sp="1938" attributeExp="1940" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="76250.0" hpRegen="10.2" mp="12358.8" mpRegen="3.6" />
+			<attack physical="4719" magical="3221" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="3491" magical="1297" />
+			<speed>
+				<walk ground="80" />
+				<run ground="150" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="4" /> <!-- ANIMAL -->
+			<skill id="48047" level="1" /> <!-- Earth Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="10.0" />
+			<height normal="30.0" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
+	<npc id="23399" level="94" type="Monster" name="Golden King" title="Rare Mineral Scavenger" element="WATER">
+		<race>DWARF</race>
+		<sex>MALE</sex>
+		<acquire exp="3881760" sp="38760" attributeExp="38817" />
+		<stats str="40" int="21" dex="30" wit="20" con="43" men="20">
+			<vitals hp="518926.9404" hpRegen="10.2" mp="2770.2" mpRegen="3.6" />
+			<attack physical="9438" magical="4831" random="10" critical="4" accuracy="5" attackSpeed="253" type="SWORD" range="40" distance="80" width="120" />
+			<defence physical="6982" magical="1945" />
+			<speed>
+				<walk ground="40" />
+				<run ground="180" />
+			</speed>
+			<hitTime>600</hitTime>
+			<abnormalResist physical="10" magical="10" />
+		</stats>
+		<status attackable="true" />
+		<skillList>
+			<skill id="4416" level="18" /> <!-- DWARF -->
+			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+		</skillList>
+		<collision>
+			<radius normal="21.0" />
+			<height normal="37.5" />
+		</collision>
+		<dropLists>
+			<drop>
+				<group chance="70">
+					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+				</group>
+				<group chance="0.01">
+					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
+					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
+					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				</group>
+			</drop>
+			<fortune>
+				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
+			</fortune>
+		</dropLists>
+	</npc>
 </list>

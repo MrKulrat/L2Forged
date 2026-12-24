@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="EliteOrcBarracks_npcs">
+		<group>
+			<npc id="34709" x="-94260" y="109750" z="-3808" heading="16384" respawnTime="20sec" /> <!-- Garbak (Outer) -->
+			<npc id="34709" x="-93230" y="109040" z="-3696" heading="16384" respawnTime="20sec" /> <!-- Garbak (Inner) -->
+		</group>
+	</spawn>
+	<spawn name="EliteOrcBarracks_1">
+		<group>
+			<territories>
+				<territory name="elite_orc_1" minZ="-3760" maxZ="-3640">
+					<node x="-92791" y="107664" />
+					<node x="-92495" y="107810" />
+					<node x="-92340" y="108094" />
+					<node x="-92363" y="108404" />
+					<node x="-92548" y="108679" />
+					<node x="-92938" y="108756" />
+					<node x="-93228" y="108682" />
+					<node x="-93445" y="108355" />
+					<node x="-93427" y="108025" />
+					<node x="-93167" y="107706" />
+				</territory>
+			</territories>
+			<npc id="23420" count="3" respawnTime="60sec" />
+			<npc id="23421" count="3" respawnTime="60sec" />
+			<npc id="23422" count="3" respawnTime="60sec" />
+			<npc id="23423" count="3" respawnTime="60sec" />
+			<npc id="17094" count="1" respawnTime="90sec" /> <!-- Summon Totem -->
+		</group>
+	</spawn>
+	<spawn name="EliteOrcBarracks_2">
+		<group>
+			<territories>
+				<territory name="elite_orc_2" minZ="-3780" maxZ="-3640">
+					<node x="-92038" y="109055" />
+					<node x="-91742" y="109201" />
+					<node x="-91586" y="109484" />
+					<node x="-91610" y="109794" />
+					<node x="-91794" y="110069" />
+					<node x="-92184" y="110146" />
+					<node x="-92475" y="110073" />
+					<node x="-92692" y="109745" />
+					<node x="-92673" y="109415" />
+					<node x="-92413" y="109096" />
+				</territory>
+			</territories>
+			<npc id="23422" count="3" respawnTime="60sec" />
+			<npc id="23423" count="3" respawnTime="60sec" />
+			<npc id="23424" count="3" respawnTime="60sec" />
+			<npc id="23425" count="3" respawnTime="60sec" />
+			<npc id="17094" count="1" respawnTime="90sec" /> <!-- Summon Totem -->
+		</group>
+	</spawn>
+	<spawn name="EliteOrcBarracks_3">
+		<group>
+			<territories>
+				<territory name="elite_orc_3" minZ="-3790" maxZ="-3670">
+					<node x="-96496" y="106330" />
+					<node x="-96199" y="106476" />
+					<node x="-96044" y="106760" />
+					<node x="-96068" y="107070" />
+					<node x="-96252" y="107345" />
+					<node x="-96642" y="107422" />
+					<node x="-96933" y="107348" />
+					<node x="-97150" y="107021" />
+					<node x="-97131" y="106691" />
+					<node x="-96871" y="106372" />
+				</territory>
+			</territories>
+			<npc id="23424" count="3" respawnTime="60sec" />
+			<npc id="23425" count="3" respawnTime="60sec" />
+			<npc id="23426" count="3" respawnTime="60sec" />
+			<npc id="23427" count="3" respawnTime="60sec" />
+			<npc id="17094" count="1" respawnTime="90sec" /> <!-- Summon Totem -->
+		</group>
+	</spawn>
+	<spawn name="EliteOrcBarracks_4">
+		<group>
+			<territories>
+				<territory name="elite_orc_4" minZ="-3550" maxZ="-3410">
+					<node x="-93508" y="105045" />
+					<node x="-93212" y="105191" />
+					<node x="-93056" y="105474" />
+					<node x="-93080" y="105784" />
+					<node x="-93265" y="106059" />
+					<node x="-93654" y="106136" />
+					<node x="-93945" y="106063" />
+					<node x="-94162" y="105735" />
+					<node x="-94144" y="105405" />
+					<node x="-93883" y="105086" />
+				</territory>
+			</territories>
+			<npc id="23426" count="3" respawnTime="60sec" />
+			<npc id="23427" count="3" respawnTime="60sec" />
+			<npc id="23428" count="3" respawnTime="60sec" />
+			<npc id="23429" count="3" respawnTime="60sec" />
+			<npc id="17094" count="1" respawnTime="90sec" /> <!-- Summon Totem -->
+		</group>
+	</spawn>
+	<spawn name="EliteOrcBarracks_5">
+		<group>
+			<territories>
+				<territory name="elite_orc_5" minZ="-3600" maxZ="-3450">
+					<node x="-89801" y="108027" />
+					<node x="-89505" y="108173" />
+					<node x="-89350" y="108456" />
+					<node x="-89373" y="108766" />
+					<node x="-89558" y="109041" />
+					<node x="-89947" y="109119" />
+					<node x="-90238" y="109045" />
+					<node x="-90455" y="108717" />
+					<node x="-90437" y="108387" />
+					<node x="-90177" y="108069" />
+				</territory>
+			</territories>
+			<npc id="23428" count="3" respawnTime="60sec" />
+			<npc id="23429" count="3" respawnTime="60sec" />
+			<npc id="23430" count="3" respawnTime="60sec" />
+			<npc id="23420" count="3" respawnTime="60sec" />
+			<npc id="17094" count="1" respawnTime="90sec" /> <!-- Summon Totem -->
+		</group>
+	</spawn>
+	<spawn name="EliteOrcBarracks_6">
+		<group>
+			<territories>
+				<territory name="elite_orc_6" minZ="-3800" maxZ="-3650">
+					<node x="-92498" y="111992" />
+					<node x="-92202" y="112138" />
+					<node x="-92047" y="112421" />
+					<node x="-92070" y="112731" />
+					<node x="-92255" y="113006" />
+					<node x="-92644" y="113083" />
+					<node x="-92935" y="113010" />
+					<node x="-93152" y="112682" />
+					<node x="-93134" y="112352" />
+					<node x="-92874" y="112033" />
+				</territory>
+			</territories>
+			<npc id="23430" count="3" respawnTime="60sec" />
+			<npc id="23420" count="3" respawnTime="60sec" />
+			<npc id="23421" count="3" respawnTime="60sec" />
+			<npc id="23422" count="3" respawnTime="60sec" />
+			<npc id="17094" count="1" respawnTime="90sec" /> <!-- Summon Totem -->
+		</group>
+	</spawn>
+	<spawn name="EliteOrcBarracks_7">
+		<group>
+			<territories>
+				<territory name="elite_orc_7" minZ="-3510" maxZ="-3350">
+					<node x="-88836" y="111925" />
+					<node x="-88539" y="112072" />
+					<node x="-88384" y="112355" />
+					<node x="-88408" y="112665" />
+					<node x="-88592" y="112940" />
+					<node x="-88982" y="113017" />
+					<node x="-89273" y="112944" />
+					<node x="-89490" y="112616" />
+					<node x="-89471" y="112286" />
+					<node x="-89211" y="111967" />
+				</territory>
+			</territories>
+			<npc id="23421" count="3" respawnTime="60sec" />
+			<npc id="23422" count="3" respawnTime="60sec" />
+			<npc id="23423" count="3" respawnTime="60sec" />
+			<npc id="23424" count="3" respawnTime="60sec" />
+			<npc id="17094" count="1" respawnTime="90sec" /> <!-- Summon Totem -->
+		</group>
+	</spawn>
+</list>

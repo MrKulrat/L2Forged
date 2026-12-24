@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="EliteSelMahumBarracks_1">
+		<group>
+			<territories>
+				<territory name="elite_sel_1" minZ="-2880" maxZ="-2650">
+					<node x="-55680" y="136162" />
+					<node x="-54649" y="136166" />
+					<node x="-54645" y="137194" />
+					<node x="-55676" y="137189" />
+				</territory>
+			</territories>
+			<npc id="23311" count="3" respawnTime="60sec" />
+			<npc id="23312" count="3" respawnTime="60sec" />
+			<npc id="23313" count="3" respawnTime="60sec" />
+			<npc id="23314" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_2">
+		<group>
+			<territories>
+				<territory name="elite_sel_2" minZ="-2880" maxZ="-2700">
+					<node x="-54639" y="136170" />
+					<node x="-53608" y="136174" />
+					<node x="-53604" y="137202" />
+					<node x="-54635" y="137197" />
+				</territory>
+			</territories>
+			<npc id="23312" count="3" respawnTime="60sec" />
+			<npc id="23313" count="3" respawnTime="60sec" />
+			<npc id="23314" count="3" respawnTime="60sec" />
+			<npc id="23315" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_3">
+		<group>
+			<territories>
+				<territory name="elite_sel_3" minZ="-2920" maxZ="-2620">
+					<node x="-56318" y="137209" />
+					<node x="-55287" y="137214" />
+					<node x="-55283" y="138241" />
+					<node x="-56314" y="138236" />
+				</territory>
+			</territories>
+			<npc id="23313" count="3" respawnTime="60sec" />
+			<npc id="23314" count="3" respawnTime="60sec" />
+			<npc id="23315" count="3" respawnTime="60sec" />
+			<npc id="23316" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_4">
+		<group>
+			<territories>
+				<territory name="elite_sel_4" minZ="-2970" maxZ="-2750">
+					<node x="-55274" y="137211" />
+					<node x="-54243" y="137215" />
+					<node x="-54238" y="138242" />
+					<node x="-55270" y="138238" />
+				</territory>
+			</territories>
+			<npc id="23314" count="3" respawnTime="60sec" />
+			<npc id="23315" count="3" respawnTime="60sec" />
+			<npc id="23316" count="3" respawnTime="60sec" />
+			<npc id="23319" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_5">
+		<group>
+			<territories>
+				<territory name="elite_sel_5" minZ="-2980" maxZ="-2830">
+					<node x="-53274" y="137198" />
+					<node x="-52243" y="137202" />
+					<node x="-52239" y="138229" />
+					<node x="-53270" y="138225" />
+				</territory>
+			</territories>
+			<npc id="23315" count="3" respawnTime="60sec" />
+			<npc id="23316" count="3" respawnTime="60sec" />
+			<npc id="23319" count="3" respawnTime="60sec" />
+			<npc id="23311" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_6">
+		<group>
+			<territories>
+				<territory name="elite_sel_6" minZ="-2980" maxZ="-2750">
+					<node x="-54261" y="137217" />
+					<node x="-53230" y="137222" />
+					<node x="-53226" y="138249" />
+					<node x="-54257" y="138244" />
+				</territory>
+			</territories>
+			<npc id="23316" count="3" respawnTime="60sec" />
+			<npc id="23319" count="3" respawnTime="60sec" />
+			<npc id="23311" count="3" respawnTime="60sec" />
+			<npc id="23312" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_7">
+		<group>
+			<territories>
+				<territory name="elite_sel_7" minZ="-2980" maxZ="-2840">
+					<node x="-52257" y="137198" />
+					<node x="-51226" y="137202" />
+					<node x="-51222" y="138229" />
+					<node x="-52253" y="138225" />
+				</territory>
+			</territories>
+			<npc id="23319" count="3" respawnTime="60sec" />
+			<npc id="23311" count="3" respawnTime="60sec" />
+			<npc id="23312" count="3" respawnTime="60sec" />
+			<npc id="23313" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_8">
+		<group>
+			<territories>
+				<territory name="elite_sel_8" minZ="-2980" maxZ="-2840">
+					<node x="-51237" y="137211" />
+					<node x="-50206" y="137215" />
+					<node x="-50202" y="138242" />
+					<node x="-51233" y="138238" />
+				</territory>
+			</territories>
+			<npc id="23311" count="3" respawnTime="60sec" />
+			<npc id="23312" count="3" respawnTime="60sec" />
+			<npc id="23313" count="3" respawnTime="60sec" />
+			<npc id="23314" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_9">
+		<group>
+			<territories>
+				<territory name="elite_sel_9" minZ="-2990" maxZ="-2640">
+					<node x="-54280" y="138262" />
+					<node x="-53249" y="138266" />
+					<node x="-53245" y="139293" />
+					<node x="-54276" y="139289" />
+				</territory>
+			</territories>
+			<npc id="23312" count="3" respawnTime="60sec" />
+			<npc id="23313" count="3" respawnTime="60sec" />
+			<npc id="23314" count="3" respawnTime="60sec" />
+			<npc id="23315" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_10">
+		<group>
+			<territories>
+				<territory name="elite_sel_10" minZ="-3020" maxZ="-2820">
+					<node x="-53285" y="138237" />
+					<node x="-52254" y="138241" />
+					<node x="-52249" y="139268" />
+					<node x="-53281" y="139264" />
+				</territory>
+			</territories>
+			<npc id="23313" count="3" respawnTime="60sec" />
+			<npc id="23314" count="3" respawnTime="60sec" />
+			<npc id="23315" count="3" respawnTime="60sec" />
+			<npc id="23316" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_11">
+		<group>
+			<territories>
+				<territory name="elite_sel_11" minZ="-3020" maxZ="-2850">
+					<node x="-52261" y="138237" />
+					<node x="-51229" y="138241" />
+					<node x="-51225" y="139268" />
+					<node x="-52256" y="139264" />
+				</territory>
+			</territories>
+			<npc id="23314" count="3" respawnTime="60sec" />
+			<npc id="23315" count="3" respawnTime="60sec" />
+			<npc id="23316" count="3" respawnTime="60sec" />
+			<npc id="23319" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="EliteSelMahumBarracks_12">
+		<group>
+			<territories>
+				<territory name="elite_sel_12" minZ="-2990" maxZ="-2820">
+					<node x="-51232" y="138243" />
+					<node x="-50200" y="138248" />
+					<node x="-50196" y="139275" />
+					<node x="-51227" y="139270" />
+				</territory>
+			</territories>
+			<npc id="23315" count="3" respawnTime="60sec" />
+			<npc id="23316" count="3" respawnTime="60sec" />
+			<npc id="23319" count="3" respawnTime="60sec" />
+			<npc id="23311" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+</list>

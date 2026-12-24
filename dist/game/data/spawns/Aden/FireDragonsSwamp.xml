@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="FireDragonsSwamp_1">
+		<group>
+			<territories>
+				<territory name="fds_spot_1" minZ="-4624" maxZ="-4160">
+					<node x="141408" y="-9676" />
+					<node x="142248" y="-9284" />
+					<node x="142428" y="-8732" />
+					<node x="142344" y="-8256" />
+					<node x="142096" y="-8136" />
+					<node x="141600" y="-8444" />
+					<node x="141264" y="-9352" />
+				</territory>
+			</territories>
+			<npc id="23215" count="3" respawnTime="60sec" />
+			<npc id="23216" count="3" respawnTime="60sec" />
+			<npc id="23217" count="3" respawnTime="60sec" />
+			<npc id="23218" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_2">
+		<group>
+			<territories>
+				<territory name="fds_spot_2" minZ="-4808" maxZ="-4200">
+					<node x="143780" y="-8144" />
+					<node x="144504" y="-8484" />
+					<node x="145000" y="-8064" />
+					<node x="144948" y="-7372" />
+					<node x="144552" y="-6872" />
+					<node x="144120" y="-7076" />
+					<node x="143716" y="-7672" />
+				</territory>
+			</territories>
+			<npc id="23217" count="3" respawnTime="60sec" />
+			<npc id="23218" count="3" respawnTime="60sec" />
+			<npc id="23219" count="3" respawnTime="60sec" />
+			<npc id="23220" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_3">
+		<group>
+			<territories>
+				<territory name="fds_spot_3" minZ="-4488" maxZ="-3944">
+					<node x="144144" y="-7020" />
+					<node x="144552" y="-6836" />
+					<node x="144564" y="-6324" />
+					<node x="144072" y="-6280" />
+				</territory>
+			</territories>
+			<npc id="23219" count="3" respawnTime="60sec" />
+			<npc id="23220" count="3" respawnTime="60sec" />
+			<npc id="23221" count="3" respawnTime="60sec" />
+			<npc id="23222" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_4">
+		<group>
+			<territories>
+				<territory name="fds_spot_4" minZ="-4552" maxZ="-3960">
+					<node x="144060" y="-6240" />
+					<node x="144548" y="-6276" />
+					<node x="145416" y="-5772" />
+					<node x="145292" y="-4940" />
+					<node x="144208" y="-5076" />
+					<node x="143920" y="-5540" />
+				</territory>
+			</territories>
+			<npc id="23221" count="3" respawnTime="60sec" />
+			<npc id="23222" count="3" respawnTime="60sec" />
+			<npc id="23223" count="3" respawnTime="60sec" />
+			<npc id="23224" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_5">
+		<group>
+			<territories>
+				<territory name="fds_spot_5" minZ="-4680" maxZ="-4200">
+					<node x="148616" y="-9208" />
+					<node x="149200" y="-9492" />
+					<node x="149992" y="-9472" />
+					<node x="149880" y="-8348" />
+					<node x="148452" y="-8308" />
+					<node x="148340" y="-8600" />
+				</territory>
+			</territories>
+			<npc id="23223" count="3" respawnTime="60sec" />
+			<npc id="23224" count="3" respawnTime="60sec" />
+			<npc id="23225" count="3" respawnTime="60sec" />
+			<npc id="23226" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_6">
+		<group>
+			<territories>
+				<territory name="fds_spot_6" minZ="-4648" maxZ="-4136">
+					<node x="151636" y="-8512" />
+					<node x="151592" y="-8196" />
+					<node x="150644" y="-7904" />
+					<node x="149912" y="-8420" />
+					<node x="150040" y="-9404" />
+				</territory>
+			</territories>
+			<npc id="23225" count="3" respawnTime="60sec" />
+			<npc id="23226" count="3" respawnTime="60sec" />
+			<npc id="23227" count="3" respawnTime="60sec" />
+			<npc id="23228" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_7">
+		<group>
+			<territories>
+				<territory name="fds_spot_7" minZ="-4656" maxZ="-4384">
+					<node x="150728" y="-10176" />
+					<node x="151352" y="-10536" />
+					<node x="150404" y="-9264" />
+					<node x="150072" y="-9444" />
+				</territory>
+			</territories>
+			<npc id="23227" count="3" respawnTime="60sec" />
+			<npc id="23228" count="3" respawnTime="60sec" />
+			<npc id="23229" count="3" respawnTime="60sec" />
+			<npc id="23442" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_8">
+		<group>
+			<territories>
+				<territory name="fds_spot_8" minZ="-4608" maxZ="-4320">
+					<node x="151192" y="-12588" />
+					<node x="151612" y="-11884" />
+					<node x="151772" y="-11248" />
+					<node x="151572" y="-10860" />
+				</territory>
+			</territories>
+			<npc id="23229" count="3" respawnTime="60sec" />
+			<npc id="23442" count="3" respawnTime="60sec" />
+			<npc id="23443" count="3" respawnTime="60sec" />
+			<npc id="23444" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_9">
+		<group>
+			<territories>
+				<territory name="fds_spot_9" minZ="-4672" maxZ="-4336">
+					<node x="150456" y="-15148" />
+					<node x="151760" y="-15072" />
+					<node x="151556" y="-13400" />
+					<node x="151148" y="-12856" />
+					<node x="150384" y="-13904" />
+				</territory>
+			</territories>
+			<npc id="23443" count="3" respawnTime="60sec" />
+			<npc id="23444" count="3" respawnTime="60sec" />
+			<npc id="23215" count="3" respawnTime="60sec" />
+			<npc id="23216" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="FireDragonsSwamp_10">
+		<group>
+			<territories>
+				<territory name="fds_spot_10" minZ="-4568" maxZ="-4184">
+					<node x="145032" y="-15132" />
+					<node x="146108" y="-15008" />
+					<node x="148212" y="-11784" />
+					<node x="147528" y="-10992" />
+					<node x="146000" y="-11072" />
+				</territory>
+			</territories>
+			<npc id="23215" count="3" respawnTime="60sec" />
+			<npc id="23216" count="3" respawnTime="60sec" />
+			<npc id="23217" count="3" respawnTime="60sec" />
+			<npc id="23218" count="3" respawnTime="60sec" />
+		</group>
+	</spawn>
+</list>

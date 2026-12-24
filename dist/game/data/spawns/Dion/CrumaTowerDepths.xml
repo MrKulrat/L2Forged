@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/spawns.xsd">
+	<spawn name="CrumaTowerDepths_npcs">
+		<group>
+			<npc id="34710" x="17780" y="114840" z="-11650" heading="16384" respawnTime="20sec" /> <!-- Sloot (Cruma 3F) -->
+			<npc id="34710" x="17782" y="110599" z="-14895" heading="16384" respawnTime="20sec" /> <!-- Sloot (Cruma Depths) -->
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_1">
+		<group>
+			<territories>
+				<territory name="cruma_depths_1" minZ="-14979" maxZ="-14929">
+					<node x="13747" y="110293" />
+					<node x="15403" y="110293" />
+					<node x="15404" y="111814" />
+					<node x="13748" y="111814" />
+				</territory>
+			</territories>
+			<npc id="23431" count="3" respawnTime="60sec" />
+			<npc id="23434" count="3" respawnTime="60sec" />
+			<npc id="23437" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_2">
+		<group>
+			<territories>
+				<territory name="cruma_depths_2" minZ="-14979" maxZ="-14929">
+					<node x="11414" y="109299" />
+					<node x="15453" y="109299" />
+					<node x="15453" y="109982" />
+					<node x="11414" y="109982" />
+				</territory>
+			</territories>
+			<npc id="23432" count="3" respawnTime="60sec" />
+			<npc id="23435" count="3" respawnTime="60sec" />
+			<npc id="23438" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_3">
+		<group>
+			<territories>
+				<territory name="cruma_depths_3" minZ="-14979" maxZ="-14929">
+					<node x="12758" y="107367" />
+					<node x="13410" y="107367" />
+					<node x="13393" y="111916" />
+					<node x="12741" y="111916" />
+				</territory>
+			</territories>
+			<npc id="23433" count="3" respawnTime="60sec" />
+			<npc id="23436" count="3" respawnTime="60sec" />
+			<npc id="23439" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_4">
+		<group>
+			<territories>
+				<territory name="cruma_depths_4" minZ="-14850" maxZ="-14800">
+					<node x="13703" y="107420" />
+					<node x="14857" y="107420" />
+					<node x="14857" y="108965" />
+					<node x="13703" y="108965" />
+				</territory>
+			</territories>
+			<npc id="23434" count="3" respawnTime="60sec" />
+			<npc id="23437" count="3" respawnTime="60sec" />
+			<npc id="23440" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_5">
+		<group>
+			<territories>
+				<territory name="cruma_depths_5" minZ="-14979" maxZ="-14929">
+					<node x="11049" y="110253" />
+					<node x="12437" y="110253" />
+					<node x="12437" y="111798" />
+					<node x="11049" y="111798" />
+				</territory>
+			</territories>
+			<npc id="23435" count="3" respawnTime="60sec" />
+			<npc id="23438" count="3" respawnTime="60sec" />
+			<npc id="23441" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_6">
+		<group>
+			<territories>
+				<territory name="cruma_depths_6" minZ="-14979" maxZ="-14929">
+					<node x="11035" y="107437" />
+					<node x="12443" y="107445" />
+					<node x="12443" y="108976" />
+					<node x="11047" y="108976" />
+				</territory>
+			</territories>
+			<npc id="23436" count="3" respawnTime="60sec" />
+			<npc id="23439" count="3" respawnTime="60sec" />
+			<npc id="23431" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_7">
+		<group>
+			<territories>
+				<territory name="cruma_depths_7" minZ="-15063" maxZ="-15013">
+					<node x="19998" y="110152" />
+					<node x="21694" y="110161" />
+					<node x="21694" y="111845" />
+					<node x="20007" y="111857" />
+				</territory>
+			</territories>
+			<npc id="23437" count="3" respawnTime="60sec" />
+			<npc id="23440" count="3" respawnTime="60sec" />
+			<npc id="23432" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_8">
+		<group>
+			<territories>
+				<territory name="cruma_depths_8" minZ="-15066" maxZ="-15016">
+					<node x="22073" y="107513" />
+					<node x="22666" y="107513" />
+					<node x="22666" y="111738" />
+					<node x="22073" y="111738" />
+				</territory>
+			</territories>
+			<npc id="23438" count="3" respawnTime="60sec" />
+			<npc id="23441" count="3" respawnTime="60sec" />
+			<npc id="23433" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_9">
+		<group>
+			<territories>
+				<territory name="cruma_depths_9" minZ="-15063" maxZ="-15013">
+					<node x="20022" y="107445" />
+					<node x="21684" y="107445" />
+					<node x="21684" y="109284" />
+					<node x="20022" y="109284" />
+				</territory>
+			</territories>
+			<npc id="23439" count="3" respawnTime="60sec" />
+			<npc id="23431" count="3" respawnTime="60sec" />
+			<npc id="23434" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_10">
+		<group>
+			<territories>
+				<territory name="cruma_depths_10" minZ="-14965" maxZ="-14915">
+					<node x="23030" y="110083" />
+					<node x="24416" y="110062" />
+					<node x="24416" y="111836" />
+					<node x="23030" y="111857" />
+				</territory>
+			</territories>
+			<npc id="23440" count="3" respawnTime="60sec" />
+			<npc id="23432" count="3" respawnTime="60sec" />
+			<npc id="23435" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_11">
+		<group>
+			<territories>
+				<territory name="cruma_depths_11" minZ="-15014" maxZ="-14964">
+					<node x="23083" y="107441" />
+					<node x="24407" y="107441" />
+					<node x="24407" y="109256" />
+					<node x="23083" y="109256" />
+				</territory>
+			</territories>
+			<npc id="23441" count="3" respawnTime="60sec" />
+			<npc id="23433" count="3" respawnTime="60sec" />
+			<npc id="23436" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_12">
+		<group>
+			<territories>
+				<territory name="cruma_depths_12" minZ="-14647" maxZ="-14597">
+					<node x="13724" y="116423" />
+					<node x="15416" y="116403" />
+					<node x="15416" y="118115" />
+					<node x="13724" y="118136" />
+				</territory>
+			</territories>
+			<npc id="23431" count="3" respawnTime="60sec" />
+			<npc id="23434" count="3" respawnTime="60sec" />
+			<npc id="23437" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_13">
+		<group>
+			<territories>
+				<territory name="cruma_depths_13" minZ="-14647" maxZ="-14597">
+					<node x="12383" y="116559" />
+					<node x="12992" y="116559" />
+					<node x="12992" y="120744" />
+					<node x="12383" y="120744" />
+				</territory>
+			</territories>
+			<npc id="23432" count="3" respawnTime="60sec" />
+			<npc id="23435" count="3" respawnTime="60sec" />
+			<npc id="23438" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_14">
+		<group>
+			<territories>
+				<territory name="cruma_depths_14" minZ="-14647" maxZ="-14597">
+					<node x="13426" y="120245" />
+					<node x="15425" y="120245" />
+					<node x="15425" y="120854" />
+					<node x="13426" y="120854" />
+				</territory>
+			</territories>
+			<npc id="23433" count="3" respawnTime="60sec" />
+			<npc id="23436" count="3" respawnTime="60sec" />
+			<npc id="23439" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_15">
+		<group>
+			<territories>
+				<territory name="cruma_depths_15" minZ="-14647" maxZ="-14597">
+					<node x="11037" y="119040" />
+					<node x="12046" y="119040" />
+					<node x="12058" y="120819" />
+					<node x="11037" y="120819" />
+				</territory>
+			</territories>
+			<npc id="23434" count="3" respawnTime="60sec" />
+			<npc id="23437" count="3" respawnTime="60sec" />
+			<npc id="23440" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_16">
+		<group>
+			<territories>
+				<territory name="cruma_depths_16" minZ="-14979" maxZ="-14929">
+					<node x="11025" y="116432" />
+					<node x="12021" y="116419" />
+					<node x="12021" y="118199" />
+					<node x="11025" y="118211" />
+				</territory>
+			</territories>
+			<npc id="23435" count="3" respawnTime="60sec" />
+			<npc id="23438" count="3" respawnTime="60sec" />
+			<npc id="23441" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_17">
+		<group>
+			<territories>
+				<territory name="cruma_depths_17" minZ="-14647" maxZ="-14597">
+					<node x="20019" y="116391" />
+					<node x="21708" y="116407" />
+					<node x="21708" y="118171" />
+					<node x="20019" y="118171" />
+				</territory>
+			</territories>
+			<npc id="23436" count="3" respawnTime="60sec" />
+			<npc id="23439" count="3" respawnTime="60sec" />
+			<npc id="23431" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_18">
+		<group>
+			<territories>
+				<territory name="cruma_depths_18" minZ="-14647" maxZ="-14597">
+					<node x="22150" y="116486" />
+					<node x="22715" y="116501" />
+					<node x="22715" y="120756" />
+					<node x="22150" y="120741" />
+				</territory>
+			</territories>
+			<npc id="23437" count="3" respawnTime="60sec" />
+			<npc id="23440" count="3" respawnTime="60sec" />
+			<npc id="23432" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_19">
+		<group>
+			<territories>
+				<territory name="cruma_depths_19" minZ="-14647" maxZ="-14597">
+					<node x="20038" y="119015" />
+					<node x="21240" y="119015" />
+					<node x="21240" y="120855" />
+					<node x="20038" y="120855" />
+				</territory>
+			</territories>
+			<npc id="23438" count="3" respawnTime="60sec" />
+			<npc id="23441" count="3" respawnTime="60sec" />
+			<npc id="23433" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_20">
+		<group>
+			<territories>
+				<territory name="cruma_depths_20" minZ="-14647" maxZ="-14597">
+					<node x="23062" y="119134" />
+					<node x="24425" y="119134" />
+					<node x="24434" y="120868" />
+					<node x="23062" y="120868" />
+				</territory>
+			</territories>
+			<npc id="23439" count="3" respawnTime="60sec" />
+			<npc id="23431" count="3" respawnTime="60sec" />
+			<npc id="23434" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_21">
+		<group>
+			<territories>
+				<territory name="cruma_depths_21" minZ="-15014" maxZ="-14964">
+					<node x="23111" y="116423" />
+					<node x="24424" y="116423" />
+					<node x="24424" y="118257" />
+					<node x="23111" y="118257" />
+				</territory>
+			</territories>
+			<npc id="23440" count="3" respawnTime="60sec" />
+			<npc id="23432" count="3" respawnTime="60sec" />
+			<npc id="23435" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+	<spawn name="CrumaTowerDepths_22">
+		<group>
+			<territories>
+				<territory name="cruma_depths_22" minZ="-14647" maxZ="-14597">
+					<node x="14496" y="118445" />
+					<node x="15414" y="118445" />
+					<node x="15414" y="119413" />
+					<node x="14496" y="119413" />
+				</territory>
+			</territories>
+			<npc id="23441" count="3" respawnTime="60sec" />
+			<npc id="23433" count="3" respawnTime="60sec" />
+			<npc id="23436" count="2" respawnTime="60sec" />
+		</group>
+	</spawn>
+</list>
