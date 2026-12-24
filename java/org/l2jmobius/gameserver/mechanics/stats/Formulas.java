@@ -1986,7 +1986,8 @@ final List<BuffInfo> canceled = new ArrayList<>(max);
 				pvpAttack *= target.getStat().getMul(Stat.AUTO_ATTACK_DAMAGE_TAKEN, 1);
 			}
 			
-			return Math.max(0.05, 1 + (pvpAttack - pvpDefense)); // Bonus should not be negative.
+			final double multiMod = applyMultiAttackReduction(target, skill);
+			return Math.max(0.05, 1 + (pvpAttack - pvpDefense)) * multiMod; // Bonus should not be negative.
 		}
 		
 		// PvE Bonus
@@ -2075,10 +2076,34 @@ final List<BuffInfo> canceled = new ArrayList<>(max);
 				pveAttack *= target.getStat().getMul(Stat.AUTO_ATTACK_DAMAGE_TAKEN, 1);
 			}
 			
-			return Math.max(0.05, (1 + (((pveAttack * pveRaidAttack * dragonBossBonus)) - (pveDefense * pveRaidDefense))) * pvePenalty); // Bonus should not be negative.
+			final double multiMod = applyMultiAttackReduction(target, skill);
+			return Math.max(0.05, (1 + (((pveAttack * pveRaidAttack * dragonBossBonus)) - (pveDefense * pveRaidDefense))) * pvePenalty) * multiMod; // Bonus should not be negative.
 		}
 		
-		return 1;
+		return applyMultiAttackReduction(target, skill);
+	}
+	
+	/**
+	 * Applies multi-attack skill (2+ hits) received damage reduction when applicable.
+	 * Uses {@link Stat#MULTI_HIT_DEFENCE}, populated via {@code mergeMul((amount / 100) + 1)}.
+	 * @param target The target creature receiving the skill.
+	 * @param skill The skill being used, or {@code null} for autoattacks.
+	 * @return damage multiplier in {@code [0.2, 1.0]}
+	 */
+	private static double applyMultiAttackReduction(Creature target, Skill skill)
+	{
+		if ((skill == null) || !skill.isMultiAttack())
+		{
+			return 1;
+		}
+		
+		final double multiHitDef = target.getStat().getMul(Stat.MULTI_HIT_DEFENCE, 1);
+		if (multiHitDef <= 1)
+		{
+			return 1;
+		}
+		
+		return Math.max(0.2, 2 - multiHitDef);
 	}
 	
 	/**

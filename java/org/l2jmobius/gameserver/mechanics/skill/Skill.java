@@ -1258,6 +1258,40 @@ public class Skill
 	}
 	
 	/**
+	 * Checks whether this skill deals multiple damage hits (2+ hits) in a single cast.
+	 * @return {@code true} if the skill emits 2 or more direct attack hits.
+	 */
+	public boolean isMultiAttack()
+	{
+		final List<AbstractEffect> effects = getEffects(EffectScope.GENERAL);
+		if (effects == null)
+		{
+			return false;
+		}
+		
+		int hits = 0;
+		for (AbstractEffect effect : effects)
+		{
+			final int count = effect.getHitCount();
+			if (count > 0)
+			{
+				hits += count;
+			}
+			else if ((effect.getEffectType() == EffectType.PHYSICAL_ATTACK) || (effect.getEffectType() == EffectType.MAGICAL_ATTACK))
+			{
+				hits++;
+			}
+			
+			if (hits >= 2)
+			{
+				return true;
+			}
+		}
+		
+		return false;
+	}
+	
+	/**
 	 * Retrieves the minimum pledge class required for this skill.<br>
 	 * This value determines if a player meets the necessary requirements to use it.
 	 * @return the minimum pledge class level as an {@code int}.

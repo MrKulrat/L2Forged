@@ -236,6 +236,15 @@ public abstract class AbstractEffect
 	}
 	
 	/**
+	 * Returns the number of damage hits emitted by this effect when evaluating multi-attack skills.
+	 * @return hit count contributed by this effect
+	 */
+	public int getHitCount()
+	{
+		return 0;
+	}
+	
+	/**
 	 * Returns a string representation of the effect.<br>
 	 * This method uses the simple name of the current class.
 	 * @return A string containing the class name.

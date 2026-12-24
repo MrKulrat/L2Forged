@@ -385,6 +385,7 @@ public class EffectMasterHandler
 		EffectHandler.getInstance().registerHandler("PvpDamageBonus", PvpDamageBonus::new);
 		EffectHandler.getInstance().registerHandler("PvpDamageDecrease", PvpDamageDecrease::new);
 		EffectHandler.getInstance().registerHandler("RandomizeHate", RandomizeHate::new);
+		EffectHandler.getInstance().registerHandler("RandomPresentation", RandomPresentation::new);
 		EffectHandler.getInstance().registerHandler("RealDamage", RealDamage::new);
 		EffectHandler.getInstance().registerHandler("RealDamageResist", RealDamageResist::new);
 		EffectHandler.getInstance().registerHandler("RearDamage", RearDamage::new);

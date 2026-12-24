@@ -142,6 +142,12 @@ public class PhysicalDamage extends AbstractEffect
 		return EffectType.PHYSICAL_ATTACK;
 	}
 	
+	@Override
+	public int getHitCount()
+	{
+		return _repeatCount;
+	}
+	
 	/**
 	 * Checks if the effect occurs instantly.<br>
 	 * This method always returns {@code true}.
