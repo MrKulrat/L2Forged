@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Weapon Appearance/ Kill Effects -->
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="103892" count="1" /> <!-- Package: Weapon Appearance - Forgotten Weapon -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="103893" count="1" /> <!-- Package: Weapon Appearance - Demonic Sword -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="103894" count="1" /> <!-- Package: Weapon Appearance - Bloodstained Demonic Sword -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="103895" count="1" /> <!-- Package: Weapon Appearance - White Day -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="103898" count="1" /> <!-- Package: Kill Effect - Candies -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="104291" count="1" /> <!-- Package: Kill Effect - Honey Watermelon -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="104292" count="1" /> <!-- Package: Kill Effect - Fallen Flower Petal -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="104293" count="1" /> <!-- Package: Kill Effect - Summer Memory -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="104294" count="1" /> <!-- Package: Kill Effect - Shining Snowball -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="105292" count="1" /> <!-- Kill Effect - Antharas' Energy -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="105294" count="1" /> <!-- Kill Effect - Fafurion's Energy -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="105925" count="1" /> <!-- Weapon Appearance - Tears -->
+	</item>
+	<item>
+		<ingredient id="106735" count="1" /> <!-- Selection Coupon: Ornament Appearance (Time-limited) - Sealed -->
+		<production id="103999" count="1" /> <!-- Weapon Appearance - Vesper - Sealed -->
+	</item>
+</list>

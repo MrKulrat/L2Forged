@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Shining Ore Fragments -->
+	<item>
+		<ingredient id="106898" count="1" /> <!-- Shining Ore Fragments (Time-limited) - Sealed -->
+		<production id="3031" count="500" /> <!-- Spirit Ore - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106898" count="1" /> <!-- Shining Ore Fragments (Time-limited) - Sealed -->
+		<production id="94269" count="3" /> <!-- Scroll: Boost Attack - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106898" count="1" /> <!-- Shining Ore Fragments (Time-limited) - Sealed -->
+		<production id="94271" count="3" /> <!-- Scroll: Boost Defense - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106898" count="2" /> <!-- Shining Ore Fragments (Time-limited) - Sealed -->
+		<production id="91641" count="10" /> <!-- Sayha's Blessing - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106898" count="5" /> <!-- Shining Ore Fragments (Time-limited) - Sealed -->
+		<production id="101534" count="1" /> <!-- Greater Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106898" count="20" /> <!-- Shining Ore Fragments (Time-limited) - Sealed -->
+		<production id="106775" count="1" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+</list>

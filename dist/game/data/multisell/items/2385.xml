@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- +9 Special Equipment -->
+	<item>
+		<ingredient id="106905" count="1" /> <!-- +9 Special Equipment Coupon (Time-limited) - Sealed -->
+		<production id="98815" count="1" /> <!-- Package: +9 Circlet of Hero - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106905" count="1" /> <!-- +9 Special Equipment Coupon (Time-limited) - Sealed -->
+		<production id="102650" count="1" /> <!-- Package: +9 Phantom Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106905" count="1" /> <!-- +9 Special Equipment Coupon (Time-limited) - Sealed -->
+		<production id="101286" count="1" /> <!-- Package: +9 Piercing Mask - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106905" count="1" /> <!-- +9 Special Equipment Coupon (Time-limited) - Sealed -->
+		<production id="98816" count="1" /> <!-- Package: +9 Cloak of Protection - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106905" count="1" /> <!-- +9 Special Equipment Coupon (Time-limited) - Sealed -->
+		<production id="105761" count="1" /> <!-- +9 Dragon Belt Pack (Time-limited) -->
+	</item>
+	<item>
+		<ingredient id="106905" count="1" /> <!-- +9 Special Equipment Coupon (Time-limited) - Sealed -->
+		<production id="104715" count="1" /> <!-- Package: +9 Talisman of Baium - Sealed -->
+	</item>
+</list>

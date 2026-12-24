@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Jewels/ Seals -->
+	<item>
+		<ingredient id="106869" count="1" /> <!-- Coupon: Jewel Energy/ Seals (Time-limited) - Sealed -->
+		<production id="106868" count="10" /> <!-- Jewel Energy (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106869" count="1" /> <!-- Coupon: Jewel Energy/ Seals (Time-limited) - Sealed -->
+		<production id="92314" count="100" /> <!-- Giran Seal - Sealed -->
+	</item>
+</list>

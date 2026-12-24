@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Rare Premium Tickets -->
+	<item>
+		<ingredient id="106981" count="1" /> <!-- Rare Premium Ticket (Time-limited) - Sealed -->
+		<production id="3031" count="5000" /> <!-- Spirit Ore - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106981" count="1" /> <!-- Rare Premium Ticket (Time-limited) - Sealed -->
+		<production id="90907" count="250" /> <!-- Soulshot Ticket - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106981" count="2" /> <!-- Rare Premium Ticket (Time-limited) - Sealed -->
+		<production id="101531" count="5" /> <!-- Greater Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106981" count="5" /> <!-- Rare Premium Ticket (Time-limited) - Sealed -->
+		<production id="106775" count="1" /> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106981" count="10" /> <!-- Rare Premium Ticket (Time-limited) - Sealed -->
+		<production id="100602" count="2" /> <!-- Transcendent Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+</list>

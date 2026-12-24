@@ -203,4 +203,1262 @@
 			<item id="98314" min="1" max="1" minEnchant="7" maxEnchant="7" chance="100" /> <!-- Sealed Collection Book - Sealed -->
 		</capsuled_items>
 	</item>
+	<item id="72607" name="Adena Pouch (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_golden_spice_new_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="57" min="10000000" max="10000000" chance="33.3333" />
+			<item id="57" min="50000000" max="50000000" chance="33.3333" />
+			<item id="57" min="100000000" max="100000000" chance="33.3333" />
+		</capsuled_items>
+	</item>
+	<item id="72608" name="Merry Christmas Kit I (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys.Icon.Br_santa_gift_click_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72609" name="Merry Christmas Kit II (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys.Icon.Br_santa_gift_click_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72610" name="Merry Christmas Kit III (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys.Icon.Br_santa_gift_click_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72611" name="Merry Christmas Kit I (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys.Icon.Br_santa_gift_click_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72612" name="Merry Christmas Kit II (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys.Icon.Br_santa_gift_click_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72613" name="Merry Christmas Kit III (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys.Icon.Br_santa_gift_click_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72614" name="Samurai's Pass Kit (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_pi_gift_box_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72615" name="Extra Pass Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_pi_gift_box_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72616" name="Silver Libra Guild Store's Lucky Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72617" name="Silver Libra Guild Store's Adena Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.adena_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="57" min="100000000" max="100000000" chance="33.3333" />
+			<item id="57" min="300000000" max="300000000" chance="33.3333" />
+			<item id="57" min="500000000" max="500000000" chance="33.3333" />
+		</capsuled_items>
+	</item>
+	<item id="72618" name="Package: Summon Coupon: Rare - Heroic Doll (Sealed)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.doll_summon_1_ticket_fixed_lv5" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="105834" min="1" max="1" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72619" name="+5 ~ +7 Sealed Boss Weapon Pack" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.aka_manaf_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="93291" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="93292" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="93293" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="93294" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="93295" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="95422" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="96269" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="97302" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="97957" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="97959" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="97961" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="97963" min="1" max="1" minEnchant="5" maxEnchant="5" chance="2.77778" />
+			<item id="93291" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="93292" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="93293" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="93294" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="93295" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="95422" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="96269" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="97302" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="97957" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="97959" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="97961" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="97963" min="1" max="1" minEnchant="6" maxEnchant="6" chance="2.77778" />
+			<item id="93291" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="93292" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="93293" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="93294" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="93295" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="95422" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="96269" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="97302" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="97957" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="97959" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="97961" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77778" />
+			<item id="97963" min="1" max="1" minEnchant="7" maxEnchant="7" chance="2.77777" />
+		</capsuled_items>
+	</item>
+	<item id="72620" name="+5 ~ +7 Boss Weapon Coupon Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.zariche_box" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="105013" min="1" max="1" chance="33.3333" />
+			<item id="105012" min="1" max="1" chance="33.3333" />
+			<item id="105011" min="1" max="1" chance="33.3333" />
+		</capsuled_items>
+	</item>
+	<item id="72621" name="+5 ~ +7 Special Equipment Coupon Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.present_of_destination_event" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="92448" min="1" max="1" chance="4.16667" />
+			<item id="92456" min="1" max="1" chance="4.16667" />
+			<item id="92465" min="1" max="1" chance="4.16667" />
+			<item id="96926" min="1" max="1" chance="4.16667" />
+			<item id="98852" min="1" max="1" chance="4.16667" />
+			<item id="100601" min="1" max="1" chance="4.16667" />
+			<item id="94347" min="1" max="1" chance="4.16667" />
+			<item id="97954" min="1" max="1" chance="4.16667" />
+			<item id="92449" min="1" max="1" chance="4.16667" />
+			<item id="92457" min="1" max="1" chance="4.16667" />
+			<item id="92466" min="1" max="1" chance="4.16667" />
+			<item id="94094" min="1" max="1" chance="4.16667" />
+			<item id="94348" min="1" max="1" chance="4.16667" />
+			<item id="94617" min="1" max="1" chance="4.16667" />
+			<item id="100562" min="1" max="1" chance="4.16667" />
+			<item id="101523" min="1" max="1" chance="4.16667" />
+			<item id="92450" min="1" max="1" chance="4.16667" />
+			<item id="92458" min="1" max="1" chance="4.16667" />
+			<item id="92467" min="1" max="1" chance="4.16667" />
+			<item id="94095" min="1" max="1" chance="4.16667" />
+			<item id="94349" min="1" max="1" chance="4.16667" />
+			<item id="94618" min="1" max="1" chance="4.16667" />
+			<item id="100563" min="1" max="1" chance="4.16667" />
+			<item id="101524" min="1" max="1" chance="4.16666" />
+		</capsuled_items>
+	</item>
+	<item id="72622" name="Snowman Reward Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_pi_gift_box_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72623" name="Armor Appearance - Dark Star" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.g_ev_darkstar_clothes" />
+		<set name="default_action" val="NONE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="CharacterStyle" />
+	</item>
+	<item id="72624" name="Rare - Heroic Spellbook Pack" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.sayha2017_box_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="97177" min="1" max="1" chance="70" />
+			<item id="97178" min="1" max="1" chance="30" />
+		</capsuled_items>
+	</item>
+	<item id="72625" name="Enhancement Kit: Lunar New Year (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.christmas_card_box1" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72626" name="Package: Black Coupon - Weapon/ Armor/ Accessory (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.black_ticket_equipment" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="103376" min="1" max="1" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72627" name="Package: Legendary Spellbook Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.ev_sb_5_trade_ticket" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="103519" min="1" max="1" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72628" name="Package: Heroic Spellbook Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.ev_sb_4_trade_ticket" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="97178" min="1" max="1" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72629" name="Han Young-hoon's Letter (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_paper_blue_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+	</item>
+	<item id="72630" name="Kim Keun-yeong's Letter (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_paper_red_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+	</item>
+	<item id="72631" name="Han Young-hoon's Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.bm_dragon_present_5" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72632" name="Kim Keun-yeong's Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.bm_dragon_shinning_present" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72633" name="Greater Upgrade Stone Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.voucher_lev_85" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72635" name="+1 ~ +3 Talisman of Baium Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys3.icon1.g_luckygame_card_trade_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72636" name="Edict of New Territory Settlement (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_paper_black_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="weight" val="100" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_destroyable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72637" name="O.M.E.D.E.T.O.U Letter Ticket (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.royal_purple_save" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72638" name="Hero's Welcome Gift Box (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchSys.br_gold_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72639" name="Town Decoration (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_ev_giran_deco_jp" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72640" name="22nd Anniversary Coin (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.ev_22nd_coin" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72641" name="Giran's Defense Mark (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_badge_black_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72642" name="Giran Trade Guild's Gift (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.bm_week_package" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="92314" min="50" max="150" chance="100" />
+			<item id="101531" min="1" max="2" chance="16.6667" />
+			<item id="98040" min="1" max="1" chance="16.6667" />
+			<item id="94328" min="5" max="5" chance="16.6667" />
+			<item id="94208" min="1" max="2" chance="16.6667" />
+			<item id="97339" min="1" max="2" chance="16.6667" />
+			<item id="105834" min="1" max="1" chance="16.6667" />
+		</capsuled_items>
+	</item>
+	<item id="72643" name="Giran Trade Guild's Special Gift (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.bm_month_package" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="92314" min="50" max="150" chance="100" />
+			<item id="101531" min="1" max="2" chance="16.6667" />
+			<item id="98040" min="1" max="1" chance="16.6667" />
+			<item id="94328" min="5" max="5" chance="16.6667" />
+			<item id="94208" min="1" max="2" chance="16.6667" />
+			<item id="97339" min="1" max="2" chance="16.6667" />
+			<item id="105834" min="1" max="1" chance="16.6667" />
+		</capsuled_items>
+	</item>
+	<item id="72644" name="Dark Stronghold's Treasure (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.bm_dragon_shinning_present" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="92314" min="50" max="150" chance="100" />
+			<item id="101531" min="1" max="2" chance="16.6667" />
+			<item id="98040" min="1" max="1" chance="16.6667" />
+			<item id="94328" min="5" max="5" chance="16.6667" />
+			<item id="94208" min="1" max="2" chance="16.6667" />
+			<item id="97339" min="1" max="2" chance="16.6667" />
+			<item id="105834" min="1" max="1" chance="16.6667" />
+		</capsuled_items>
+	</item>
+	<item id="72645" name="Package: +1 Queen Ant's Ring (Sealed)/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_ring_of_queen_ant_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="95327" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72646" name="Package: +1 Queen Ant's Ring/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_ring_of_queen_ant_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="6660" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72647" name="Package: +1 Baium's Ring (Sealed)/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_ring_of_baium_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="95330" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72648" name="Package: +1 Baium's Ring/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_ring_of_baium_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="49580" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72649" name="Package: +1 Aztacan's Earring (Sealed)/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_earring_of_tantaar_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="98933" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72650" name="Package: +1 Aztacan's Earring/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_earring_of_tantaar_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="98932" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72651" name="Package: +1 Antharas' Earring (Sealed)/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_earring_of_antaras_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="95332" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72652" name="Package: +1 Antharas' Earring/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_earring_of_antaras_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="90992" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72653" name="Package: +1 Frintezza's Necklace (Sealed)/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_necklace_of_frintessa_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="95333" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72654" name="Package: +1 Frintezza's Necklace/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_necklace_of_frintessa_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="91550" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72655" name="Package: +1 Ferion's Necklace (Sealed)/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_necklace_of_perion_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="100371" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72656" name="Package: +1 Ferion's Necklace/ Sage's Stone (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.accessory_necklace_of_perion_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="100370" min="1" max="1" minEnchant="1" maxEnchant="1" chance="100" />
+			<item id="107093" min="1" max="2" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72658" name="Dark Elf's Leviathan Gloves" type="Armor">
+		<set name="icon" val="icon.etc_pi_gift_box_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="bodypart" val="gloves" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="CLOTH" />
+		<set name="is_tradable" val="true" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="true" />
+	</item>
+	<item id="72659" name="Dark Elf's Leviathan Shoes" type="Armor">
+		<set name="icon" val="icon.etc_pi_gift_box_i00" />
+		<set name="default_action" val="EQUIP" />
+		<set name="bodypart" val="feet" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="CLOTH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+	</item>
+	<item id="72660" name="Groll's Treasure Chest (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i07" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72661" name="Karshow's Treasure Chest (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i05" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72662" name="Yseult's Treasure Chest (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72663" name="Elsa's Treasure Chest (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_treasure_box_i04" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72664" name="Halloween Treasure Chest (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_ev_halloween_box_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="500" max="500" chance="100" />
+			<item id="94269" min="10" max="10" chance="100" />
+			<item id="92314" min="50" max="50" chance="25" />
+			<item id="90907" min="100" max="100" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
+	<item id="72665" name="Bad Apple Candy (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_ev_hw_candy_1" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72666" name="Blood Moon Candy (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_ev_hw_candy_2" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72667" name="Pale Tear Candy (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_ev_hw_candy_3" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72668" name="Scarlet Ribbon Candy (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_ev_hw_candy_4" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72670" name="Elmore's Codex Premium Ticket (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.Icon.g_bm_l2pass_ticket_premium" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="72673" name="Amber Crystal Lv. 8 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_amber_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72674" name="Amber Crystal Lv. 9 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_amber_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72675" name="Opal Crystal Lv. 8 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_opal_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72676" name="Opal Crystal Lv. 9 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_opal_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72677" name="Ruby Crystal Lv. 8 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_ruby_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72678" name="Ruby Crystal Lv. 9 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_ruby_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72679" name="Emerald Crystal Lv. 8 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_emerald_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72680" name="Emerald Crystal Lv. 9 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_emerald_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72681" name="Sapphire Crystal Lv. 8 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_sapphire_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72682" name="Sapphire Crystal Lv. 9 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_sapphire_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72683" name="Aquamarine Crystal Lv. 8 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_aquamarine_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72684" name="Aquamarine Crystal Lv. 9 (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.etc_bm_jewel_aquamarine_i00" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="is_oly_restricted" val="true" />
+	</item>
+	<item id="72685" name="Powerful Rune of Epic Games (30-day)" additionalName="30-day" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.g_ev_egs_rune_ru" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="etcitem_type" val="ENCHT_ATTR_RUNE" />
+		<skills>
+			<skill id="59926" level="1" /> <!-- Powerful Rune of Epic Games -->
+		</skills>
+	</item>
+	<item id="72686" name="Package: Powerful Rune of Epic Games (30-day) (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="BranchIcon.icon.g_ev_egs_rune_ru" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="72685" min="1" max="1" chance="100" />
+		</capsuled_items>
+	</item>
+	<item id="72687" name="+5 ~ +7 Frost Lord's Weapon Coupon Pack (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.bm_dragon_present_5" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="1" />
+		<set name="extractableCountMax" val="1" />
+		<capsuled_items>
+			<item id="95725" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95726" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95727" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95728" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95729" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95730" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95733" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95737" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95734" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95735" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95736" min="1" max="1" minEnchant="5" maxEnchant="5" chance="3.0303" />
+			<item id="95725" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95726" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95727" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95728" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95729" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95730" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95733" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95737" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95734" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95735" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95736" min="1" max="1" minEnchant="6" maxEnchant="6" chance="3.0303" />
+			<item id="95725" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95726" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95727" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95728" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95729" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95730" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95733" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95737" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95734" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95735" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+			<item id="95736" min="1" max="1" minEnchant="7" maxEnchant="7" chance="3.0303" />
+		</capsuled_items>
+	</item>
+	<item id="72688" name="First Explorer's Kit" additionalName="Sealed" type="EtcItem">
+		<set name="icon" val="icon.bm_sayha_gold_present" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" />
+			<item id="90907" min="200" max="200" chance="100" />
+			<item id="94780" min="10" max="10" chance="25" />
+			<item id="94328" min="5" max="5" chance="25" />
+			<item id="101531" min="1" max="1" chance="25" />
+			<item id="105690" min="1" max="1" chance="25" />
+		</capsuled_items>
+	</item>
 </list>

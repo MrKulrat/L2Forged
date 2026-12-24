@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>-1</npc> <!-- Item Multisell -->
+	</npcs>
+	<!-- Upgrade Stone Coupons -->
+	<item>
+		<ingredient id="106982" count="1" /> <!-- Upgrade Stone Coupon (Time-limited) - Sealed -->
+		<production id="101531" count="10" /> <!-- Greater Upgrade Stone - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106982" count="1" /> <!-- Upgrade Stone Coupon (Time-limited) - Sealed -->
+		<production id="100602" count="1" /> <!-- Transcendent Upgrade Stone (Time-limited) - Sealed -->
+	</item>
+	<item>
+		<ingredient id="106982" count="1" /> <!-- Upgrade Stone Coupon (Time-limited) - Sealed -->
+		<production id="106488" count="1" /> <!-- Stable Upgrade Stone - Head Accessory (Time-limited) - Sealed -->
+	</item>
+</list>

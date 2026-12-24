@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/items.xsd">
+	<item id="107200" name="Package: Sealed +6 ~ +7 Frost Lord's Weapon Coupon (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="3" />
+		<set name="extractableCountMax" val="3" />
+		<capsuled_items>
+			<item id="91663" min="300" max="500" chance="100" /> <!-- L-Coin -->
+			<item id="90907" min="200" max="200" chance="100" /> <!-- Soulshot Ticket - Sealed -->
+			<item id="94780" min="10" max="10" chance="25" /> <!-- Growth Rune Fragment - Sealed -->
+			<item id="94328" min="5" max="5" chance="25" /> <!-- Elixir Powder - Sealed -->
+			<item id="101531" min="1" max="1" chance="25" /> <!-- Greater Upgrade Stone - Sealed -->
+			<item id="105690" min="1" max="1" chance="25" /> <!-- Doll Summon Coupon (Common - Heroic) - 1-time (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107201" name="Package: Stable Scroll: Enchant Weapon (20-50 pcs.) (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i03" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="101541" min="20" max="50" chance="100" /> <!-- Stable Scroll: Enchant A-grade Weapon - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107203" name="Package: +7 Boss Weapon Coupon/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.boss_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="105229" min="1" max="1" chance="100" /> <!-- +7 Boss Weapon Coupon (Time-limited) -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107204" name="Package: +8 Boss Weapon Coupon/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.boss_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="105107" min="1" max="1" chance="100" /> <!-- +8 Boss Weapon Coupon (Time-limited) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107205" name="Package: +7 Boss Weapon Coupon (Sealed)/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.boss_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="105296" min="1" max="1" chance="100" /> <!-- +7 Boss Weapon Coupon (Sealed) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107206" name="Package: +8 Boss Weapon Coupon (Sealed)/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.boss_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="105297" min="1" max="1" chance="100" /> <!-- +8 Boss Weapon Coupon (Sealed) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107207" name="Package: +6 Frozen Weapon Coupon/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.frozen_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="100225" min="1" max="1" chance="100" /> <!-- +6 Frost Lord's Weapon Coupon (Time-limited) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107208" name="Package: +7 Frozen Weapon Coupon/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.frozen_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="97924" min="1" max="1" chance="100" /> <!-- +7 Frozen Weapon Coupon (Time-limited) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107209" name="Package: +6 Frozen Weapon Coupon (Sealed)/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.frozen_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="100316" min="1" max="1" chance="100" /> <!-- +6 Sealed Frost Lord's Weapon Coupon (Time-limited) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107210" name="Package: +7 Frozen Weapon Coupon (Sealed)/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.frozen_weapon_ticket_i00" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="99844" min="1" max="1" chance="100" /> <!-- +7 Frozen Weapon Coupon (Sealed) (Time-limited) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107211" name="Package: Venir's Talisman Lv. 18/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.benir_talisman_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="102259" min="1" max="1" chance="100" /> <!-- Venir's Talisman Lv. 18 -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107212" name="Package: Venir's Talisman Lv. 24/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.benir_talisman_i01" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<set name="extractableCountMin" val="2" />
+		<set name="extractableCountMax" val="2" />
+		<capsuled_items>
+			<item id="102265" min="1" max="1" chance="100" /> <!-- Venir's Talisman Lv. 24 -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107213" name="Package: Seasonal Summon Coupon: Doll (Heroic) - 1-time/ Ancient Crystal (Time-limited)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain various items. -->
+		<set name="icon" val="icon.etc_pi_gift_box_i02" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="106917" min="1" max="1" chance="100" /> <!-- Seasonal Summon Coupon: Doll (Heroic) - 1-time (Time-limited) - Sealed -->
+			<item id="107198" min="1" max="1" chance="100" /> <!-- Ancient Crystal (Time-limited) - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107254" name="Package: +8 Berserker's Sigil (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Berserker's Sigil <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.sigil_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="98985" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Berserker's Sigil - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107256" name="Package: +8 Berserker's Shield (Sealed)" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Berserker's Shield <font color=ff6666>(unexchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="98984" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Berserker's Shield - Sealed -->
+		</capsuled_items>
+	</item>
+	<item id="107258" name="Package: +8 Berserker's Sigil" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Berserker's Sigil <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.sigil_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="96937" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Berserker's Sigil -->
+		</capsuled_items>
+	</item>
+	<item id="107260" name="Package: +8 Berserker's Shield" additionalName="Sealed" type="EtcItem">
+		<!-- Double-click to obtain +8 Berserker's Shield <font color=00FF00>(exchangeable)</font>. -->
+		<set name="icon" val="icon.shield_of_immortal" />
+		<set name="default_action" val="PEEL" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="FISH" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_freightable" val="true" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ExtractableItems" />
+		<capsuled_items>
+			<item id="96936" min="1" max="1" minEnchant="8" maxEnchant="8" chance="100" /> <!-- Berserker's Shield -->
+		</capsuled_items>
+	</item>
+</list>
