@@ -240,7 +240,7 @@ public class RelicCouponData implements IXmlReader
 		{
 			curAttempt = 0;
 			final Map<Integer, Integer> chanceRolls = new HashMap<>();
-			chanceRolls.putAll(chanceRolls);
+			chanceRolls.putAll(coupon.getChanceRolls());
 			while (true)
 			{
 				curAttempt++;
@@ -296,7 +296,7 @@ public class RelicCouponData implements IXmlReader
 			if (!holder.getChanceRolls().isEmpty())
 			{
 				final Map<Integer, Integer> chanceRolls = new HashMap<>();
-				chanceRolls.putAll(chanceRolls);
+				chanceRolls.putAll(holder.getChanceRolls());
 				for (Entry<Integer, Integer> entry : chanceRolls.entrySet())
 				{
 					results.put(entry.getKey(), entry.getValue() * 10_000_000L);

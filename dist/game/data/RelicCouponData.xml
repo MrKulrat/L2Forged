@@ -266,10 +266,20 @@
 	<coupon itemId="106672" relicId="177" summonCount="1" /> <!-- Summon Coupon: Superior Tempest Doll -->
 	<coupon itemId="106674" relicId="179" summonCount="1" /> <!-- Summon Coupon: Heroic Tempest Doll -->
 	<coupon itemId="106675" relicId="180" summonCount="1" /> <!-- Summon Coupon: Legendary Tempest Doll -->
-	<coupon itemId="106238" relicId="206" summonCount="1" /> <!-- Summon Coupon: Legate of Darkness Kain Doll (Common - Enhanced) - 1-time -->
-	<coupon itemId="106238" relicId="207" summonCount="1" /> <!-- Summon Coupon: Legate of Darkness Kain Doll (Common - Enhanced) - 1-time -->
-	<coupon itemId="106239" relicId="208" summonCount="1" /> <!-- Summon Coupon: Legate of Darkness Kain Doll (Superior - Rare) - 1-time -->
-	<coupon itemId="106239" relicId="209" summonCount="1" /> <!-- Summon Coupon: Legate of Darkness Kain Doll (Superior - Rare) - 1-time -->
+ <!-- Summon Coupon: Legate of Darkness Kain Doll (Common - Enhanced) - 1-time -->
+	<coupon itemId="106238" summonCount="1"> <!-- Summon Coupon: Legate of Darkness Kain Doll (Common - Enhanced) - 1-time -->
+		<chanceRollGroups>
+			<chanceRoll dollId="206" chance="75" /> <!-- Common Legate of Darkness Kain Doll -->
+			<chanceRoll dollId="207" chance="25" /> <!-- Enhanced Legate of Darkness Kain Doll -->
+		</chanceRollGroups>
+	</coupon> <!-- Summon Coupon: Legate of Darkness Kain Doll (Common - Enhanced) - 1-time -->
+ <!-- Summon Coupon: Legate of Darkness Kain Doll (Superior - Rare) - 1-time -->
+	<coupon itemId="106239" summonCount="1"> <!-- Summon Coupon: Legate of Darkness Kain Doll (Superior - Rare) - 1-time -->
+		<chanceRollGroups>
+			<chanceRoll dollId="208" chance="75" /> <!-- Superior Legate of Darkness Kain Doll -->
+			<chanceRoll dollId="209" chance="25" /> <!-- Rare Legate of Darkness Kain Doll -->
+		</chanceRollGroups>
+	</coupon> <!-- Summon Coupon: Legate of Darkness Kain Doll (Superior - Rare) - 1-time -->
 	<coupon itemId="106244" relicId="210" summonCount="1" /> <!-- Summon Coupon: Heroic Legate of Darkness Kain Doll -->
 
 	<!-- Gacha Test Coupons -->
@@ -2323,6 +2333,2914 @@
 			<disabled id="106" /> <!-- Heroic Andreas van Halter Doll -->
 			<disabled id="112" /> <!-- Heroic Kelbim Doll -->
 			<disabled id="118" /> <!-- Heroic Ferion Doll -->
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106240" relicId="206" summonCount="1" />
+	<coupon itemId="106241" relicId="207" summonCount="1" />
+	<coupon itemId="106242" relicId="208" summonCount="1" />
+	<coupon itemId="106243" relicId="209" summonCount="1" />
+	<coupon itemId="106677" relicId="176" summonCount="1" />
+	<coupon itemId="106678" relicId="177" summonCount="1" />
+	<coupon itemId="106679" relicId="178" summonCount="1" />
+	<coupon itemId="106680" relicId="179" summonCount="1" />
+	<coupon itemId="106681" relicId="180" summonCount="1" />
+	<coupon itemId="106702" summonCount="1"> <!-- Doll Summon Coupon (Enhanced) - 1-time -->
+		<chanceGroups>
+			<group grade="ENHANCED" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106748" summonCount="1"> <!-- Doll Summon Coupon (Enhanced) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="ENHANCED" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106703" summonCount="1"> <!-- Doll Summon Coupon (Superior) - 1-time -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106749" summonCount="1"> <!-- Doll Summon Coupon (Superior) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106704" summonCount="1"> <!-- Doll Summon Coupon (Rare) - 1-time -->
+		<chanceGroups>
+			<group grade="RARE" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106750" summonCount="1"> <!-- Doll Summon Coupon (Rare) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106861" summonCount="1"> <!-- Doll Summon Coupon (Rare) - 1-time -->
+		<chanceGroups>
+			<group grade="RARE" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106665" summonCount="1"> <!-- Seasonal Summon Coupon: Doll (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106705" summonCount="1"> <!-- Doll Summon Coupon (Heroic) - 1-time -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106728" summonCount="1"> <!-- Summon Coupon: Doll (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106751" summonCount="1"> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106777" summonCount="1"> <!-- Seasonal Summon Coupon: Doll (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106917" summonCount="1"> <!-- Seasonal Summon Coupon: Doll (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106706" summonCount="1"> <!-- Doll Summon Coupon (Legendary) - 1-time -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106752" summonCount="1"> <!-- Doll Summon Coupon (Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106860" summonCount="1"> <!-- Summon Coupon: Doll (Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107163" summonCount="1"> <!-- Seasonal Summon Coupon: Doll (Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106707" summonCount="1"> <!-- Doll Summon Coupon (Mythic) - 1-time -->
+		<chanceGroups>
+			<group grade="MYTHIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106753" summonCount="1"> <!-- Doll Summon Coupon (Mythic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="MYTHIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106684" summonCount="1"> <!-- Doll Summon Coupon (Common - Rare) - 1-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="40" />
+			<group grade="ENHANCED" chance="35" />
+			<group grade="SUPERIOR" chance="15" />
+			<group grade="RARE" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106685" summonCount="11"> <!-- Doll Summon Coupon (Common - Rare) - 11-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="40" />
+			<group grade="ENHANCED" chance="35" />
+			<group grade="SUPERIOR" chance="15" />
+			<group grade="RARE" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106682" summonCount="1"> <!-- Doll Summon Coupon (Common - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106683" summonCount="11"> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106686" summonCount="1"> <!-- Doll Summon Coupon (Common - Heroic) - 1-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106687" summonCount="11"> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106692" summonCount="11"> <!-- Mafia's Doll Summon Coupon (Common - Heroic) - 11-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106694" summonCount="1"> <!-- Dark Stronghold's Summon Coupon: Doll (Common - Heroic) - 1-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106695" summonCount="11"> <!-- Dark Stronghold's Summon Coupon: Doll (Common - Heroic) - 11-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106775" summonCount="11"> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106776" summonCount="11"> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107028" summonCount="1"> <!-- Higher-rate Summon Coupon: Tempest Doll (Common - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106820" summonCount="11"> <!-- Higher-rate Summon Coupon: Tempest Doll (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107148" summonCount="1"> <!-- Summon Coupon: Doll (Enhanced - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="ENHANCED" chance="40" />
+			<group grade="SUPERIOR" chance="30" />
+			<group grade="RARE" chance="20" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107147" summonCount="11"> <!-- Summon Coupon: Doll (Enhanced - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="ENHANCED" chance="40" />
+			<group grade="SUPERIOR" chance="30" />
+			<group grade="RARE" chance="20" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106693" summonCount="1"> <!-- Dark Stronghold's Summon Coupon: Doll (Superior - Heroic) - 1-time -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="50" />
+			<group grade="RARE" chance="30" />
+			<group grade="HEROIC" chance="20" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106666" summonCount="1"> <!-- Seasonal Summon Coupon: Doll (Heroic - Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="85" />
+			<group grade="LEGENDARY" chance="15" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="72544" summonCount="1"> <!-- Doll Summon Ticket - 1-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="72545" summonCount="11"> <!-- Doll Summon Ticket - 11-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="101319" summonCount="1"> <!-- Doll Summon Coupon (Enhanced - Superior) - 1-time -->
+		<chanceGroups>
+			<group grade="ENHANCED" chance="60" />
+			<group grade="SUPERIOR" chance="40" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="103676" summonCount="1"> <!-- Legendary Doll Summon Coupon - Special February Pass (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="104199" summonCount="1"> <!-- Common Craft - Doll Summon Coupon (Common - Heroic) - 1-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="104310" summonCount="1"> <!-- Rare Doll Summon Coupon (Rare) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="104974" summonCount="1"> <!-- Doll Summon Coupon - Mafia Leader Luciano (Superior - Legendary) - 1-time -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="50" />
+			<group grade="RARE" chance="35" />
+			<group grade="HEROIC" chance="13" />
+			<group grade="LEGENDARY" chance="2" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105422" summonCount="1"> <!-- Doll Summon Coupon (Common - Heroic) - 1-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105430" summonCount="11"> <!-- Mafia's Doll Summon Coupon (Common - Heroic) - 11-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105533" summonCount="1"> <!-- Doll Summon Coupon (Heroic - Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="85" />
+			<group grade="LEGENDARY" chance="15" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105689" summonCount="11"> <!-- Doll Summon Coupon (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105690" summonCount="1"> <!-- Doll Summon Coupon (Common - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105691" summonCount="1"> <!-- Doll Summon Coupon (Common - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105692" summonCount="1"> <!-- Doll Summon Coupon (Common - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105693" summonCount="11"> <!-- Doll Summon Coupon (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105729" summonCount="11"> <!-- Doll Summon Coupon (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105730" summonCount="11"> <!-- Doll Summon Coupon (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105834" summonCount="1"> <!-- Doll Summon Coupon (Rare - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="70" />
+			<group grade="HEROIC" chance="30" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105835" summonCount="1"> <!-- Doll Summon Coupon (Legendary - Mythic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="95" />
+			<group grade="MYTHIC" chance="5" />
+		</chanceGroups>
+	</coupon>
+	<coupon itemId="105836" summonCount="1"> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105837" summonCount="1"> <!-- Doll Summon Coupon (Superior) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105838" summonCount="11"> <!-- Doll Summon Coupon (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105847" summonCount="1"> <!-- Doll Summon Coupon (Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105920" summonCount="1"> <!-- Doll Summon Coupon (Common - Heroic) - 1-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105921" summonCount="11"> <!-- Doll Summon Coupon (Common - Heroic) - 11-time -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105998" summonCount="1"> <!-- Doll Summon Coupon (Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="105999" summonCount="1"> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106000" summonCount="1"> <!-- Doll Summon Coupon (Rare) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106056" summonCount="1"> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106060" summonCount="1"> <!-- Doll Summon Coupon (Superior) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106061" summonCount="1"> <!-- Doll Summon Coupon (Rare) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106062" summonCount="1"> <!-- Doll Summon Coupon (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106161" summonCount="1"> <!-- Emperor's Ticket: Summon Coupon: Doll (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106211" summonCount="1"> <!-- Spring Wind's Doll Summon Coupon (Common - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106212" summonCount="1"> <!-- Spring Wind's Doll Summon Coupon (Enhanced - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="ENHANCED" chance="40" />
+			<group grade="SUPERIOR" chance="30" />
+			<group grade="RARE" chance="20" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106213" summonCount="1"> <!-- Spring Wind's Doll Summon Coupon (Superior - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="50" />
+			<group grade="RARE" chance="30" />
+			<group grade="HEROIC" chance="20" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106214" summonCount="1"> <!-- Spring Wind's Doll Summon Coupon (Rare - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="70" />
+			<group grade="HEROIC" chance="30" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106215" summonCount="1"> <!-- Spring Wind's Doll Summon Coupon (Heroic - Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="85" />
+			<group grade="LEGENDARY" chance="15" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106216" summonCount="1"> <!-- Spring Wind's Doll Summon Coupon (Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106229" summonCount="1"> <!-- Dark Stronghold's Summon Coupon: Doll (Superior - Heroic) - 1-time (Old) -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="50" />
+			<group grade="RARE" chance="30" />
+			<group grade="HEROIC" chance="20" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106251" summonCount="1"> <!-- Dark Stronghold's Summon Coupon: Doll (Common - Heroic) - 1-time (Old) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106252" summonCount="11"> <!-- Dark Stronghold's Summon Coupon: Doll (Common - Heroic) - 11-time (Old) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106333" summonCount="1"> <!-- Magic Summon Coupon: Doll (Heroic - Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="85" />
+			<group grade="LEGENDARY" chance="15" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106727" summonCount="11"> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106742" summonCount="1"> <!-- Doll Summon Coupon (Rare - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="70" />
+			<group grade="HEROIC" chance="30" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106779" summonCount="1"> <!-- Summon Coupon: Doll (Heroic - Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="85" />
+			<group grade="LEGENDARY" chance="15" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+			<disabled id="139" />
+			<disabled id="145" />
+			<disabled id="151" />
+			<disabled id="157" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106829" summonCount="1"> <!-- Unique Summon Coupon: Spring Wind Doll (Enhanced - Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="ENHANCED" chance="40" />
+			<group grade="SUPERIOR" chance="30" />
+			<group grade="RARE" chance="20" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="106991" summonCount="1"> <!-- Doll Summon Coupon (Superior) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="SUPERIOR" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107002" summonCount="1"> <!-- Doll Summon Coupon (Rare) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="RARE" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107003" summonCount="1"> <!-- Summon Coupon: Doll (Heroic) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="HEROIC" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107004" summonCount="1"> <!-- Summon Coupon: Doll (Legendary) - 1-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="LEGENDARY" chance="100" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="126" />
+			<disabled id="132" />
+			<disabled id="107" />
+			<disabled id="113" />
+			<disabled id="119" />
+		</disabledDolls>
+	</coupon>
+	<coupon itemId="107046" summonCount="11"> <!-- Summon Coupon: Doll (Common - Heroic) - 11-time (Time-limited) -->
+		<chanceGroups>
+			<group grade="COMMON" chance="30" />
+			<group grade="ENHANCED" chance="25" />
+			<group grade="SUPERIOR" chance="20" />
+			<group grade="RARE" chance="15" />
+			<group grade="HEROIC" chance="10" />
+		</chanceGroups>
+		<disabledDolls>
+			<disabled id="121" />
+			<disabled id="127" />
+			<disabled id="122" />
+			<disabled id="128" />
+			<disabled id="103" />
+			<disabled id="109" />
+			<disabled id="115" />
+			<disabled id="135" />
+			<disabled id="141" />
+			<disabled id="147" />
+			<disabled id="153" />
+			<disabled id="123" />
+			<disabled id="129" />
+			<disabled id="104" />
+			<disabled id="110" />
+			<disabled id="116" />
+			<disabled id="124" />
+			<disabled id="130" />
+			<disabled id="105" />
+			<disabled id="111" />
+			<disabled id="117" />
+			<disabled id="125" />
+			<disabled id="131" />
+			<disabled id="106" />
+			<disabled id="112" />
+			<disabled id="118" />
 		</disabledDolls>
 	</coupon>
 </list>
