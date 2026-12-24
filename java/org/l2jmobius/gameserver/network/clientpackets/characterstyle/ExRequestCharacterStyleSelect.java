@@ -21,14 +21,14 @@
 package org.l2jmobius.gameserver.network.clientpackets.characterstyle;
 
 import org.l2jmobius.gameserver.data.enums.CharacterStyleCategoryType;
+import org.l2jmobius.gameserver.data.holders.CharacterStyleDataHolder;
 import org.l2jmobius.gameserver.data.xml.CharacterStylesData;
 import org.l2jmobius.gameserver.entity.actor.Player;
+import org.l2jmobius.gameserver.entity.actor.holders.player.CharacterStyles;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.entity.itemcontainer.Inventory;
-import org.l2jmobius.gameserver.mechanics.skill.Skill;
-import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.ExUserInfoEquipSlot;
@@ -62,31 +62,56 @@ public class ExRequestCharacterStyleSelect extends ClientPacket
 		}
 		
 		final CharacterStyleCategoryType category = CharacterStyleCategoryType.getByClientId(_styleType);
+		if (category == null)
+		{
+			player.sendPacket(ExCharacterStyleSelect.STATIC_PACKET_FAIL);
+			return;
+		}
+		
+		final CharacterStyles characterStyles = player.getCharacterStyles();
 		if (_styleId != 0)
 		{
+			final CharacterStyleDataHolder style = CharacterStylesData.getInstance().getSpecificStyleByCategoryAndId(category, _styleId);
+			if ((style == null) || !characterStyles.getAvailable(category).contains(_styleId))
+			{
+				player.sendPacket(ExCharacterStyleSelect.STATIC_PACKET_FAIL);
+				return;
+			}
+			
+			if (!style.canUse(player))
+			{
+				player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM));
+				player.sendPacket(ExCharacterStyleSelect.STATIC_PACKET_FAIL);
+				return;
+			}
+			
 			final ItemHolder applyCostHolder = CharacterStylesData.getInstance().getSwapCostItemByCategory(category);
 			if (applyCostHolder != null)
 			{
 				final long costCount = applyCostHolder.getCount();
 				final int applyCostHolderId = applyCostHolder.getId();
-				if (player.getInventory().getInventoryItemCount(applyCostHolderId, -1) < costCount)
+				if ((player.getInventory().getInventoryItemCount(applyCostHolderId, -1) < costCount) || (player.getInventory().destroyItemByItemId(ItemProcessType.DESTROY, applyCostHolderId, costCount, player, null) == null))
 				{
 					player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
-					return;
-				}
-				
-				if (player.getInventory().destroyItemByItemId(ItemProcessType.DESTROY, applyCostHolderId, costCount, player, null) == null)
-				{
-					player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
+					player.sendPacket(ExCharacterStyleSelect.STATIC_PACKET_FAIL);
 					return;
 				}
 			}
 		}
 		
-		final int previousStyleId = player.getCharacterStyles().getActiveId(category);
-		player.getCharacterStyles().setActive(category, _styleId);
+		characterStyles.setActive(category, _styleId);
 		player.sendPacket(ExCharacterStyleSelect.STATIC_PACKET);
 		
+		refreshVisuals(player, category);
+	}
+	
+	/**
+	 * Updates equipped item slots and broadcasts visual appearance changes for the given style category.
+	 * @param player The affected player.
+	 * @param category The modified style category.
+	 */
+	public static void refreshVisuals(Player player, CharacterStyleCategoryType category)
+	{
 		if (category == CharacterStyleCategoryType.APPEARANCE_ARMOR)
 		{
 			final Item chestItem = player.getInventory().getPaperdollItem(Inventory.PAPERDOLL_CHEST);
@@ -98,47 +123,28 @@ public class ExRequestCharacterStyleSelect extends ClientPacket
 			player.sendPacket(new ExUserInfoEquipSlot(player));
 			player.broadcastUserInfo();
 		}
+		else if (category == CharacterStyleCategoryType.APPEARANCE_HAIR)
+		{
+			for (int slot : new int[]
+			{
+				Inventory.PAPERDOLL_HAIR,
+				Inventory.PAPERDOLL_HAIR2
+			})
+			{
+				final Item hairItem = player.getInventory().getPaperdollItem(slot);
+				if (hairItem != null)
+				{
+					hairItem.setLastChange(Item.MODIFIED);
+				}
+			}
+			player.getInventory().reloadEquippedItems();
+			player.sendPacket(new ExUserInfoEquipSlot(player));
+			player.broadcastUserInfo();
+		}
 		else if (category == CharacterStyleCategoryType.APPEARANCE_WEAPON)
 		{
 			player.sendPacket(new ExUserInfoEquipSlot(player));
 			player.broadcastUserInfo();
-		}
-		else if (category == CharacterStyleCategoryType.ORNAMENT)
-		{
-			boolean skillChanged = false;
-			if (previousStyleId > 0)
-			{
-				final SkillHolder previousSkillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(previousStyleId);
-				if (previousSkillHolder != null)
-				{
-					final Skill previousSkill = previousSkillHolder.getSkill();
-					if (previousSkill != null)
-					{
-						player.removeSkill(previousSkill, false);
-						skillChanged = true;
-					}
-				}
-			}
-			
-			if (_styleId > 0)
-			{
-				final SkillHolder newSkillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(_styleId);
-				if (newSkillHolder != null)
-				{
-					final Skill newSkill = newSkillHolder.getSkill();
-					if (newSkill != null)
-					{
-						player.addSkill(newSkill, false);
-						skillChanged = true;
-					}
-				}
-			}
-			
-			if (skillChanged)
-			{
-				player.sendSkillList();
-				player.broadcastUserInfo();
-			}
 		}
 	}
 }

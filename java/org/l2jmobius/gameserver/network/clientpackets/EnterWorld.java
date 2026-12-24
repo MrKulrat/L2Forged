@@ -429,20 +429,8 @@ public class EnterWorld extends ClientPacket
 			AdenLaboratoryManager.calculateAdenLabCombatPower(player);
 		}
 		
-		// Restore active Character Style Ornament skill.
-		final int activeOrnamentId = player.getCharacterStyles().getActiveId(CharacterStyleCategoryType.ORNAMENT);
-		if (activeOrnamentId > 0)
-		{
-			final SkillHolder ornamentSkillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(activeOrnamentId);
-			if (ornamentSkillHolder != null)
-			{
-				final Skill ornamentSkill = ornamentSkillHolder.getSkill();
-				if (ornamentSkill != null)
-				{
-					player.addSkill(ornamentSkill, false);
-				}
-			}
-		}
+		// Restore registered Character Style passive effects (Effect on receipt).
+		player.getCharacterStyles().applyPassiveEffects(false);
 		
 		// Send Skill list
 		player.sendSkillList();

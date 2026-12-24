@@ -53,8 +53,9 @@ public class CharacterStylesData implements IXmlReader
 	
 	private final ConcurrentMap<Integer, Integer> _cachedWeaponMap = new ConcurrentHashMap<>();
 	private final ConcurrentMap<Integer, SkillHolder> _cachedKillEffectMap = new ConcurrentHashMap<>();
-	private final ConcurrentMap<Integer, SkillHolder> _cachedOrnamentMap = new ConcurrentHashMap<>();
 	private final ConcurrentMap<Integer, Integer> _cachedArmorMap = new ConcurrentHashMap<>();
+	private final ConcurrentMap<Integer, Integer> _cachedHeadgearMap = new ConcurrentHashMap<>();
+	private final ConcurrentMap<Integer, StyleLookup> _cachedActivateItemMap = new ConcurrentHashMap<>();
 	
 	/**
 	 * Initializes a new instance of {@code CharacterStylesData}.<br>
@@ -91,6 +92,7 @@ public class CharacterStylesData implements IXmlReader
 		STYLES.clear();
 		SWAP_COST_HOLDER.clear();
 		parseDatapackFile("data/CharacterStylesData.xml");
+		buildCacheMaps();
 		
 		final String className = getClass().getSimpleName();
 		LOGGER.info(className + ": Loaded " + STYLES.size() + " Character Styles.");
@@ -159,14 +161,51 @@ public class CharacterStylesData implements IXmlReader
 				final WeaponType weaponType = parseEnum(sAttr, WeaponType.class, "weaponType", WeaponType.NONE);
 				final Integer skillId = parseInteger(sAttr, "skillId", 0);
 				final Integer skillLevel = parseInteger(sAttr, "skillLevel", 0);
+				final Integer passiveSkillId = parseInteger(sAttr, "passiveSkillId", 0);
+				final Integer passiveSkillLevel = parseInteger(sAttr, "passiveSkillLevel", 1);
+				final int commissionId = parseInteger(sAttr, "commissionId", 0);
+				final long commissionAmount = parseLong(sAttr, "commissionAmount", 0L);
 				
 				final List<ItemHolder> activateCost = new ArrayList<>();
 				final List<ItemHolder> deactivateCost = new ArrayList<>();
 				parseCost(styleNode, "activateCost", activateCost);
 				parseCost(styleNode, "deactivateCost", deactivateCost);
 				
+				final ItemHolder commission;
+				if ((commissionId > 0) && (commissionAmount > 0))
+				{
+					commission = new ItemHolder(commissionId, commissionAmount);
+				}
+				else if (!deactivateCost.isEmpty())
+				{
+					// Extractable styles default to 1,000,000 Adena commission if omitted.
+					commission = new ItemHolder(57, 1_000_000L);
+				}
+				else
+				{
+					commission = null;
+				}
+				
+				final Map<Integer, CharacterStyleDataHolder.EnchantStage> enchantStages = new HashMap<>();
+				forEach(styleNode, "enchantLevels", levelsNode -> forEach(levelsNode, "enchant", enchNode ->
+				{
+					final NamedNodeMap eAttr = enchNode.getAttributes();
+					final int level = parseInteger(eAttr, "level", 0);
+					final int eSkillId = parseInteger(eAttr, "skillId", 0);
+					final int eSkillLevel = parseInteger(eAttr, "skillLevel", level);
+					final double successRate = parseDouble(eAttr, "successRate", 60.0);
+					final int feeItemId = parseInteger(eAttr, "feeItemId", 57);
+					final long feeItemCount = parseLong(eAttr, "feeItemCount", 0L);
+					final List<ItemHolder> costItems = new ArrayList<>();
+					parseCost(enchNode, "cost", costItems);
+					if (level > 0)
+					{
+						enchantStages.put(level, new CharacterStyleDataHolder.EnchantStage(level, eSkillId, eSkillLevel, successRate, feeItemId, feeItemCount, costItems));
+					}
+				}));
+				
 				final List<CharacterStyleDataHolder.ActivatableItem> activatableItems = new ArrayList<>();
-				if (type == CharacterStyleCategoryType.APPEARANCE_ARMOR)
+				if ((type == CharacterStyleCategoryType.APPEARANCE_ARMOR) || (type == CharacterStyleCategoryType.APPEARANCE_HAIR))
 				{
 					forEach(styleNode, "activatableItems", aiNode -> forEach(aiNode, "item", itemNode ->
 					{
@@ -178,32 +217,9 @@ public class CharacterStylesData implements IXmlReader
 					}));
 				}
 				
-				CharacterStyleDataHolder holder;
-				switch (type)
-				{
-					case APPEARANCE_WEAPON:
-					{
-						holder = new CharacterStyleDataHolder(styleId, name, shiftWeaponId, weaponType, activateCost, deactivateCost);
-						break;
-					}
-					case KILL_EFFECT:
-					case ORNAMENT:
-					{
-						holder = new CharacterStyleDataHolder(styleId, name, new SkillHolder(skillId, skillLevel), activateCost, deactivateCost);
-						break;
-					}
-					case APPEARANCE_ARMOR:
-					{
-						holder = new CharacterStyleDataHolder(styleId, name, shiftWeaponId, activatableItems, activateCost, deactivateCost);
-						break;
-					}
-					default:
-					{
-						holder = new CharacterStyleDataHolder(styleId, name, activateCost, deactivateCost);
-						break;
-					}
-				}
-				stylesList.add(holder);
+				final SkillHolder killSkill = ((type == CharacterStyleCategoryType.KILL_EFFECT) && (skillId > 0)) ? new SkillHolder(skillId, skillLevel) : null;
+				final SkillHolder passiveSkill = (passiveSkillId > 0) ? new SkillHolder(passiveSkillId, passiveSkillLevel) : (((type == CharacterStyleCategoryType.L2_PASS) && (skillId > 0)) ? new SkillHolder(skillId, skillLevel) : null);
+				stylesList.add(new CharacterStyleDataHolder(styleId, name, shiftWeaponId, weaponType, killSkill, activatableItems, activateCost, deactivateCost, passiveSkill, commission, enchantStages));
 			});
 		});
 	}
@@ -239,8 +255,9 @@ public class CharacterStylesData implements IXmlReader
 	{
 		_cachedWeaponMap.clear();
 		_cachedArmorMap.clear();
+		_cachedHeadgearMap.clear();
 		_cachedKillEffectMap.clear();
-		_cachedOrnamentMap.clear();
+		_cachedActivateItemMap.clear();
 		
 		for (Entry<CharacterStyleCategoryType, List<CharacterStyleDataHolder>> entry : STYLES.entrySet())
 		{
@@ -258,6 +275,10 @@ public class CharacterStylesData implements IXmlReader
 					{
 						_cachedWeaponMap.put(holder.getStyleId(), visualId);
 					}
+					else if (type == CharacterStyleCategoryType.APPEARANCE_HAIR) // Category 4
+					{
+						_cachedHeadgearMap.put(holder.getStyleId(), visualId);
+					}
 				}
 				
 				if (type == CharacterStyleCategoryType.KILL_EFFECT)
@@ -268,13 +289,10 @@ public class CharacterStylesData implements IXmlReader
 						_cachedKillEffectMap.put(holder.getStyleId(), skillHolder);
 					}
 				}
-				else if (type == CharacterStyleCategoryType.ORNAMENT)
+				
+				for (ItemHolder cost : holder.getActivateCosts())
 				{
-					final SkillHolder skillHolder = holder.getSkillHolder();
-					if (skillHolder != null)
-					{
-						_cachedOrnamentMap.put(holder.getStyleId(), skillHolder);
-					}
+					_cachedActivateItemMap.putIfAbsent(cost.getId(), new StyleLookup(type, holder.getStyleId()));
 				}
 			}
 		}
@@ -324,16 +342,6 @@ public class CharacterStylesData implements IXmlReader
 	public SkillHolder getKillEffectStyleByStyleId(int styleId)
 	{
 		return _cachedKillEffectMap.get(styleId);
-	}
-	
-	/**
-	 * Retrieves the ornament skill associated with a specific style ID.
-	 * @param styleId The unique identifier for the ornament style.
-	 * @return The {@code SkillHolder} corresponding to the provided {@code styleId}, or {@code null} if not found.
-	 */
-	public SkillHolder getOrnamentSkillByStyleId(int styleId)
-	{
-		return _cachedOrnamentMap.get(styleId);
 	}
 	
 	/**
@@ -388,6 +396,35 @@ public class CharacterStylesData implements IXmlReader
 	public ItemHolder getSwapCostItemByCategory(CharacterStyleCategoryType category)
 	{
 		return SWAP_COST_HOLDER.get(category);
+	}
+	
+	/**
+	 * Retrieves the visual ID for headgear associated with a specific style.
+	 * @param styleId The unique identifier of the headgear style.
+	 * @return The headgear visual ID, or {@code 0} if no mapping exists.
+	 */
+	public int getHeadgearVisualId(int styleId)
+	{
+		return _cachedHeadgearMap.getOrDefault(styleId, 0);
+	}
+	
+	/**
+	 * Finds the first character style whose activation cost includes the specified item ID.
+	 * @param itemId The activation item template ID.
+	 * @return A {@code StyleLookup} pair, or {@code null} if not found.
+	 */
+	public StyleLookup findFirstStyleByActivateCostItem(int itemId)
+	{
+		return _cachedActivateItemMap.get(itemId);
+	}
+	
+	/**
+	 * Result of resolving an ornament item ID to its category and style ID.
+	 * @param category The {@code CharacterStyleCategoryType}.
+	 * @param styleId The style ID within that category.
+	 */
+	public record StyleLookup(CharacterStyleCategoryType category, int styleId)
+	{
 	}
 	
 	/**

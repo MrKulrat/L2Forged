@@ -20,10 +20,6 @@
  */
 package org.l2jmobius.gameserver.network.clientpackets.characterstyle;
 
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
-
 import org.l2jmobius.gameserver.data.enums.CharacterStyleCategoryType;
 import org.l2jmobius.gameserver.data.holders.CharacterStyleDataHolder;
 import org.l2jmobius.gameserver.data.xml.CharacterStylesData;
@@ -32,12 +28,10 @@ import org.l2jmobius.gameserver.entity.actor.holders.player.CharacterStyles;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 import org.l2jmobius.gameserver.entity.item.instance.Item;
-import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
-import org.l2jmobius.gameserver.network.serverpackets.characterstyle.ExCharacterStyleList;
 import org.l2jmobius.gameserver.network.serverpackets.characterstyle.ExCharacterStyleRegister;
 
 /**
@@ -50,7 +44,6 @@ public class ExRequestCharacterStyleRegister extends ClientPacket
 	private int _styleType;
 	private int _styleId;
 	private int _costItemId;
-	@SuppressWarnings("unused")
 	private int _costItemSId;
 	
 	@Override
@@ -79,99 +72,102 @@ public class ExRequestCharacterStyleRegister extends ClientPacket
 			return;
 		}
 		
+		final CharacterStyles characterStyles = player.getCharacterStyles();
+		if (characterStyles.getAvailable(category).contains(_styleId))
+		{
+			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
+			return;
+		}
+		
 		// 1. Requirement check.
-		if ((category == CharacterStyleCategoryType.APPEARANCE_ARMOR) && !style.canUse(player))
+		if (((category == CharacterStyleCategoryType.APPEARANCE_ARMOR) || (category == CharacterStyleCategoryType.APPEARANCE_HAIR)) && !style.canUse(player))
 		{
 			player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_MEET_THE_REQUIRED_CONDITION_TO_EQUIP_THAT_ITEM));
 			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
 			return;
 		}
 		
-		// 2. Resolve cost item ID (in Protocol 591, Ornaments send costItemId=0 and the item's objectId in costItemSId).
-		int resolvedCostItemId = _costItemId;
-		Item costItem = null;
-		if ((resolvedCostItemId == 0) && (_costItemSId > 0))
-		{
-			costItem = player.getInventory().getItemByObjectId(_costItemSId);
-			if (costItem != null)
-			{
-				resolvedCostItemId = costItem.getId();
-			}
-		}
-		
-		// Find matching price.
-		ItemHolder selectedCost = null;
-		for (ItemHolder price : style.getActivateCosts())
-		{
-			if (price.getId() == resolvedCostItemId)
-			{
-				selectedCost = price;
-				break;
-			}
-		}
-		
-		// 3. Check costItemId - new 542.
-		if ((selectedCost == null) || (player.getInventory().getInventoryItemCount(resolvedCostItemId, -1) < selectedCost.getCount()))
+		// 2. Resolve cost item (client CustomizingWndBase sends nCostItemClassID=0 and nCostItemSID=objectId; legacy UI sends nCostItemClassID only).
+		Item costItem = (_costItemSId > 0) ? player.getInventory().getItemByObjectId(_costItemSId) : null;
+		final int costItemId = (_costItemId > 0) ? _costItemId : ((costItem != null) ? costItem.getId() : 0);
+		if (costItemId <= 0)
 		{
 			player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
 			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
 			return;
 		}
 		
-		if (costItem == null)
+		ItemHolder selectedCost = null;
+		for (ItemHolder price : style.getActivateCosts())
 		{
-			costItem = player.getInventory().getItemByItemId(resolvedCostItemId);
+			if (price.getId() == costItemId)
+			{
+				selectedCost = price;
+				break;
+			}
 		}
 		
+		// 3. Locate item instance and verify sufficient balance.
+		if (selectedCost == null)
+		{
+			player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
+			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
+			return;
+		}
+		
+		if ((costItem != null) && (costItem.getId() != costItemId))
+		{
+			costItem = null;
+		}
+		if (costItem == null)
+		{
+			costItem = player.getInventory().getItemByItemId(costItemId);
+		}
+		
+		if ((costItem == null) || (player.getInventory().getInventoryItemCount(costItemId, -1) < selectedCost.getCount()))
+		{
+			player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
+			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
+			return;
+		}
+		
+		final int carriedEnchant = Math.min(costItem.getEnchantLevel(), style.getMaxEnchantLevel());
+		
 		// 4. Consume items.
-		if (player.getInventory().destroyItemByItemId(ItemProcessType.DESTROY, resolvedCostItemId, selectedCost.getCount(), player, null) == null)
+		final Item consumed = costItem.isStackable()
+			? player.getInventory().destroyItemByItemId(ItemProcessType.DESTROY, costItemId, selectedCost.getCount(), player, null)
+			: player.getInventory().destroyItem(ItemProcessType.DESTROY, costItem, selectedCost.getCount(), player, null);
+		if (consumed == null)
 		{
 			player.sendPacket(ExCharacterStyleRegister.STATIC_PACKET_FAIL);
 			return;
 		}
 		
 		// 5. Update Inventory.
-		InventoryUpdate iu = new InventoryUpdate();
-		if ((costItem != null) && (costItem.getCount() > 0))
+		final InventoryUpdate iu = new InventoryUpdate();
+		if (consumed.getCount() > 0)
 		{
-			iu.addModifiedItem(costItem);
-		}
-		else if (costItem != null)
-		{
-			iu.addRemovedItem(costItem);
-		}
-		player.sendInventoryUpdate(iu);
-		
-		// 6. Unlock style (Update DB/Variables).
-		final CharacterStyles characterStyles = player.getCharacterStyles();
-		characterStyles.modify(category, _styleId, false, true);
-		
-		// 7. Send success confirmation (This closes the purchase dialog).
-		player.sendPacket(ExCharacterStyleRegister.success(_styleId));
-		
-		final Map<Integer, Integer> activeMap = new HashMap<>();
-		if (category == CharacterStyleCategoryType.APPEARANCE_WEAPON)
-		{
-			activeMap.put(0, characterStyles.getActiveId(category, 0));
-			activeMap.put(1, characterStyles.getActiveId(category, 1));
+			iu.addModifiedItem(consumed);
 		}
 		else
 		{
-			activeMap.put(0, characterStyles.getActiveId(category));
+			iu.addRemovedItem(consumed);
 		}
+		player.sendInventoryUpdate(iu);
 		
-		final List<Integer> availableStyles = player.getVariables().getIntegerList(PlayerVariables.AVAILABLE_CHARACTER_STYLES + category);
-		
-		// Ensuring the new style is in the list sent to client.
-		if (!availableStyles.contains(_styleId))
+		// 6. Unlock style, carry over enchant level, and apply passive effects on receipt.
+		characterStyles.modify(category, _styleId, false, true);
+		if (carriedEnchant > 0)
 		{
-			availableStyles.add(_styleId);
+			characterStyles.setEnchantLevel(category, _styleId, carriedEnchant);
 		}
+		characterStyles.applyPassiveEffects();
 		
-		final List<Integer> favoriteStyles = player.getVariables().getIntegerList(PlayerVariables.FAVORITE_CHARACTER_STYLES + category);
-		final ItemHolder swapCosts = CharacterStylesData.getInstance().getSwapCostItemByCategory(category);
-		
-		// Force refresh.
-		player.sendPacket(new ExCharacterStyleList(category, swapCosts, availableStyles, favoriteStyles, activeMap));
+		// 7. Send success confirmation and updated style list.
+		final ItemHolder commission = style.getCommission();
+		final int commissionId = (commission != null) ? commission.getId() : 0;
+		final long commissionAmount = (commission != null) ? commission.getCount() : 0L;
+		player.sendPacket(ExCharacterStyleRegister.success(_styleId, commissionId, commissionAmount, carriedEnchant));
+		ExRequestCharacterStyleList.sendCategory(player, category);
 	}
 }

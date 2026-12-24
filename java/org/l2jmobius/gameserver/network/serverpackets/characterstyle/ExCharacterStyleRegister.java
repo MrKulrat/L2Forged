@@ -32,10 +32,13 @@ import org.l2jmobius.gameserver.network.serverpackets.ServerPacket;
  */
 public class ExCharacterStyleRegister extends ServerPacket
 {
-	public static final ExCharacterStyleRegister STATIC_PACKET_FAIL = new ExCharacterStyleRegister(0, 0);
+	public static final ExCharacterStyleRegister STATIC_PACKET_FAIL = new ExCharacterStyleRegister(0, 0, 0, 0, 0);
 	
 	private final int _result;
 	private final int _styleInfo;
+	private final int _commissionId;
+	private final long _commissionAmount;
+	private final int _enchantLevel;
 	
 	/**
 	 * Private constructor for the {@code ExCharacterStyleRegister} packet.<br>
@@ -43,11 +46,17 @@ public class ExCharacterStyleRegister extends ServerPacket
 	 * This method is not intended to be called directly.
 	 * @param result The result code of the operation.
 	 * @param styleInfo The information regarding the character style.
+	 * @param commissionId The extraction commission item ID.
+	 * @param commissionAmount The extraction commission amount.
+	 * @param enchantLevel The initial enchant level of the registered style.
 	 */
-	private ExCharacterStyleRegister(int result, int styleInfo)
+	private ExCharacterStyleRegister(int result, int styleInfo, int commissionId, long commissionAmount, int enchantLevel)
 	{
 		_result = result;
 		_styleInfo = styleInfo;
+		_commissionId = commissionId;
+		_commissionAmount = commissionAmount;
+		_enchantLevel = enchantLevel;
 	}
 	
 	/**
@@ -58,7 +67,20 @@ public class ExCharacterStyleRegister extends ServerPacket
 	 */
 	public static ExCharacterStyleRegister success(int styleInfo)
 	{
-		return new ExCharacterStyleRegister(1, styleInfo);
+		return new ExCharacterStyleRegister(1, styleInfo, 0, 0, 0);
+	}
+	
+	/**
+	 * Creates a successful character style registration packet including extraction commission and enchant level.
+	 * @param styleInfo The unique identifier for the character style.
+	 * @param commissionId The extraction commission item ID.
+	 * @param commissionAmount The extraction commission amount.
+	 * @param enchantLevel The enchant level carried over from the registered item.
+	 * @return A new {@code ExCharacterStyleRegister} object with success status.
+	 */
+	public static ExCharacterStyleRegister success(int styleInfo, int commissionId, long commissionAmount, int enchantLevel)
+	{
+		return new ExCharacterStyleRegister(1, styleInfo, commissionId, commissionAmount, enchantLevel);
 	}
 	
 	@Override
@@ -67,10 +89,20 @@ public class ExCharacterStyleRegister extends ServerPacket
 		ServerPackets.EX_CHARACTER_STYLE_REGIST.writeId(this, buffer);
 		
 		buffer.writeByte(_result); // cResult
-		
-		buffer.writeShort(18); // StyleInfo block size: (2 * 4) + 8 + 2
-		buffer.writeInt(_styleInfo); // 542 - nStyleInfo;
-		buffer.writeInt(0); // 541 - nCommissionClassID; - needed in 557
-		buffer.writeLong(0); // 541 - nCommissionAmount; - needed in 557
+		if (client.getProtocolVersion() >= 591)
+		{
+			buffer.writeShort(22); // StyleInfo block size: short(2) + int(4) + int(4) + long(8) + int(4)
+			buffer.writeInt(_styleInfo);
+			buffer.writeInt(_commissionId);
+			buffer.writeLong(_commissionAmount);
+			buffer.writeInt(_enchantLevel);
+		}
+		else
+		{
+			buffer.writeShort(18);
+			buffer.writeInt(_styleInfo);
+			buffer.writeInt(_commissionId);
+			buffer.writeLong(_commissionAmount);
+		}
 	}
 }

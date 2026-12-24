@@ -58,12 +58,46 @@
 												</xs:sequence>
 											</xs:complexType>
 										</xs:element>
+										<xs:element name="enchantLevels" minOccurs="0" maxOccurs="1">
+											<xs:complexType>
+												<xs:sequence>
+													<xs:element name="enchant" maxOccurs="unbounded">
+														<xs:complexType>
+															<xs:sequence>
+																<xs:element name="cost" minOccurs="0" maxOccurs="1">
+																	<xs:complexType>
+																		<xs:sequence>
+																			<xs:element name="item" minOccurs="0" maxOccurs="unbounded">
+																				<xs:complexType>
+																					<xs:attribute name="id" type="xs:unsignedInt" use="required" />
+																					<xs:attribute name="count" type="xs:unsignedInt" use="optional" />
+																				</xs:complexType>
+																			</xs:element>
+																		</xs:sequence>
+																	</xs:complexType>
+																</xs:element>
+															</xs:sequence>
+															<xs:attribute name="level" type="xs:unsignedInt" use="required" />
+															<xs:attribute name="skillId" type="xs:unsignedInt" use="optional" />
+															<xs:attribute name="skillLevel" type="xs:unsignedInt" use="optional" />
+															<xs:attribute name="successRate" type="xs:decimal" use="optional" />
+															<xs:attribute name="feeItemId" type="xs:unsignedInt" use="optional" />
+															<xs:attribute name="feeItemCount" type="xs:unsignedLong" use="optional" />
+														</xs:complexType>
+													</xs:element>
+												</xs:sequence>
+											</xs:complexType>
+										</xs:element>
 									</xs:sequence>
-									<xs:attribute name="styleId" type="xs:unsignedShort" use="required" />
+									<xs:attribute name="styleId" type="xs:unsignedInt" use="required" />
 									<xs:attribute name="name" type="xs:string" use="required" />
 									<xs:attribute name="shiftWeaponId" type="xs:unsignedInt" use="optional" />
 									<xs:attribute name="skillId" type="xs:unsignedInt" use="optional" />
 									<xs:attribute name="skillLevel" type="xs:unsignedInt" use="optional" />
+									<xs:attribute name="passiveSkillId" type="xs:unsignedInt" use="optional" />
+									<xs:attribute name="passiveSkillLevel" type="xs:unsignedInt" use="optional" />
+									<xs:attribute name="commissionId" type="xs:unsignedInt" use="optional" />
+									<xs:attribute name="commissionAmount" type="xs:unsignedLong" use="optional" />
 									<xs:attribute name="weaponType" use="optional">
 										<xs:simpleType>
 											<xs:restriction base="xs:string">

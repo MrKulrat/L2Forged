@@ -27,6 +27,8 @@ import java.util.Map.Entry;
 
 import org.l2jmobius.commons.network.buffer.WriteBuffer;
 import org.l2jmobius.gameserver.data.enums.CharacterStyleCategoryType;
+import org.l2jmobius.gameserver.data.holders.CharacterStyleDataHolder;
+import org.l2jmobius.gameserver.data.xml.CharacterStylesData;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 import org.l2jmobius.gameserver.network.GameClient;
 import org.l2jmobius.gameserver.network.ServerPackets;
@@ -43,6 +45,7 @@ public class ExCharacterStyleList extends ServerPacket
 	private final List<Integer> _unlockedStyles;
 	private final List<Integer> _favoriteStyles;
 	private final Map<Integer, Integer> _activeStyles;
+	private final Map<Integer, Integer> _enchantLevels;
 	private final ItemHolder _swapCost;
 	
 	/**
@@ -56,11 +59,26 @@ public class ExCharacterStyleList extends ServerPacket
 	 */
 	public ExCharacterStyleList(CharacterStyleCategoryType type, ItemHolder swapCost, List<Integer> styles, List<Integer> favoriteStyles, Map<Integer, Integer> activeStyles)
 	{
+		this(type, swapCost, styles, favoriteStyles, activeStyles, Collections.emptyMap());
+	}
+	
+	/**
+	 * Creates a new {@code ExCharacterStyleList} packet including per-style enchant levels.
+	 * @param type The {@code CharacterStyleCategoryType} for this list.
+	 * @param swapCost The {@code ItemHolder} required to swap styles.
+	 * @param styles A {@code List} of all unlocked style IDs.
+	 * @param favoriteStyles A {@code List} of the user's favorite style IDs.
+	 * @param activeStyles A {@code Map} containing currently active style IDs and their values.
+	 * @param enchantLevels A {@code Map} mapping unlocked style IDs to their current enchant levels.
+	 */
+	public ExCharacterStyleList(CharacterStyleCategoryType type, ItemHolder swapCost, List<Integer> styles, List<Integer> favoriteStyles, Map<Integer, Integer> activeStyles, Map<Integer, Integer> enchantLevels)
+	{
 		_type = type;
 		_swapCost = swapCost;
 		_unlockedStyles = (styles != null) ? styles : Collections.emptyList();
 		_favoriteStyles = (favoriteStyles != null) ? favoriteStyles : Collections.emptyList();
 		_activeStyles = (activeStyles != null) ? activeStyles : Collections.emptyMap();
+		_enchantLevels = (enchantLevels != null) ? enchantLevels : Collections.emptyMap();
 	}
 	
 	@Override
@@ -101,17 +119,14 @@ public class ExCharacterStyleList extends ServerPacket
 		buffer.writeInt(_unlockedStyles.size());
 		for (int style : _unlockedStyles)
 		{
+			final CharacterStyleDataHolder holder = CharacterStylesData.getInstance().getSpecificStyleByCategoryAndId(_type, style);
+			final ItemHolder commission = (holder != null) ? holder.getCommission() : null;
 			buffer.writeInt(style); // nStyleID
-			/**
-			 * TODO update with extraction fee
-			 * @nCommissionClassID = itemId
-			 * @nCommissionAmount = item amount
-			 */
-			buffer.writeInt(0); // nCommissionClassID
-			buffer.writeLong(0); // nCommissionAmount
+			buffer.writeInt(commission != null ? commission.getId() : 0); // nCommissionClassID
+			buffer.writeLong(commission != null ? commission.getCount() : 0L); // nCommissionAmount
 			if (client.getProtocolVersion() >= 591)
 			{
-				buffer.writeInt(0); // nEnchantLevel
+				buffer.writeInt(_enchantLevels.getOrDefault(style, 0)); // nEnchantLevel
 			}
 		}
 	}

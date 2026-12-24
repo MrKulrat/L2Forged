@@ -51,6 +51,6 @@ public class ExCharacterStyleUnregister extends ServerPacket
 	protected void writeImpl(GameClient client, WriteBuffer buffer)
 	{
 		ServerPackets.EX_CHARACTER_STYLE_UNREGIST.writeId(this, buffer);
-		buffer.writeInt(_result); // cResult
+		buffer.writeByte(_result); // cResult
 	}
 }

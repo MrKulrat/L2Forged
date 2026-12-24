@@ -23,7 +23,7 @@ package org.l2jmobius.gameserver.data.enums;
 import java.util.Locale;
 
 /**
- * Categories of character style (appearance weapon, kill effect, chat background).
+ * Categories of character style (appearance weapon, kill effect, chat background, appearance armor, appearance hair, L2 pass).
  * @author Brado
  */
 public enum CharacterStyleCategoryType
@@ -32,8 +32,8 @@ public enum CharacterStyleCategoryType
 	KILL_EFFECT(1),
 	CHAT_BACKGROUND(2),
 	APPEARANCE_ARMOR(3),
-	HEAD_ACCESSORY(4),
-	ORNAMENT(5);
+	APPEARANCE_HAIR(4),
+	L2_PASS(5);
 	
 	public final int _categoryId;
 	

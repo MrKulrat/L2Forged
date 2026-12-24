@@ -139,6 +139,7 @@ public class PlayerVariables extends AbstractVariables
 	public static final String AVAILABLE_CHARACTER_STYLES = "AVAILABLE_CHARACTER_STYLES_";
 	public static final String FAVORITE_CHARACTER_STYLES = "FAVORITE_CHARACTER_STYLES_";
 	public static final String ACTIVE_CHARACTER_STYLE = "ACTIVE_CHARACTER_STYLE_";
+	public static final String CHARACTER_STYLE_ENCHANT = "CHARACTER_STYLE_ENCHANT_";
 	public static final String FIRST_LOGIN_BUFF = "FIRST_LOGIN_BUFF";
 	
 	// Silver Libra Guild Variables.

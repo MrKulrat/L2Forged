@@ -22,6 +22,7 @@ package org.l2jmobius.gameserver.data.holders;
 
 import java.util.Collections;
 import java.util.List;
+import java.util.Map;
 
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
@@ -42,12 +43,15 @@ public final class CharacterStyleDataHolder
 	public final ArmorType _armorType;
 	public final int _shiftWeaponId;
 	private final SkillHolder _skillHolder;
+	private final SkillHolder _passiveSkillHolder;
 	private final int _raceId;
 	private final int _sexId;
 	private final int _classId;
 	public final List<ItemHolder> _activateCost;
 	public final List<ItemHolder> _deactivateCost;
+	private final ItemHolder _commission;
 	public final List<ActivatableItem> _activatableItems;
+	private final Map<Integer, EnchantStage> _enchantStages;
 	
 	/**
 	 * Creates a new instance of {@code CharacterStyleDataHolder}.<br>
@@ -59,18 +63,7 @@ public final class CharacterStyleDataHolder
 	 */
 	public CharacterStyleDataHolder(int styleId, String name, List<ItemHolder> activateCost, List<ItemHolder> deactivateCost)
 	{
-		_styleId = styleId;
-		_name = name;
-		_armorType = ArmorType.NONE;
-		_shiftWeaponId = 0;
-		_skillHolder = null;
-		_weaponType = WeaponType.NONE;
-		_sexId = 0;
-		_raceId = 0;
-		_classId = 0;
-		_activateCost = List.copyOf(activateCost);
-		_deactivateCost = List.copyOf(deactivateCost);
-		_activatableItems = Collections.emptyList();
+		this(styleId, name, 0, WeaponType.NONE, null, Collections.emptyList(), activateCost, deactivateCost, null, null, Collections.emptyMap());
 	}
 	
 	/**
@@ -85,18 +78,7 @@ public final class CharacterStyleDataHolder
 	 */
 	public CharacterStyleDataHolder(int styleId, String name, int shiftWeaponId, WeaponType weaponType, List<ItemHolder> activateCost, List<ItemHolder> deactivateCost)
 	{
-		_styleId = styleId;
-		_name = name;
-		_armorType = ArmorType.NONE;
-		_shiftWeaponId = shiftWeaponId;
-		_skillHolder = null;
-		_weaponType = weaponType;
-		_sexId = 0;
-		_raceId = 0;
-		_classId = 0;
-		_activateCost = List.copyOf(activateCost);
-		_deactivateCost = List.copyOf(deactivateCost);
-		_activatableItems = Collections.emptyList();
+		this(styleId, name, shiftWeaponId, weaponType, null, Collections.emptyList(), activateCost, deactivateCost, null, null, Collections.emptyMap());
 	}
 	
 	/**
@@ -110,18 +92,7 @@ public final class CharacterStyleDataHolder
 	 */
 	public CharacterStyleDataHolder(int styleId, String name, SkillHolder skillHolder, List<ItemHolder> activateCost, List<ItemHolder> deactivateCost)
 	{
-		_styleId = styleId;
-		_name = name;
-		_shiftWeaponId = 0;
-		_weaponType = WeaponType.NONE;
-		_armorType = ArmorType.NONE;
-		_skillHolder = skillHolder;
-		_sexId = 0;
-		_raceId = 0;
-		_classId = 0;
-		_activateCost = List.copyOf(activateCost);
-		_deactivateCost = List.copyOf(deactivateCost);
-		_activatableItems = Collections.emptyList();
+		this(styleId, name, 0, WeaponType.NONE, skillHolder, Collections.emptyList(), activateCost, deactivateCost, null, null, Collections.emptyMap());
 	}
 	
 	/**
@@ -136,18 +107,40 @@ public final class CharacterStyleDataHolder
 	 */
 	public CharacterStyleDataHolder(int styleId, String name, int shiftWeaponId, List<ActivatableItem> activatableItems, List<ItemHolder> activateCost, List<ItemHolder> deactivateCost)
 	{
+		this(styleId, name, shiftWeaponId, WeaponType.NONE, null, activatableItems, activateCost, deactivateCost, null, null, Collections.emptyMap());
+	}
+	
+	/**
+	 * Full constructor supporting all style types, passive effects on receipt, extraction commissions, and enchantment stages.
+	 * @param styleId The unique identifier for the style.
+	 * @param name The display name of the style.
+	 * @param shiftWeaponId The visual ID of the weapon, armor, or headgear used for shifting.
+	 * @param weaponType The weapon category when applicable.
+	 * @param skillHolder The kill-effect skill holder when applicable.
+	 * @param activatableItems Allowed race/sex/class entries for armor or headgear appearances.
+	 * @param activateCost Items consumed when registering the style.
+	 * @param deactivateCost Items returned to the player when extracting the style.
+	 * @param passiveSkillHolder Passive skill granted upon owning the style.
+	 * @param commission Fee charged when extracting the style.
+	 * @param enchantStages Enchantment levels available for this style.
+	 */
+	public CharacterStyleDataHolder(int styleId, String name, int shiftWeaponId, WeaponType weaponType, SkillHolder skillHolder, List<ActivatableItem> activatableItems, List<ItemHolder> activateCost, List<ItemHolder> deactivateCost, SkillHolder passiveSkillHolder, ItemHolder commission, Map<Integer, EnchantStage> enchantStages)
+	{
 		_styleId = styleId;
 		_name = name;
 		_shiftWeaponId = shiftWeaponId;
-		_skillHolder = null;
-		_weaponType = WeaponType.NONE;
+		_weaponType = weaponType != null ? weaponType : WeaponType.NONE;
 		_armorType = ArmorType.NONE;
+		_skillHolder = skillHolder;
+		_passiveSkillHolder = passiveSkillHolder;
 		_raceId = 0;
 		_sexId = 0;
 		_classId = 0;
 		_activateCost = List.copyOf(activateCost);
 		_deactivateCost = List.copyOf(deactivateCost);
+		_commission = commission;
 		_activatableItems = List.copyOf(activatableItems);
+		_enchantStages = enchantStages != null ? Map.copyOf(enchantStages) : Collections.emptyMap();
 	}
 	
 	/**
@@ -246,6 +239,68 @@ public final class CharacterStyleDataHolder
 	public List<ItemHolder> getDeactivateCosts()
 	{
 		return _deactivateCost;
+	}
+	
+	/**
+	 * Retrieves the passive skill granted while the player owns this style.
+	 * @return the passive {@code SkillHolder}, or {@code null} if none.
+	 */
+	public SkillHolder getPassiveSkillHolder()
+	{
+		return _passiveSkillHolder;
+	}
+	
+	/**
+	 * Retrieves the extraction commission fee charged when extracting this style.
+	 * @return the commission {@code ItemHolder}, or {@code null} if free or default.
+	 */
+	public ItemHolder getCommission()
+	{
+		return _commission;
+	}
+	
+	/**
+	 * Retrieves all defined enchantment stages keyed by target enchant level.
+	 * @return an unmodifiable map of enchant stages.
+	 */
+	public Map<Integer, EnchantStage> getEnchantStages()
+	{
+		return _enchantStages;
+	}
+	
+	/**
+	 * Retrieves the enchantment stage data for the given target enchant level.
+	 * @param level The target enchant level.
+	 * @return the matching {@code EnchantStage}, or {@code null} if none.
+	 */
+	public EnchantStage getEnchantStage(int level)
+	{
+		return _enchantStages.get(level);
+	}
+	
+	/**
+	 * Retrieves the maximum supported enchant level for this style.
+	 * @return the maximum enchant level, or {@code 0} if the style cannot be enchanted.
+	 */
+	public int getMaxEnchantLevel()
+	{
+		int max = 0;
+		for (int lvl : _enchantStages.keySet())
+		{
+			if (lvl > max)
+			{
+				max = lvl;
+			}
+		}
+		return max;
+	}
+	
+	public record EnchantStage(int level, int skillId, int skillLevel, double successRate, int feeItemId, long feeItemCount, List<ItemHolder> costItems)
+	{
+		public EnchantStage
+		{
+			costItems = List.copyOf(costItems);
+		}
 	}
 	
 	/**

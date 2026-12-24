@@ -32,20 +32,25 @@ import org.l2jmobius.gameserver.network.serverpackets.ServerPacket;
  */
 public class ExCharacterStyleSelect extends ServerPacket
 {
-	public static final ExCharacterStyleSelect STATIC_PACKET = new ExCharacterStyleSelect();
+	public static final ExCharacterStyleSelect STATIC_PACKET = new ExCharacterStyleSelect(true);
+	public static final ExCharacterStyleSelect STATIC_PACKET_FAIL = new ExCharacterStyleSelect(false);
+	
+	private final boolean _success;
 	
 	/**
 	 * Creates a new instance of the {@code ExCharacterStyleSelect} packet.<br>
 	 * This packet is used to handle character style selection.
+	 * @param success {@code true} if the style selection succeeded, {@code false} otherwise.
 	 */
-	public ExCharacterStyleSelect()
+	public ExCharacterStyleSelect(boolean success)
 	{
+		_success = success;
 	}
 	
 	@Override
 	protected void writeImpl(GameClient client, WriteBuffer buffer)
 	{
 		ServerPackets.EX_CHARACTER_STYLE_SELECT.writeId(this, buffer);
-		buffer.writeByte(1);
+		buffer.writeByte(_success ? 1 : 0);
 	}
 }

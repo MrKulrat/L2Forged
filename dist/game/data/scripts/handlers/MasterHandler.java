@@ -266,6 +266,7 @@ import handlers.items.Bypass;
 import handlers.items.Calculator;
 import handlers.items.ChallengePointsCoupon;
 import handlers.items.ChangeAttributeCrystal;
+import handlers.items.CharacterStyle;
 import handlers.items.CharmOfCourage;
 import handlers.items.ClassChangeCoupon;
 import handlers.items.Elixir;
@@ -562,6 +563,7 @@ public class MasterHandler
 			Calculator.class,
 			ChallengePointsCoupon.class,
 			ChangeAttributeCrystal.class,
+			CharacterStyle.class,
 			CharmOfCourage.class,
 			ClassChangeCoupon.class,
 			Elixir.class,

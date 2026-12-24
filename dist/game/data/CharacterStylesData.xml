@@ -211,71 +211,85 @@
 		<style styleId="32" name="Forgotten Weapon - One-handed Sword" shiftWeaponId="6364" weaponType="SWORD">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="33" name="Forgotten Weapon - Dagger" shiftWeaponId="6367" weaponType="DAGGER">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="34" name="Forgotten Weapon - Two-handed Sword" shiftWeaponId="6372" weaponType="SWORD">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="35" name="Forgotten Weapon - Fist Weapon" shiftWeaponId="6371" weaponType="DUALFIST">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="36" name="Forgotten Weapon - Spear" shiftWeaponId="6370" weaponType="POLE">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="37" name="Forgotten Weapon - Bow" shiftWeaponId="7575" weaponType="BOW">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="38" name="Forgotten Weapon - One-handed Blunt Weapon" shiftWeaponId="6365" weaponType="BLUNT">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="39" name="Forgotten Weapon - Two-handed Blunt Weapon" shiftWeaponId="6369" weaponType="BLUNT">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="40" name="Forgotten Weapon - One-handed Magic Blunt Weapon" shiftWeaponId="6579" weaponType="BLUNT">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="41" name="Forgotten Weapon - Two-handed Magic Blunt Weapon/ Orb" shiftWeaponId="6366" weaponType="BLUNT">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="42" name="Forgotten Weapon - Dual Swords" shiftWeaponId="6580" weaponType="DUAL">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="43" name="Forgotten Weapon - Firearms" shiftWeaponId="100569" weaponType="PISTOLS">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="44" name="Forgotten Weapon - Rapier" shiftWeaponId="91905" weaponType="RAPIER">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="45" name="Forgotten Weapon - Ancient Sword" shiftWeaponId="91890" weaponType="ANCIENTSWORD">
 			<activateCost>
 				<item id="101806" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
+							<item id="100572" count="1" /> <!-- Weapon Appearance - Forgotten Weapon -->
 			</activateCost>
 		</style>
 		<style styleId="46" name="Demonic Sword - One-handed Sword" shiftWeaponId="100493" weaponType="SWORD">
@@ -533,71 +547,85 @@
 		<style styleId="74" name="Blood Sword - One-handed Sword" shiftWeaponId="100479" weaponType="SWORD">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="75" name="Blood Sword - Dagger" shiftWeaponId="100480" weaponType="DAGGER">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="76" name="Blood Sword - Two-handed Sword" shiftWeaponId="100481" weaponType="SWORD">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="77" name="Blood Sword - Fist Weapon" shiftWeaponId="100482" weaponType="DUALFIST">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="78" name="Blood Sword - Spear" shiftWeaponId="100483" weaponType="POLE">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="79" name="Blood Sword - Bow" shiftWeaponId="100484" weaponType="BOW">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="80" name="Blood Sword - One-handed Blunt Weapon" shiftWeaponId="100485" weaponType="BLUNT">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="81" name="Blood Sword - Two-handed Blunt Weapon" shiftWeaponId="100486" weaponType="BLUNT">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="82" name="Blood Sword - One-handed Magic Blunt Weapon" shiftWeaponId="100487" weaponType="BLUNT">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="83" name="Blood Sword - Two-handed Magic Blunt Weapon/ Orb" shiftWeaponId="100488" weaponType="BLUNT">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="84" name="Blood Sword - Dual Swords" shiftWeaponId="100489" weaponType="DUAL">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="85" name="Blood Sword - Firearms" shiftWeaponId="100490" weaponType="PISTOLS">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="86" name="Blood Sword - Ancient Sword" shiftWeaponId="100491" weaponType="ANCIENTSWORD">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="87" name="Blood Sword - Rapier" shiftWeaponId="100492" weaponType="RAPIER">
 			<activateCost>
 				<item id="103903" count="1" /> <!-- Weapon Appearance - Blood Sword -->
+							<item id="100530" count="1" /> <!-- Weapon Appearance - Blood Sword -->
 			</activateCost>
 		</style>
 		<style styleId="88" name="Bloodthirsty Blood Sword - One-handed Sword" shiftWeaponId="100450" weaponType="SWORD">
@@ -977,6 +1005,7 @@
 		<style styleId="9" name="Kill Effect - Refreshing Ice Bomb" skillId="40660" skillLevel="1">
 			<activateCost>
 				<item id="104362" count="1" />
+							<item id="104363" count="1" /> <!-- Kill Effect - Refreshing Ice Bomb (Sealed) -->
 			</activateCost>
 			<deactivateCost>
 				<item id="104362" count="1" />
@@ -1047,6 +1076,7 @@
 		<style styleId="4" name="Name Background - Summer Sea">
 			<activateCost>
 				<item id="104364" count="1" />
+							<item id="104365" count="1" /> <!-- Name Background - Summer Sea (Sealed) -->
 			</activateCost>
 			<deactivateCost>
 				<item id="104364" count="1" />
@@ -1055,6 +1085,7 @@
 		<style styleId="5" name="Name Background - Snowfall">
 			<activateCost>
 				<item id="105825" count="1" />
+							<item id="105826" count="1" /> <!-- Name Background - Snowfall (Sealed) -->
 			</activateCost>
 		</style>
 	</category>
@@ -1062,6 +1093,7 @@
 		<style styleId="1" name="Seductive Swimsuit" shiftWeaponId="23226">
 			<activateCost>
 				<item id="104525" count="1" />
+							<item id="104526" count="1" /> <!-- Armor Appearance - Seductive Swimsuit (Sealed) -->
 			</activateCost>
 			<deactivateCost>
 				<item id="104525" count="1" />
@@ -1146,6 +1178,7 @@
 		<style styleId="3" name="School Uniform" shiftWeaponId="104517">
 			<activateCost>
 				<item id="104519" count="1" />
+							<item id="104520" count="1" /> <!-- Armor Appearance - School Uniform (Sealed) -->
 			</activateCost>
 			<deactivateCost>
 				<item id="104519" count="1" />
@@ -1295,14 +1328,88 @@
 				<item raceId="2" sexId="1" classId="225" />
 				<item raceId="0" sexId="0" classId="247" />
 				<item raceId="2" sexId="1" classId="251" />
+			</activatableItems>
+		</style>
+		<style styleId="6" name="Steampunk" shiftWeaponId="106747">
+			<activateCost>
+				<item id="106745" count="1" />
+				<item id="106746" count="1" />
+			</activateCost>
+			<activatableItems>
+				<item raceId="0" sexId="0" classId="0" />
+				<item raceId="0" sexId="1" classId="0" />
+				<item raceId="0" sexId="0" classId="10" />
+				<item raceId="0" sexId="1" classId="10" />
+				<item raceId="1" sexId="0" classId="18" />
+				<item raceId="1" sexId="1" classId="18" />
+				<item raceId="1" sexId="0" classId="25" />
+				<item raceId="1" sexId="1" classId="25" />
+				<item raceId="2" sexId="0" classId="31" />
+				<item raceId="2" sexId="1" classId="31" />
+				<item raceId="2" sexId="0" classId="38" />
+				<item raceId="2" sexId="1" classId="38" />
+				<item raceId="3" sexId="0" classId="44" />
+				<item raceId="3" sexId="1" classId="44" />
+				<item raceId="3" sexId="0" classId="49" />
+				<item raceId="3" sexId="1" classId="49" />
+				<item raceId="4" sexId="0" classId="53" />
+				<item raceId="4" sexId="1" classId="53" />
+				<item raceId="5" sexId="0" classId="192" />
+				<item raceId="5" sexId="1" classId="192" />
+				<item raceId="30" sexId="1" classId="208" />
+				<item raceId="0" sexId="0" classId="196" />
+				<item raceId="1" sexId="0" classId="200" />
+				<item raceId="2" sexId="0" classId="204" />
+				<item raceId="3" sexId="0" classId="217" />
+				<item raceId="0" sexId="0" classId="221" />
+				<item raceId="2" sexId="1" classId="225" />
+				<item raceId="0" sexId="0" classId="247" />
+				<item raceId="2" sexId="1" classId="251" />
 				<item raceId="5" sexId="0" classId="260" />
 			</activatableItems>
 		</style>
 	</category>
-	<category id="5" type="ORNAMENT" swapCostId="57" swapCostCount="1">
-		<style styleId="12345" name="Spirit Power Blade" skillId="59920" skillLevel="1">
+	<category id="4" type="APPEARANCE_HAIR" swapCostId="57" swapCostCount="1">
+		<style styleId="1" name="Fairy Antennae" shiftWeaponId="8189">
 			<activateCost>
-				<item id="72657" count="1" /> <!-- Spirit Power Blade - Sealed -->
+				<item id="106862" count="1" />
+				<item id="106863" count="1" />
+			</activateCost>
+		</style>
+		<style styleId="2" name="Rabbit Ears" shiftWeaponId="94695">
+			<activateCost>
+				<item id="107008" count="1" />
+				<item id="107009" count="1" />
+			</activateCost>
+			<deactivateCost>
+				<item id="107008" count="1" />
+			</deactivateCost>
+			<enchantLevels>
+				<enchant level="1" skillId="501512" skillLevel="1" successRate="60.0" feeItemId="57" feeItemCount="100000">
+					<cost>
+						<item id="107008" count="1" />
+						<item id="107009" count="1" />
+					</cost>
+				</enchant>
+				<enchant level="2" skillId="501512" skillLevel="2" successRate="50.0" feeItemId="98136" feeItemCount="1">
+					<cost>
+						<item id="107008" count="1" />
+						<item id="107009" count="1" />
+					</cost>
+				</enchant>
+				<enchant level="3" skillId="501512" skillLevel="3" successRate="40.0" feeItemId="98136" feeItemCount="1">
+					<cost>
+						<item id="107008" count="1" />
+						<item id="107009" count="1" />
+					</cost>
+				</enchant>
+			</enchantLevels>
+		</style>
+	</category>
+	<category id="5" type="L2_PASS" swapCostId="57" swapCostCount="1">
+		<style styleId="12345" name="Spirit Power Blade" skillId="59920" skillLevel="1" passiveSkillId="59920" passiveSkillLevel="1">
+			<activateCost>
+				<item id="72657" count="1" />
 			</activateCost>
 		</style>
 	</category>

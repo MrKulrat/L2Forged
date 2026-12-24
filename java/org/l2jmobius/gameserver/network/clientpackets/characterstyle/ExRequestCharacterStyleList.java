@@ -21,6 +21,7 @@
 package org.l2jmobius.gameserver.network.clientpackets.characterstyle;
 
 import java.util.HashMap;
+import java.util.List;
 import java.util.Map;
 
 import org.l2jmobius.gameserver.data.enums.CharacterStyleCategoryType;
@@ -28,7 +29,6 @@ import org.l2jmobius.gameserver.data.xml.CharacterStylesData;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.holders.player.CharacterStyles;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
-import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
 import org.l2jmobius.gameserver.network.serverpackets.characterstyle.ExCharacterStyleList;
 
@@ -53,22 +53,52 @@ public class ExRequestCharacterStyleList extends ClientPacket
 			return;
 		}
 		
+		sendAllCategories(player);
+	}
+	
+	/**
+	 * Sends the current style list for every category to the player.
+	 * @param player The target player.
+	 */
+	public static void sendAllCategories(Player player)
+	{
 		for (CharacterStyleCategoryType type : CharacterStyleCategoryType.values())
 		{
-			final Map<Integer, Integer> activeMap = new HashMap<>();
-			final CharacterStyles characterStyles = player.getCharacterStyles();
-			if (type == CharacterStyleCategoryType.APPEARANCE_WEAPON)
-			{
-				activeMap.put(0, characterStyles.getActiveId(type, 0));
-				activeMap.put(1, characterStyles.getActiveId(type, 1));
-			}
-			else
-			{
-				activeMap.put(0, characterStyles.getActiveId(type));
-			}
-			
-			final ItemHolder swapCosts = CharacterStylesData.getInstance().getSwapCostItemByCategory(type);
-			player.sendPacket(new ExCharacterStyleList(type, swapCosts, player.getVariables().getIntegerList(PlayerVariables.AVAILABLE_CHARACTER_STYLES + type), player.getVariables().getIntegerList(PlayerVariables.FAVORITE_CHARACTER_STYLES + type), activeMap));
+			sendCategory(player, type);
 		}
+	}
+	
+	/**
+	 * Sends the current style list for a single category to the player.
+	 * @param player The target player.
+	 * @param type The style category to send.
+	 */
+	public static void sendCategory(Player player, CharacterStyleCategoryType type)
+	{
+		final CharacterStyles characterStyles = player.getCharacterStyles();
+		final Map<Integer, Integer> activeMap = new HashMap<>();
+		if (type == CharacterStyleCategoryType.APPEARANCE_WEAPON)
+		{
+			activeMap.put(0, characterStyles.getActiveId(type, 0));
+			activeMap.put(1, characterStyles.getActiveId(type, 1));
+		}
+		else
+		{
+			activeMap.put(0, characterStyles.getActiveId(type));
+		}
+		
+		final List<Integer> available = characterStyles.getAvailable(type);
+		final Map<Integer, Integer> enchantLevels = new HashMap<>();
+		for (int styleId : available)
+		{
+			final int enchant = characterStyles.getEnchantLevel(type, styleId);
+			if (enchant > 0)
+			{
+				enchantLevels.put(styleId, enchant);
+			}
+		}
+		
+		final ItemHolder swapCosts = CharacterStylesData.getInstance().getSwapCostItemByCategory(type);
+		player.sendPacket(new ExCharacterStyleList(type, swapCosts, available, characterStyles.getFavorites(type), activeMap, enchantLevels));
 	}
 }

@@ -20,9 +20,7 @@
  */
 package org.l2jmobius.gameserver.network.clientpackets.characterstyle;
 
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 
 import org.l2jmobius.gameserver.data.enums.CharacterStyleCategoryType;
 import org.l2jmobius.gameserver.data.holders.CharacterStyleDataHolder;
@@ -31,18 +29,17 @@ import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.actor.holders.player.CharacterStyles;
 import org.l2jmobius.gameserver.entity.item.enums.ItemProcessType;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
-import org.l2jmobius.gameserver.mechanics.skill.Skill;
-import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
+import org.l2jmobius.gameserver.entity.item.instance.Item;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 import org.l2jmobius.gameserver.network.SystemMessageId;
 import org.l2jmobius.gameserver.network.clientpackets.ClientPacket;
+import org.l2jmobius.gameserver.network.serverpackets.InventoryUpdate;
 import org.l2jmobius.gameserver.network.serverpackets.SystemMessage;
-import org.l2jmobius.gameserver.network.serverpackets.characterstyle.ExCharacterStyleList;
 import org.l2jmobius.gameserver.network.serverpackets.characterstyle.ExCharacterStyleUnregister;
 
 /**
  * Handles a request from the client to unregister a specific character style.<br>
- * This packet processes the removal of a style and updates the player's data accordingly.
+ * This packet charges the extraction commission, returns the unsealed ornament item with preserved enchant level, and updates passive effects.
  * @author Brado, Galagard
  */
 public class ExRequestCharacterStyleUnregister extends ClientPacket
@@ -74,79 +71,84 @@ public class ExRequestCharacterStyleUnregister extends ClientPacket
 			return;
 		}
 		
-		// 1. Verify styles.
-		final List<Integer> availableStyles = player.getVariables().getIntegerList(PlayerVariables.AVAILABLE_CHARACTER_STYLES + category);
-		if (!availableStyles.contains(_styleId))
+		// 1. Verify ownership and extractability (deactivateCost holds the returned ornament item).
+		final CharacterStyles characterStyles = player.getCharacterStyles();
+		final List<Integer> availableStyles = characterStyles.getAvailable(category);
+		final List<ItemHolder> returnedItems = style.getDeactivateCosts();
+		if (!availableStyles.contains(_styleId) || returnedItems.isEmpty())
 		{
 			player.sendPacket(ExCharacterStyleUnregister.STATIC_PACKET_FAIL);
 			return;
 		}
 		
-		// 2. Extraction costs.
-		final List<ItemHolder> deactivateCosts = style.getDeactivateCosts();
-		if ((deactivateCosts != null) && !deactivateCosts.isEmpty())
+		// 2. Validate and charge extraction commission fee.
+		final ItemHolder commission = style.getCommission();
+		if ((commission != null) && (commission.getId() > 0) && (commission.getCount() > 0))
 		{
-			// 3. First Item validation loop.
-			for (ItemHolder cost : deactivateCosts)
+			if ((player.getInventory().getInventoryItemCount(commission.getId(), -1) < commission.getCount()) || (player.getInventory().destroyItemByItemId(ItemProcessType.FEE, commission.getId(), commission.getCount(), player, null) == null))
 			{
-				if (player.getInventory().getInventoryItemCount(cost.getId(), -1) < cost.getCount())
-				{
-					player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
-					player.sendPacket(ExCharacterStyleUnregister.STATIC_PACKET_FAIL);
-					return;
-				}
-			}
-			
-			// 4. Second Item validation loop.
-			for (ItemHolder cost : deactivateCosts)
-			{
-				player.getInventory().destroyItemByItemId(ItemProcessType.DESTROY, cost.getId(), cost.getCount(), player, null);
+				player.sendPacket(new SystemMessage(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS));
+				player.sendPacket(ExCharacterStyleUnregister.STATIC_PACKET_FAIL);
+				return;
 			}
 		}
 		
-		// 5. if equiped remove the active visual style.
-		final CharacterStyles characterStyles = player.getCharacterStyles();
-		final int activeStyleId = characterStyles.getActiveId(category);
-		if (activeStyleId == _styleId)
+		// 3. Preserve enchant level before clearing style variables.
+		final int enchantLevel = characterStyles.getEnchantLevel(category, _styleId);
+		
+		// 4. Return the unsealed ornament item(s) to the player, preserving enchant level for non-stackable ornaments.
+		final InventoryUpdate iu = new InventoryUpdate();
+		for (ItemHolder reward : returnedItems)
 		{
-			characterStyles.setActive(category, 0);
-			if (category == CharacterStyleCategoryType.ORNAMENT)
+			final Item returned = player.getInventory().addItem(ItemProcessType.REWARD, reward.getId(), reward.getCount(), player, null);
+			if (returned != null)
 			{
-				final SkillHolder skillHolder = CharacterStylesData.getInstance().getOrnamentSkillByStyleId(_styleId);
-				if (skillHolder != null)
+				if ((enchantLevel > 0) && !returned.isStackable())
 				{
-					final Skill skill = skillHolder.getSkill();
-					if (skill != null)
+					returned.setEnchantLevel(enchantLevel);
+					returned.updateDatabase();
+				}
+				iu.addItem(returned);
+			}
+		}
+		player.sendInventoryUpdate(iu);
+		
+		// 5. Unequip active visual if this style was active in any slot.
+		boolean visualCleared = false;
+		if (category == CharacterStyleCategoryType.APPEARANCE_WEAPON)
+		{
+			for (int slot = 0; slot <= 1; slot++)
+			{
+				if (characterStyles.getActiveId(category, slot) == _styleId)
+				{
+					player.getVariables().set(PlayerVariables.ACTIVE_CHARACTER_STYLE + category + "_" + slot, 0);
+					if (slot == player.getDualInventorySlotPresetId())
 					{
-						player.removeSkill(skill, false);
-						player.sendSkillList();
+						visualCleared = true;
 					}
 				}
 			}
 		}
+		else if (characterStyles.getActiveId(category) == _styleId)
+		{
+			characterStyles.setActive(category, 0);
+			visualCleared = true;
+		}
 		
-		// 6. Remove item from collection.
+		// 6. Remove style and enchant level, then update passive skills ("Effect on receipt").
+		characterStyles.clearEnchantLevel(category, _styleId);
 		characterStyles.modify(category, _styleId, false, false);
+		characterStyles.applyPassiveEffects();
+		
 		player.sendPacket(ExCharacterStyleUnregister.STATIC_PACKET_SUCCESS);
 		
-		// 7. Send updated list to update interface.
-		final Map<Integer, Integer> activeMap = new HashMap<>();
-		if (category == CharacterStyleCategoryType.APPEARANCE_WEAPON)
+		// 7. Send updated category list with cleared active style.
+		ExRequestCharacterStyleList.sendCategory(player, category);
+		
+		// 8. Refresh character visuals if the extracted style was currently equipped.
+		if (visualCleared)
 		{
-			activeMap.put(0, characterStyles.getActiveId(category, 0));
-			activeMap.put(1, characterStyles.getActiveId(category, 1));
+			ExRequestCharacterStyleSelect.refreshVisuals(player, category);
 		}
-		else
-		{
-			activeMap.put(0, activeStyleId);
-		}
-		
-		final List<Integer> favoriteStyles = player.getVariables().getIntegerList(PlayerVariables.FAVORITE_CHARACTER_STYLES + category);
-		final ItemHolder swapCosts = CharacterStylesData.getInstance().getSwapCostItemByCategory(category);
-		
-		player.sendPacket(new ExCharacterStyleList(category, swapCosts, characterStyles.getAvailable(category), favoriteStyles, activeMap));
-		
-		// Visual update.
-		player.broadcastUserInfo();
 	}
 }
