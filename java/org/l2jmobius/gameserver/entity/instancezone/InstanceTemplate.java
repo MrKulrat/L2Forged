@@ -29,6 +29,7 @@ import org.l2jmobius.commons.util.Rnd;
 import org.l2jmobius.gameserver.config.GeneralConfig;
 import org.l2jmobius.gameserver.config.PlayerConfig;
 import org.l2jmobius.gameserver.config.RatesConfig;
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.data.holders.InstanceReenterTimeHolder;
 import org.l2jmobius.gameserver.data.xml.MapRegionData;
 import org.l2jmobius.gameserver.entity.Location;
@@ -459,7 +460,7 @@ public class InstanceTemplate extends ListenersContainer
 	 */
 	public int getDuration()
 	{
-		return _duration;
+		return InstanceSchedulesConfig.getEffectiveInstanceDuration(_templateId, _duration);
 	}
 	
 	/**
@@ -605,6 +606,23 @@ public class InstanceTemplate extends ListenersContainer
 	 */
 	public long calculateReenterTime()
 	{
+		final InstanceSchedulesConfig.ScheduleRule rule = InstanceSchedulesConfig.getInstanceRule(_templateId);
+		if (rule != null)
+		{
+			if (rule.getResetMode() == InstanceSchedulesConfig.ResetMode.NONE)
+			{
+				return -1;
+			}
+			if (rule.getResetMode() == InstanceSchedulesConfig.ResetMode.DAILY)
+			{
+				return InstanceSchedulesConfig.getNextDailyResetMillis();
+			}
+		}
+		else if (InstanceSchedulesConfig.FORCE_DAILY_ONE_HOUR_LIMIT && (_reenterType != InstanceReenterType.NONE))
+		{
+			return InstanceSchedulesConfig.getNextDailyResetMillis();
+		}
+		
 		long time = -1;
 		for (InstanceReenterTimeHolder data : _reenterData)
 		{

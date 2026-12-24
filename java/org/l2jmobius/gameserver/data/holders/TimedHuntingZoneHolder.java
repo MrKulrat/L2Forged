@@ -24,6 +24,7 @@ import java.time.LocalTime;
 import java.util.Collections;
 import java.util.List;
 
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.entity.Location;
 import org.l2jmobius.gameserver.entity.item.holders.ItemHolder;
 
@@ -137,7 +138,7 @@ public class TimedHuntingZoneHolder
 	 */
 	public int getInitialTime()
 	{
-		return _initialTime;
+		return InstanceSchedulesConfig.getEffectiveTimedZoneInitialTimeMillis(_id, _initialTime);
 	}
 	
 	/**
@@ -146,7 +147,8 @@ public class TimedHuntingZoneHolder
 	 */
 	public int getMaximumAddedTime()
 	{
-		return _maximumAddedTime;
+		final int effectiveInitial = getInitialTime();
+		return ((_maximumAddedTime > 0) && (_maximumAddedTime < effectiveInitial)) ? effectiveInitial : _maximumAddedTime;
 	}
 	
 	/**
@@ -155,7 +157,7 @@ public class TimedHuntingZoneHolder
 	 */
 	public int getResetDelay()
 	{
-		return _resetDelay;
+		return InstanceSchedulesConfig.getEffectiveTimedZoneResetDelayMillis(_id, _resetDelay);
 	}
 	
 	/**
@@ -254,7 +256,7 @@ public class TimedHuntingZoneHolder
 	 */
 	public boolean isWeekly()
 	{
-		return _weekly;
+		return InstanceSchedulesConfig.isEffectiveTimedZoneWeekly(_id, _weekly);
 	}
 	
 	/**
@@ -344,18 +346,31 @@ public class TimedHuntingZoneHolder
 	 */
 	public boolean isMatchingZoneOpen()
 	{
+		boolean xmlOpen = false;
 		if (isMatchingZone())
 		{
 			final LocalTime now = LocalTime.now();
 			if (_startTime.isBefore(_endTime))
 			{
-				return !now.isBefore(_startTime) && !now.isAfter(_endTime);
+				xmlOpen = !now.isBefore(_startTime) && !now.isAfter(_endTime);
 			}
-			
-			return !now.isBefore(_startTime) || !now.isAfter(_endTime);
+			else
+			{
+				xmlOpen = !now.isBefore(_startTime) || !now.isAfter(_endTime);
+			}
 		}
 		
-		return false;
+		return InstanceSchedulesConfig.isTimedZoneOpenNow(_id, xmlOpen);
+	}
+	
+	/**
+	 * Checks whether this hunting zone is currently open according to custom schedule overrides and XML settings.
+	 * @return {@code true} if entry is currently allowed, {@code false} otherwise.
+	 */
+	public boolean isOpenNow()
+	{
+		final boolean xmlDefault = !isMatchingZone() || isMatchingZoneOpen();
+		return InstanceSchedulesConfig.isTimedZoneOpenNow(_id, xmlDefault);
 	}
 	
 	/**

@@ -290,7 +290,7 @@ public class TimedHunting extends InstanceScript
 		if (!world.getParameters().getBoolean("PlayerEnter", false))
 		{
 			world.setParameter("PlayerEnter", true);
-			world.setDuration(10);
+			world.setDuration(org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig.getEffectiveInstanceDuration(world.getTemplateId(), 10));
 			
 			player.sendPacket(getRandomEntry(ZONE_EFFECTS));
 			replaceNormalSkills(player);

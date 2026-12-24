@@ -27,6 +27,7 @@ import java.util.concurrent.ScheduledFuture;
 
 import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.commons.time.SchedulingPattern;
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.instancezone.Instance;
@@ -280,7 +281,20 @@ public class PaganTempleManager extends InstanceScript
 					createTask(world, TASK_SPAWN_ELITE_02, ThreadPool.schedule(() -> actionForEliteMonsters(world, false, true), PATTERN_ELITE_MONSTER_02.nextFromNow()));
 				}
 				
-				createTask(world, TASK_END_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, CLOSED), PATTERN_END_OF_ZONE.nextFromNow()));
+				if (!InstanceSchedulesConfig.INSTANCES_ALWAYS_AVAILABLE && (InstanceSchedulesConfig.getInstanceRule(INSTANCE_TEMPLATE_ID) == null) && (InstanceSchedulesConfig.getTimedZoneRule(TIME_HUNTING_ZONE_ID) == null))
+				{
+					createTask(world, TASK_END_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, CLOSED), PATTERN_END_OF_ZONE.nextFromNow()));
+				}
+				else
+				{
+					createTask(world, TASK_END_ZONE, ThreadPool.scheduleAtFixedRate(() ->
+					{
+						if (!isAvailableToEnter(null))
+						{
+							changeStatusOfInstance(world, CLOSED);
+						}
+					}, 60_000L, 60_000L));
+				}
 				break;
 			}
 			case CLOSED:
@@ -329,7 +343,20 @@ public class PaganTempleManager extends InstanceScript
 				stopTask(world, VARIABLE_ANDREAS_BOSS_THINK_TASK, true, true);
 				stopTask(world, TASK_SPAWN_ELITE_01, true, true);
 				stopTask(world, TASK_SPAWN_ELITE_02, true, true);
-				createTask(world, TASK_START_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, NORMAL), PATTERN_START_OF_ZONE.nextFromNow()));
+				if (!InstanceSchedulesConfig.INSTANCES_ALWAYS_AVAILABLE && (InstanceSchedulesConfig.getInstanceRule(INSTANCE_TEMPLATE_ID) == null) && (InstanceSchedulesConfig.getTimedZoneRule(TIME_HUNTING_ZONE_ID) == null))
+				{
+					createTask(world, TASK_START_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, NORMAL), PATTERN_START_OF_ZONE.nextFromNow()));
+				}
+				else
+				{
+					createTask(world, TASK_START_ZONE, ThreadPool.scheduleAtFixedRate(() ->
+					{
+						if (isAvailableToEnter(null))
+						{
+							changeStatusOfInstance(world, NORMAL);
+						}
+					}, 60_000L, 60_000L));
+				}
 				break;
 			}
 			case ANDREAS_BOSS:
@@ -513,7 +540,7 @@ public class PaganTempleManager extends InstanceScript
 	 */
 	public static boolean isAvailableToEnter(Player player)
 	{
-		return true; // TimedHuntingZoneData.getInstance().canEnter(TIME_HUNTING_ZONE_ID, player, true);
+		return InstanceSchedulesConfig.isInstanceOpenNow(INSTANCE_TEMPLATE_ID) && InstanceSchedulesConfig.isTimedZoneOpenNow(TIME_HUNTING_ZONE_ID, true);
 	}
 	
 	/**

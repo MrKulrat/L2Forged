@@ -27,6 +27,7 @@ import java.util.concurrent.ScheduledFuture;
 
 import org.l2jmobius.commons.threads.ThreadPool;
 import org.l2jmobius.commons.time.SchedulingPattern;
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.instancezone.Instance;
@@ -140,11 +141,11 @@ public class KelbimFortressManager extends InstanceScript
 	@Override
 	public void onInstanceEnter(Player player, Instance instance)
 	{
-		// if (instance.getStatus() == CLOSED || !isAvailableToEnter(player))
-		// {
-		// instance.ejectPlayer(player);
-		// return;
-		// }
+		if ((instance.getStatus() == CLOSED) || !isAvailableToEnter(player))
+		{
+			instance.ejectPlayer(player);
+			return;
+		}
 		
 		super.onInstanceEnter(player, instance);
 	}
@@ -234,7 +235,20 @@ public class KelbimFortressManager extends InstanceScript
 					createTask(world, TASK_SPAWN_ELITE, ThreadPool.schedule(() -> actionForEliteMonsters(world, true), PATTERN_SPAWN_ELITE_MONSTER.nextFromNow()));
 				}
 				
-				createTask(world, TASK_END_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, CLOSED), PATTERN_END_OF_ZONE.nextFromNow()));
+				if (!InstanceSchedulesConfig.INSTANCES_ALWAYS_AVAILABLE && (InstanceSchedulesConfig.getInstanceRule(INSTANCE_TEMPLATE_ID) == null) && (InstanceSchedulesConfig.getTimedZoneRule(TIME_HUNTING_ZONE_ID) == null))
+				{
+					createTask(world, TASK_END_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, CLOSED), PATTERN_END_OF_ZONE.nextFromNow()));
+				}
+				else
+				{
+					createTask(world, TASK_END_ZONE, ThreadPool.scheduleAtFixedRate(() ->
+					{
+						if (!isAvailableToEnter(null))
+						{
+							changeStatusOfInstance(world, CLOSED);
+						}
+					}, 60_000L, 60_000L));
+				}
 				break;
 			}
 			case CLOSED:
@@ -264,7 +278,20 @@ public class KelbimFortressManager extends InstanceScript
 				stopTask(world, TASK_END_ZONE, true, false);
 				stopTask(world, TASK_KELBIM_CHECK_STATUS, true, true);
 				stopTask(world, TASK_SPAWN_ELITE, true, true);
-				createTask(world, TASK_START_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, NORMAL), PATTERN_START_OF_ZONE.nextFromNow()));
+				if (!InstanceSchedulesConfig.INSTANCES_ALWAYS_AVAILABLE && (InstanceSchedulesConfig.getInstanceRule(INSTANCE_TEMPLATE_ID) == null) && (InstanceSchedulesConfig.getTimedZoneRule(TIME_HUNTING_ZONE_ID) == null))
+				{
+					createTask(world, TASK_START_ZONE, ThreadPool.schedule(() -> changeStatusOfInstance(world, NORMAL), PATTERN_START_OF_ZONE.nextFromNow()));
+				}
+				else
+				{
+					createTask(world, TASK_START_ZONE, ThreadPool.scheduleAtFixedRate(() ->
+					{
+						if (isAvailableToEnter(null))
+						{
+							changeStatusOfInstance(world, NORMAL);
+						}
+					}, 60_000L, 60_000L));
+				}
 				break;
 			}
 			case KELBIM_FIRST:
@@ -459,7 +486,7 @@ public class KelbimFortressManager extends InstanceScript
 	 */
 	public static boolean isAvailableToEnter(Player player)
 	{
-		return true; // TimedHuntingZoneData.getInstance().canEnter(TIME_HUNTING_ZONE_ID, player, true);
+		return InstanceSchedulesConfig.isInstanceOpenNow(INSTANCE_TEMPLATE_ID) && InstanceSchedulesConfig.isTimedZoneOpenNow(TIME_HUNTING_ZONE_ID, true);
 	}
 	
 	/**

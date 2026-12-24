@@ -24,6 +24,7 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
 
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.entity.Location;
 import org.l2jmobius.gameserver.entity.actor.Npc;
 import org.l2jmobius.gameserver.entity.actor.Player;
@@ -156,6 +157,13 @@ public abstract class InstanceScript extends Script
 			if (group == null)
 			{
 				LOGGER.warning("Instance " + instanceTemplate.getName() + " (" + templateId + ") has invalid group size limits!");
+				return;
+			}
+			
+			// Validate schedule window unless GM.
+			if (!player.isGM() && !InstanceSchedulesConfig.isInstanceOpenNow(templateId))
+			{
+				player.sendMessage("This instance is not currently available.");
 				return;
 			}
 			

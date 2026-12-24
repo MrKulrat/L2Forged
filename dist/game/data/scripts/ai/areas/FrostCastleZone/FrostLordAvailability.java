@@ -25,6 +25,7 @@ import java.util.concurrent.TimeUnit;
 import java.util.logging.Logger;
 
 import org.l2jmobius.commons.threads.ThreadPool;
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.managers.GlobalVariablesManager;
 
 /**
@@ -51,7 +52,6 @@ public class FrostLordAvailability
 		11,
 		59
 	};
-	private static final long ONE_DAY_IN_MILLIS = TimeUnit.DAYS.toMillis(1);
 	
 	/**
 	 * Initializes the {@code FrostLordAvailability} class.<br>
@@ -60,94 +60,38 @@ public class FrostLordAvailability
 	 */
 	public FrostLordAvailability()
 	{
-		frostLordCastleActivation(DAYS_OF_WEEK, ACTIVATION_TIME);
-		frostLordCastleDeactivation(DAYS_OF_WEEK, DEACTIVATION_TIME);
+		syncAvailability(true);
+		ThreadPool.scheduleAtFixedRate(() -> syncAvailability(false), TimeUnit.MINUTES.toMillis(1), TimeUnit.MINUTES.toMillis(1));
 	}
 	
-	/**
-	 * Schedules the activation of the Frost Lord castle.<br>
-	 * This method uses a {@code ThreadPool} to run tasks at specific intervals.<br>
-	 * It calculates delays based on the provided days and times.
-	 * @param daysOfWeek An array of integers representing the days of the week for activation.
-	 * @param time An array containing the hour and minute for activation.
-	 */
-	private void frostLordCastleActivation(int[] daysOfWeek, int[] time)
+	private void syncAvailability(boolean forceLog)
 	{
-		for (int dayOfWeek : daysOfWeek)
+		final boolean shouldBeOpen = InstanceSchedulesConfig.isTimedZoneOpenNow(18, isOfficialOpenNow());
+		final boolean currentlyOpen = GlobalVariablesManager.getInstance().getBoolean("AvailableFrostLord", false);
+		if (forceLog || (shouldBeOpen != currentlyOpen))
 		{
-			final long initialDelay = getNextDelay(dayOfWeek, time[0], time[1]);
-			final long period = ONE_DAY_IN_MILLIS * 7;
-			ThreadPool.scheduleAtFixedRate(this::enableFrostLord, initialDelay, period);
+			GlobalVariablesManager.getInstance().set("AvailableFrostLord", shouldBeOpen);
+			LOGGER.info("Frost Lord " + (shouldBeOpen ? "enabled." : "disabled."));
 		}
 	}
 	
-	/**
-	 * Schedules the deactivation of the Frost Lord castle.<br>
-	 * This method uses {@code ThreadPool} to run {@code disableFrostLord} at specific times.<br>
-	 * It calculates the delay based on the provided days and hours.
-	 * @param daysOfWeek An array of integers representing the days of the week for deactivation.
-	 * @param time An array containing the hour and minute for deactivation.
-	 */
-	private void frostLordCastleDeactivation(int[] daysOfWeek, int[] time)
+	private boolean isOfficialOpenNow()
 	{
-		for (int dayOfWeek : daysOfWeek)
+		final java.util.Calendar now = java.util.Calendar.getInstance();
+		final int day = now.get(java.util.Calendar.DAY_OF_WEEK);
+		final int hour = now.get(java.util.Calendar.HOUR_OF_DAY);
+		final int min = now.get(java.util.Calendar.MINUTE);
+		final int curMin = (hour * 60) + min;
+		final int startMin = (ACTIVATION_TIME[0] * 60) + ACTIVATION_TIME[1];
+		final int endMin = (DEACTIVATION_TIME[0] * 60) + DEACTIVATION_TIME[1];
+		for (int d : DAYS_OF_WEEK)
 		{
-			final long initialDelay = getNextDelay(dayOfWeek, time[0], time[1]);
-			final long period = ONE_DAY_IN_MILLIS * 7;
-			ThreadPool.scheduleAtFixedRate(this::disableFrostLord, initialDelay, period);
+			if ((d == day) && ((curMin >= startMin) || (curMin <= endMin)))
+			{
+				return true;
+			}
 		}
-	}
-	
-	/**
-	 * Calculates the time remaining until the next scheduled event.<br>
-	 * It compares the current system time with a target date and time.<br>
-	 * The result is returned in milliseconds.
-	 * @param dayOfWeek The target day of the week as an {@code int}.
-	 * @param hour The target hour in 24-hour format as an {@code int}.
-	 * @param minute The target minute as an {@code int}.
-	 * @return The number of milliseconds until the next activation.
-	 */
-	private long getNextDelay(int dayOfWeek, int hour, int minute)
-	{
-		final Calendar now = Calendar.getInstance();
-		final int currentDayOfWeek = now.get(Calendar.DAY_OF_WEEK);
-		final int daysUntilNextActivation = ((dayOfWeek + 7) - currentDayOfWeek) % 7;
-		
-		final Calendar activationTime = Calendar.getInstance();
-		activationTime.add(Calendar.DAY_OF_YEAR, daysUntilNextActivation);
-		activationTime.set(Calendar.HOUR_OF_DAY, hour);
-		activationTime.set(Calendar.MINUTE, minute);
-		activationTime.set(Calendar.SECOND, 0);
-		
-		final long nowMillis = now.getTimeInMillis();
-		if (activationTime.getTimeInMillis() < nowMillis)
-		{
-			activationTime.add(Calendar.DAY_OF_YEAR, 1);
-		}
-		
-		return activationTime.getTimeInMillis() - nowMillis;
-	}
-	
-	/**
-	 * Activates the Frost Lord status.<br>
-	 * Sets the {@code AvailableFrostLord} variable to {@code true}.<br>
-	 * Logs a confirmation message to the server log.
-	 */
-	private void enableFrostLord()
-	{
-		GlobalVariablesManager.getInstance().set("AvailableFrostLord", true);
-		LOGGER.info("Frost Lord enabled.");
-	}
-	
-	/**
-	 * Disables the Frost Lord availability.<br>
-	 * Sets the {@code AvailableFrostLord} variable to {@code false}.<br>
-	 * Logs a message confirming the deactivation.
-	 */
-	private void disableFrostLord()
-	{
-		GlobalVariablesManager.getInstance().set("AvailableFrostLord", false);
-		LOGGER.info("Frost Lord disabled.");
+		return false;
 	}
 	
 	/**

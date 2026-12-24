@@ -38,6 +38,7 @@ import org.l2jmobius.gameserver.config.custom.FactionSystemConfig;
 import org.l2jmobius.gameserver.config.custom.FakePlayersConfig;
 import org.l2jmobius.gameserver.config.custom.FindPvpConfig;
 import org.l2jmobius.gameserver.config.custom.FreeMountsConfig;
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.config.custom.MerchantZeroSellPriceConfig;
 import org.l2jmobius.gameserver.config.custom.MultilingualSupportConfig;
 import org.l2jmobius.gameserver.config.custom.NoblessMasterConfig;
@@ -129,6 +130,7 @@ public class ConfigLoader
 		FakePlayersConfig.load();
 		FindPvpConfig.load();
 		FreeMountsConfig.load();
+		InstanceSchedulesConfig.load();
 		MerchantZeroSellPriceConfig.load();
 		MultilingualSupportConfig.load();
 		NoblessMasterConfig.load();

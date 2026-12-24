@@ -336,7 +336,7 @@ public class DwellingOfSpirits extends InstanceScript
 		if (!player.getInstanceWorld().getParameters().getBoolean("PlayerEnter", false))
 		{
 			player.getInstanceWorld().setParameter("PlayerEnter", true);
-			player.getInstanceWorld().setDuration(30);
+			player.getInstanceWorld().setDuration(org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig.getEffectiveInstanceDuration(player.getInstanceWorld().getTemplateId(), 30));
 			startEvent(npc, player);
 		}
 		

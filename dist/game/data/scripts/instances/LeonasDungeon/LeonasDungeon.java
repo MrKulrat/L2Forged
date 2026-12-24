@@ -256,7 +256,7 @@ public class LeonasDungeon extends InstanceScript
 				if (!instance.getParameters().getBoolean("PlayerEnter", false))
 				{
 					instance.setParameter("PlayerEnter", true);
-					instance.setDuration(30);
+					instance.setDuration(org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig.getEffectiveInstanceDuration(instance.getTemplateId(), 30));
 					startEvent(npc, player);
 				}
 				break;
@@ -273,7 +273,7 @@ public class LeonasDungeon extends InstanceScript
 				if (!instance.getParameters().getBoolean("PlayerEnter", false))
 				{
 					instance.setParameter("PlayerEnter", true);
-					instance.setDuration(30);
+					instance.setDuration(org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig.getEffectiveInstanceDuration(instance.getTemplateId(), 30));
 					startEvent(npc, player);
 				}
 				break;
@@ -290,7 +290,7 @@ public class LeonasDungeon extends InstanceScript
 				if (!instance.getParameters().getBoolean("PlayerEnter", false))
 				{
 					instance.setParameter("PlayerEnter", true);
-					instance.setDuration(30);
+					instance.setDuration(org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig.getEffectiveInstanceDuration(instance.getTemplateId(), 30));
 					startEvent(npc, player);
 				}
 				break;

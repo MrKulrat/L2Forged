@@ -25,6 +25,7 @@ import java.time.LocalTime;
 import java.util.logging.Logger;
 
 import org.l2jmobius.commons.threads.ThreadPool;
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.data.holders.TimedHuntingZoneHolder;
 import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
 import org.l2jmobius.gameserver.entity.World;
@@ -73,11 +74,17 @@ public class MatchingTimedHuntingZoneTaskManager
 	 */
 	private void scheduleNextEvent(TimedHuntingZoneHolder zone)
 	{
+		if (InstanceSchedulesConfig.isMatchingZoneContinuousOpen(zone.getZoneId()))
+		{
+			ThreadPool.schedule(() -> scheduleNextEvent(zone), 60_000);
+			return;
+		}
+		
 		final LocalTime now = LocalTime.now();
 		final LocalTime start = zone.getStartTime();
 		final LocalTime end = start.plusMinutes(5); // 5 minutes registration window.
 		
-		boolean isOpen = zone.isMatchingZoneOpen();
+		final boolean isOpen = zone.isMatchingZoneOpen();
 		long delayToNextState;
 		
 		if (isOpen)
@@ -95,7 +102,7 @@ public class MatchingTimedHuntingZoneTaskManager
 		{
 			broadcastState(zone, !isOpen); // Toggle state.
 			scheduleNextEvent(zone); // Recursively schedule next.
-		}, delayToNextState);
+		}, Math.max(delayToNextState, 1000L));
 	}
 	
 	/**
@@ -161,9 +168,17 @@ public class MatchingTimedHuntingZoneTaskManager
 		final int nState = state ? 1 : 2; // 1 = OPEN, 2 = CLOSED (Hide HUD)
 		final int nowTime = (int) (System.currentTimeMillis() / 1000);
 		
-		// Time left is the diff between now and the end of the 5 minute registration.
-		final LocalTime end = zone.getStartTime().plusMinutes(5);
-		final long timeLeftMillis = calculateDelay(LocalTime.now(), end);
+		// Time left is the diff between now and the end of the registration or end of day.
+		final long timeLeftMillis;
+		if (InstanceSchedulesConfig.isMatchingZoneContinuousOpen(zone.getZoneId()))
+		{
+			timeLeftMillis = Math.max(1000L, InstanceSchedulesConfig.getNextDailyResetMillis() - System.currentTimeMillis());
+		}
+		else
+		{
+			final LocalTime end = zone.getStartTime().plusMinutes(5);
+			timeLeftMillis = calculateDelay(LocalTime.now(), end);
+		}
 		
 		// If it's closing (state == false), time left is 0.
 		final int timeLeft = state ? (int) (timeLeftMillis / 1000) : 0;

@@ -23,6 +23,7 @@ package org.l2jmobius.gameserver.network.serverpackets.huntingzones;
 import java.util.List;
 
 import org.l2jmobius.commons.network.buffer.WriteBuffer;
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.data.holders.TimedHuntingZoneHolder;
 import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
 import org.l2jmobius.gameserver.entity.actor.Player;
@@ -53,7 +54,8 @@ public class TimedHuntingZoneList extends ServerPacket
 	{
 		_player = player;
 		_isInTimedHuntingZone = player.isInsideZone(ZoneId.TIMED_HUNTING);
-		_timedHuntingZoneList = TimedHuntingZoneData.getInstance().getAllHuntingZones().stream().parallel().filter(t -> ((t.isEvenWeek() == GlobalVariablesManager.getInstance().getBoolean(GlobalVariablesManager.IS_EVEN_WEEK, true)) || !t.isSwapWeek()) && t.isVisible()).toList();
+		final boolean serverEvenWeek = GlobalVariablesManager.getInstance().getBoolean(GlobalVariablesManager.IS_EVEN_WEEK, true);
+		_timedHuntingZoneList = TimedHuntingZoneData.getInstance().getAllHuntingZones().stream().parallel().filter(t -> !InstanceSchedulesConfig.shouldHideSwapWeekZone(t.getZoneId(), t.isSwapWeek(), t.isEvenWeek(), serverEvenWeek) && t.isVisible()).toList();
 	}
 	
 	@Override
@@ -85,7 +87,13 @@ public class TimedHuntingZoneList extends ServerPacket
 			buffer.writeInt(holder.getInitialTime() / 1000); // remain time base
 			
 			int remainingTime = _player.getTimedHuntingZoneRemainingTime(zoneId);
-			if ((remainingTime == 0) && ((_player.getTimedHuntingZoneInitialEntry(zoneId) + holder.getResetDelay()) < currentTime))
+			final long initialEntry = _player.getTimedHuntingZoneInitialEntry(zoneId);
+			final boolean dailyResetPassed = !holder.isWeekly() && (initialEntry < InstanceSchedulesConfig.getLastDailyResetMillis());
+			if ((remainingTime == 0) && (dailyResetPassed || ((initialEntry + holder.getResetDelay()) < currentTime)))
+			{
+				remainingTime = holder.getInitialTime();
+			}
+			else if (dailyResetPassed)
 			{
 				remainingTime = holder.getInitialTime();
 			}
@@ -95,8 +103,8 @@ public class TimedHuntingZoneList extends ServerPacket
 			buffer.writeInt(_player.getVariables().getInt(PlayerVariables.HUNTING_ZONE_REMAIN_REFILL + zoneId, holder.getRemainRefillTime()));
 			buffer.writeInt(holder.getRefillTimeMax());
 			
-			boolean isFieldActivated = !_isInTimedHuntingZone;
-			if ((zoneId == 18) && !GlobalVariablesManager.getInstance().getBoolean("AvailableFrostLord", false))
+			boolean isFieldActivated = !_isInTimedHuntingZone && holder.isOpenNow();
+			if ((zoneId == 18) && !InstanceSchedulesConfig.INSTANCES_ALWAYS_AVAILABLE && !GlobalVariablesManager.getInstance().getBoolean("AvailableFrostLord", false))
 			{
 				isFieldActivated = false;
 			}

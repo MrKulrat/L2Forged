@@ -20,6 +20,7 @@
  */
 package org.l2jmobius.gameserver.network.clientpackets.huntingzones;
 
+import org.l2jmobius.gameserver.config.custom.InstanceSchedulesConfig;
 import org.l2jmobius.gameserver.data.holders.TimedHuntingZoneHolder;
 import org.l2jmobius.gameserver.data.xml.TimedHuntingZoneData;
 import org.l2jmobius.gameserver.entity.actor.Player;
@@ -119,6 +120,12 @@ public class ExTimedHuntingZoneEnter extends ClientPacket
 			return;
 		}
 		
+		if (!holder.isOpenNow())
+		{
+			player.sendMessage("This hunting zone is not currently available.");
+			return;
+		}
+		
 		final int playerLevel = player.getLevel();
 		if ((playerLevel < holder.getMinLevel()) || (playerLevel > holder.getMaxLevel()))
 		{
@@ -129,6 +136,12 @@ public class ExTimedHuntingZoneEnter extends ClientPacket
 		// TODO: Move shared instance cooldown to XML.
 		final long currentTime = System.currentTimeMillis();
 		final int instanceId = holder.getInstanceId();
+		if ((instanceId > 0) && !InstanceSchedulesConfig.isInstanceOpenNow(instanceId))
+		{
+			player.sendMessage("This instance is not currently available.");
+			return;
+		}
+		
 		if ((instanceId > 0) && holder.isSoloInstance())
 		{
 			if (instanceId == 228) // Cooldown for Training Zone instance.
@@ -141,7 +154,17 @@ public class ExTimedHuntingZoneEnter extends ClientPacket
 			}
 			else // Shared cooldown for all Transcendent instances.
 			{
-				for (int instId = 208; instId <= 213; instId++)
+				for (int instId : new int[]
+				{
+					208,
+					209,
+					210,
+					211,
+					212,
+					213,
+					215,
+					229
+				})
 				{
 					if (InstanceManager.getInstance().getInstanceTime(player, instId) > currentTime)
 					{
@@ -152,38 +175,44 @@ public class ExTimedHuntingZoneEnter extends ClientPacket
 			}
 		}
 		
-		long endTime = currentTime + player.getTimedHuntingZoneRemainingTime(_zoneId);
+		long remainingTime = player.getTimedHuntingZoneRemainingTime(_zoneId);
 		final long lastEntryTime = player.getVariables().getLong(PlayerVariables.HUNTING_ZONE_ENTRY + _zoneId, 0);
-		if ((lastEntryTime + holder.getResetDelay()) < currentTime)
+		final boolean dailyResetPassed = !holder.isWeekly() && (lastEntryTime < InstanceSchedulesConfig.getLastDailyResetMillis());
+		if (dailyResetPassed || ((lastEntryTime + holder.getResetDelay()) < currentTime))
 		{
-			if (endTime == currentTime)
+			if ((remainingTime == 0) || dailyResetPassed)
 			{
-				endTime += holder.getInitialTime();
+				remainingTime = holder.getInitialTime();
 			}
 			
 			player.getVariables().set(PlayerVariables.HUNTING_ZONE_ENTRY + _zoneId, currentTime);
 		}
 		
+		final long endTime = currentTime + remainingTime;
+		
 		if (endTime > currentTime)
 		{
 			final int entryItemId = holder.getEntryItemId();
 			final int entryFee = holder.getEntryFee();
-			if (entryItemId == Inventory.ADENA_ID)
+			if (entryFee > 0)
 			{
-				if (player.getAdena() > entryFee)
+				if (entryItemId == Inventory.ADENA_ID)
 				{
-					player.reduceAdena(ItemProcessType.FEE, entryFee, player, true);
+					if (player.getAdena() >= entryFee)
+					{
+						player.reduceAdena(ItemProcessType.FEE, entryFee, player, true);
+					}
+					else
+					{
+						player.sendMessage("Not enough adena.");
+						return;
+					}
 				}
-				else
+				else if (!player.destroyItemByItemId(ItemProcessType.FEE, entryItemId, entryFee, player, true))
 				{
-					player.sendMessage("Not enough adena.");
+					player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS);
 					return;
 				}
-			}
-			else if (!player.destroyItemByItemId(ItemProcessType.FEE, entryItemId, entryFee, player, true))
-			{
-				player.sendPacket(SystemMessageId.YOU_DO_NOT_HAVE_ENOUGH_REQUIRED_ITEMS);
-				return;
 			}
 			
 			player.getVariables().set(PlayerVariables.LAST_HUNTING_ZONE_ID, _zoneId);
