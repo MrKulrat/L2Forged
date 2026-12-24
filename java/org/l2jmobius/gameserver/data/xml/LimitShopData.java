@@ -22,7 +22,9 @@ package org.l2jmobius.gameserver.data.xml;
 
 import java.io.File;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.logging.Logger;
 
 import org.w3c.dom.Document;
@@ -31,7 +33,9 @@ import org.w3c.dom.Node;
 
 import org.l2jmobius.commons.util.IXmlReader;
 import org.l2jmobius.gameserver.data.holders.LimitShopProductHolder;
+import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.entity.item.ItemTemplate;
+import org.l2jmobius.gameserver.mechanics.variables.AccountVariables;
 import org.l2jmobius.gameserver.util.StatSet;
 
 /**
@@ -44,6 +48,7 @@ public class LimitShopData implements IXmlReader
 	private static final Logger LOGGER = Logger.getLogger(LimitShopData.class.getName());
 	
 	private final List<LimitShopProductHolder> _products = new ArrayList<>();
+	private final Map<Integer, List<LimitShopProductHolder>> _relayProducts = new HashMap<>();
 	
 	/**
 	 * Constructs a new {@code LimitShopData} object.<br>
@@ -64,6 +69,7 @@ public class LimitShopData implements IXmlReader
 	public void load()
 	{
 		_products.clear();
+		_relayProducts.clear();
 		parseDatapackFile("data/LimitShop.xml");
 		
 		if (!_products.isEmpty())
@@ -132,6 +138,7 @@ public class LimitShopData implements IXmlReader
 				int accountWeeklyLimit = 0;
 				int accountMonthlyLimit = 0;
 				int accountBuyLimit = 0;
+				final List<int[]> productions = new ArrayList<>();
 				
 				int ingredientIdx = 0;
 				
@@ -184,10 +191,34 @@ public class LimitShopData implements IXmlReader
 						{
 							LOGGER.severe(getClass().getSimpleName() + ": Production item template null for itemId: " + productionId + " productId: " + id);
 						}
+						
+						productions.add(new int[]
+						{
+							productionId,
+							productionCount,
+							productionEnchant2,
+							accountDailyLimit,
+							accountWeeklyLimit,
+							accountMonthlyLimit,
+							accountBuyLimit
+						});
 					}
 				}
 				
-				_products.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, productionId, productionCount, 100, false, 0, 0, productionEnchant2, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0f, false, accountDailyLimit, accountWeeklyLimit, accountMonthlyLimit, accountBuyLimit, false, 0L, null, null));
+				if (productions.size() > 1)
+				{
+					final List<LimitShopProductHolder> relaySteps = new ArrayList<>(productions.size());
+					for (int[] prod : productions)
+					{
+						relaySteps.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, prod[0], prod[1], 100, false, 0, 0, prod[2], 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0f, false, prod[3], prod[4], prod[5], prod[6], false, 0L, null, null));
+					}
+					_products.add(relaySteps.get(0));
+					_relayProducts.put(id, relaySteps);
+				}
+				else
+				{
+					_products.add(new LimitShopProductHolder(id, category, minLevel, maxLevel, ingredientIds, ingredientQuantities, ingredientEnchants, productionId, productionCount, 100, false, 0, 0, productionEnchant2, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0, false, 0, 0, 0, 0f, false, accountDailyLimit, accountWeeklyLimit, accountMonthlyLimit, accountBuyLimit, false, 0L, null, null));
+				}
 			}
 		}
 	}
@@ -219,6 +250,61 @@ public class LimitShopData implements IXmlReader
 	public List<LimitShopProductHolder> getProducts()
 	{
 		return _products;
+	}
+	
+	/**
+	 * Resolves the active relay step for a player and product.<br>
+	 * Returns the first step that has not reached its account limit, or the last step if all are exhausted.
+	 * @param player The {@code Player} purchasing or viewing the shop.
+	 * @param product The base {@code LimitShopProductHolder}.
+	 * @return The active {@code LimitShopProductHolder} step for the player.
+	 */
+	public LimitShopProductHolder getCurrentRelayProduct(Player player, LimitShopProductHolder product)
+	{
+		final List<LimitShopProductHolder> steps = _relayProducts.get(product.getId());
+		if ((steps == null) || steps.isEmpty())
+		{
+			return product;
+		}
+		
+		for (LimitShopProductHolder step : steps)
+		{
+			final int productionId = step.getProductionId();
+			if (step.getAccountDailyLimit() > 0)
+			{
+				if (player.getAccountVariables().getInt(AccountVariables.LCOIN_SHOP_PRODUCT_DAILY_COUNT + productionId, 0) < step.getAccountDailyLimit())
+				{
+					return step;
+				}
+			}
+			else if (step.getAccountWeeklyLimit() > 0)
+			{
+				if (player.getAccountVariables().getInt(AccountVariables.LCOIN_SHOP_PRODUCT_WEEKLY_COUNT + productionId, 0) < step.getAccountWeeklyLimit())
+				{
+					return step;
+				}
+			}
+			else if (step.getAccountMonthlyLimit() > 0)
+			{
+				if (player.getAccountVariables().getInt(AccountVariables.LCOIN_SHOP_PRODUCT_MONTHLY_COUNT + productionId, 0) < step.getAccountMonthlyLimit())
+				{
+					return step;
+				}
+			}
+			else if (step.getAccountBuyLimit() > 0)
+			{
+				if (player.getAccountVariables().getInt(AccountVariables.LCOIN_SHOP_PRODUCT_COUNT + productionId, 0) < step.getAccountBuyLimit())
+				{
+					return step;
+				}
+			}
+			else
+			{
+				return step;
+			}
+		}
+		
+		return steps.get(steps.size() - 1);
 	}
 	
 	/**

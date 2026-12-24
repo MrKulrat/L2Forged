@@ -155,25 +155,16 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40706">
-		<name>Maphr's Scroll</name>
-		<effects>
-			<effect name="toLevel">
-				<amount>1</amount>
-			</effect>
-			<effect name="A2">
-				<amount>1</amount>
-			</effect>
-			<effect name="SELF">
-				<amount>1</amount>
-			</effect>
-			<effect name="abnormalTime">
-				<amount>1200</amount>
-			</effect>
-			<effect name="stayAfterDeath">
-				<amount>true</amount>
-			</effect>
-		</effects>
+	<skill id="40706" toLevel="1" name="Maphr's Scroll">
+		<icon>icon.scrl_of_ench_amber</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>true</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
 	</skill>
 	<skill id="40707">
 		<name>Maphr's Scroll</name>
@@ -235,17 +226,17 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40710">
-		<name>Elixir of Life</name>
+	<skill id="40710" toLevel="1" name="Elixir of Life">
+		<icon>icon.etc_super_hp_potion_i00</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<isMagic>2</isMagic>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>300000</reuseDelay>
 		<effects>
-			<effect name="toLevel">
-				<amount>1</amount>
-			</effect>
-			<effect name="A1">
-				<amount>1</amount>
-			</effect>
-			<effect name="SELF">
-				<amount>1</amount>
+			<effect name="HpCpHeal">
+				<power>150000</power>
 			</effect>
 		</effects>
 	</skill>
@@ -260,47 +251,64 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40712">
-		<name>Berserker's Scroll - Artisan</name>
-		<toLevel>1</toLevel>
-		<level>1</level>
-		<type>A2</type>
-		<target>SELF</target>
+	<skill id="40712" toLevel="1" name="Berserker's Scroll - Artisan">
+		<icon>icon.etc_scroll_white_i00</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
 		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>false</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="STR">
+			<effect name="StatUp">
 				<amount>1</amount>
+				<stat>STR</stat>
 			</effect>
-			<effect name="INT">
+			<effect name="StatUp">
 				<amount>1</amount>
+				<stat>INT</stat>
 			</effect>
-			<effect name="PAtk">
+			<effect name="PhysicalAttack">
 				<amount>200</amount>
+				<mode>DIFF</mode>
 			</effect>
-			<effect name="MAtk">
+			<effect name="MagicalAttack">
 				<amount>200</amount>
+				<mode>DIFF</mode>
 			</effect>
 			<effect name="PhysicalAttackSpeed">
 				<amount>200</amount>
+				<mode>DIFF</mode>
 			</effect>
 			<effect name="MagicalAttackSpeed">
 				<amount>200</amount>
+				<mode>DIFF</mode>
 			</effect>
 			<effect name="Speed">
 				<amount>7</amount>
+				<mode>DIFF</mode>
 			</effect>
 			<effect name="PhysicalSkillPower">
 				<amount>5</amount>
+				<mode>PER</mode>
 			</effect>
 			<effect name="MagicalSkillPower">
 				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="EnemySkillPower">
+				<amount>-5</amount>
+				<mode>PER</mode>
 			</effect>
 			<effect name="MaxHp">
 				<amount>10</amount>
+				<mode>PER</mode>
 			</effect>
 			<effect name="MaxMp">
 				<amount>10</amount>
+				<mode>PER</mode>
 			</effect>
 			<effect name="ExpModify">
 				<amount>40</amount>
@@ -309,7 +317,8 @@
 				<amount>40</amount>
 			</effect>
 			<effect name="ResistAbnormalByCategory">
-				<amount>20</amount>
+				<amount>-20</amount>
+				<slot>DEBUFF</slot>
 			</effect>
 		</effects>
 	</skill>

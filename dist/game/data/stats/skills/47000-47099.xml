@@ -2663,6 +2663,10 @@
 				<ANCIENTSWORD>10</ANCIENTSWORD>
 				<PISTOLS>10</PISTOLS>
 			</effect>
+			<effect name="EnhancedBody">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="47054" toLevel="2" name="Elemental Care">

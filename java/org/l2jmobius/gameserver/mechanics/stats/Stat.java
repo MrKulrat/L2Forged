@@ -214,6 +214,8 @@ public enum Stat
 	ATTACK_CANCEL("cancel"),
 	ARMOR_BONUS_MAGICAL_DEFENCE("armorBonusMagicalDefence"),
 	ARMOR_BONUS_PHYSICAL_DEFENCE("armorBonusPhysicalDefence"),
+	ARMOR_BASE_PHYSICAL_DEFENCE("armorBasePhysicalDefence"),
+	SPECIAL_ARMOR_TRIGGER_RATE("specialArmorTriggerRate"),
 	
 	// ACCURACY & RANGE
 	ACCURACY_COMBAT("accCombat", new PAccuracyFinalizer()),

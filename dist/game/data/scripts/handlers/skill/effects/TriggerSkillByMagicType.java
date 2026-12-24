@@ -132,7 +132,9 @@ public class TriggerSkillByMagicType extends AbstractEffect
 			return;
 		}
 		
-		if ((_chance < 100) && (Rnd.get(100) > _chance))
+		final Creature caster = event.getCaster();
+		final double chance = SpecialArmorTriggerRate.adjustChance(caster, _chance, _skill.getSkillId());
+		if ((chance <= 0d) || ((chance < 100d) && (Rnd.get(100d) > chance)))
 		{
 			return;
 		}
@@ -148,7 +150,6 @@ public class TriggerSkillByMagicType extends AbstractEffect
 			return;
 		}
 		
-		final Creature caster = event.getCaster();
 		target = null;
 		try
 		{

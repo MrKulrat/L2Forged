@@ -2448,6 +2448,10 @@
 				<amount>5</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="EnhancedBody" fromLevel="3" toLevel="3">
+				<amount>35</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<effect name="CallSkill">
 				<skillId>88062</skillId> <!-- Ultimate Defense: Fortitude - Buff (3 sec.) -->
 				<skillLevel>1</skillLevel>

@@ -78,9 +78,15 @@ public class PDefenseFinalizer implements IStatFunction
 		final Inventory inv = creature.getInventory();
 		if (inv != null)
 		{
+			final double armorBasePDefMul = creature.getStat().getMul(Stat.ARMOR_BASE_PHYSICAL_DEFENCE);
 			for (Item item : inv.getPaperdollItems())
 			{
-				baseValue += item.getTemplate().getStats(stat, 0);
+				double itemPDef = item.getTemplate().getStats(stat, 0);
+				if ((armorBasePDefMul != 1) && isArmorBaseSlot(item.getLocationSlot()))
+				{
+					itemPDef *= armorBasePDefMul;
+				}
+				baseValue += itemPDef;
 			}
 			
 			if (creature.isPlayer())
@@ -113,6 +119,25 @@ public class PDefenseFinalizer implements IStatFunction
 		}
 		
 		return defaultValue(creature, stat, baseValue);
+	}
+	
+	private boolean isArmorBaseSlot(int slot)
+	{
+		switch (slot)
+		{
+			case Inventory.PAPERDOLL_HEAD:
+			case Inventory.PAPERDOLL_CHEST:
+			case Inventory.PAPERDOLL_LEGS:
+			case Inventory.PAPERDOLL_GLOVES:
+			case Inventory.PAPERDOLL_FEET:
+			{
+				return true;
+			}
+			default:
+			{
+				return false;
+			}
+		}
 	}
 	
 	/**

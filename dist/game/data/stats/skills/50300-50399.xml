@@ -3703,6 +3703,17 @@
 				</amount>
 				<playerOnly>true</playerOnly>
 			</effect>
+			<effect name="EnhancedBody" fromLevel="6" toLevel="11">
+				<amount>
+					<value level="6">2</value>
+					<value level="7">5</value>
+					<value level="8">8</value>
+					<value level="9">10</value>
+					<value level="10">12</value>
+					<value level="11">15</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<effect name="PvpMagicalSkillDefenceBonus" fromLevel="2" toLevel="11">
 				<amount>
 					<value level="2">10</value>

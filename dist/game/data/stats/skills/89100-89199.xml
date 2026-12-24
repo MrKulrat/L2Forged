@@ -2628,7 +2628,13 @@
 					<value level="2">30</value>
 				</ANOMALY>
 			</effect>
-			<!-- ? Enhanced Body ? -->
+			<effect name="EnhancedBody">
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<effect name="TriggerSkillByDamageReceived">
 				<attackerType>Creature</attackerType>
 				<chance>10</chance>
@@ -3438,7 +3444,10 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
-			<!-- ? Enhanced Body ? -->
+			<effect name="EnhancedBody" fromLevel="1" toLevel="1" fromSubLevel="1003" toSubLevel="1003">
+				<amount>10</amount>
+				<mode>DIFF</mode>
+			</effect>
 		</effects>
 	</skill>
 	<skill id="89182" toLevel="3" name="Giant">

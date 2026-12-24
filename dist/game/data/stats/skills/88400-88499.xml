@@ -4943,7 +4943,10 @@
 			<effect name="DefenceTrait">
 				<ANOMALY>10</ANOMALY>
 			</effect>
-			<!-- Enhanced Body 20% -->
+			<effect name="EnhancedBody">
+				<amount>20</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<!-- With a 50% chance, triggers Provocation Resistance effect. -->
 			<!-- <effect name="CallSkill">
 				<skillId></skillId>

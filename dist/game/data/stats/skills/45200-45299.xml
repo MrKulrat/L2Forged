@@ -9802,15 +9802,16 @@
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
 		<affectLimit>
-			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1003">9-9</value>
+			<value fromLevel="1" toLevel="11">3-3</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1001">3-3</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1002" toSubLevel="1002">6-6</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1003" toSubLevel="1003">9-9</value>
 		</affectLimit>
 		<affectObject>NOT_FRIEND</affectObject>
-		<affectRange>
-			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1003">200</value>
-		</affectRange>
+		<affectRange>200</affectRange>
 		<affectScope>RANGE</affectScope>
 		<castRange>
-			<value fromLevel="1" toLevel="11">40</value>
+			<value fromLevel="1" toLevel="11">250</value>
 			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1003">400</value> <!-- Guessing -->
 		</castRange>
 		<coolTime>500</coolTime>
@@ -9828,7 +9829,9 @@
 			<value level="11">-500</value>
 		</effectPoint>
 		<effectRange>400</effectRange>
-		<hitTime>1500</hitTime>
+		<hitTime>1000</hitTime>
+		<itemConsumeCount>6</itemConsumeCount>
+		<itemConsumeId>3031</itemConsumeId> <!-- Spirit Ore -->
 		<magicCriticalRate>5</magicCriticalRate>
 		<magicLevel>
 			<value level="1">76</value>
@@ -9871,10 +9874,10 @@
 		</mpInitialConsume>
 		<nextAction>ATTACK</nextAction>
 		<reuseDelay>
-			<value fromLevel="1" toLevel="11">8000</value>
-			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1001">7000</value>
-			<value fromLevel="1" toLevel="11" fromSubLevel="1002" toSubLevel="1002">6000</value>
-			<value fromLevel="1" toLevel="11" fromSubLevel="1003" toSubLevel="1003">5000</value>
+			<value fromLevel="1" toLevel="11">16000</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1001">15000</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1002" toSubLevel="1002">14000</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1003" toSubLevel="1003">13000</value>
 		</reuseDelay>
 		<conditions>
 			<condition name="EquipWeapon">
@@ -9883,6 +9886,7 @@
 					<item>BLUNT</item>
 					<item>POLE</item>
 					<item>DUAL</item>
+					<item>ANCIENTSWORD</item>
 				</weaponType>
 			</condition>
 		</conditions>
@@ -9910,9 +9914,29 @@
 					<value fromLevel="5" toLevel="5" fromSubLevel="1002" toSubLevel="1002">9545</value>
 					<value fromLevel="5" toLevel="5" fromSubLevel="1003" toSubLevel="1003">10406</value>
 					<value level="6">8295</value>
-					<value fromLevel="6" toLevel="11" fromSubLevel="1001" toSubLevel="1001">9141</value>
-					<value fromLevel="6" toLevel="11" fromSubLevel="1002" toSubLevel="1002">10047</value>
-					<value fromLevel="6" toLevel="11" fromSubLevel="1003" toSubLevel="1003">10953</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1001" toSubLevel="1001">9141</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1002" toSubLevel="1002">10047</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1003" toSubLevel="1003">10953</value>
+					<value level="7">8543</value>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1001" toSubLevel="1001">9483</value>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1002" toSubLevel="1002">10432</value>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1003" toSubLevel="1003">11370</value>
+					<value level="8">8800</value>
+					<value fromLevel="8" toLevel="8" fromSubLevel="1001" toSubLevel="1001">9768</value>
+					<value fromLevel="8" toLevel="8" fromSubLevel="1002" toSubLevel="1002">10745</value>
+					<value fromLevel="8" toLevel="8" fromSubLevel="1003" toSubLevel="1003">11712</value>
+					<value level="9">9064</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="1001" toSubLevel="1001">10061</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="1002" toSubLevel="1002">11067</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="1003" toSubLevel="1003">12063</value>
+					<value level="10">9336</value>
+					<value fromLevel="10" toLevel="10" fromSubLevel="1001" toSubLevel="1001">10363</value>
+					<value fromLevel="10" toLevel="10" fromSubLevel="1002" toSubLevel="1002">11399</value>
+					<value fromLevel="10" toLevel="10" fromSubLevel="1003" toSubLevel="1003">12425</value>
+					<value level="11">9616</value>
+					<value fromLevel="11" toLevel="11" fromSubLevel="1001" toSubLevel="1001">10673</value>
+					<value fromLevel="11" toLevel="11" fromSubLevel="1002" toSubLevel="1002">11741</value>
+					<value fromLevel="11" toLevel="11" fromSubLevel="1003" toSubLevel="1003">12798</value>
 				</power>
 				<overHit>true</overHit>
 				<ignoreShieldDefence>true</ignoreShieldDefence>

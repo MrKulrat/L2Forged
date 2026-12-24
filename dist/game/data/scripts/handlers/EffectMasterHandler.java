@@ -69,6 +69,7 @@ public class EffectMasterHandler
 		EffectHandler.getInstance().registerHandler("AreaDamage", AreaDamage::new);
 		EffectHandler.getInstance().registerHandler("AreaOfEffectDamageDefence", AreaOfEffectDamageDefence::new);
 		EffectHandler.getInstance().registerHandler("AreaOfEffectDamageModify", AreaOfEffectDamageModify::new);
+		EffectHandler.getInstance().registerHandler("ArmorBasePhysicalDefence", ArmorBasePhysicalDefence::new);
 		EffectHandler.getInstance().registerHandler("ArmorBonusMagicalDefence", ArmorBonusMagicalDefence::new);
 		EffectHandler.getInstance().registerHandler("ArmorBonusPhysicalDefence", ArmorBonusPhysicalDefence::new);
 		EffectHandler.getInstance().registerHandler("ArtifactSlot", ArtifactSlot::new);
@@ -438,6 +439,7 @@ public class EffectMasterHandler
 		EffectHandler.getInstance().registerHandler("SoulEating", SoulEating::new);
 		EffectHandler.getInstance().registerHandler("SoulshotResistance", SoulshotResistance::new);
 		EffectHandler.getInstance().registerHandler("Sow", Sow::new);
+		EffectHandler.getInstance().registerHandler("SpecialArmorTriggerRate", SpecialArmorTriggerRate::new);
 		EffectHandler.getInstance().registerHandler("Speed", Speed::new);
 		EffectHandler.getInstance().registerHandler("SpeedLimit", SpeedLimit::new);
 		EffectHandler.getInstance().registerHandler("SphericBarrier", SphericBarrier::new);

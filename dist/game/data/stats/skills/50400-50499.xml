@@ -5299,6 +5299,17 @@
 				</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="EnhancedBody" fromLevel="11" toLevel="16">
+				<amount>
+					<value level="11">5</value>
+					<value level="12">10</value>
+					<value level="13">15</value>
+					<value level="14">20</value>
+					<value level="15">25</value>
+					<value level="16">30</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<effect name="PvpPhysicalSkillDefenceBonus">
 				<amount>
 					<value level="1">0</value>

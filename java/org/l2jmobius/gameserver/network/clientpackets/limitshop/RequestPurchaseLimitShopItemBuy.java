@@ -107,6 +107,11 @@ public class RequestPurchaseLimitShopItemBuy extends ClientPacket
 			return;
 		}
 		
+		if (_shopIndex == 3)
+		{
+			_product = LimitShopData.getInstance().getCurrentRelayProduct(player, _product);
+		}
+		
 		if ((_amount < 1) || (_amount > 10000))
 		{
 			player.sendPacket(new ExBRBuyProduct(ExBrProductReplyType.INVENTORY_OVERFLOW));

@@ -1086,7 +1086,7 @@
 		<operateType>A2</operateType>
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
-		<abnormalTime>300</abnormalTime>
+		<abnormalTime>600</abnormalTime>
 		<abnormalVisualEffect>V_FORTUNE_TIME</abnormalVisualEffect>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
@@ -1102,10 +1102,9 @@
 			<value level="3">92</value>
 			<value level="4">94</value>
 		</magicLevel>
-		<magicLevel>84</magicLevel>
 		<mpConsume>82</mpConsume>
 		<mpInitialConsume>20</mpInitialConsume>
-		<reuseDelay>600000</reuseDelay>
+		<reuseDelay>10000</reuseDelay>
 		<effects>
 			<effect name="MaxHp">
 				<amount>

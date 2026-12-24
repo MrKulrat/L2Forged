@@ -353,20 +353,112 @@
 	<skill id="89215" toLevel="3" name="Ultimate Defense">
 		<!-- Level 1: <font color="FFFF00">Absolute skill</font>. P. Def. +1800. M. Def. +1620. Buff Cancel Resistance +80%. The target is unable to move. -->
 		<!-- Level 2: <font color="FFFF00">Absolute skill</font>. P. Def. +3600. M. Def. +3240. Buff Cancel Resistance +80%. The target is unable to move. -->
-		<!-- Level 3: <font color="FFFF00">Absolute skill</font>. When used, recovers 6000 HP. P. Def. +4500. M. Def. +4500. Buff Cancel Resistance +90%. Max HP +6000. Enhanced Body 35%. Defense Ignore Resistance 40%. All received Critical Rate -5%. Received AoE skill damage -5% -->
+		<!-- Level 3: <font color="FFFF00">Absolute skill</font>. When used, recovers 15,000 HP. P. Def. +4500. M. Def. +4500. Buff Cancel Resistance +90%. Max HP +15,000. Enhanced Body 35%. Defense Ignore Resistance 100%. All received Critical Rate -5%. All received Critical Damage -500. Received AoE skill damage -5% -->
 		<icon>
 			<value level="1">icon.skill0110</value>
 			<value level="2">icon.skill0110</value>
 			<value level="3">icon.s_ultimate_defence3_fortress</value>
 		</icon>
-		<operateType>A1</operateType>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+			<value level="3">3</value>
+		</abnormalLevel>
+		<abnormalTime>
+			<value fromLevel="1" toLevel="2">30</value>
+			<value level="3">15</value>
+		</abnormalTime>
+		<abnormalType>PD_UP_SPECIAL</abnormalType>
+		<abnormalVisualEffect>
+			<value fromLevel="1" toLevel="2">ULTIMATE_DEFENCE</value>
+			<value level="3">B_S_T_DEFENCE_SHIELD_AVE</value>
+		</abnormalVisualEffect>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<hitTime>1000</hitTime>
 		<mpConsume>
 			<value level="1">10</value>
 			<value level="2">21</value>
 			<value level="3">33</value>
 		</mpConsume>
-		<reuseDelay>900000</reuseDelay>
+		<reuseDelay>
+			<value fromLevel="1" toLevel="2">900000</value>
+			<value level="3">240000</value>
+		</reuseDelay>
+		<reuseDelayGroup>110</reuseDelayGroup>
+		<effects>
+			<effect name="BlockMove" fromLevel="1" toLevel="2" />
+			<effect name="PhysicalDefence">
+				<amount>
+					<value level="1">1800</value>
+					<value level="2">3600</value>
+					<value level="3">4500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>
+					<value level="1">1620</value>
+					<value level="2">3240</value>
+					<value level="3">4500</value>
+				</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ResistDispelByCategory">
+				<amount>
+					<value fromLevel="1" toLevel="2">-80</value>
+					<value level="3">-90</value>
+				</amount>
+				<slot>BUFF</slot>
+			</effect>
+			<effect name="MaxHp" fromLevel="3" toLevel="3">
+				<amount>15000</amount>
+				<mode>DIFF</mode>
+				<heal>true</heal>
+			</effect>
+			<effect name="EnhancedBody" fromLevel="3" toLevel="3">
+				<amount>35</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceIgnoreRemoval" fromLevel="3" toLevel="3">
+				<amount>100</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ShieldDefenceIgnoreRemoval" fromLevel="3" toLevel="3">
+				<amount>100</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceCriticalRate" fromLevel="3" toLevel="3">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalRate" fromLevel="3" toLevel="3">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalRate" fromLevel="3" toLevel="3">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceCriticalDamage" fromLevel="3" toLevel="3">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefencePhysicalSkillCriticalDamage" fromLevel="3" toLevel="3">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="DefenceMagicCriticalDamage" fromLevel="3" toLevel="3">
+				<amount>500</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="AreaOfEffectDamageDefence" fromLevel="3" toLevel="3">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="89220" toLevel="20" name="Flame Explosion: Mastery">
 		<!-- Level 1: <font color="FFFF00">Master of Flame effect</font>. - Number of attacks: 1 → 2. - Increases skill power. Makes an explosion imbued with the Fire energy. Deals M. damage to the target 2 times. Power 169. Enemies with debuffs/ anomalies receive more damage. -->

@@ -2156,6 +2156,10 @@
 				<amount>45</amount>
 				<mode>PER</mode>
 			</effect>
+			<effect name="EnhancedBody" fromLevel="3" toLevel="3">
+				<amount>45</amount>
+				<mode>DIFF</mode>
+			</effect>
 			<effect name="DefenceCriticalRate" fromLevel="3" toLevel="3">
 				<amount>5</amount>
 				<mode>PER</mode>

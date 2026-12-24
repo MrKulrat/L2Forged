@@ -131,7 +131,8 @@ public class TriggerSkillByDamageReceived extends AbstractEffect
 			return;
 		}
 		
-		if ((_chance < 100) && (Rnd.get(100) > _chance))
+		final double chance = SpecialArmorTriggerRate.adjustChance(targetObj, _chance, _skill.getSkillId());
+		if ((chance <= 0d) || ((chance < 100d) && (Rnd.get(100d) > chance)))
 		{
 			return;
 		}

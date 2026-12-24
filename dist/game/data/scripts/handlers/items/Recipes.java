@@ -85,8 +85,9 @@ public class Recipes implements IItemHandler
 		boolean recipeLimit = false;
 		if (rp.isDwarvenRecipe())
 		{
-			canCraft = player.hasDwarvenCraft();
-			recipeLevel = (rp.getLevel() > player.getDwarvenCraft());
+			final boolean hasCreateDwarven = player.hasDwarvenCraft();
+			canCraft = hasCreateDwarven || (player.getSkillLevel(1321) >= 1);
+			recipeLevel = hasCreateDwarven && (rp.getLevel() > player.getDwarvenCraft());
 			recipeLimit = (recipeBook.getDwarven().size() >= recipeBook.getDwarfLimit());
 		}
 		else

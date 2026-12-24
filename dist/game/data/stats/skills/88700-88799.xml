@@ -1065,20 +1065,38 @@
 		<reuseDelay>150000</reuseDelay>
 		<effects>
 			<effect name="PhysicalSkillCriticalRate">
-				<amount><value level="1">5</value><value level="2">10</value></amount>
+				<amount>
+					<value level="1">5</value>
+					<value level="2">10</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="PhysicalSkillPower">
-				<amount><value level="1">10</value><value level="2">15</value></amount>
+				<amount>
+					<value level="1">10</value>
+					<value level="2">15</value>
+				</amount>
 				<mode>PER</mode>
 			</effect>
-			<effect name="PvpPhysicalSkillDamageBonus" fromLevel="2" toLevel="2"><amount>5</amount><mode>PER</mode></effect>
-			<effect name="PvePhysicalSkillDamageBonus" fromLevel="2" toLevel="2"><amount>5</amount><mode>PER</mode></effect>
-			<effect name="DefenceTrait">
+			<effect name="PvpPhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="PvePhysicalSkillDamageBonus" fromLevel="2" toLevel="2">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="DefenceTrait" fromLevel="1" toLevel="1">
 				<SWORD>5</SWORD><BLUNT>5</BLUNT><DAGGER>5</DAGGER><DUALDAGGER>5</DUALDAGGER>
 				<POLE>5</POLE><FIST>5</FIST><DUALFIST>5</DUALFIST><DUAL>5</DUAL>
 				<BOW>5</BOW><CROSSBOW>5</CROSSBOW><TWOHANDCROSSBOW>5</TWOHANDCROSSBOW>
 				<RAPIER>5</RAPIER><ANCIENTSWORD>5</ANCIENTSWORD><PISTOLS>5</PISTOLS><DUALBLUNT>5</DUALBLUNT>
+			</effect>
+			<effect name="DefenceTrait" fromLevel="2" toLevel="2">
+				<SWORD>15</SWORD><BLUNT>15</BLUNT><DAGGER>15</DAGGER><DUALDAGGER>15</DUALDAGGER>
+				<POLE>15</POLE><FIST>15</FIST><DUALFIST>15</DUALFIST><DUAL>15</DUAL>
+				<BOW>15</BOW><CROSSBOW>15</CROSSBOW><TWOHANDCROSSBOW>15</TWOHANDCROSSBOW>
+				<RAPIER>15</RAPIER><ANCIENTSWORD>15</ANCIENTSWORD><PISTOLS>15</PISTOLS><DUALBLUNT>15</DUALBLUNT>
 			</effect>
 		</effects>
 	</skill>
@@ -1273,7 +1291,8 @@
 		<affectRange>250</affectRange>
 		<affectScope>POINT_BLANK</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
-		<effectPoint><value level="1">-760</value>
+		<effectPoint>
+			<value level="1">-760</value>
 			<value level="2">-800</value>
 			<value level="3">-840</value>
 			<value level="4">-880</value>
@@ -1282,10 +1301,12 @@
 			<value level="7">-920</value>
 			<value level="8">-930</value>
 			<value level="9">-940</value>
-			<value level="10">-950</value></effectPoint>
+			<value level="10">-950</value>
+		</effectPoint>
 		<hitTime>2000</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel><value level="1">76</value>
+		<magicLevel>
+			<value level="1">76</value>
 			<value level="2">80</value>
 			<value level="3">84</value>
 			<value level="4">88</value>
@@ -1294,8 +1315,10 @@
 			<value level="7">92</value>
 			<value level="8">93</value>
 			<value level="9">94</value>
-			<value level="10">95</value></magicLevel>
-		<mpConsume><value level="1">80</value>
+			<value level="10">95</value>
+		</magicLevel>
+		<mpConsume>
+			<value level="1">80</value>
 			<value level="2">82</value>
 			<value level="3">84</value>
 			<value level="4">86</value>
@@ -1304,37 +1327,42 @@
 			<value level="7">89</value>
 			<value level="8">90</value>
 			<value level="9">91</value>
-			<value level="10">92</value></mpConsume>
+			<value level="10">92</value>
+		</mpConsume>
 		<reuseDelay>30000</reuseDelay>
 		<trait>SHOCK</trait>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power><value level="1">5700</value>
-				<value level="2">6042</value>
-				<value level="3">6404</value>
-				<value level="4">6788</value>
-				<value level="5">7060</value>
-				<value level="6">7272</value>
-				<value level="7">7490</value>
-				<value level="8">7715</value>
-				<value level="9">7946</value>
-				<value level="10">8184</value></power>
+				<power>
+					<value level="1">5700</value>
+					<value level="2">6042</value>
+					<value level="3">6404</value>
+					<value level="4">6788</value>
+					<value level="5">7060</value>
+					<value level="6">7272</value>
+					<value level="7">7490</value>
+					<value level="8">7715</value>
+					<value level="9">7946</value>
+					<value level="10">8184</value>
+				</power>
 				<repeatCount>2</repeatCount>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.85</pDefMod>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>88752</skillId> <!-- Flying Hammer Stun -->
-				<skillLevel><value level="1">1</value>
-				<value level="2">2</value>
-				<value level="3">3</value>
-				<value level="4">4</value>
-				<value level="5">5</value>
-				<value level="6">6</value>
-				<value level="7">7</value>
-				<value level="8">8</value>
-				<value level="9">9</value>
-				<value level="10">10</value></skillLevel>
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</skillLevel>
 			</effect>
 			<effect name="CallSkill">
 				<skillId>88753</skillId> <!-- Armor Fracture Lv. 1 -->
@@ -1382,7 +1410,7 @@
 		</effects>
 	</skill>
 	<skill id="88753" toLevel="3" name="Armor Fracture">
-		<!-- Armor is weakened from hammer strikes / hot lava. Base P. Def. -35/50/50%. -->
+		<!-- Armor is weakened from hammer strikes / hot lava. Base P. Def. -35/50/50%. Special armor effect's trigger rate -20%. -->
 		<icon>icon.s_maphr_symbol</icon>
 		<operateType>A2</operateType>
 		<targetType>ENEMY</targetType>
@@ -1400,12 +1428,16 @@
 		<isDebuff>true</isDebuff>
 		<isTriggeredSkill>true</isTriggeredSkill>
 		<effects>
-			<effect name="PhysicalDefence">
+			<effect name="ArmorBasePhysicalDefence">
 				<amount>
 					<value level="1">-35</value>
 					<value level="2">-50</value>
 					<value level="3">-50</value>
 				</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="SpecialArmorTriggerRate">
+				<amount>-20</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
@@ -1668,7 +1700,8 @@
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>250</castRange>
-		<effectPoint><value level="1">-760</value>
+		<effectPoint>
+			<value level="1">-760</value>
 			<value level="2">-800</value>
 			<value level="3">-840</value>
 			<value level="4">-880</value>
@@ -1677,14 +1710,16 @@
 			<value level="7">-920</value>
 			<value level="8">-930</value>
 			<value level="9">-940</value>
-			<value level="10">-950</value></effectPoint>
+			<value level="10">-950</value>
+		</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>
 			<value fromLevel="1" toLevel="10">2000</value>
 			<value fromLevel="1" toLevel="10" fromSubLevel="1001" toSubLevel="1003">1500</value>
 		</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel><value level="1">76</value>
+		<magicLevel>
+			<value level="1">76</value>
 			<value level="2">80</value>
 			<value level="3">84</value>
 			<value level="4">88</value>
@@ -1693,8 +1728,10 @@
 			<value level="7">92</value>
 			<value level="8">93</value>
 			<value level="9">94</value>
-			<value level="10">95</value></magicLevel>
-		<mpConsume><value level="1">64</value>
+			<value level="10">95</value>
+		</magicLevel>
+		<mpConsume>
+			<value level="1">64</value>
 			<value level="2">66</value>
 			<value level="3">68</value>
 			<value level="4">70</value>
@@ -1703,7 +1740,8 @@
 			<value level="7">76</value>
 			<value level="8">79</value>
 			<value level="9">82</value>
-			<value level="10">86</value></mpConsume>
+			<value level="10">86</value>
+		</mpConsume>
 		<reuseDelay>
 			<value fromLevel="1" toLevel="10">7000</value>
 			<value fromLevel="1" toLevel="10" fromSubLevel="1003" toSubLevel="1003">5000</value>
@@ -1765,16 +1803,18 @@
 			<effect name="CallSkill">
 				<chance>50</chance>
 				<skillId>88761</skillId> <!-- Hammer Smash Additional Hit -->
-				<skillLevel><value level="1">1</value>
-				<value level="2">2</value>
-				<value level="3">3</value>
-				<value level="4">4</value>
-				<value level="5">5</value>
-				<value level="6">6</value>
-				<value level="7">7</value>
-				<value level="8">8</value>
-				<value level="9">9</value>
-				<value level="10">10</value></skillLevel>
+				<skillLevel>
+					<value level="1">1</value>
+					<value level="2">2</value>
+					<value level="3">3</value>
+					<value level="4">4</value>
+					<value level="5">5</value>
+					<value level="6">6</value>
+					<value level="7">7</value>
+					<value level="8">8</value>
+					<value level="9">9</value>
+					<value level="10">10</value>
+				</skillLevel>
 			</effect>
 		</effects>
 	</skill>
@@ -1929,7 +1969,8 @@
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>PHYSICAL</basicProperty>
 		<castRange>250</castRange>
-		<effectPoint><value level="1">-400</value>
+		<effectPoint>
+			<value level="1">-400</value>
 			<value level="2">-420</value>
 			<value level="3">-440</value>
 			<value level="4">-460</value>
@@ -1959,11 +2000,13 @@
 			<value level="28">-920</value>
 			<value level="29">-930</value>
 			<value level="30">-940</value>
-			<value level="31">-950</value></effectPoint>
+			<value level="31">-950</value>
+		</effectPoint>
 		<effectRange>600</effectRange>
 		<hitTime>1500</hitTime>
 		<magicCriticalRate>5</magicCriticalRate>
-		<magicLevel><value level="1">40</value>
+		<magicLevel>
+			<value level="1">40</value>
 			<value level="2">42</value>
 			<value level="3">44</value>
 			<value level="4">46</value>
@@ -1993,8 +2036,10 @@
 			<value level="28">92</value>
 			<value level="29">93</value>
 			<value level="30">94</value>
-			<value level="31">95</value></magicLevel>
-		<mpConsume><value level="1">33</value>
+			<value level="31">95</value>
+		</magicLevel>
+		<mpConsume>
+			<value level="1">33</value>
 			<value level="2">35</value>
 			<value level="3">36</value>
 			<value level="4">38</value>
@@ -2024,41 +2069,44 @@
 			<value level="28">72</value>
 			<value level="29">75</value>
 			<value level="30">78</value>
-			<value level="31">81</value></mpConsume>
+			<value level="31">81</value>
+		</mpConsume>
 		<reuseDelay>1000</reuseDelay>
 		<effects>
 			<effect name="PhysicalDamage">
-				<power><value level="1">950</value>
-				<value level="2">1064</value>
-				<value level="3">1191</value>
-				<value level="4">1334</value>
-				<value level="5">1494</value>
-				<value level="6">1674</value>
-				<value level="7">1858</value>
-				<value level="8">2062</value>
-				<value level="9">2289</value>
-				<value level="10">2541</value>
-				<value level="11">2821</value>
-				<value level="12">3103</value>
-				<value level="13">3413</value>
-				<value level="14">3754</value>
-				<value level="15">4130</value>
-				<value level="16">4543</value>
-				<value level="17">4906</value>
-				<value level="18">5299</value>
-				<value level="19">5723</value>
-				<value level="20">6009</value>
-				<value level="21">6310</value>
-				<value level="22">6625</value>
-				<value level="23">6956</value>
-				<value level="24">7235</value>
-				<value level="25">7524</value>
-				<value level="26">7825</value>
-				<value level="27">7943</value>
-				<value level="28">8062</value>
-				<value level="29">8183</value>
-				<value level="30">8305</value>
-				<value level="31">8430</value></power>
+				<power>
+					<value level="1">950</value>
+					<value level="2">1064</value>
+					<value level="3">1191</value>
+					<value level="4">1334</value>
+					<value level="5">1494</value>
+					<value level="6">1674</value>
+					<value level="7">1858</value>
+					<value level="8">2062</value>
+					<value level="9">2289</value>
+					<value level="10">2541</value>
+					<value level="11">2821</value>
+					<value level="12">3103</value>
+					<value level="13">3413</value>
+					<value level="14">3754</value>
+					<value level="15">4130</value>
+					<value level="16">4543</value>
+					<value level="17">4906</value>
+					<value level="18">5299</value>
+					<value level="19">5723</value>
+					<value level="20">6009</value>
+					<value level="21">6310</value>
+					<value level="22">6625</value>
+					<value level="23">6956</value>
+					<value level="24">7235</value>
+					<value level="25">7524</value>
+					<value level="26">7825</value>
+					<value level="27">7943</value>
+					<value level="28">8062</value>
+					<value level="29">8183</value>
+					<value level="30">8305</value>
+					<value level="31">8430</value>
+				</power>
 				<ignoreShieldDefence>true</ignoreShieldDefence>
 				<pDefMod>0.90</pDefMod>
 			</effect>

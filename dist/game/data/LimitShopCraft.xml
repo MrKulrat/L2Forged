@@ -3368,6 +3368,27 @@
 		<!-- Reward 1: Earth Spirit Evolution Stone (20%) -->
 		<!-- Reward 2: Soulshot Ticket - Sealed (80%) -->
 	</product>
+	<product id="7988" category="4">
+		<ingredient id="92476" count="2000" /> <!-- Metal Ingot -->
+		<ingredient id="57" count="10000" /> <!-- Adena -->
+		<production id="106836" count="1" chance="20" id2="57" count2="500" chance2="80" /> <!-- Recipe: Maphr's Scroll -->
+		<!-- Reward 1: Recipe: Maphr's Scroll (20%) -->
+		<!-- Reward 2: Adena (80%) -->
+	</product>
+	<product id="7989" category="4">
+		<ingredient id="92476" count="3000" /> <!-- Metal Ingot -->
+		<ingredient id="57" count="20000" /> <!-- Adena -->
+		<production id="106838" count="1" chance="20" id2="57" count2="1000" chance2="80" /> <!-- Recipe: Elixir of Life -->
+		<!-- Reward 1: Recipe: Elixir of Life (20%) -->
+		<!-- Reward 2: Adena (80%) -->
+	</product>
+	<product id="7990" category="4">
+		<ingredient id="92476" count="4000" /> <!-- Metal Ingot -->
+		<ingredient id="57" count="30000" /> <!-- Adena -->
+		<production id="106837" count="1" chance="20" id2="57" count2="1500" chance2="80" /> <!-- Recipe: Berserker's Scroll - Artisan -->
+		<!-- Reward 1: Recipe: Berserker's Scroll - Artisan (20%) -->
+		<!-- Reward 2: Adena (80%) -->
+	</product>
 	<product id="4006" category="4">
 		<ingredient id="94303" count="1" /> <!-- Augmenting Stone: Circlet -->
 		<ingredient id="57" count="3000000" /> <!-- Adena -->

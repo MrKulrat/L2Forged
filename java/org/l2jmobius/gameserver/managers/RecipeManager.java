@@ -236,7 +236,9 @@ public class RecipeManager
 			_target = pTarget;
 			_recipeList = pRecipeList;
 			_isValid = false;
-			_skillId = _recipeList.isDwarvenRecipe() ? CommonSkill.CREATE_DWARVEN.getId() : CommonSkill.CREATE_COMMON.getId();
+			final boolean isDwarven = _recipeList.isDwarvenRecipe();
+			final int createDwarvenId = CommonSkill.CREATE_DWARVEN.getId();
+			_skillId = isDwarven ? ((_player.getSkillLevel(createDwarvenId) >= 1) ? createDwarvenId : 1321) : CommonSkill.CREATE_COMMON.getId();
 			_skillLevel = _player.getSkillLevel(_skillId);
 			_skill = _player.getKnownSkill(_skillId);
 			_player.setCrafting(true);
@@ -278,7 +280,7 @@ public class RecipeManager
 			}
 			
 			// Validate skill level.
-			if (_recipeList.getLevel() > _skillLevel)
+			if ((_skillLevel < 1) || ((_skillId != 1321) && (_recipeList.getLevel() > _skillLevel)))
 			{
 				_player.sendPacket(ActionFailed.STATIC_PACKET);
 				abort();

@@ -44,4 +44,115 @@
 		<set name="is_sellable" val="false" />
 		<set name="is_stackable" val="true" />
 	</item>
+	<item id="106836" name="Recipe: Maphr's Scroll" type="EtcItem">
+		<!-- A recipe for Maestros only. Learn it in the Workshop to craft Maphr's Scroll (decreases Spirit Ore consumption). -->
+		<set name="icon" val="icon.etc_recipe_green_i00" />
+		<set name="default_action" val="RECIPE" />
+		<set name="etcitem_type" val="RECIPE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="recipe_id" val="1000" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_depositable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="Recipes" />
+	</item>
+	<item id="106837" name="Recipe: Berserker's Scroll - Artisan" type="EtcItem">
+		<!-- A recipe for Maestros only. Learn it in the Workshop to craft Berserker's Scroll - Artisan. -->
+		<set name="icon" val="icon.etc_recipe_blue_i00" />
+		<set name="default_action" val="RECIPE" />
+		<set name="etcitem_type" val="RECIPE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="recipe_id" val="1002" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_depositable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="Recipes" />
+	</item>
+	<item id="106838" name="Recipe: Elixir of Life" type="EtcItem">
+		<!-- A recipe for Maestros only. Learn it in the Workshop to craft Elixir of Life (momentarily recovers 150,000 HP). -->
+		<set name="icon" val="icon.etc_recipe_yellow_i00" />
+		<set name="default_action" val="RECIPE" />
+		<set name="etcitem_type" val="RECIPE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="recipe_id" val="1001" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_depositable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="Recipes" />
+	</item>
+	<item id="106839" name="Maphr's Scroll" type="EtcItem">
+		<!-- Applies a buff when used. Spirit Ore consumption -50%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. Can be removed. -->
+		<set name="icon" val="icon.scrl_of_ench_amber" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<skills>
+			<skill id="40706" level="1" /> <!-- Maphr's Scroll -->
+		</skills>
+	</item>
+	<item id="106843" name="Berserker's Scroll - Artisan" type="EtcItem">
+		<!-- Applies a buff when used. STR +1, INT +1, P./ M. Atk. +200, Atk. Spd./ Casting Spd. +200, Speed +7, Skill Power +5%, Enemy's Skill Power -5%, Max HP/ MP +10%, Acquired XP/ SP +40%, Debuff/ Anomaly Resistance +20%. Duration: 20 min. Cooldown: 1 min. The effect remains after death. -->
+		<set name="icon" val="icon.etc_scroll_white_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<skills>
+			<skill id="40712" level="1" /> <!-- Berserker's Scroll - Artisan -->
+		</skills>
+	</item>
+	<item id="106847" name="Elixir of Life" type="EtcItem">
+		<!-- When used, momentarily recovers 150,000 HP. If HP are full, recovers CP. Cooldown: 5 min. -->
+		<set name="icon" val="icon.etc_potion_red_i00" />
+		<set name="default_action" val="SKILL_REDUCE" />
+		<set name="immediate_effect" val="true" />
+		<set name="material" val="LIQUID" />
+		<set name="weight" val="5" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+		<set name="handler" val="ItemSkills" />
+		<skills>
+			<skill id="40710" level="1" /> <!-- Elixir of Life -->
+		</skills>
+	</item>
+	<item id="106849" name="Stone of Purity" type="EtcItem">
+		<!-- A mystic stone imbued with the Aden continent's energy. Can be used as a material for the Maestro craft. -->
+		<set name="icon" val="icon.etc_crystal_ball_white_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="material" val="CRYSTAL" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
+	<item id="106850" name="Master's Seal" additionalName="Sealed" type="EtcItem">
+		<!-- Given only to those worthy of the Maestro title. Can be used as a material for the Maestro craft. -->
+		<set name="icon" val="icon.etc_coin_gold_i00" />
+		<set name="default_action" val="NONE" />
+		<set name="material" val="PAPER" />
+		<set name="is_tradable" val="false" />
+		<set name="is_dropable" val="false" />
+		<set name="is_sellable" val="false" />
+		<set name="is_stackable" val="true" />
+	</item>
 </list>

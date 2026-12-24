@@ -4804,4 +4804,28 @@
 		<production id="93864" count="1" /> <!-- Death Knight's Flame Sword -->
 		<statUse name="MP" value="210" />
 	</item>
+	<item id="1000" recipeId="106836" name="mk_maphrs_scroll" craftLevel="1" type="dwarven" successRate="100">
+		<ingredient id="3031" count="100" /> <!-- Spirit Ore -->
+		<ingredient id="106849" count="3" /> <!-- Stone of Purity -->
+		<ingredient id="106850" count="1" /> <!-- Master's Seal -->
+		<ingredient id="57" count="300000" /> <!-- Adena -->
+		<production id="106839" count="1" /> <!-- Maphr's Scroll -->
+		<statUse name="MP" value="100" />
+	</item>
+	<item id="1001" recipeId="106838" name="mk_elixir_of_life" craftLevel="2" type="dwarven" successRate="100">
+		<ingredient id="97799" count="100" /> <!-- Mid-grade HP Recovery Potion -->
+		<ingredient id="106849" count="3" /> <!-- Stone of Purity -->
+		<ingredient id="106850" count="1" /> <!-- Master's Seal -->
+		<ingredient id="57" count="1000000" /> <!-- Adena -->
+		<production id="106847" count="1" /> <!-- Elixir of Life -->
+		<statUse name="MP" value="100" />
+	</item>
+	<item id="1002" recipeId="106837" name="mk_berserkers_scroll_artisan" craftLevel="3" type="dwarven" successRate="100">
+		<ingredient id="104173" count="5" /> <!-- Berserker's Scroll -->
+		<ingredient id="106849" count="3" /> <!-- Stone of Purity -->
+		<ingredient id="106850" count="1" /> <!-- Master's Seal -->
+		<ingredient id="57" count="5000000" /> <!-- Adena -->
+		<production id="106843" count="1" /> <!-- Berserker's Scroll - Artisan -->
+		<statUse name="MP" value="100" />
+	</item>
 </list>
