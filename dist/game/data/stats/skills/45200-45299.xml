@@ -9994,7 +9994,23 @@
 		<icon>icon.s_broken_match</icon>
 		<operateType>A1</operateType>
 		<targetType>ENEMY</targetType>
-		<affectScope>SINGLE</affectScope>
+		<affectLimit>
+			<value fromLevel="1" toLevel="11">0-0</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1001">4-4</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1002" toSubLevel="1002">7-7</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1003" toSubLevel="1003">10-10</value>
+		</affectLimit>
+		<affectObject>NOT_FRIEND</affectObject>
+		<affectRange>
+			<value fromLevel="1" toLevel="11">0</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1001">150</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1002" toSubLevel="1002">200</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1003" toSubLevel="1003">250</value>
+		</affectRange>
+		<affectScope>
+			<value fromLevel="1" toLevel="11">SINGLE</value>
+			<value fromLevel="1" toLevel="11" fromSubLevel="1001" toSubLevel="1003">RANGE</value>
+		</affectScope>
 		<castRange>40</castRange>
 		<coolTime>500</coolTime>
 		<effectPoint>
@@ -10093,11 +10109,29 @@
 					<value fromLevel="5" toLevel="5" fromSubLevel="1002" toSubLevel="1002">11139</value>
 					<value fromLevel="5" toLevel="5" fromSubLevel="1003" toSubLevel="1003">12996</value>
 					<value level="6">7897</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1001" toSubLevel="1001">9771</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1002" toSubLevel="1002">11726</value>
+					<value fromLevel="6" toLevel="6" fromSubLevel="1003" toSubLevel="1003">13680</value>
 					<value level="7">8133</value>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1001" toSubLevel="1001">10167</value>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1002" toSubLevel="1002">12200</value>
+					<value fromLevel="7" toLevel="7" fromSubLevel="1003" toSubLevel="1003">14275</value>
 					<value level="8">8377</value>
+					<value fromLevel="8" toLevel="8" fromSubLevel="1001" toSubLevel="1001">10472</value>
+					<value fromLevel="8" toLevel="8" fromSubLevel="1002" toSubLevel="1002">12566</value>
+					<value fromLevel="8" toLevel="8" fromSubLevel="1003" toSubLevel="1003">14703</value>
 					<value level="9">8629</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="1001" toSubLevel="1001">10786</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="1002" toSubLevel="1002">12943</value>
+					<value fromLevel="9" toLevel="9" fromSubLevel="1003" toSubLevel="1003">15144</value>
 					<value level="10">8888</value>
+					<value fromLevel="10" toLevel="10" fromSubLevel="1001" toSubLevel="1001">11110</value>
+					<value fromLevel="10" toLevel="10" fromSubLevel="1002" toSubLevel="1002">13332</value>
+					<value fromLevel="10" toLevel="10" fromSubLevel="1003" toSubLevel="1003">15598</value>
 					<value level="11">9154</value>
+					<value fromLevel="11" toLevel="11" fromSubLevel="1001" toSubLevel="1001">11443</value>
+					<value fromLevel="11" toLevel="11" fromSubLevel="1002" toSubLevel="1002">13732</value>
+					<value fromLevel="11" toLevel="11" fromSubLevel="1003" toSubLevel="1003">16066</value>
 				</power>
 				<overHit>true</overHit>
 				<ignoreShieldDefence>true</ignoreShieldDefence>

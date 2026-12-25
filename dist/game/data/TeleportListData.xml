@@ -103,7 +103,7 @@
 		<location x="13136" y="-131688" z="-1312" />
 	</teleport>
 	<teleport id="140" x="115190" y="-178176" z="-896" price="0" /> <!-- Dwarven Village -->
-	<teleport id="142" x="141715" y="-177212" z="-1536" price="24000" /> <!-- Abandoned Coal Mines -->
+	<teleport id="142" x="138620" y="-169457" z="-1544" price="24000" /> <!-- Abandoned Coal Mines -->
 	<teleport id="144" x="112971" y="-174924" z="-608" price="200" /> <!-- Frozen Valley -->
 	<teleport id="145" x="124054" y="-200170" z="-3704" price="200" /> <!-- Western Mining Zone -->
 	<teleport id="181" x="147961" y="-55309" z="-2728" price="0" /> <!-- Goddard -->

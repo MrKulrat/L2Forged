@@ -29,13 +29,32 @@
 		<hitTime>5000</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
 	</skill>
-	<skill id="49804" toLevel="1" name="Crystal Fragment's Special Power">
-		<!-- Allows you to research Crystal Fragments and encounter the Water Dragon with a certain chance. Speed +30. Increases breath gauge. -->
-		<icon>icon.amor_upgrade_crystal</icon>
-		<operateType>A1</operateType>
+	<skill id="49804" toLevel="2" name="Artisan's Special Energy">
+		<!-- Level 1: Crystal Fragment's Special Power. Speed +30. -->
+		<!-- Level 2: If you are able to obtain Sealed Minerals, all monsters you encounter will drop them. Speed +30. -->
+		<icon>
+			<value level="1">icon.amor_upgrade_crystal</value>
+			<value level="2">icon.skill1543</value>
+		</icon>
+		<operateType>A2</operateType>
+		<targetType>TARGET</targetType>
+		<abnormalLevel>
+			<value level="1">1</value>
+			<value level="2">2</value>
+		</abnormalLevel>
+		<abnormalTime>600</abnormalTime>
+		<affectScope>SINGLE</affectScope>
+		<basicProperty>NONE</basicProperty>
 		<castRange>900</castRange>
+		<effectRange>900</effectRange>
 		<hitTime>1000</hitTime>
 		<isMagic>1</isMagic> <!-- Magic Skill -->
+		<effects>
+			<effect name="Speed">
+				<amount>30</amount>
+				<mode>DIFF</mode>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="49805" toLevel="1" name="Breath">
 		<!-- A fan-shaped target area. -->

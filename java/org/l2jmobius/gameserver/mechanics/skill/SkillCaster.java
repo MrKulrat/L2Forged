@@ -434,13 +434,14 @@ public class SkillCaster implements Runnable
 		}
 		
 		// Consume reagent item.
-		if ((_skill.getItemConsumeId() > 0) && (_skill.getItemConsumeCount() > 0) && (caster.getInventory() != null))
+		final int consumeCount = getEffectiveItemConsumeCount(caster, _skill);
+		if ((_skill.getItemConsumeId() > 0) && (consumeCount > 0) && (caster.getInventory() != null))
 		{
 			// Get the Item consumed by the spell.
 			final Item requiredItem = caster.getInventory().getItemByItemId(_skill.getItemConsumeId());
 			if (_skill.hasNegativeEffect() || (requiredItem.getTemplate().getDefaultAction() == ActionType.NONE)) // Non reagent items are removed at finishSkill or item handler.
 			{
-				caster.destroyItem(ItemProcessType.NONE, requiredItem.getObjectId(), _skill.getItemConsumeCount(), caster, false);
+				caster.destroyItem(ItemProcessType.NONE, requiredItem.getObjectId(), consumeCount, caster, false);
 			}
 		}
 		
@@ -642,8 +643,8 @@ public class SkillCaster implements Runnable
 		}
 		
 		// Consume skill reduced item on success.
-		final int itemConsumeCount = _skill.getItemConsumeCount();
-		if ((_item != null) && (_item.getTemplate().getDefaultAction() == ActionType.SKILL_REDUCE_ON_SKILL_SUCCESS) && (itemConsumeCount > 0) && (itemConsumeCount > 0) && !caster.destroyItem(ItemProcessType.NONE, _item.getObjectId(), itemConsumeCount, target, true))
+		final int itemConsumeCount = getEffectiveItemConsumeCount(caster, _skill);
+		if ((_item != null) && (_item.getTemplate().getDefaultAction() == ActionType.SKILL_REDUCE_ON_SKILL_SUCCESS) && (itemConsumeCount > 0) && !caster.destroyItem(ItemProcessType.NONE, _item.getObjectId(), itemConsumeCount, target, true))
 		{
 			return false;
 		}
@@ -1492,17 +1493,18 @@ public class SkillCaster implements Runnable
 		}
 		
 		// Check if a spell consumes an item.
-		if ((skill.getItemConsumeId() > 0) && (skill.getItemConsumeCount() > 0) && (caster.getInventory() != null))
+		final int itemConsumeCount = getEffectiveItemConsumeCount(caster, skill);
+		if ((skill.getItemConsumeId() > 0) && (itemConsumeCount > 0) && (caster.getInventory() != null))
 		{
 			// Get the Item consumed by the spell.
 			final Item requiredItem = caster.getInventory().getItemByItemId(skill.getItemConsumeId());
-			if ((requiredItem == null) || (requiredItem.getCount() < skill.getItemConsumeCount()))
+			if ((requiredItem == null) || (requiredItem.getCount() < itemConsumeCount))
 			{
 				if (skill.hasEffectType(EffectType.SUMMON))
 				{
 					final SystemMessage sm = new SystemMessage(SystemMessageId.SUMMONING_A_SERVITOR_COSTS_S2_S1);
 					sm.addItemName(skill.getItemConsumeId());
-					sm.addInt(skill.getItemConsumeCount());
+					sm.addInt(itemConsumeCount);
 					caster.sendPacket(sm);
 				}
 				else
@@ -1688,5 +1690,28 @@ public class SkillCaster implements Runnable
 		creature.broadcastPacket(new FlyToLocation(creature, destination, flyType, 0, 0, 333));
 		creature.setXYZ(destination);
 		creature.revalidateZone(true);
+	}
+	
+	/**
+	 * Calculates the effective item consumption count for a skill, applying Spirit Ore consumption rate modifiers.
+	 * @param caster The creature casting the skill.
+	 * @param skill The skill being cast.
+	 * @return The adjusted item consumption count.
+	 */
+	public static int getEffectiveItemConsumeCount(Creature caster, Skill skill)
+	{
+		final int baseCount = skill.getItemConsumeCount();
+		if ((baseCount <= 0) || (skill.getItemConsumeId() != 3031) || (caster == null))
+		{
+			return baseCount;
+		}
+		
+		final double rate = Math.max(0, caster.getStat().getValue(Stat.SPIRIT_ORE_CONSUME_RATE, 100));
+		if (rate == 100)
+		{
+			return baseCount;
+		}
+		
+		return Math.max(1, (int) Math.ceil((baseCount * rate) / 100.0));
 	}
 }

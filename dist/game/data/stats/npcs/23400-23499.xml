@@ -19,6 +19,7 @@
 		<skillList>
 			<skill id="4416" level="2" /> <!-- ETC -->
 			<skill id="48045" level="1" /> <!-- Water Attribute Monster -->
+			<skill id="48539" level="2" /> <!-- Will to Fight (Damage Limit) -->
 		</skillList>
 		<collision>
 			<radius normal="42.0" />
@@ -1296,15 +1297,14 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
-				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="57" min="1366" max="1511" chance="100" /> <!-- Adena -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1337,15 +1337,14 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
-				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="57" min="1366" max="1511" chance="100" /> <!-- Adena -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1378,15 +1377,14 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
-				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="57" min="1366" max="1511" chance="100" /> <!-- Adena -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1419,15 +1417,18 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+					<item id="57" min="1381" max="1528" chance="100" /> <!-- Adena -->
 				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				<group chance="1.01971">
+					<item id="106849" min="1" max="1" chance="0.04" /> <!-- Stone of Purity -->
+					<item id="92481" min="1" max="1" chance="99.96" /> <!-- Cloth -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1460,15 +1461,24 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+					<item id="57" min="1569" max="1737" chance="100" /> <!-- Adena -->
 				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				<group chance="0.00002">
+					<item id="95933" min="1" max="1" chance="33.333" /> <!-- Gauntlets of Protection -->
+					<item id="95934" min="1" max="1" chance="33.333" /> <!-- Boots of Protection -->
+					<item id="95932" min="1" max="1" chance="33.333" /> <!-- Helmet of Protection -->
+				</group>
+				<group chance="0.31018">
+					<item id="92480" min="1" max="1" chance="99.562" /> <!-- Leather -->
+					<item id="106849" min="1" max="1" chance="0.04" /> <!-- Stone of Purity -->
+					<item id="101587" min="1" max="1" chance="0.398" /> <!-- Aden's Exploration Report Page - Sealed -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0004" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0004" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0004" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1501,15 +1511,14 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
-				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="57" min="1366" max="1511" chance="100" /> <!-- Adena -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1542,15 +1551,14 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
-				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="57" min="1366" max="1511" chance="100" /> <!-- Adena -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1583,15 +1591,18 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+					<item id="57" min="1381" max="1528" chance="100" /> <!-- Adena -->
 				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				<group chance="1.01971">
+					<item id="92477" min="1" max="1" chance="99.96" /> <!-- Wood -->
+					<item id="106849" min="1" max="1" chance="0.04" /> <!-- Stone of Purity -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1624,15 +1635,14 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
-				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="57" min="1366" max="1511" chance="100" /> <!-- Adena -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1665,15 +1675,24 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
+					<item id="57" min="1569" max="1737" chance="100" /> <!-- Adena -->
 				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+				<group chance="0.00002">
+					<item id="95934" min="1" max="1" chance="33.333" /> <!-- Boots of Protection -->
+					<item id="95932" min="1" max="1" chance="33.333" /> <!-- Helmet of Protection -->
+					<item id="95933" min="1" max="1" chance="33.333" /> <!-- Gauntlets of Protection -->
+				</group>
+				<group chance="0.31018">
+					<item id="106849" min="1" max="1" chance="0.04" /> <!-- Stone of Purity -->
+					<item id="101587" min="1" max="1" chance="0.398" /> <!-- Aden's Exploration Report Page - Sealed -->
+					<item id="92476" min="1" max="1" chance="99.562" /> <!-- Metal Ingot -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0004" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0004" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0004" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>
@@ -1706,15 +1725,14 @@
 		<dropLists>
 			<drop>
 				<group chance="70">
-					<item id="57" min="3120" max="3470" chance="100" /> <!-- Adena -->
-				</group>
-				<group chance="0.01">
-					<item id="101587" min="1" max="1" chance="20" /> <!-- Aden's Exploration Report Page - Sealed -->
-					<item id="100550" min="1" max="1" chance="50" /> <!-- Upgrade Stone Fragment - Sealed -->
-					<item id="93255" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Weapon -->
-					<item id="93256" min="1" max="1" chance="15" /> <!-- Improved Scroll: Enchant Armor -->
+					<item id="57" min="1366" max="1511" chance="100" /> <!-- Adena -->
 				</group>
 			</drop>
+			<spoil>
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+				<item id="106849" min="1" max="1" chance="0.0003" /> <!-- Stone of Purity -->
+			</spoil>
 			<fortune>
 				<item id="97248" min="1" max="1" minLevel="80" maxLevel="99" dailyLimit="1000" chance="9.26" /> <!-- Thons - Sealed -->
 			</fortune>

@@ -58,6 +58,7 @@ import org.l2jmobius.gameserver.mechanics.skill.AbnormalType;
 import org.l2jmobius.gameserver.mechanics.skill.BuffInfo;
 import org.l2jmobius.gameserver.mechanics.skill.EffectScope;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
+import org.l2jmobius.gameserver.mechanics.skill.SkillCaster;
 import org.l2jmobius.gameserver.mechanics.skill.holders.AttachSkillHolder;
 import org.l2jmobius.gameserver.mechanics.skill.replacement.SkillReplacementList;
 import org.l2jmobius.gameserver.mechanics.skill.targets.AffectScope;
@@ -626,7 +627,8 @@ public class AutoUseTaskManager
 		
 		private boolean canUseMagic(Playable playable, WorldObject target, Skill skill)
 		{
-			if ((skill.getItemConsumeCount() > 0) && (playable.getInventory().getInventoryItemCount(skill.getItemConsumeId(), -1) < skill.getItemConsumeCount()))
+			final int itemConsumeCount = SkillCaster.getEffectiveItemConsumeCount(playable, skill);
+			if ((itemConsumeCount > 0) && (playable.getInventory().getInventoryItemCount(skill.getItemConsumeId(), -1) < itemConsumeCount))
 			{
 				return false;
 			}
@@ -683,7 +685,8 @@ public class AutoUseTaskManager
 				return false;
 			}
 			
-			if ((skill.getItemConsumeCount() > 0) && (summon.getInventory().getInventoryItemCount(skill.getItemConsumeId(), -1) < skill.getItemConsumeCount()))
+			final int summonConsumeCount = SkillCaster.getEffectiveItemConsumeCount(summon, skill);
+			if ((summonConsumeCount > 0) && (summon.getInventory().getInventoryItemCount(skill.getItemConsumeId(), -1) < summonConsumeCount))
 			{
 				return false;
 			}

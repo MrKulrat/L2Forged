@@ -54,6 +54,11 @@
 		<isMagic>4</isMagic>
 		<reuseDelay>60000</reuseDelay>
 		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="SpiritOreConsumeRate">
+				<amount>-50</amount>
+			</effect>
+		</effects>
 	</skill>
 	<skill id="40703" toLevel="1" name="Head Accessory Upgrade Stone">
 		<operateType>A1</operateType>
@@ -165,64 +170,57 @@
 		<isMagic>4</isMagic>
 		<reuseDelay>60000</reuseDelay>
 		<stayAfterDeath>true</stayAfterDeath>
-	</skill>
-	<skill id="40707">
-		<name>Maphr's Scroll</name>
 		<effects>
-			<effect name="toLevel">
-				<amount>1</amount>
-			</effect>
-			<effect name="A2">
-				<amount>1</amount>
-			</effect>
-			<effect name="SELF">
-				<amount>1</amount>
-			</effect>
-			<effect name="abnormalTime">
-				<amount>1200</amount>
-			</effect>
-			<effect name="stayAfterDeath">
-				<amount>true</amount>
+			<effect name="SpiritOreConsumeRate">
+				<amount>-50</amount>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40708">
-		<name>Maphr's Scroll (Time-limited)</name>
+	<skill id="40707" toLevel="1" name="Maphr's Scroll">
+		<icon>icon.scrl_of_ench_amber</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>true</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="toLevel">
-				<amount>1</amount>
-			</effect>
-			<effect name="A2">
-				<amount>1</amount>
-			</effect>
-			<effect name="SELF">
-				<amount>1</amount>
-			</effect>
-			<effect name="abnormalTime">
-				<amount>1200</amount>
-			</effect>
-			<effect name="stayAfterDeath">
-				<amount>true</amount>
+			<effect name="SpiritOreConsumeRate">
+				<amount>-50</amount>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40709">
-		<name>Maphr's Scroll (Time-limited)</name>
+	<skill id="40708" toLevel="1" name="Maphr's Scroll (Time-limited)">
+		<icon>icon.scrl_of_ench_amber</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>true</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
-			<effect name="toLevel">
-				<amount>1</amount>
+			<effect name="SpiritOreConsumeRate">
+				<amount>-50</amount>
 			</effect>
-			<effect name="A2">
-				<amount>1</amount>
-			</effect>
-			<effect name="SELF">
-				<amount>1</amount>
-			</effect>
-			<effect name="abnormalTime">
-				<amount>1200</amount>
-			</effect>
-			<effect name="stayAfterDeath">
-				<amount>true</amount>
+		</effects>
+	</skill>
+	<skill id="40709" toLevel="1" name="Maphr's Scroll (Time-limited)">
+		<icon>icon.scrl_of_ench_amber</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>true</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="SpiritOreConsumeRate">
+				<amount>-50</amount>
 			</effect>
 		</effects>
 	</skill>
@@ -240,14 +238,17 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40711">
-		<name>Elixir of Life</name>
+	<skill id="40711" toLevel="1" name="Elixir of Life">
+		<icon>icon.etc_super_hp_potion_i00</icon>
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<affectScope>SINGLE</affectScope>
+		<isMagic>2</isMagic>
+		<magicLevel>1</magicLevel>
+		<reuseDelay>300000</reuseDelay>
 		<effects>
-			<effect name="toLevel">
-				<amount>1</amount>
-			</effect>
-			<effect name="A1">
-				<amount>1</amount>
+			<effect name="HpCpHeal">
+				<power>150000</power>
 			</effect>
 		</effects>
 	</skill>
@@ -322,8 +323,65 @@
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40713" name="Berserker's Scroll - Artisan">
+	<skill id="40713" toLevel="1" name="Berserker's Scroll - Artisan">
+		<icon>icon.etc_scroll_white_i00</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>false</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>STR</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>INT</stat>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>7</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="EnemySkillPower">
+				<amount>-5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="ExpModify">
 				<amount>40</amount>
 			</effect>
@@ -331,12 +389,70 @@
 				<amount>40</amount>
 			</effect>
 			<effect name="ResistAbnormalByCategory">
-				<amount>20</amount>
+				<amount>-20</amount>
+				<slot>DEBUFF</slot>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40714" name="Berserker's Scroll - Artisan (Time-limited)">
+	<skill id="40714" toLevel="1" name="Berserker's Scroll - Artisan (Time-limited)">
+		<icon>icon.etc_scroll_white_i00</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>false</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>STR</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>INT</stat>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>7</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="EnemySkillPower">
+				<amount>-5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
 			<effect name="ExpModify">
 				<amount>40</amount>
 			</effect>
@@ -344,54 +460,131 @@
 				<amount>40</amount>
 			</effect>
 			<effect name="ResistAbnormalByCategory">
-				<amount>20</amount>
+				<amount>-20</amount>
+				<slot>DEBUFF</slot>
 			</effect>
 		</effects>
 	</skill>
-	<skill id="40715" name="Berserker's Scroll - Artisan (Time-limited)">
-		<skill id="40716" name="Special Scroll of Escape: Elite Orc Barracks" toLevel="1" A1="SELF" hitTime="20000">
-			<effects>
-				<effect name="ExpModify">
-					<amount>40</amount>
-				</effect>
-				<effect name="SpModify">
-					<amount>40</amount>
-				</effect>
-				<effect name="ResistAbnormalByCategory">
-					<amount>20</amount>
-				</effect>
-			</effects>
-		</skill>
-		<skill id="40717" name="Sweet Honey Dark Beer (Time-limited)" toLevel="1" A1="SELF" hitTime="20000">
-			<effects>
-				<effect name="PAtk">
-					<amount>200</amount>
-				</effect>
-				<effect name="MAtk">
-					<amount>200</amount>
-				</effect>
-				<effect name="PhysicalDefence">
-					<amount>300</amount>
-				</effect>
-				<effect name="MagicalDefence">
-					<amount>300</amount>
-				</effect>
-				<effect name="PhysicalSkillPower">
-					<amount>3</amount>
-				</effect>
-				<effect name="MagicalSkillPower">
-					<amount>3</amount>
-				</effect>
-				<effect name="MpRegen">
-					<amount>5</amount>
-				</effect>
-				<effect name="ExpModify">
-					<amount>30</amount>
-				</effect>
-				<effect name="SpModify">
-					<amount>30</amount>
-				</effect>
-			</effects>
-		</skill>
+	<skill id="40715" toLevel="1" name="Berserker's Scroll - Artisan (Time-limited)">
+		<icon>icon.etc_scroll_white_i00</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>false</canBeDispelled>
+		<effectPoint>1</effectPoint>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>STR</stat>
+			</effect>
+			<effect name="StatUp">
+				<amount>1</amount>
+				<stat>INT</stat>
+			</effect>
+			<effect name="PhysicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalAttackSpeed">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttackSpeed">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="Speed">
+				<amount>7</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="EnemySkillPower">
+				<amount>-5</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxHp">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MaxMp">
+				<amount>10</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>40</amount>
+			</effect>
+			<effect name="ResistAbnormalByCategory">
+				<amount>-20</amount>
+				<slot>DEBUFF</slot>
+			</effect>
+		</effects>
+	</skill>
+	<skill id="40716" toLevel="1" name="Special Scroll of Escape: Elite Orc Barracks">
+		<operateType>A1</operateType>
+		<targetType>SELF</targetType>
+		<hitTime>20000</hitTime>
+	</skill>
+	<skill id="40717" toLevel="1" name="Sweet Honey Dark Beer (Time-limited)">
+		<icon>BranchSys3.icon1.g_ev_sweet_icewater</icon>
+		<operateType>A2</operateType>
+		<targetType>SELF</targetType>
+		<abnormalTime>1200</abnormalTime>
+		<canBeDispelled>true</canBeDispelled>
+		<isMagic>4</isMagic>
+		<reuseDelay>60000</reuseDelay>
+		<stayAfterDeath>true</stayAfterDeath>
+		<effects>
+			<effect name="PhysicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalAttack">
+				<amount>200</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="MagicalDefence">
+				<amount>300</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MagicalSkillPower">
+				<amount>3</amount>
+				<mode>PER</mode>
+			</effect>
+			<effect name="MpRegen">
+				<amount>5</amount>
+				<mode>DIFF</mode>
+			</effect>
+			<effect name="ExpModify">
+				<amount>30</amount>
+			</effect>
+			<effect name="SpModify">
+				<amount>30</amount>
+			</effect>
+		</effects>
 	</skill>
 </list>

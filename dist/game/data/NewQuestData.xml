@@ -4521,7 +4521,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">10</param>
+			<param name="goalCount">50</param>
 			<param name="goalString">Tanta Lizardmen</param>
 		</goals>
 	</quest>
@@ -4541,7 +4541,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">10</param>
+			<param name="goalCount">50</param>
 			<param name="goalString">Tanta Lizardman Warriors</param>
 		</goals>
 	</quest>
@@ -4561,7 +4561,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">10</param>
+			<param name="goalCount">50</param>
 			<param name="goalString">Tanta Lizardman Berserkers</param>
 		</goals>
 	</quest>
@@ -4581,7 +4581,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">10</param>
+			<param name="goalCount">50</param>
 			<param name="goalString">Tanta Lizardman Archers</param>
 		</goals>
 	</quest>
@@ -4602,7 +4602,7 @@
 			<param name="rewardSp">150000</param>
 		</rewards>
 		<goals>
-			<param name="goalCount">10</param>
+			<param name="goalCount">50</param>
 			<param name="goalString">Tanta Lizardman Summoners</param>
 		</goals>
 	</quest>

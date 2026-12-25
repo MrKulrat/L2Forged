@@ -70,6 +70,8 @@ public class AccountVariables extends AbstractVariables
 	public static final String A_GRADE_RELIC_ATEMPTS = "A_GRADE_RELIC_ATEMPTS";
 	public static final String B_GRADE_RELIC_ATEMPTS = "B_GRADE_RELIC_ATEMPTS";
 	public static final String UNCONFIRMED_RELICS_COUNT = "UNCONFIRMED_RELICS_COUNT";
+	public static final String AVAILABLE_CHARACTER_STYLES = "AVAILABLE_CHARACTER_STYLES_";
+	public static final String CHARACTER_STYLE_ENCHANT = "CHARACTER_STYLE_ENCHANT_";
 	
 	// Private variables.
 	private final AtomicBoolean _scheduledSave = new AtomicBoolean(false);

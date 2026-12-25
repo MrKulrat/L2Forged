@@ -403,6 +403,7 @@ public enum Stat
 	PVP_IGNORE_REDUCE_DAMAGE("pvpIgnoreReduceDamage"),
 	SOULSHOT_DAMAGE_BONUS("soulshotDamageBonus", new SoulshotDamageBonusFinalizer()),
 	SPIRITSHOT_DAMAGE_BONUS("spiritshotDamageBonus", new SpiritshotDamageBonusFinalizer()),
+	SPIRIT_ORE_CONSUME_RATE("spiritOreConsumeRate"),
 	UNEQUIP_RESIST("unequipResist");
 	
 	public static final int NUM_STATS = values().length;

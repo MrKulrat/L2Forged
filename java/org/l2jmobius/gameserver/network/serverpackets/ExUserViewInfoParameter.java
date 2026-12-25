@@ -58,7 +58,7 @@ public class ExUserViewInfoParameter extends ServerPacket
 		int index = 0;
 		
 		// Number of parameters.
-		buffer.writeInt(185);
+		buffer.writeInt(196);
 		
 		// Attack percentage.
 		buffer.writeShort(index++);
@@ -746,11 +746,11 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// Buff Cancel Resistance Bonus (%).
 		buffer.writeShort(index++);
-		buffer.writeInt((int) (stat.getValue(Stat.RESIST_DISPEL_BUFF, 100) - 100) * 100);
+		buffer.writeInt((int) Math.round((100 - stat.getValue(Stat.RESIST_DISPEL_BUFF, 100)) * 100));
 		
 		// Debuff/ Anomaly Resistance Bonus (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) (stat.getValue(Stat.RESIST_ABNORMAL_DEBUFF, 100) - 100) * 100);
+		buffer.writeInt((int) Math.round((100 - stat.getValue(Stat.RESIST_ABNORMAL_DEBUFF, 100)) * 100));
 		
 		// Unequip Resistance (%)
 		buffer.writeShort(index++);
@@ -758,90 +758,90 @@ public class ExUserViewInfoParameter extends ServerPacket
 		
 		// Paralysis Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.PARALYZE) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.PARALYZE) - 1) * 10000));
 		
 		// Shock Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.SHOCK) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.SHOCK) - 1) * 10000));
 		
 		// Knockback Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.KNOCKBACK) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.KNOCKBACK) - 1) * 10000));
 		
 		// Sleep Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.SLEEP) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.SLEEP) - 1) * 10000));
 		
 		// Imprisonment Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.IMPRISON) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.IMPRISON) - 1) * 10000));
 		
 		// Pull Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.PULL) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.PULL) - 1) * 10000));
 		
 		// Fear Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.FEAR) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.FEAR) - 1) * 10000));
 		
 		// Silence Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.SILENCE) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.SILENCE) - 1) * 10000));
 		
 		// Hold Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.HOLD) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.HOLD) - 1) * 10000));
 		
 		// Suppression Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.SUPPRESSION) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.SUPPRESSION) - 1) * 10000));
 		
 		// Infection Atk. Rate (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getAttackTrait(TraitType.INFECTION) * 100);
+		buffer.writeInt(Math.round((stat.getAttackTrait(TraitType.INFECTION) - 1) * 10000));
 		
 		// Paralysis Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.PARALYZE) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.PARALYZE) * 10000));
 		
 		// Shock Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.SHOCK) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.SHOCK) * 10000));
 		
 		// Knockback Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.KNOCKBACK) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.KNOCKBACK) * 10000));
 		
 		// Sleep Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.SLEEP) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.SLEEP) * 10000));
 		
 		// Imprisonment Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.IMPRISON) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.IMPRISON) * 10000));
 		
 		// Pull Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.PULL) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.PULL) * 10000));
 		
 		// Fear Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.FEAR) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.FEAR) * 10000));
 		
 		// Silence Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.SLEEP) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.SILENCE) * 10000));
 		
 		// Hold Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.HOLD) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.HOLD) * 10000));
 		
 		// Suppresion Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.SUPPRESSION) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.SUPPRESSION) * 10000));
 		
 		// Infection Resistance (%)
 		buffer.writeShort(index++);
-		buffer.writeInt((int) stat.getDefenceTrait(TraitType.INFECTION) * 100);
+		buffer.writeInt(Math.round(stat.getDefenceTrait(TraitType.INFECTION) * 10000));
 	}
 }

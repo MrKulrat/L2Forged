@@ -92,7 +92,6 @@
 			<removeSkill id="826" onlyReplaceByLearn="true" /> <!-- Spike -->
 			<item id="105282,105281,105280,105279" count="1" /> <!-- 2-Star Spellbook -->
 		</skill>
-		<skill skillName="Maestro Craft Access" skillId="88729" skillLevel="2" getLevel="76" autoGet="true" />
 		<skill skillName="Prime Armor" skillId="88742" skillLevel="1" getLevel="76" autoGet="true" />
 		<skill skillName="Smithcraft" skillId="88743" skillLevel="1" getLevel="76" levelUpSp="7900">
 			<removeSkill id="440" onlyReplaceByLearn="true" /> <!-- Braveheart -->

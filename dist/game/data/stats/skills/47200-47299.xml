@@ -319,10 +319,6 @@
 				<min>100000</min>
 				<max>999999</max>
 			</effect>
-			<effect name="MaxHp">
-				<amount>5000</amount>
-				<mode>DIFF</mode>
-			</effect>
 		</effects>
 	</skill>
 	<skill id="47212" toLevel="1" name="Life Gain Lv. 2">
@@ -347,8 +343,12 @@
 		<stayAfterDeath>true</stayAfterDeath>
 		<effects>
 			<effect name="PhysicalAttack">
-				<amount>100</amount>
+				<amount>250</amount>
 				<mode>DIFF</mode>
+			</effect>
+			<effect name="PhysicalSkillPower">
+				<amount>1</amount>
+				<mode>PER</mode>
 			</effect>
 		</effects>
 	</skill>
@@ -378,7 +378,7 @@
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="PhysicalSkillPower">
-				<amount>1</amount>
+				<amount>2</amount>
 				<mode>PER</mode>
 			</effect>
 		</effects>
@@ -409,12 +409,15 @@
 				<mode>DIFF</mode>
 			</effect>
 			<effect name="PhysicalSkillPower">
-				<amount>2</amount>
+				<amount>3</amount>
 				<mode>PER</mode>
 			</effect>
 			<effect name="ResistAbnormalByCategory">
 				<amount>-5</amount>
 				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="DefenceTrait">
+				<ANOMALY>5</ANOMALY>
 			</effect>
 		</effects>
 	</skill>
@@ -450,6 +453,9 @@
 			<effect name="ResistAbnormalByCategory">
 				<amount>-10</amount>
 				<slot>DEBUFF</slot>
+			</effect>
+			<effect name="DefenceTrait">
+				<ANOMALY>10</ANOMALY>
 			</effect>
 		</effects>
 	</skill>
@@ -1138,7 +1144,7 @@
 		<targetType>SELF</targetType>
 		<abnormalLevel>1</abnormalLevel>
 		<abnormalTime>1200</abnormalTime>
-		<abnormalType>MA_UP</abnormalType>
+		<abnormalType>DWARF_ATTACK_BUFF</abnormalType>
 		<affectScope>SINGLE</affectScope>
 		<basicProperty>NONE</basicProperty>
 		<hitTime>1500</hitTime>

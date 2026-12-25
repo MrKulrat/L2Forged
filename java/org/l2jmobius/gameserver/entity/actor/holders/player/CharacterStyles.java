@@ -34,6 +34,8 @@ import org.l2jmobius.gameserver.data.xml.SkillData;
 import org.l2jmobius.gameserver.entity.actor.Player;
 import org.l2jmobius.gameserver.mechanics.skill.Skill;
 import org.l2jmobius.gameserver.mechanics.skill.holders.SkillHolder;
+import org.l2jmobius.gameserver.mechanics.variables.AbstractVariables;
+import org.l2jmobius.gameserver.mechanics.variables.AccountVariables;
 import org.l2jmobius.gameserver.mechanics.variables.PlayerVariables;
 
 /**
@@ -66,8 +68,14 @@ public class CharacterStyles
 	 */
 	public void modify(CharacterStyleCategoryType type, int styleId, boolean favorite, boolean add)
 	{
-		final String key = (favorite ? PlayerVariables.FAVORITE_CHARACTER_STYLES : PlayerVariables.AVAILABLE_CHARACTER_STYLES) + type;
-		final List<Integer> styles = _player.getVariables().getIntegerList(key);
+		if (!favorite)
+		{
+			migrateLegacyStyles(type);
+		}
+		
+		final AbstractVariables vars = favorite ? _player.getVariables() : _player.getAccountVariables();
+		final String key = (favorite ? PlayerVariables.FAVORITE_CHARACTER_STYLES : AccountVariables.AVAILABLE_CHARACTER_STYLES) + type;
+		final List<Integer> styles = vars.getIntegerList(key);
 		boolean changed = false;
 		if (add)
 		{
@@ -92,7 +100,7 @@ public class CharacterStyles
 		
 		if (changed)
 		{
-			_player.getVariables().setIntegerList(key, styles);
+			vars.setIntegerList(key, styles);
 		}
 	}
 	
@@ -107,18 +115,18 @@ public class CharacterStyles
 	}
 	
 	/**
-	 * Retrieves the current enchant level of a registered style for this player.
+	 * Retrieves the current enchant level of a registered style for this account.
 	 * @param type The category of the style.
 	 * @param styleId The style identifier.
 	 * @return The stored enchant level, or {@code 0} if unenchanted.
 	 */
 	public int getEnchantLevel(CharacterStyleCategoryType type, int styleId)
 	{
-		return _player.getVariables().getInt(PlayerVariables.CHARACTER_STYLE_ENCHANT + type + "_" + styleId, 0);
+		return _player.getAccountVariables().getInt(AccountVariables.CHARACTER_STYLE_ENCHANT + type + "_" + styleId, 0);
 	}
 	
 	/**
-	 * Stores the enchant level of a registered style for this player.
+	 * Stores the enchant level of a registered style for this account.
 	 * @param type The category of the style.
 	 * @param styleId The style identifier.
 	 * @param level The enchant level to store; values {@code <= 0} clear the variable.
@@ -130,17 +138,17 @@ public class CharacterStyles
 			clearEnchantLevel(type, styleId);
 			return;
 		}
-		_player.getVariables().set(PlayerVariables.CHARACTER_STYLE_ENCHANT + type + "_" + styleId, level);
+		_player.getAccountVariables().set(AccountVariables.CHARACTER_STYLE_ENCHANT + type + "_" + styleId, level);
 	}
 	
 	/**
-	 * Clears the stored enchant level of a style for this player.
+	 * Clears the stored enchant level of a style for this account.
 	 * @param type The category of the style.
 	 * @param styleId The style identifier.
 	 */
 	public void clearEnchantLevel(CharacterStyleCategoryType type, int styleId)
 	{
-		_player.getVariables().remove(PlayerVariables.CHARACTER_STYLE_ENCHANT + type + "_" + styleId);
+		_player.getAccountVariables().remove(AccountVariables.CHARACTER_STYLE_ENCHANT + type + "_" + styleId);
 	}
 	
 	/**
@@ -231,13 +239,77 @@ public class CharacterStyles
 	
 	/**
 	 * Retrieves the list of available character styles for a specific category.<br>
-	 * This method fetches integer values from the player variables based on the provided {@code CharacterStyleCategoryType}.
+	 * Available styles are shared across all characters on the account.
 	 * @param type The category type used to identify the style group.
 	 * @return A {@code List} of integers representing the available styles.
 	 */
 	public List<Integer> getAvailable(CharacterStyleCategoryType type)
 	{
-		return _player.getVariables().getIntegerList(PlayerVariables.AVAILABLE_CHARACTER_STYLES + type);
+		migrateLegacyStyles(type);
+		return _player.getAccountVariables().getIntegerList(AccountVariables.AVAILABLE_CHARACTER_STYLES + type);
+	}
+	
+	/**
+	 * Migrates legacy per-character style unlocks and enchant levels (including pre-rename ORNAMENT/HEAD_ACCESSORY keys) into account variables.
+	 * @param type The category to migrate.
+	 */
+	private void migrateLegacyStyles(CharacterStyleCategoryType type)
+	{
+		final PlayerVariables playerVars = _player.getVariables();
+		final AccountVariables accountVars = _player.getAccountVariables();
+		final String accountKey = AccountVariables.AVAILABLE_CHARACTER_STYLES + type;
+		final List<Integer> accountStyles = accountVars.getIntegerList(accountKey);
+		boolean accountChanged = false;
+		
+		final String[] legacySuffixes = (type == CharacterStyleCategoryType.L2_PASS) ? new String[]
+		{
+			type.name(),
+			"ORNAMENT"
+		} : (type == CharacterStyleCategoryType.APPEARANCE_HAIR) ? new String[]
+		{
+			type.name(),
+			"HEAD_ACCESSORY"
+		} : new String[]
+		{
+			type.name()
+		};
+		
+		for (String suffix : legacySuffixes)
+		{
+			final String legacyKey = PlayerVariables.AVAILABLE_CHARACTER_STYLES + suffix;
+			if (!playerVars.hasVariable(legacyKey))
+			{
+				continue;
+			}
+			
+			for (int styleId : playerVars.getIntegerList(legacyKey))
+			{
+				if (!accountStyles.contains(styleId))
+				{
+					accountStyles.add(styleId);
+					accountChanged = true;
+				}
+				
+				final String legacyEnchantKey = PlayerVariables.CHARACTER_STYLE_ENCHANT + suffix + "_" + styleId;
+				if (playerVars.hasVariable(legacyEnchantKey))
+				{
+					final int legacyEnchant = playerVars.getInt(legacyEnchantKey, 0);
+					final String accountEnchantKey = AccountVariables.CHARACTER_STYLE_ENCHANT + type + "_" + styleId;
+					if (legacyEnchant > accountVars.getInt(accountEnchantKey, 0))
+					{
+						accountVars.set(accountEnchantKey, legacyEnchant);
+					}
+					playerVars.remove(legacyEnchantKey);
+				}
+			}
+			
+			playerVars.remove(legacyKey);
+		}
+		
+		if (accountChanged)
+		{
+			accountVars.setIntegerList(accountKey, accountStyles);
+		}
 	}
 	
 	/**

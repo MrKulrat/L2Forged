@@ -32,7 +32,6 @@
 		<skill skillName="MP Recovery" skillId="45177" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Dwarven Weapon Mastery" skillId="47235" skillLevel="1" getLevel="20" levelUpSp="1" />
 		<skill skillName="Dwarven Armor Mastery" skillId="47236" skillLevel="1" getLevel="20" levelUpSp="1" />
-		<skill skillName="Maestro Craft Access" skillId="88729" skillLevel="1" getLevel="20" autoGet="true" />
 		<skill skillName="Shock Mastery" skillId="100" skillLevel="6" getLevel="21" levelUpSp="1" />
 		<skill skillName="Enhanced Weapon" skillId="255" skillLevel="6" getLevel="21" levelUpSp="1" />
 		<skill skillName="Power Strike" skillId="3" skillLevel="13" getLevel="22" levelUpSp="3" />
